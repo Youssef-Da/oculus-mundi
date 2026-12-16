@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "description": "Mapa mundial de conflictos armados activos",
-  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",

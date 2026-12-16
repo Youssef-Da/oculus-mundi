@@ -111,7 +111,7 @@ Pruebas unitarias (Vitest) del pipeline de datos: parseo del CSV de GDELT, filtr
 
 ### Licencia
 
-Código bajo MIT. Los datos citan su fuente y licencia en el README y en la web.
+Sin licencia por ahora (decisión del usuario, 16 dic 2026). Los datos citan su fuente y licencia en el README y en la web.
 
 ## Decisiones dejadas al constructor (llamadas de Claude)
 
