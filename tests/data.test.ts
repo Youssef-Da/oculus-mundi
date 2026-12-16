@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { validateConflicts, validateZones } from "../scripts/lib/validate";
+import { validateConflicts, validateMedios, validateZones } from "../scripts/lib/validate";
 import type { Conflicto } from "../src/types";
 
 const ruta = "public/data/conflicts.json";
@@ -8,6 +8,10 @@ const ruta = "public/data/conflicts.json";
 const conflictos: Conflicto[] = existsSync(ruta) ? JSON.parse(readFileSync(ruta, "utf8")) : [];
 
 describe.runIf(existsSync(ruta))("datos reales de public/data", () => {
+
+  it("medios.json es válido", () => {
+    expect(validateMedios(JSON.parse(readFileSync("public/data/medios.json", "utf8")))).toEqual([]);
+  });
 
   it("conflicts.json es válido", () => {
     expect(validateConflicts(conflictos)).toEqual([]);

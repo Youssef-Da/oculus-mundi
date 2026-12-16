@@ -6,8 +6,8 @@ import type { Conflicto, Evento, Meta, Noticia } from "../src/types";
 import type { EventoCrudo } from "./lib/events";
 import { agrupar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
 import { httpFetch } from "./lib/http";
-import { docUrl, parseArticles } from "./lib/news";
-import { validateConflicts } from "./lib/validate";
+import { conflictosDeTurno, docUrl, type Medios, mediosPara, parseArticles } from "./lib/news";
+import { validateConflicts, validateMedios } from "./lib/validate";
 
 export interface UpdateOptions {
   fetch: typeof fetch;
@@ -43,6 +43,9 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const conflictos: Conflicto[] = JSON.parse(readFileSync(join(o.dataDir, "conflicts.json"), "utf8"));
   const invalidos = validateConflicts(conflictos);
   if (invalidos.length) throw new Error(`conflicts.json inválido: ${invalidos.join("; ")}`);
+  const medios: Medios = JSON.parse(readFileSync(join(o.dataDir, "medios.json"), "utf8"));
+  const mediosInvalidos = validateMedios(medios);
+  if (mediosInvalidos.length) throw new Error(`medios.json inválido: ${mediosInvalidos.join("; ")}`);
 
   const pedir = async (url: string): Promise<Response> => {
     const r = await o.fetch(url, { signal: AbortSignal.timeout(TIEMPO_MAX) });
@@ -74,7 +77,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   };
 
   const errores: string[] = [];
-  const bloqueados: string[] = [];
+  const bloqueados = medios.bloqueados;
   const log = o.log ?? (() => {});
   mkdirSync(join(o.outDir, "news"), { recursive: true });
 
@@ -114,30 +117,34 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
 
   log(`eventos: ${crudos.length} nuevos en ${nuevos.length} grupos, ${eventos.length} en la ventana de 72 h`);
 
-  // Noticias
+  // Noticias: Palestina y unos pocos más por turnos; el resto se copia de la web publicada.
+  const deTurno = new Set(conflictosDeTurno(conflictos.map((c) => c.id), o.now.getUTCHours()));
   let limitado = false;
-  for (const [i, c] of conflictos.entries()) {
-    if (i > 0) await espera(o.delayMs);
+  let pedidas = 0;
+  for (const c of conflictos) {
     let noticias: Noticia[] | null = null;
     let ultimoError: unknown;
-    // Si GDELT ya ha rechazado todos los reintentos de un conflicto, está limitando esta IP:
-    // los demás solo lo intentan una vez para no alargar la ejecución.
-    const reintentos = limitado ? 0 : REINTENTOS;
-    for (let intento = 0; intento <= reintentos && !noticias; intento++) {
-      if (intento > 0) await espera(o.reintentoMs * intento);
-      try {
-        noticias = parseArticles(await (await pedir(docUrl(c.terminos_gdelt))).text());
-      } catch (e) {
-        ultimoError = e;
+    if (deTurno.has(c.id)) {
+      if (pedidas++ > 0) await espera(o.delayMs);
+      // Si GDELT ya ha rechazado todos los reintentos de un conflicto, está limitando esta IP:
+      // los demás solo lo intentan una vez para no alargar la ejecución.
+      const reintentos = limitado ? 0 : REINTENTOS;
+      for (let intento = 0; intento <= reintentos && !noticias; intento++) {
+        if (intento > 0) await espera(o.reintentoMs * intento);
+        try {
+          noticias = parseArticles(await (await pedir(docUrl(c.terminos_gdelt))).text(), mediosPara(medios, c.id));
+        } catch (e) {
+          ultimoError = e;
+        }
+      }
+      if (!noticias) {
+        limitado = true;
+        errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
       }
     }
-    if (!noticias) {
-      limitado = true;
-      errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
-      noticias = (await previoTolerante<Noticia[]>(`news/${c.id}.json`)) ?? [];
-    }
+    noticias ??= (await previoTolerante<Noticia[]>(`news/${c.id}.json`)) ?? [];
     writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
-    log(`noticias de ${c.id}: ${noticias.length}${ultimoError && !noticias.length ? " (fallo)" : ""}`);
+    log(`noticias de ${c.id}: ${noticias.length}${deTurno.has(c.id) ? "" : " (copiadas, fuera de turno)"}${ultimoError ? " (fallo)" : ""}`);
   }
 
   const hace24h = o.now.getTime() - 24 * 3600_000;

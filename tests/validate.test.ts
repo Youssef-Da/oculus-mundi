@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { validateConflicts, validateZones } from "../scripts/lib/validate";
+import { validateMedios } from "../scripts/lib/validate";
 import type { Conflicto } from "../src/types";
 
 const valido = (): Conflicto => ({
@@ -76,5 +77,23 @@ describe("validateZones", () => {
   it("rechaza geometrías que no son polígonos", () => {
     const fc = { type: "FeatureCollection", features: [{ type: "Feature", properties: { faccion: "saf" }, geometry: { type: "Point", coordinates: [30, 15] } }] };
     expect(validateZones(valido(), fc).join()).toMatch(/geometría/);
+  });
+});
+
+describe("validateMedios", () => {
+  const ok = { confianza: ["reuters.com"], por_conflicto: { palestina: ["wafa.ps"] }, bloqueados: ["jpost.com"] };
+  it("acepta una lista correcta", () => {
+    expect(validateMedios(ok)).toEqual([]);
+  });
+  it("rechaza dominios con protocolo, www o mayúsculas", () => {
+    expect(validateMedios({ ...ok, confianza: ["https://reuters.com"] })).not.toEqual([]);
+    expect(validateMedios({ ...ok, confianza: ["www.reuters.com"] })).not.toEqual([]);
+    expect(validateMedios({ ...ok, confianza: ["Reuters.com"] })).not.toEqual([]);
+  });
+  it("rechaza un medio a la vez permitido y bloqueado", () => {
+    expect(validateMedios({ ...ok, bloqueados: ["wafa.ps"] }).join()).toMatch(/wafa\.ps/);
+  });
+  it("rechaza una lista general vacía", () => {
+    expect(validateMedios({ ...ok, confianza: [] })).not.toEqual([]);
   });
 });

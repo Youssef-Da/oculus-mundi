@@ -71,3 +71,24 @@ export function validateZones(conflict: Conflicto, fc: unknown): string[] {
   });
   return errores;
 }
+
+const DOMINIO = /^(?!www\.)[a-z0-9-]+(\.[a-z0-9-]+)+$/;
+
+export function validateMedios(m: unknown): string[] {
+  const e: string[] = [];
+  const o = m as Partial<Record<string, unknown>>;
+  const lista = (v: unknown, nombre: string, vacia = false): string[] => {
+    if (!Array.isArray(v) || (!vacia && v.length === 0)) {
+      e.push(`${nombre}: debe ser una lista${vacia ? "" : " no vacía"}`);
+      return [];
+    }
+    for (const d of v) if (typeof d !== "string" || !DOMINIO.test(d)) e.push(`${nombre}: dominio no válido ${JSON.stringify(d)}`);
+    return v as string[];
+  };
+  const permitidos = new Set(lista(o?.confianza, "confianza"));
+  const por = o?.por_conflicto;
+  if (typeof por !== "object" || por === null || Array.isArray(por)) e.push("por_conflicto: debe ser un objeto");
+  else for (const [id, v] of Object.entries(por)) for (const d of lista(v, `por_conflicto.${id}`)) permitidos.add(d);
+  for (const d of lista(o?.bloqueados, "bloqueados", true)) if (permitidos.has(d)) e.push(`${d}: está a la vez permitido y bloqueado`);
+  return e;
+}
