@@ -9,7 +9,7 @@ import type { Conflicto, Evento } from "../src/types";
 const now = new Date("2026-12-16T13:10:00Z");
 const conflicto: Conflicto = {
   id: "sudan", nombre: "Sudán", paises: ["Sudán"], centro: [30, 15], encuadre: [21, 8, 39, 23],
-  intensidad: "alta", resumen: "r", facciones: [{ id: "saf", nombre: "SAF", color: "#3b82f6" }],
+  intensidad: "alta", region: "africa", tipo: "guerra", resumen: "r", facciones: [{ id: "saf", nombre: "SAF", color: "#3b82f6" }],
   terminos_gdelt: "Sudan RSF", zonas_actualizadas: "2026-12-10", fuentes_zonas: [{ titulo: "f", url: "https://e.org" }],
 };
 

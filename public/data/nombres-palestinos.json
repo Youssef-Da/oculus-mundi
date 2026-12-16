@@ -1,0 +1,1301 @@
+{
+ "fuentes": [
+  {
+   "titulo": "Wikipedia: List of towns and villages depopulated during the 1947–1949 Palestine war",
+   "url": "https://en.wikipedia.org/wiki/List_of_towns_and_villages_depopulated_during_the_1947%E2%80%931949_Palestine_war"
+  },
+  {
+   "titulo": "Palestine Remembered: pueblos y ciudades por distrito",
+   "url": "https://www.palestineremembered.com/"
+  },
+  {
+   "titulo": "Zochrot: recuerdo de la Nakba",
+   "url": "https://www.zochrot.org/"
+  },
+  {
+   "titulo": "Walid Khalidi, All That Remains (Institute for Palestine Studies, 1992)",
+   "url": "https://www.palestine-studies.org/"
+  },
+  {
+   "titulo": "OpenStreetMap (etiquetas name, name:en, name:es, name:he)",
+   "url": "https://www.openstreetmap.org/"
+  }
+ ],
+ "lugares": [
+  {
+   "palestino": "Al-Quds",
+   "actuales": [
+    "Jerusalem",
+    "Jerusalén",
+    "Yerushalayim",
+    "Jerusalem (Yerushalayim)",
+    "ירושלים",
+    "Ierusalim"
+   ],
+   "lon": 35.22,
+   "lat": 31.78
+  },
+  {
+   "palestino": "Yafa",
+   "actuales": [
+    "Jaffa",
+    "Jafa",
+    "Yafo",
+    "Tel Aviv-Yafo",
+    "Tel Aviv-Jaffa",
+    "Tel Aviv",
+    "Tel Aviv-Jafa",
+    "Tel-Aviv",
+    "Tel Aviv Yafo",
+    "יפו",
+    "תל אביב-יפו",
+    "תל אביב יפו",
+    "תל אביב"
+   ],
+   "lon": 34.76,
+   "lat": 32.05,
+   "nota": "Tel Aviv se levantó junto a Yafa y la absorbió en 1950"
+  },
+  {
+   "palestino": "Haifa",
+   "actuales": [
+    "Haifa",
+    "Hefa",
+    "Haifá",
+    "חיפה"
+   ],
+   "lon": 34.99,
+   "lat": 32.79
+  },
+  {
+   "palestino": "Akka",
+   "actuales": [
+    "Acre",
+    "Akko",
+    "Acco",
+    "Akkó",
+    "San Juan de Acre",
+    "עכו"
+   ],
+   "lon": 35.08,
+   "lat": 32.93
+  },
+  {
+   "palestino": "Safad",
+   "actuales": [
+    "Safed",
+    "Tzfat",
+    "Zefat",
+    "Safet",
+    "Tsfat",
+    "Ẕefat",
+    "צפת"
+   ],
+   "lon": 35.5,
+   "lat": 32.96
+  },
+  {
+   "palestino": "Tabariyya",
+   "actuales": [
+    "Tiberias",
+    "Tiberíades",
+    "Tveria",
+    "Teverya",
+    "Tverya",
+    "טבריה"
+   ],
+   "lon": 35.53,
+   "lat": 32.79
+  },
+  {
+   "palestino": "Bisan",
+   "actuales": [
+    "Beit She'an",
+    "Beit Shean",
+    "Beth Shean",
+    "Bet She'an",
+    "Beisán",
+    "בית שאן"
+   ],
+   "lon": 35.5,
+   "lat": 32.5
+  },
+  {
+   "palestino": "Al-Lydd",
+   "actuales": [
+    "Lod",
+    "Lida",
+    "Lydda",
+    "Lidda",
+    "לוד"
+   ],
+   "lon": 34.89,
+   "lat": 31.95
+  },
+  {
+   "palestino": "Al-Ramla",
+   "actuales": [
+    "Ramla",
+    "Ramle",
+    "Ramleh",
+    "רמלה"
+   ],
+   "lon": 34.87,
+   "lat": 31.93
+  },
+  {
+   "palestino": "Al-Majdal",
+   "actuales": [
+    "Ashkelon",
+    "Ashqelon",
+    "Asquelón",
+    "Ascalón",
+    "Ashkelón",
+    "Ashkelon Majdal",
+    "אשקלון"
+   ],
+   "lon": 34.57,
+   "lat": 31.67,
+   "nota": "La Al-Majdal (Majdal Asqalan) quedó como barrio Migdal; incluye tierras de Al-Jura"
+  },
+  {
+   "palestino": "Isdud",
+   "actuales": [
+    "Ashdod",
+    "Asdod",
+    "Asdód",
+    "אשדוד"
+   ],
+   "lon": 34.65,
+   "lat": 31.8,
+   "nota": "Ashdod se fundó junto a las ruinas de Isdud"
+  },
+  {
+   "palestino": "Bir al-Sab'",
+   "actuales": [
+    "Beersheba",
+    "Beerseba",
+    "Be'er Sheva",
+    "Beer Sheva",
+    "Beer-Sheva",
+    "Berseba",
+    "Be'er Sheba",
+    "באר שבע"
+   ],
+   "lon": 34.79,
+   "lat": 31.25
+  },
+  {
+   "palestino": "Umm al-Rashrash",
+   "actuales": [
+    "Eilat",
+    "Elat",
+    "Eilath",
+    "אילת"
+   ],
+   "lon": 34.95,
+   "lat": 29.56
+  },
+  {
+   "palestino": "Al-Nasira",
+   "actuales": [
+    "Nazareth",
+    "Nazaret",
+    "Natzrat",
+    "Nazrat",
+    "נצרת"
+   ],
+   "lon": 35.3,
+   "lat": 32.7
+  },
+  {
+   "palestino": "Al-Khalil",
+   "actuales": [
+    "Hebron",
+    "Hebrón",
+    "Hevron",
+    "Chevron",
+    "חברון"
+   ],
+   "lon": 35.1,
+   "lat": 31.53
+  },
+  {
+   "palestino": "Nablus",
+   "actuales": [
+    "Shechem",
+    "Shkhem",
+    "Sichem",
+    "Siquem",
+    "Nablús",
+    "שכם"
+   ],
+   "lon": 35.26,
+   "lat": 32.22
+  },
+  {
+   "palestino": "Bayt Lahm",
+   "actuales": [
+    "Bethlehem",
+    "Belén",
+    "Beit Lehem",
+    "Bet Lehem",
+    "בית לחם"
+   ],
+   "lon": 35.2,
+   "lat": 31.7
+  },
+  {
+   "palestino": "Ariha",
+   "actuales": [
+    "Jericho",
+    "Jericó",
+    "Yeriho",
+    "Yericho",
+    "יריחו"
+   ],
+   "lon": 35.45,
+   "lat": 31.86
+  },
+  {
+   "palestino": "Ghazza",
+   "actuales": [
+    "Aza",
+    "Azza",
+    "עזה"
+   ],
+   "lon": 34.46,
+   "lat": 31.5,
+   "nota": "Solo variantes hebreas; Gaza/Gaza City ya es la forma usual"
+  },
+  {
+   "palestino": "Khan Yunis",
+   "actuales": [
+    "Khan Yunes",
+    "Jan Yunis",
+    "Han Yunis",
+    "חאן יונס"
+   ],
+   "lon": 34.31,
+   "lat": 31.35
+  },
+  {
+   "palestino": "Rafah",
+   "actuales": [
+    "Rafiah",
+    "Rafiaj",
+    "רפיח"
+   ],
+   "lon": 34.25,
+   "lat": 31.29
+  },
+  {
+   "palestino": "Shafa 'Amr",
+   "actuales": [
+    "Shefa-'Amr",
+    "Shefa-Amr",
+    "Shfar'am",
+    "Shefar'am",
+    "Shfaram",
+    "שפרעם"
+   ],
+   "lon": 35.17,
+   "lat": 32.81
+  },
+  {
+   "palestino": "Kafr Kanna",
+   "actuales": [
+    "Kfar Kana",
+    "Kafr Kana",
+    "Caná",
+    "כפר כנא"
+   ],
+   "lon": 35.34,
+   "lat": 32.75
+  },
+  {
+   "palestino": "Al-Jish",
+   "actuales": [
+    "Gush Halav",
+    "Jish",
+    "Gush Ḥalav",
+    "Jish (Gush Halav)",
+    "גוש חלב",
+    "ג'יש"
+   ],
+   "lon": 35.45,
+   "lat": 33.02
+  },
+  {
+   "palestino": "Tarshiha",
+   "actuales": [
+    "Ma'alot-Tarshiha",
+    "Maalot-Tarshiha",
+    "Ma'alot Tarshiha",
+    "Ma'alot",
+    "מעלות-תרשיחא",
+    "מעלות תרשיחא"
+   ],
+   "lon": 35.27,
+   "lat": 33.02,
+   "nota": "Ma'alot se añadió en 1963 a la Tarshiha árabe"
+  },
+  {
+   "palestino": "Mulabbis",
+   "actuales": [
+    "Petah Tikva",
+    "Petah Tiqwa",
+    "Petaj Tikva",
+    "Petach Tikva",
+    "Petah Tiqva",
+    "פתח תקווה",
+    "פתח תקוה"
+   ],
+   "lon": 34.89,
+   "lat": 32.09,
+   "nota": "Fundada en 1878 sobre tierras de Mulabbis"
+  },
+  {
+   "palestino": "'Uyun Qara",
+   "actuales": [
+    "Rishon LeZion",
+    "Rishon LeTsiyon",
+    "Rishón LeZion",
+    "Rishon Lezion",
+    "Rishon le-Zion",
+    "ראשון לציון"
+   ],
+   "lon": 34.79,
+   "lat": 31.96,
+   "nota": "Fundada en 1882 en el paraje de 'Uyun Qara (compra de tierras anterior a 1948)"
+  },
+  {
+   "palestino": "Umm Khalid",
+   "actuales": [
+    "Netanya",
+    "Natanya",
+    "Netania",
+    "נתניה"
+   ],
+   "lon": 34.86,
+   "lat": 32.33
+  },
+  {
+   "palestino": "Kafr Saba",
+   "actuales": [
+    "Kfar Saba",
+    "Kefar Sava",
+    "Kfar Sava",
+    "Kefar Saba",
+    "כפר סבא"
+   ],
+   "lon": 34.91,
+   "lat": 32.18
+  },
+  {
+   "palestino": "Al-Khudayra",
+   "actuales": [
+    "Hadera",
+    "Hadeira",
+    "Hedera",
+    "חדרה"
+   ],
+   "lon": 34.92,
+   "lat": 32.44
+  },
+  {
+   "palestino": "Qisarya",
+   "actuales": [
+    "Caesarea",
+    "Cesarea",
+    "Qesarya",
+    "Keisarya",
+    "Caesarea Maritima",
+    "קיסריה"
+   ],
+   "lon": 34.9,
+   "lat": 32.5
+  },
+  {
+   "palestino": "Zammarin",
+   "actuales": [
+    "Zikhron Ya'akov",
+    "Zichron Yaakov",
+    "Zikhron Yaakov",
+    "Zikron Ya'aqov",
+    "זכרון יעקב"
+   ],
+   "lon": 34.95,
+   "lat": 32.57,
+   "nota": "Fundada en 1882 en Zammarin"
+  },
+  {
+   "palestino": "Al-Tira (Haifa)",
+   "actuales": [
+    "Tirat Carmel",
+    "Tirat HaCarmel",
+    "Tirat Karmel",
+    "טירת כרמל"
+   ],
+   "lon": 34.97,
+   "lat": 32.76
+  },
+  {
+   "palestino": "Balad al-Shaykh",
+   "actuales": [
+    "Nesher",
+    "Tel Hanan",
+    "נשר",
+    "תל חנן"
+   ],
+   "lon": 35.04,
+   "lat": 32.77
+  },
+  {
+   "palestino": "Kafr 'Atta",
+   "actuales": [
+    "Kiryat Ata",
+    "Qiryat Ata",
+    "Kiriat Ata",
+    "קריית אתא"
+   ],
+   "lon": 35.11,
+   "lat": 32.81
+  },
+  {
+   "palestino": "Al-Mujaydil",
+   "actuales": [
+    "Migdal HaEmek",
+    "Migdal Ha'Emek",
+    "Migdal Haemeq",
+    "מגדל העמק"
+   ],
+   "lon": 35.24,
+   "lat": 32.68
+  },
+  {
+   "palestino": "Al-Fula",
+   "actuales": [
+    "Afula",
+    "Afulá",
+    "'Afula",
+    "עפולה"
+   ],
+   "lon": 35.29,
+   "lat": 32.61
+  },
+  {
+   "palestino": "Al-Khalisa",
+   "actuales": [
+    "Kiryat Shmona",
+    "Qiryat Shemona",
+    "Kiriat Shmona",
+    "Kiryat Shemona",
+    "קריית שמונה"
+   ],
+   "lon": 35.57,
+   "lat": 33.21
+  },
+  {
+   "palestino": "Yibna",
+   "actuales": [
+    "Yavne",
+    "Yavneh",
+    "Iavne",
+    "Yabne",
+    "יבנה"
+   ],
+   "lon": 34.74,
+   "lat": 31.88
+  },
+  {
+   "palestino": "Qastina",
+   "actuales": [
+    "Kiryat Malakhi",
+    "Kiryat Malachi",
+    "Qiryat Mal'akhi",
+    "Kiriat Malaji",
+    "קריית מלאכי"
+   ],
+   "lon": 34.79,
+   "lat": 31.73
+  },
+  {
+   "palestino": "'Iraq al-Manshiyya",
+   "actuales": [
+    "Kiryat Gat",
+    "Qiryat Gat",
+    "Kiriat Gat",
+    "קריית גת"
+   ],
+   "lon": 34.77,
+   "lat": 31.61,
+   "nota": "También sobre tierras de Al-Faluja"
+  },
+  {
+   "palestino": "Najd",
+   "actuales": [
+    "Sderot",
+    "Sederot",
+    "Sdérot",
+    "שדרות"
+   ],
+   "lon": 34.6,
+   "lat": 31.52
+  },
+  {
+   "palestino": "Wadi Hunayn",
+   "actuales": [
+    "Ness Ziona",
+    "Nes Tsiyona",
+    "Nes Ziona",
+    "Ness Tziona",
+    "נס ציונה"
+   ],
+   "lon": 34.8,
+   "lat": 31.93
+  },
+  {
+   "palestino": "Al-'Abbasiyya",
+   "actuales": [
+    "Yehud",
+    "Yahud",
+    "Yehud-Monosson",
+    "Yehud-Neve Monosson",
+    "יהוד",
+    "יהוד-מונוסון"
+   ],
+   "lon": 34.89,
+   "lat": 32.03,
+   "nota": "Llamada también Al-Yahudiyya"
+  },
+  {
+   "palestino": "Qatra",
+   "actuales": [
+    "Gedera",
+    "Gdera",
+    "Guedera",
+    "גדרה"
+   ],
+   "lon": 34.78,
+   "lat": 31.81,
+   "nota": "Fundada en 1884 junto a Qatra"
+  },
+  {
+   "palestino": "'Aqir",
+   "actuales": [
+    "Kiryat Ekron",
+    "Qiryat Eqron",
+    "Kiryat Ekrón",
+    "קריית עקרון"
+   ],
+   "lon": 34.82,
+   "lat": 31.86
+  },
+  {
+   "palestino": "Yazur",
+   "actuales": [
+    "Azor",
+    "אזור"
+   ],
+   "lon": 34.81,
+   "lat": 32.02
+  },
+  {
+   "palestino": "Bayt Dajan",
+   "actuales": [
+    "Beit Dagan",
+    "Bet Dagan",
+    "Beit Dagon",
+    "בית דגן"
+   ],
+   "lon": 34.83,
+   "lat": 32.0
+  },
+  {
+   "palestino": "Sarafand al-'Amar",
+   "actuales": [
+    "Tzrifin",
+    "Tsrifin",
+    "Zrifin",
+    "Be'er Ya'akov Tzrifin",
+    "צריפין"
+   ],
+   "lon": 34.84,
+   "lat": 31.96
+  },
+  {
+   "palestino": "Qalunya",
+   "actuales": [
+    "Mevaseret Zion",
+    "Mevaseret Tsiyon",
+    "Mevasseret Zion",
+    "Mevaseret Sion",
+    "מבשרת ציון"
+   ],
+   "lon": 35.15,
+   "lat": 31.8
+  },
+  {
+   "palestino": "Al-Ja'una",
+   "actuales": [
+    "Rosh Pinna",
+    "Rosh Pina",
+    "Rosh Piná",
+    "ראש פינה"
+   ],
+   "lon": 35.54,
+   "lat": 32.97,
+   "nota": "Fundada en 1882 sobre tierras de Al-Ja'una"
+  },
+  {
+   "palestino": "Al-Mutilla",
+   "actuales": [
+    "Metula",
+    "Metulla",
+    "מטולה"
+   ],
+   "lon": 35.58,
+   "lat": 33.28
+  },
+  {
+   "palestino": "Al-Bassa",
+   "actuales": [
+    "Shlomi",
+    "Shelomi",
+    "שלומי"
+   ],
+   "lon": 35.15,
+   "lat": 33.07
+  },
+  {
+   "palestino": "Dayr Yasin",
+   "actuales": [
+    "Giv'at Shaul",
+    "Givat Shaul",
+    "Kfar Shaul",
+    "גבעת שאול"
+   ],
+   "lon": 35.18,
+   "lat": 31.79,
+   "nota": "Barrio de Jerusalén; masacre de abril de 1948"
+  },
+  {
+   "palestino": "'Ayn Karim",
+   "actuales": [
+    "Ein Kerem",
+    "Ein Karem",
+    "En Kerem",
+    "עין כרם"
+   ],
+   "lon": 35.16,
+   "lat": 31.77
+  },
+  {
+   "palestino": "Al-Maliha",
+   "actuales": [
+    "Malha",
+    "Malcha",
+    "Manahat",
+    "מלחה",
+    "מנחת"
+   ],
+   "lon": 35.18,
+   "lat": 31.75
+  },
+  {
+   "palestino": "Lifta",
+   "actuales": [
+    "Mei Neftoah",
+    "Mey Naftoah",
+    "Lifta",
+    "ליפתא",
+    "מי נפתוח"
+   ],
+   "lon": 35.2,
+   "lat": 31.79
+  },
+  {
+   "palestino": "Al-Qatamun",
+   "actuales": [
+    "Katamon",
+    "Gonen",
+    "Qatamon",
+    "קטמון",
+    "גונן"
+   ],
+   "lon": 35.21,
+   "lat": 31.76
+  },
+  {
+   "palestino": "Al-Baq'a",
+   "actuales": [
+    "Baka",
+    "Geulim",
+    "Bak'a",
+    "בקעה",
+    "גאולים"
+   ],
+   "lon": 35.22,
+   "lat": 31.76
+  },
+  {
+   "palestino": "Talbiyya",
+   "actuales": [
+    "Talbiya",
+    "Talbieh",
+    "Komemiyut",
+    "טלביה",
+    "קוממיות"
+   ],
+   "lon": 35.22,
+   "lat": 31.77
+  },
+  {
+   "palestino": "Jabal Abu Ghunaym",
+   "actuales": [
+    "Har Homa",
+    "Har Choma",
+    "הר חומה"
+   ],
+   "lon": 35.22,
+   "lat": 31.72,
+   "nota": "Asentamiento en Jerusalén Este ocupado"
+  },
+  {
+   "palestino": "Al-Shaykh Muwannis",
+   "actuales": [
+    "Ramat Aviv",
+    "רמת אביב"
+   ],
+   "lon": 34.8,
+   "lat": 32.11,
+   "nota": "Barrio de Tel Aviv y su universidad"
+  },
+  {
+   "palestino": "Salama",
+   "actuales": [
+    "Kfar Shalem",
+    "Kefar Shalem",
+    "כפר שלם"
+   ],
+   "lon": 34.8,
+   "lat": 32.05
+  },
+  {
+   "palestino": "Saffuriyya",
+   "actuales": [
+    "Tzippori",
+    "Zippori",
+    "Sepphoris",
+    "Tsipori",
+    "Séforis",
+    "ציפורי"
+   ],
+   "lon": 35.28,
+   "lat": 32.75
+  },
+  {
+   "palestino": "Lubya",
+   "actuales": [
+    "Lavi",
+    "Lavie",
+    "לביא"
+   ],
+   "lon": 35.44,
+   "lat": 32.79
+  },
+  {
+   "palestino": "Al-Majdal (Tabariyya)",
+   "actuales": [
+    "Migdal",
+    "Migdal (Tiberias)",
+    "מגדל"
+   ],
+   "lon": 35.5,
+   "lat": 32.84
+  },
+  {
+   "palestino": "Al-Shajara",
+   "actuales": [
+    "Ilaniya",
+    "Sejera",
+    "Ilanya",
+    "אילניה"
+   ],
+   "lon": 35.41,
+   "lat": 32.76
+  },
+  {
+   "palestino": "'Ayn al-Zaytun",
+   "actuales": [
+    "Ein Zeitim",
+    "Ein Zetim",
+    "En Zetim",
+    "עין זיתים"
+   ],
+   "lon": 35.5,
+   "lat": 32.98
+  },
+  {
+   "palestino": "Biriyya",
+   "actuales": [
+    "Biriya",
+    "Birya",
+    "ביריה"
+   ],
+   "lon": 35.51,
+   "lat": 32.98
+  },
+  {
+   "palestino": "Mirun",
+   "actuales": [
+    "Meron",
+    "Miron",
+    "מירון"
+   ],
+   "lon": 35.44,
+   "lat": 32.99
+  },
+  {
+   "palestino": "Safsaf",
+   "actuales": [
+    "Safsufa",
+    "Kfar Hoshen",
+    "ספסופה",
+    "כפר חושן"
+   ],
+   "lon": 35.45,
+   "lat": 33.01
+  },
+  {
+   "palestino": "Al-Ras al-Ahmar",
+   "actuales": [
+    "Kerem Ben Zimra",
+    "Kerem Ben Zimrah",
+    "כרם בן זמרה"
+   ],
+   "lon": 35.47,
+   "lat": 33.03
+  },
+  {
+   "palestino": "Dallata",
+   "actuales": [
+    "Dalton",
+    "דלתון"
+   ],
+   "lon": 35.49,
+   "lat": 33.02
+  },
+  {
+   "palestino": "Kafr Bir'im",
+   "actuales": [
+    "Bar'am",
+    "Baram",
+    "Kibbutz Bar'am",
+    "ברעם"
+   ],
+   "lon": 35.43,
+   "lat": 33.06
+  },
+  {
+   "palestino": "Sa'sa'",
+   "actuales": [
+    "Sasa",
+    "Sa'sa",
+    "סאסא"
+   ],
+   "lon": 35.39,
+   "lat": 33.03
+  },
+  {
+   "palestino": "Al-Malikiyya",
+   "actuales": [
+    "Malkia",
+    "Malkiya",
+    "Malkiyya",
+    "מלכיה"
+   ],
+   "lon": 35.51,
+   "lat": 33.1
+  },
+  {
+   "palestino": "Hunin",
+   "actuales": [
+    "Margaliot",
+    "Margaliyot",
+    "מרגליות"
+   ],
+   "lon": 35.55,
+   "lat": 33.21
+  },
+  {
+   "palestino": "Al-Kabri",
+   "actuales": [
+    "Kabri",
+    "Kibbutz Kabri",
+    "כברי"
+   ],
+   "lon": 35.15,
+   "lat": 33.02
+  },
+  {
+   "palestino": "Al-Sumayriyya",
+   "actuales": [
+    "Lohamei HaGeta'ot",
+    "Lohamei HaGetaot",
+    "Lochamei HaGetaot",
+    "לוחמי הגטאות"
+   ],
+   "lon": 35.09,
+   "lat": 32.96
+  },
+  {
+   "palestino": "Al-Zib",
+   "actuales": [
+    "Achziv",
+    "Akhziv",
+    "Akhzib",
+    "אכזיב"
+   ],
+   "lon": 35.1,
+   "lat": 33.05
+  },
+  {
+   "palestino": "Umm al-Faraj",
+   "actuales": [
+    "Ben Ami",
+    "Ben 'Ammi",
+    "בן עמי"
+   ],
+   "lon": 35.12,
+   "lat": 33.01
+  },
+  {
+   "palestino": "Al-Birwa",
+   "actuales": [
+    "Ahihud",
+    "Achihud",
+    "אחיהוד"
+   ],
+   "lon": 35.18,
+   "lat": 32.91,
+   "nota": "Pueblo natal de Mahmud Darwish; también Yas'ur"
+  },
+  {
+   "palestino": "Kuwaykat",
+   "actuales": [
+    "Beit HaEmek",
+    "Beit Ha'Emek",
+    "Bet HaEmeq",
+    "בית העמק"
+   ],
+   "lon": 35.14,
+   "lat": 32.97
+  },
+  {
+   "palestino": "'Amqa",
+   "actuales": [
+    "Amka",
+    "Amqa",
+    "עמקה"
+   ],
+   "lon": 35.17,
+   "lat": 32.98
+  },
+  {
+   "palestino": "'Ayn Hawd",
+   "actuales": [
+    "Ein Hod",
+    "En Hod",
+    "עין הוד"
+   ],
+   "lon": 34.98,
+   "lat": 32.7,
+   "nota": "Colonia de artistas en las casas del pueblo"
+  },
+  {
+   "palestino": "'Ayn Ghazal",
+   "actuales": [
+    "Ein Ayala",
+    "En Ayyala",
+    "עין איילה"
+   ],
+   "lon": 34.96,
+   "lat": 32.64
+  },
+  {
+   "palestino": "Ijzim",
+   "actuales": [
+    "Kerem Maharal",
+    "Kerem Mahral",
+    "כרם מהר\"ל",
+    "כרם מהרל"
+   ],
+   "lon": 34.99,
+   "lat": 32.65
+  },
+  {
+   "palestino": "Al-Tantura",
+   "actuales": [
+    "Dor",
+    "Nahsholim",
+    "Nachsholim",
+    "דור",
+    "נחשולים"
+   ],
+   "lon": 34.92,
+   "lat": 32.61,
+   "nota": "Masacre de mayo de 1948"
+  },
+  {
+   "palestino": "Kafr Lam",
+   "actuales": [
+    "HaBonim",
+    "Habonim",
+    "הבונים"
+   ],
+   "lon": 34.94,
+   "lat": 32.64
+  },
+  {
+   "palestino": "Al-Sarafand (Haifa)",
+   "actuales": [
+    "Tzrufa",
+    "Tsrufa",
+    "צרופה"
+   ],
+   "lon": 34.95,
+   "lat": 32.65
+  },
+  {
+   "palestino": "Yajur",
+   "actuales": [
+    "Yagur",
+    "Kibbutz Yagur",
+    "יגור"
+   ],
+   "lon": 35.08,
+   "lat": 32.74
+  },
+  {
+   "palestino": "Al-Lajjun",
+   "actuales": [
+    "Megiddo",
+    "Meguido",
+    "Kibbutz Megiddo",
+    "מגידו"
+   ],
+   "lon": 35.18,
+   "lat": 32.58
+  },
+  {
+   "palestino": "Zir'in",
+   "actuales": [
+    "Yizre'el",
+    "Jezreel",
+    "Yizreel",
+    "יזרעאל"
+   ],
+   "lon": 35.33,
+   "lat": 32.56
+  },
+  {
+   "palestino": "Indur",
+   "actuales": [
+    "Ein Dor",
+    "En Dor",
+    "עין דור"
+   ],
+   "lon": 35.42,
+   "lat": 32.66
+  },
+  {
+   "palestino": "Al-Hamma",
+   "actuales": [
+    "Hamat Gader",
+    "Hammat Gader",
+    "חמת גדר"
+   ],
+   "lon": 35.67,
+   "lat": 32.68
+  },
+  {
+   "palestino": "Zakariyya",
+   "actuales": [
+    "Zekharia",
+    "Zecharia",
+    "Zekharya",
+    "זכריה"
+   ],
+   "lon": 34.95,
+   "lat": 31.7
+  },
+  {
+   "palestino": "'Ajjur",
+   "actuales": [
+    "Agur",
+    "עגור"
+   ],
+   "lon": 34.92,
+   "lat": 31.69
+  },
+  {
+   "palestino": "Bayt Jibrin",
+   "actuales": [
+    "Beit Guvrin",
+    "Bet Guvrin",
+    "Beit Govrin",
+    "בית גוברין"
+   ],
+   "lon": 34.9,
+   "lat": 31.61
+  },
+  {
+   "palestino": "Ishwa'",
+   "actuales": [
+    "Eshtaol",
+    "Eshta'ol",
+    "אשתאול"
+   ],
+   "lon": 35.0,
+   "lat": 31.78
+  },
+  {
+   "palestino": "Sar'a",
+   "actuales": [
+    "Tzor'a",
+    "Zora",
+    "Tsor'a",
+    "Tzora",
+    "צרעה"
+   ],
+   "lon": 34.98,
+   "lat": 31.77
+  },
+  {
+   "palestino": "Bayt Mahsir",
+   "actuales": [
+    "Beit Meir",
+    "Bet Me'ir",
+    "בית מאיר"
+   ],
+   "lon": 35.04,
+   "lat": 31.8
+  },
+  {
+   "palestino": "Saris",
+   "actuales": [
+    "Shoresh",
+    "שורש"
+   ],
+   "lon": 35.07,
+   "lat": 31.8
+  },
+  {
+   "palestino": "Suba",
+   "actuales": [
+    "Tzova",
+    "Tsuba",
+    "Tzuba",
+    "Kibbutz Tzuba",
+    "צובה"
+   ],
+   "lon": 35.12,
+   "lat": 31.78
+  },
+  {
+   "palestino": "'Allar",
+   "actuales": [
+    "Mata",
+    "Matta",
+    "מטע"
+   ],
+   "lon": 35.06,
+   "lat": 31.71
+  },
+  {
+   "palestino": "Kasla",
+   "actuales": [
+    "Kesalon",
+    "Ksalon",
+    "כסלון"
+   ],
+   "lon": 35.05,
+   "lat": 31.77
+  },
+  {
+   "palestino": "Burayr",
+   "actuales": [
+    "Bror Hayil",
+    "Bror Chail",
+    "Bror Hayl",
+    "ברור חיל"
+   ],
+   "lon": 34.62,
+   "lat": 31.56
+  },
+  {
+   "palestino": "Hiribya",
+   "actuales": [
+    "Zikim",
+    "Kibbutz Zikim",
+    "זיקים"
+   ],
+   "lon": 34.53,
+   "lat": 31.61
+  },
+  {
+   "palestino": "Al-Haditha",
+   "actuales": [
+    "Hadid",
+    "חדיד"
+   ],
+   "lon": 34.95,
+   "lat": 31.97
+  },
+  {
+   "palestino": "Jimzu",
+   "actuales": [
+    "Gimzo",
+    "Gimzu",
+    "גמזו"
+   ],
+   "lon": 34.94,
+   "lat": 31.93
+  },
+  {
+   "palestino": "Dayr Tarif",
+   "actuales": [
+    "Beit Arif",
+    "Bet Arif",
+    "בית עריף"
+   ],
+   "lon": 34.94,
+   "lat": 31.99
+  },
+  {
+   "palestino": "Bayt Nabala",
+   "actuales": [
+    "Beit Nehemia",
+    "Bet Nehemya",
+    "בית נחמיה"
+   ],
+   "lon": 34.97,
+   "lat": 31.98
+  },
+  {
+   "palestino": "Qasrin",
+   "actuales": [
+    "Katzrin",
+    "Qatzrin",
+    "Kazrin",
+    "Qasrin",
+    "קצרין"
+   ],
+   "lon": 35.69,
+   "lat": 32.99,
+   "nota": "Golán sirio ocupado; asentamiento junto a la aldea siria de Qasrin"
+  }
+ ]
+}

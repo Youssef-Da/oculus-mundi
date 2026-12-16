@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { validateConflicts, validateZones } from "../scripts/lib/validate";
-import { validateMedios } from "../scripts/lib/validate";
+import { validateMedios, validateNombres } from "../scripts/lib/validate";
 import type { Conflicto } from "../src/types";
 
 const valido = (): Conflicto => ({
@@ -10,6 +10,8 @@ const valido = (): Conflicto => ({
   centro: [30, 15],
   encuadre: [21, 8, 39, 23],
   intensidad: "alta",
+  region: "africa",
+  tipo: "guerra",
   resumen: "Guerra entre las SAF y las RSF.",
   facciones: [
     { id: "saf", nombre: "SAF", color: "#3b82f6" },
@@ -23,6 +25,11 @@ const valido = (): Conflicto => ({
 describe("validateConflicts", () => {
   it("acepta un conflicto válido", () => {
     expect(validateConflicts([valido()])).toEqual([]);
+  });
+  it("exige una región y un tipo válidos", () => {
+    expect(validateConflicts([{ ...valido(), region: "luna" as never }]).join()).toMatch(/región/);
+    expect(validateConflicts([{ ...valido(), tipo: undefined as never }]).join()).toMatch(/tipo/);
+    expect(validateConflicts([{ ...valido(), region: "europa", tipo: "crimen" }])).toEqual([]);
   });
   it("rechaza ids duplicados", () => {
     expect(validateConflicts([valido(), valido()]).join()).toMatch(/duplicado/);
@@ -95,5 +102,20 @@ describe("validateMedios", () => {
   });
   it("rechaza una lista general vacía", () => {
     expect(validateMedios({ ...ok, confianza: [] })).not.toEqual([]);
+  });
+});
+
+describe("validateNombres", () => {
+  const ok = { fuentes: [{ titulo: "Zochrot", url: "https://www.zochrot.org" }], lugares: [{ palestino: "Al-Majdal", actuales: ["Ashkelon"], lon: 34.57, lat: 31.67 }] };
+  it("acepta una tabla correcta", () => {
+    expect(validateNombres(ok)).toEqual([]);
+  });
+  it("rechaza lugares sin nombre palestino o sin nombres actuales", () => {
+    expect(validateNombres({ ...ok, lugares: [{ palestino: "", actuales: ["X"], lon: 1, lat: 1 }] })).not.toEqual([]);
+    expect(validateNombres({ ...ok, lugares: [{ palestino: "X", actuales: [], lon: 1, lat: 1 }] })).not.toEqual([]);
+  });
+  it("rechaza un nombre actual repetido en dos lugares", () => {
+    const dos = { ...ok, lugares: [...ok.lugares, { palestino: "Isdud", actuales: ["Ashkelon"], lon: 34.6, lat: 31.8 }] };
+    expect(validateNombres(dos).join()).toMatch(/Ashkelon/);
   });
 });

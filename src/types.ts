@@ -24,6 +24,10 @@ export interface Conflicto {
   /** [oeste, sur, este, norte] */
   encuadre: [number, number, number, number];
   intensidad: Intensidad;
+  /** Para ordenar: Mediterráneo y Europa primero. */
+  region: "mediterraneo" | "europa" | "africa" | "asia" | "america";
+  /** Guerra o foco de crimen organizado. */
+  tipo: "guerra" | "crimen";
   resumen: string;
   facciones: Faccion[];
   terminos_gdelt: string;

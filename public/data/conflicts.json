@@ -17,6 +17,8 @@
       50.6
     ],
     "intensidad": "alta",
+    "region": "europa",
+    "tipo": "guerra",
     "resumen": "Guerra a gran escala desde la invasión rusa de febrero de 2022. Rusia ocupa en torno al 19 % de Ucrania, incluida Crimea. En 2026 el frente apenas se ha movido y las negociaciones con mediación de EE. UU. siguen sin alto el fuego.",
     "facciones": [
       {
@@ -59,6 +61,8 @@
       40.0
     ],
     "intensidad": "alta",
+    "region": "mediterraneo",
+    "tipo": "guerra",
     "resumen": "Guerra abierta en 2026 entre Irán y Estados Unidos e Israel, con ataques iraníes contra países del Golfo y el estrecho de Ormuz. El alto el fuego de abril se rompió en julio; en diciembre hay un nuevo borrador de tregua sin respuesta.",
     "facciones": [
       {
@@ -88,42 +92,52 @@
       "Palestina"
     ],
     "centro": [
-      34.39,
-      31.42
+      34.95,
+      31.75
     ],
     "encuadre": [
-      34.15,
-      31.18,
-      34.65,
-      31.65
+      34.2,
+      31.2,
+      35.6,
+      32.6
     ],
     "intensidad": "alta",
-    "resumen": "Ocupación israelí de Palestina. En Gaza, tras la ofensiva que la Comisión de Investigación de la ONU calificó de genocidio en 2025, Israel sigue ocupando la franja al este de la llamada Línea Amarilla, más de la mitad del territorio, y los ataques continúan pese al alto el fuego de octubre de 2025: unos 1.785 palestinos muertos desde la tregua. La ayuda humanitaria sigue restringida.",
+    "region": "mediterraneo",
+    "tipo": "guerra",
+    "resumen": "Ocupación israelí de Palestina. En Gaza, tras la ofensiva que la Comisión de Investigación de la ONU calificó de genocidio en 2025, Israel ocupa la franja al este de la llamada Línea Amarilla, más de la mitad del territorio, y sigue bombardeando pese al alto el fuego de octubre de 2025: más de 1.700 palestinos muertos desde la tregua, según el Ministerio de Salud de Gaza. En Cisjordania, 2026 es el peor año de violencia de colonos que registra la ONU (55 ataques por semana), con más de 5.150 desplazados, los campos de Yenín, Tulkarem y Nur Shams vaciados y una anexión de facto aprobada en febrero.",
     "facciones": [
       {
         "id": "israel",
-        "nombre": "Ocupación israelí (al este de la Línea Amarilla)",
+        "nombre": "Ocupación israelí",
         "color": "#b8574d"
       },
       {
         "id": "palestina",
-        "nombre": "Gaza bajo administración palestina",
+        "nombre": "Administración palestina (Gaza y Zona A)",
         "color": "#5a9a72"
       }
     ],
-    "terminos_gdelt": "Gaza (Israel OR Hamas OR Palestinians OR palestinos OR Palestine)",
-    "zonas_actualizadas": "2026-12-15",
+    "terminos_gdelt": "(Gaza OR \"West Bank\" OR Cisjordania OR Palestinians OR palestinos) (Israel OR Israeli OR settlers OR colonos)",
+    "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
+      {
+        "titulo": "OCHA: informe humanitario, 3 dic 2026",
+        "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+      },
       {
         "titulo": "Xinhua: barrera de la Línea Amarilla, 1 dic 2026",
         "url": "https://english.news.cn/20261201/c519f6b01e3f42b58e7b673ff6b76bb2/c.html"
       },
       {
-        "titulo": "Ynet: la nueva línea en Gaza",
-        "url": "https://www.ynetnews.com/article/syyjkm31xg"
+        "titulo": "HRW: violencia de colonos en Cisjordania, ago 2026",
+        "url": "https://www.hrw.org/news/2026/08/20/west-bank-israel-backed-settler-violence-drives-displacement"
+      },
+      {
+        "titulo": "+972: control permanente de los campos de Cisjordania",
+        "url": "https://www.972mag.com/west-bank-camps-israel-permanent-control/"
       }
     ],
-    "nota_zonas": "Según la ONU, las restricciones israelíes cubren ya en torno al 65 % de la franja. Cisjordania se añadirá próximamente."
+    "nota_zonas": "En Cisjordania, la Zona A (unos 160 enclaves) se dibuja como cajas alrededor de las ciudades; el resto vive bajo control militar israelí. En Gaza, según la ONU, las restricciones israelíes cubren ya en torno al 65 % de la franja."
   },
   {
     "id": "sudan",
@@ -142,6 +156,8 @@
       22.5
     ],
     "intensidad": "alta",
+    "region": "africa",
+    "tipo": "guerra",
     "resumen": "Guerra desde abril de 2023 entre el Ejército (SAF) y las Fuerzas de Apoyo Rápido (RSF). El Ejército recuperó Jartum; las RSF dominan casi todo Darfur y partes de Kordofán, donde se concentran los combates. Es la mayor crisis humanitaria del mundo.",
     "facciones": [
       {
@@ -194,6 +210,8 @@
       28.0
     ],
     "intensidad": "alta",
+    "region": "asia",
+    "tipo": "guerra",
     "resumen": "Guerra civil desde el golpe militar de 2021. La junta conserva las grandes ciudades y la aviación; la resistencia y las organizaciones étnicas armadas dominan buena parte de la periferia. ACLED lo sitúa como el conflicto más grave de 2026.",
     "facciones": [
       {
@@ -240,6 +258,8 @@
       21.5
     ],
     "intensidad": "alta",
+    "region": "africa",
+    "tipo": "guerra",
     "resumen": "Insurgencia yihadista del JNIM (Al Qaeda) y del Estado Islámico contra las juntas militares de Malí, Burkina Faso y Níger. El JNIM bloquea el combustible en Malí y en Uagadugú. El Ejército maliense recuperó Kidal en octubre de 2026.",
     "facciones": [
       {
@@ -289,6 +309,8 @@
       0.8
     ],
     "intensidad": "media",
+    "region": "africa",
+    "tipo": "guerra",
     "resumen": "La alianza AFC/M23, respaldada por Ruanda, controla Goma desde enero de 2025 y Bukavu desde febrero de 2025. Los combates se han extendido por Kivu del Sur pese a los acuerdos de paz; Uvira cayó en diciembre de 2025 y volvió al Gobierno en enero de 2026.",
     "facciones": [
       {
@@ -329,6 +351,8 @@
       19.5
     ],
     "intensidad": "media",
+    "region": "mediterraneo",
+    "tipo": "guerra",
     "resumen": "Guerra desde 2014. Los hutíes controlan Saná y el noroeste, con la mayor parte de la población; el resto se reparte entre fuerzas progubernamentales respaldadas por Arabia Saudí. En 2026 el Gobierno retomó Hadramaut y Mahra al STC, y los hutíes atacan Arabia Saudí e Israel.",
     "facciones": [
       {
@@ -373,6 +397,8 @@
       37.4
     ],
     "intensidad": "baja",
+    "region": "mediterraneo",
+    "tipo": "guerra",
     "resumen": "Siria, reunificada bajo el Gobierno de Ahmed al-Sharaa tras la caída de Assad en diciembre de 2024 y la integración de las fuerzas kurdas (SDF) en 2026. Persisten choques en Suwayda, donde milicias drusas rechazan la autoridad de Damasco, e Israel ocupa una franja del sur del país.",
     "facciones": [
       {
@@ -426,6 +452,8 @@
       20.1
     ],
     "intensidad": "media",
+    "region": "america",
+    "tipo": "guerra",
     "resumen": "Las bandas armadas, agrupadas en la coalición Viv Ansanm, controlan gran parte de Puerto Príncipe y del valle del Artibonito. En diciembre de 2026 la Fuerza de Supresión de Bandas, con tropas salvadoreñas, lanzó una ofensiva en el suroeste de la capital con cientos de muertos.",
     "facciones": [
       {
@@ -465,6 +493,8 @@
       7.5
     ],
     "intensidad": "media",
+    "region": "africa",
+    "tipo": "guerra",
     "resumen": "Al Shabab controla o disputa cerca de un tercio del país, sobre todo el sur rural. En diciembre de 2026 avanza en el Bajo Shabelle, cerca de Mogadiscio, mientras el Gobierno federal choca con fuerzas regionales en Baidoa y la misión africana (AUSSOM) expira el 31 de diciembre.",
     "facciones": [
       {
@@ -504,6 +534,8 @@
       14.2
     ],
     "intensidad": "alta",
+    "region": "africa",
+    "tipo": "guerra",
     "resumen": "Insurgencia yihadista en el noreste (ISWAP y Boko Haram, enfrentados entre sí) y bandas armadas en el noroeste con decenas de miles de miembros. ACLED sitúa a Nigeria como el segundo conflicto más grave de 2026.",
     "facciones": [
       {
@@ -539,5 +571,550 @@
       }
     ],
     "nota_zonas": "Zonas de presencia armada sostenida, no de control exclusivo."
+  },
+  {
+    "id": "libano",
+    "nombre": "Líbano",
+    "paises": [
+      "Líbano"
+    ],
+    "centro": [
+      35.5,
+      33.35
+    ],
+    "encuadre": [
+      35.08,
+      33.05,
+      36.65,
+      34.7
+    ],
+    "intensidad": "alta",
+    "region": "mediterraneo",
+    "tipo": "guerra",
+    "resumen": "Nueva guerra israelí contra Líbano desde el 2 de marzo de 2026: al menos 4.386 muertos y más de 1,2 millones de desplazados hasta el 21 de noviembre. Israel ocupa una franja del sur de unos 10 km de profundidad, de Naqura a Kfarchouba, tras su llamada Línea Amarilla; unos 50 pueblos han sido arrasados. Pese al acuerdo marco de junio, los bombardeos y demoliciones siguen casi a diario en Nabatieh, Bint Jbeil, Tiro y la Bekaa.",
+    "facciones": [
+      {
+        "id": "israel",
+        "nombre": "Ocupación israelí",
+        "color": "#b8574d"
+      },
+      {
+        "id": "bombardeos",
+        "nombre": "Franja de bombardeos diarios",
+        "color": "#c08a45"
+      }
+    ],
+    "terminos_gdelt": "(Lebanon OR Líbano) (Israel OR Israeli OR strike OR ataque OR Hezbollah)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Al Jazeera: la Línea Amarilla en el sur de Líbano, 14 oct 2026",
+        "url": "https://www.aljazeera.com/news/2026/10/14/how-israels-yellow-line-is-reshaping-southern-lebanon"
+      },
+      {
+        "titulo": "L'Orient-Le Jour: la zona tapón en mapas",
+        "url": "https://today.lorientlejour.com/article/1504502/what-we-know-in-maps-about-the-buffer-zone-israel-is-claiming-in-south-lebanon.html"
+      },
+      {
+        "titulo": "Al Jazeera, 15 dic 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+      }
+    ],
+    "nota_zonas": "La profundidad de la zona ocupada varía según la fuente; en septiembre el ejército israelí avanzó más allá de su propia línea en varios pueblos."
+  },
+  {
+    "id": "libia",
+    "nombre": "Libia",
+    "paises": [
+      "Libia"
+    ],
+    "centro": [
+      17.5,
+      27.5
+    ],
+    "encuadre": [
+      9.3,
+      19.5,
+      25.2,
+      33.3
+    ],
+    "intensidad": "media",
+    "region": "mediterraneo",
+    "tipo": "guerra",
+    "resumen": "Libia sigue partida en dos. El Gobierno de Unidad Nacional de Dbeibah, reconocido por la ONU, gobierna Trípoli y el noroeste sin controlar del todo la capital, donde manda la milicia Radaa. La familia Haftar domina el este, el centro y el sur con su Ejército Nacional Libio. En 2026 hubo combates entre milicias en Zawiya y Surman y apareció una insurgencia contra Haftar en el Fezzan. El acuerdo electoral de agosto, auspiciado por la ONU, está bloqueado.",
+    "facciones": [
+      {
+        "id": "gnu",
+        "nombre": "Gobierno de Unidad Nacional (Dbeibah)",
+        "color": "#5a9a72"
+      },
+      {
+        "id": "lna",
+        "nombre": "Ejército Nacional Libio (Haftar)",
+        "color": "#b8574d"
+      },
+      {
+        "id": "fezzan",
+        "nombre": "Insurgencia del Fezzan",
+        "color": "#c08a45"
+      }
+    ],
+    "terminos_gdelt": "(Libya OR Libia) (Tripoli OR Haftar OR Dbeibah OR clashes OR enfrentamientos OR militia)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Al Jazeera: el acuerdo 4+4, 1 sep 2026",
+        "url": "https://aljazeera.com/news/2026/9/1/could-44-make-1-in-libya-un-backed-agreement-looks-to-unite-rival-camps"
+      },
+      {
+        "titulo": "The National, 18 ago 2026",
+        "url": "https://www.thenationalnews.com/news/mena/2026/08/18/libyas-latest-turmoil-exposes-fault-lines-beneath-uneasy-status-quo/"
+      },
+      {
+        "titulo": "Jamestown: la insurgencia del Fezzan, nov 2026",
+        "url": "https://jamestown.org/fezzan-revolutionaries-force-contests-haftars-control-in-southern-libya/"
+      }
+    ],
+    "nota_zonas": "La división sigue la línea Sirte–Jufra de 2020. No se han encontrado combates de noviembre o diciembre de 2026."
+  },
+  {
+    "id": "irak",
+    "nombre": "Irak",
+    "paises": [
+      "Irak",
+      "Turquía"
+    ],
+    "centro": [
+      43.7,
+      34.5
+    ],
+    "encuadre": [
+      38.8,
+      29.0,
+      48.6,
+      37.4
+    ],
+    "intensidad": "baja",
+    "region": "mediterraneo",
+    "tipo": "guerra",
+    "resumen": "Conflicto de baja intensidad con varios frentes. Durante la guerra contra Irán, las milicias proiraníes lanzaron cientos de ataques contra objetivos de EE. UU., que las bombardeó; la coalición salió del país en septiembre de 2026. Quedan restos del Estado Islámico entre Kirkuk, Salahuddin y Diyala, y Turquía mantiene más de un centenar de puestos militares en el norte del Kurdistán pese al proceso de paz con el PKK.",
+    "facciones": [
+      {
+        "id": "turquia",
+        "nombre": "Bases y operaciones turcas",
+        "color": "#b8574d"
+      },
+      {
+        "id": "isis",
+        "nombre": "Restos del Estado Islámico",
+        "color": "#8a8f98"
+      }
+    ],
+    "terminos_gdelt": "(Iraq OR Irak) (attack OR ataque OR militia OR milicias OR ISIS OR drone)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Al Jazeera: Turquía devolverá la base de Bashiqa, 24 sep 2026",
+        "url": "https://www.aljazeera.com/amp/news/2026/9/24/turkiye-agrees-to-gradual-handover-of-bashiqa-base-to-iraq"
+      },
+      {
+        "titulo": "Shafaq News: ataques del ISIS en Kirkuk, oct 2026",
+        "url": "https://shafaq.com/en/Report/ISIS-attacks-in-Kirkuk-test-Iraq-s-post-coalition-security"
+      },
+      {
+        "titulo": "Carnegie: reforma de las PMF, sep 2026",
+        "url": "https://carnegieendowment.org/middle-east/diwan/2026/09/iraqs-disarmament-path-begins-with-pmf-reform"
+      }
+    ],
+    "nota_zonas": "El resto del país está bajo el Gobierno federal y el Gobierno Regional del Kurdistán. La zona del ISIS marca actividad residual, no control."
+  },
+  {
+    "id": "sahara",
+    "nombre": "Sáhara Occidental",
+    "paises": [
+      "Sáhara Occidental",
+      "Marruecos"
+    ],
+    "centro": [
+      -12.0,
+      24.5
+    ],
+    "encuadre": [
+      -17.2,
+      20.7,
+      -8.6,
+      27.7
+    ],
+    "intensidad": "baja",
+    "region": "africa",
+    "tipo": "guerra",
+    "resumen": "Territorio pendiente de descolonización según la ONU, ocupado en su mayor parte por Marruecos. El Frente Polisario controla la franja al este del muro. La misión de la ONU (MINURSO) termina tras el veto ruso de 2026 a su renovación, y siguen los intercambios de drones y disparos junto al muro.",
+    "facciones": [
+      {
+        "id": "marruecos",
+        "nombre": "Ocupación marroquí",
+        "color": "#b8574d"
+      },
+      {
+        "id": "polisario",
+        "nombre": "Frente Polisario (zona liberada)",
+        "color": "#5a9a72"
+      }
+    ],
+    "terminos_gdelt": "(\"Western Sahara\" OR \"Sahara Occidental\" OR Polisario) (Morocco OR Marruecos OR drone OR attack)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Al Jazeera, 1 nov 2026",
+        "url": "https://aljazeera.com/news/2026/11/1/why-is-morocco-celebrating-the-defeat-of-a-un-resolution-on-western-sahara"
+      },
+      {
+        "titulo": "Africanews: fin de la MINURSO, 5 nov 2026",
+        "url": "https://www.africanews.com/2026/11/05/morocco-say-it-remains-committed-to-western-sahara-ceasefire-as-peacekeeping-mission-ends/"
+      }
+    ],
+    "nota_zonas": "El muro marroquí separa ambas zonas; el trazado es aproximado."
+  },
+  {
+    "id": "suecia",
+    "nombre": "Bandas en Suecia",
+    "paises": [
+      "Suecia"
+    ],
+    "centro": [
+      15.89,
+      58.97
+    ],
+    "encuadre": [
+      11.5,
+      57.42,
+      18.67,
+      60.11
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "Guerra de bandas por el narcotráfico, con tiroteos y explosiones. Ha bajado desde el pico de 2022 pero sigue siendo de las peores de Europa: en tres años han muerto 23 transeúntes. Las redes Foxtrot y Rumba, dirigidas desde el extranjero, reclutan a menores como sicarios.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Foxtrot, Rumba, Dalen y redes de Gotemburgo",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Sweden OR Suecia) (shooting OR explosion OR gang OR tiroteo OR bandas)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Euronews, 4 may 2026",
+        "url": "https://www.euronews.com/2026/05/04/more-than-20-bystanders-killed-in-sweden-gangland-shootings-in-three-years-police-say"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "belgica",
+    "nombre": "Narcotráfico en Bélgica",
+    "paises": [
+      "Bélgica"
+    ],
+    "centro": [
+      4.38,
+      51.03
+    ],
+    "encuadre": [
+      3.95,
+      50.59,
+      4.82,
+      51.5
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "Bruselas vive en 2026 una guerra territorial entre bandas de la droga: más de 150 tiroteos y 22 explosiones en un año. Amberes, puerta de entrada de la cocaína en Europa, sufre ataques con granadas ligados a la Mocro Maffia y a redes albanesas.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Mocro Maffia, clanes albaneses y bandas de barrio",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Brussels OR Bruselas OR Antwerp OR Amberes) (shooting OR tiroteo OR drugs OR narcotráfico)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Euronews, 28 ago 2026",
+        "url": "https://www.euronews.com/my-europe/2026/08/28/brussels-chief-prosecutor-calls-for-drugs-gangs-crackdown-after-spate-of-shootings"
+      },
+      {
+        "titulo": "VRT, 28 ago 2026",
+        "url": "https://www.vrt.be/vrtnws/fr/2026/08/28/150-fusillades-et-22-explosions-a-bruxelles-en-un-an-le-resul/"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "paisesbajos",
+    "nombre": "Mocro Maffia en Países Bajos",
+    "paises": [
+      "Países Bajos"
+    ],
+    "centro": [
+      4.69,
+      52.14
+    ],
+    "encuadre": [
+      4.05,
+      51.65,
+      5.35,
+      52.64
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "1.525 ataques con explosivos en 2025, muchos por deudas y venganzas del narcotráfico que entra por el puerto de Róterdam. En 2026 bajan por primera vez en años, pero la violencia por encargo se extiende por todo el país.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Mocro Maffia y redes de violencia por encargo",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Netherlands OR Holanda OR Amsterdam OR Rotterdam) (explosion OR shooting OR gang OR explosión)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "NL Times, 22 jul 2026",
+        "url": "https://nltimes.nl/2026/07/22/fewer-explosive-attacks-first-half-2026-years-increase"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "marsella",
+    "nombre": "Narcotráfico en Marsella",
+    "paises": [
+      "Francia"
+    ],
+    "centro": [
+      5.39,
+      43.32
+    ],
+    "encuadre": [
+      4.98,
+      43.04,
+      5.8,
+      43.6
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "La DZ Mafia domina el narcotráfico de los barrios del norte tras imponerse al clan Yoda. En 2026 siguen los «narcomicidios»; el asesinato de Mehdi Kessaci en abril, hermano de un activista antinarco, conmocionó a Francia.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: DZ Mafia y restos del clan Yoda",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Marseille OR Marsella) (shooting OR narcotrafic OR drug OR tiroteo)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Made in Marseille",
+        "url": "https://madeinmarseille.net/politique/191603-marseille-etat-defend-bilan-narcotrafic-meurtre-mehdi-kessaci/"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "napoles",
+    "nombre": "Camorra en Nápoles",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      14.27,
+      40.87
+    ],
+    "encuadre": [
+      13.79,
+      40.58,
+      14.75,
+      41.16
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "Guerras de barrio entre clanes de la Camorra en Ponticelli, Miano, Piscinola y el norte de la ciudad, y auge de bandas armadas de menores. En 2026 hubo varios asesinatos, entre ellos el del jefe Raffaele Afeltra en agosto.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Clanes Aprea, De Micco, Mazzarella, Contini, Moccia y Licciardi",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Naples OR Nápoles OR Napoli) (Camorra OR shooting OR clan OR agguato)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "LaPresse, 30 ago 2026",
+        "url": "https://www.lapresse.it/cronaca/2026/08/30/camorra-ucciso-nel-napoletano-il-boss-raffaele-afeltra-indagini-in-corso/"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "balcanes",
+    "nombre": "Clanes de los Balcanes",
+    "paises": [
+      "Montenegro",
+      "Serbia"
+    ],
+    "centro": [
+      19.7,
+      43.61
+    ],
+    "encuadre": [
+      18.2,
+      41.9,
+      20.91,
+      45.11
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "Guerra entre los clanes Škaljari y Kavač, de Kotor, con al menos 70 muertos en una década y ataques por toda Europa. Ligados a la cocaína y a ultras del fútbol serbios; en julio de 2026 el jefe del Kavač fue condenado a 40 años en rebeldía.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Clanes Škaljari y Kavač, «Balkan Cartel»",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Montenegro OR Serbia OR Belgrade) (clan OR Kavac OR Skaljari OR mafia)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "OCCRP",
+        "url": "https://www.occrp.org/en/news/montenegrin-court-sentences-fugitive-kavac-clan-boss-to-40-years-in-prison"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "costadelsol",
+    "nombre": "Narcotráfico en el sur de España",
+    "paises": [
+      "España"
+    ],
+    "centro": [
+      -5.16,
+      36.34
+    ],
+    "encuadre": [
+      -5.9,
+      35.82,
+      -4.1,
+      36.9
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "En 2026 se dispara la violencia armada entre bandas en la Costa del Sol: tiroteos en Marbella, Estepona y Málaga, granadas y sicarios menores de edad. En el Campo de Gibraltar y Huelva, las narcolanchas de hachís llegan a disparar contra la Guardia Civil.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Mocro Maffia, Balkan Cartel, Kinahan y clanes de narcolanchas",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(\"Costa del Sol\" OR Marbella OR \"Campo de Gibraltar\" OR narcolancha) (tiroteo OR shooting OR narco)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "The Olive Press, 10 sep 2026",
+        "url": "https://www.theolivepress.es/spain-news/2026/09/10/marbella-broad-daylight-shooting-was-clash-between-narco-gangs/"
+      },
+      {
+        "titulo": "Euronews, 23 ago 2026",
+        "url": "https://es.euronews.com/my-europe/2026/08/23/armas-y-nuevas-rutas-la-transformacion-del-narco-en-andalucia"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "berlin",
+    "nombre": "Clanes en Berlín",
+    "paises": [
+      "Alemania"
+    ],
+    "centro": [
+      13.42,
+      52.5
+    ],
+    "encuadre": [
+      13.02,
+      52.24,
+      13.82,
+      52.76
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "Aumentan los tiroteos en Neukölln, Kreuzberg y Wedding, atribuidos a clanes y bandas rivales. La policía ha creado unidades especiales y ha hecho grandes redadas en 2026.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Clanes árabe-libaneses, bandas turcas y redes euroasiáticas",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Berlin OR Berlín) (shooting OR clan OR Schüsse OR tiroteo)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Global Initiative",
+        "url": "https://globalinitiative.net/analysis/berlin-europe-trend-rising-criminal-violence/"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+  },
+  {
+    "id": "dublin",
+    "nombre": "Cártel Kinahan en Dublín",
+    "paises": [
+      "Irlanda"
+    ],
+    "centro": [
+      -6.27,
+      53.35
+    ],
+    "encuadre": [
+      -6.7,
+      53.09,
+      -5.84,
+      53.61
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "resumen": "La enemistad entre los Kinahan y los Hutch suma al menos 18 asesinatos desde 2015. En agosto de 2026 Daniel Kinahan fue extraditado a Irlanda desde los Emiratos; la violencia en la calle es baja pero hay riesgo de represalias.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Zona de actividad: Cártel Kinahan y banda Hutch",
+        "color": "#c0485a"
+      }
+    ],
+    "terminos_gdelt": "(Dublin OR Dublín) (Kinahan OR Hutch OR gangland OR shooting)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Al Jazeera, 9 ago 2026",
+        "url": "https://www.aljazeera.com/news/2026/8/9/uae-extradites-alleged-international-crime-boss-daniel-kinahan-to-ireland"
+      }
+    ],
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
   }
 ]
