@@ -113,6 +113,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
       } catch (e) {
         // GDELT a veces no publica algún fichero de 15 min, o anuncia el último antes de subirlo: se sigue con el resto.
         primerError ??= e;
+        log(`eventos: no se pudo leer ${url}: ${mensaje(e)}`);
       }
     };
     for (let i = 0; i < urls.length; i += EN_PARALELO) {
