@@ -1,4 +1,253 @@
 {
+  "canales": [
+    {
+      "url": "https://es.euronews.com/rss",
+      "idioma": "es"
+    },
+    {
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "idioma": "es"
+    },
+    {
+      "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+      "idioma": "es"
+    },
+    {
+      "url": "https://rss.dw.com/rdf/rss-sp-all",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.aa.com.tr/es/rss/default?cat=guncel",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.bbc.com/mundo/index.xml",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.eldiario.es/rss/",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.elsaltodiario.com/general/feed",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.europapress.es/rss/rss.aspx?ch=00066",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.europapress.es/rss/rss.aspx?ch=00069",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.france24.com/es/rss",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.lamarea.com/feed/",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.lavanguardia.com/rss/internacional.xml",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.naiz.eus/es/rss/news.rss",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.rfi.fr/es/rss",
+      "idioma": "es"
+    },
+    {
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "idioma": "en"
+    },
+    {
+      "url": "https://balkaninsight.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://electronicintifada.net/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://english.enabbaladi.net/feed/",
+      "idioma": "en",
+      "contexto": "Syria"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://haitiantimes.com/feed/",
+      "idioma": "en",
+      "contexto": "Haiti"
+    },
+    {
+      "url": "https://insightcrime.org/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://kyivindependent.com/news-archive/rss/",
+      "idioma": "en",
+      "contexto": "Ukraine Russia"
+    },
+    {
+      "url": "https://libyaherald.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://meduza.io/rss/en/all",
+      "idioma": "en",
+      "contexto": "Russia"
+    },
+    {
+      "url": "https://mondoweiss.net/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://nltimes.nl/rss",
+      "idioma": "en",
+      "contexto": "Netherlands"
+    },
+    {
+      "url": "https://reliefweb.int/updates/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "idioma": "en"
+    },
+    {
+      "url": "https://syriadirect.org/feed/",
+      "idioma": "en",
+      "contexto": "Syria"
+    },
+    {
+      "url": "https://theintercept.com/feed/?rss",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.972mag.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.amnesty.org/en/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.dabangasudan.org/en/feed",
+      "idioma": "en",
+      "contexto": "Sudan"
+    },
+    {
+      "url": "https://www.democracynow.org/democracynow.rss",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.dropsitenews.com/feed",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.dutchnews.nl/feed/",
+      "idioma": "en",
+      "contexto": "Netherlands"
+    },
+    {
+      "url": "https://www.france24.com/en/rss",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.garoweonline.com/en/rss",
+      "idioma": "en",
+      "contexto": "Somalia"
+    },
+    {
+      "url": "https://www.hrw.org/rss/news",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?outputType=xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.irrawaddy.com/feed",
+      "idioma": "en",
+      "contexto": "Myanmar"
+    },
+    {
+      "url": "https://www.middleeasteye.net/rss",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.myanmar-now.org/en/feed/",
+      "idioma": "en",
+      "contexto": "Myanmar"
+    },
+    {
+      "url": "https://www.occrp.org/en/feed",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.premiumtimesng.com/feed",
+      "idioma": "en",
+      "contexto": "Nigeria"
+    },
+    {
+      "url": "https://www.rte.ie/feeds/rss/?index=/news/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.theafricareport.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.thelocal.es/feeds/rss.php",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.thelocal.fr/feeds/rss.php",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.thelocal.it/feeds/rss.php",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.thelocal.se/feeds/rss.php",
+      "idioma": "en",
+      "contexto": "Sweden"
+    },
+    {
+      "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.ukrinform.net/rss/block-lastnews",
+      "idioma": "en",
+      "contexto": "Ukraine Russia"
+    },
+    {
+      "url": "https://www.yemenmonitor.com/en/rss",
+      "idioma": "en",
+      "contexto": "Yemen"
+    }
+  ],
   "confianza": [
     "972mag.com",
     "aa.com.tr",

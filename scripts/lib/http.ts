@@ -9,7 +9,7 @@ export function httpFetch(input: RequestInfo | URL, init?: RequestInit, saltos =
   const url = new URL(String(input));
   const request = url.protocol === "https:" ? httpsRequest : httpRequest;
   return new Promise((resolve, reject) => {
-    const req = request(url, { headers: { "user-agent": "oculus-mundi" }, signal: init?.signal ?? undefined }, (res) => {
+    const req = request(url, { headers: { "user-agent": "oculus-mundi", accept: "*/*" }, signal: init?.signal ?? undefined }, (res) => {
       const estado = res.statusCode ?? 0;
       if (estado >= 300 && estado < 400 && res.headers.location && saltos > 0) {
         res.resume();

@@ -131,8 +131,7 @@ Fuera de estas zonas, el radar muestra igualmente los eventos de cualquier lugar
 ```mermaid
 flowchart LR
     G1["GDELT<br/>eventos cada 15 min"] --> A
-    G2["GDELT<br/>noticias"] --> A
-    M["Lista de medios<br/>de confianza"] --> A
+    R["RSS de los medios<br/>de confianza"] --> A
     P["Web ya publicada<br/>ventana de 72 h"] --> A
     Z["Zonas de control<br/>revisadas a mano"] --> A
     A{{"GitHub Actions<br/>cada hora"}} --> W(["GitHub Pages<br/>el radar"])
@@ -143,10 +142,10 @@ Cada hora, un workflow de GitHub Actions:
 1. **Descarga** los ficheros de eventos de [GDELT](https://www.gdeltproject.org/) publicados desde la última actualización, y recupera los huecos si GitHub se salta alguna ejecución.
 2. **Filtra** lo que importa: violencia armada, detenciones y represión, protestas y disturbios. Se queda solo con el hecho principal de cada noticia, descarta las de deportes y las de medios bloqueados.
 3. **Clasifica** cada evento, le pone la bandera de su país y un titular sacado de la noticia, y agrupa los del mismo lugar y día para que el mapa no se sature.
-4. **Pide las noticias** de Palestina en cada ejecución y de otros tres conflictos por turnos, para respetar el límite de GDELT. Solo se publican las de medios de la lista de confianza.
+4. **Lee las noticias** de los canales RSS de los medios de confianza y las reparte por conflicto con sus términos de búsqueda: el lugar tiene que salir en el titular. Se suman a las ya publicadas y se quedan 7 días.
 5. **Publica** la web en GitHub Pages.
 
-Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. Los datos automáticos no se guardan en el repositorio, así que no crece con cada actualización.
+Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. Si un medio no responde, se sigue con los demás. Los datos automáticos no se guardan en el repositorio, así que no crece con cada actualización.
 
 > [!NOTE]
 > **Sin servidor y sin claves.** Todo usa servicios abiertos y gratuitos, las banderas se sirven desde la propia web y cada cambio pasa por [gitleaks](https://github.com/gitleaks/gitleaks) para que nunca se cuele un secreto.
@@ -156,7 +155,7 @@ Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. 
 | Dato | Fuente | Frecuencia |
 |---|---|---|
 | Eventos | [GDELT 2.0 Events](https://www.gdeltproject.org/) | Cada hora, automático |
-| Noticias | [GDELT DOC 2.0 API](https://www.gdeltproject.org/), filtradas por [`medios.json`](public/data/medios.json) | Cada hora, por turnos |
+| Noticias | Canales RSS de los medios de confianza, en [`medios.json`](public/data/medios.json) | Cada hora, automático |
 | Zonas de control | Revisión manual de las fuentes citadas en cada conflicto | Periódica, con la fecha visible |
 | Nombres palestinos | [Palestine Remembered](https://www.palestineremembered.com/), [Zochrot](https://www.zochrot.org/) y la lista de pueblos despoblados en 1948 | Tabla revisada a mano |
 | Imagen satelital | [Sentinel-2 cloudless](https://s2maps.eu) de EOX (datos de Copernicus Sentinel 2023) | — |
@@ -171,7 +170,7 @@ Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. 
 ```
 oculus-mundi/
 ├── src/                        la web: mapa, marcadores, alertas, filtros y estilos
-├── scripts/                    descarga y procesado de GDELT
+├── scripts/                    descarga de GDELT y de las noticias
 ├── public/data/
 │   ├── conflicts.json          conflictos: resumen, facciones, región y fuentes
 │   ├── zones/*.geojson         zonas de control de cada conflicto
@@ -217,7 +216,7 @@ npm run dev
 <summary><b>Cambiar los medios de confianza</b></summary>
 <br>
 
-`public/data/medios.json` tiene tres listas de dominios: `confianza` (general), `por_conflicto` (listas propias, que sustituyen a la general) y `bloqueados` (ni noticias ni eventos). Un dominio incluye sus subdominios. Las pruebas comprueban que ningún medio esté a la vez permitido y bloqueado.
+`public/data/medios.json` tiene los `canales` de noticias (dirección RSS, idioma y, en los medios locales, un `contexto` con el país que no nombran en sus titulares) y tres listas de dominios: `confianza` (general), `por_conflicto` (listas propias, que sustituyen a la general) y `bloqueados` (ni noticias ni eventos). Una noticia solo se publica si su dominio está en la lista que toca. Un dominio incluye sus subdominios. Las pruebas comprueban que ningún medio esté a la vez permitido y bloqueado.
 
 </details>
 
@@ -238,5 +237,5 @@ Cambie también `PAGES_URL` en `.github/workflows/deploy.yml`.
 ---
 
 <p align="center">
-  <sub>Hecho por <a href="https://github.com/Youssef-Da">Youssef-Da</a>. Eventos y noticias: <a href="https://www.gdeltproject.org/">GDELT Project</a>. Imagen satelital: Sentinel-2 cloudless de EOX. Mapa: <a href="https://openfreemap.org/">OpenFreeMap</a> y © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</sub>
+  <sub>Hecho por <a href="https://github.com/Youssef-Da">Youssef-Da</a>. Eventos: <a href="https://www.gdeltproject.org/">GDELT Project</a>. Noticias: los medios de confianza enlazados en cada una. Imagen satelital: Sentinel-2 cloudless de EOX. Mapa: <a href="https://openfreemap.org/">OpenFreeMap</a> y © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</sub>
 </p>

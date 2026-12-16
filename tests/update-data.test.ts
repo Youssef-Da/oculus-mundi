@@ -10,7 +10,7 @@ const now = new Date("2026-12-16T13:10:00Z");
 const conflicto: Conflicto = {
   id: "sudan", nombre: "Sudán", paises: ["Sudán"], centro: [30, 15], encuadre: [21, 8, 39, 23],
   intensidad: "alta", region: "africa", tipo: "guerra", resumen: "r", facciones: [{ id: "saf", nombre: "SAF", color: "#3b82f6" }],
-  terminos_gdelt: "Sudan RSF", zonas_actualizadas: "2026-12-10", fuentes_zonas: [{ titulo: "f", url: "https://e.org" }],
+  terminos: "Sudan RSF", zonas_actualizadas: "2026-12-10", fuentes_zonas: [{ titulo: "f", url: "https://e.org" }],
 };
 
 function filaCsv(id: string): string {
@@ -20,8 +20,10 @@ function filaCsv(id: string): string {
 }
 const zip = (txt: string) => zipSync({ "x.export.CSV": strToU8(txt) });
 const LAST = "1 a http://data.gdeltproject.org/gdeltv2/20261216130000.export.CSV.zip\n";
-const NOTICIAS = JSON.stringify({ articles: [{ url: "https://e.org/n", title: "Titular", seendate: "20261216T050000Z", domain: "e.org", language: "Spanish" }] });
-const LIMITE = "Please limit requests to one every 5 seconds";
+const TITULAR = "Las RSF atacan en Sudán";
+const canal = (...items: [string, string][]) =>
+  `<rss><channel>${items.map(([t, u]) => `<item><title>${t}</title><link>${u}</link><pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate></item>`).join("")}</channel></rss>`;
+const CANAL = canal([TITULAR, "https://e.org/n"]);
 
 type Rutas = Record<string, () => Response>;
 const falso = (rutas: Rutas): typeof fetch =>
@@ -34,15 +36,16 @@ const falso = (rutas: Rutas): typeof fetch =>
 const bin = (b: Uint8Array) => () => new Response(b as BodyInit);
 const txt = (t: string, status = 200) => () => new Response(t, { status });
 
+const CANALES = [{ url: "https://canal.test/rss", idioma: "es" }];
 let dataDir: string, outDir: string;
 beforeEach(() => {
   dataDir = mkdtempSync(join(tmpdir(), "om-"));
   outDir = join(dataDir, "live");
   writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([conflicto]));
-  writeFileSync(join(dataDir, "medios.json"), JSON.stringify({ confianza: ["e.org"], por_conflicto: {}, bloqueados: ["malo.org"] }));
+  writeFileSync(join(dataDir, "medios.json"), JSON.stringify({ canales: CANALES, confianza: ["e.org"], por_conflicto: {}, bloqueados: ["malo.org"] }));
 });
 const leer = (f: string) => JSON.parse(readFileSync(join(outDir, f), "utf8"));
-const opts = (f: typeof fetch, prevBase: string | null = "https://prev.test") => ({ fetch: f, now, prevBase, outDir, dataDir, delayMs: 0, reintentoMs: 0 });
+const opts = (f: typeof fetch, prevBase: string | null = "https://prev.test") => ({ fetch: f, now, prevBase, outDir, dataDir });
 
 describe("runUpdate", () => {
   it("camino feliz: escribe eventos, noticias y meta", async () => {
@@ -52,7 +55,7 @@ describe("runUpdate", () => {
       "124500.export": bin(zip(filaCsv("2"))),
       "123000.export": bin(zip(filaCsv("1"))),
       "121500.export": bin(zip("")),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt("[]"),
     })));
     expect(meta.ok).toBe(true);
@@ -62,7 +65,7 @@ describe("runUpdate", () => {
     expect(evs[0]).toMatchObject({ id: "15.50,32.50,combate,20261216", n: 2, pais: "sd", conflicto: "sudan" });
     expect(meta.eventos_72h).toBe(2);
     expect(meta.eventos_24h).toBe(2);
-    expect(leer("news/sudan.json")[0].titulo).toBe("Titular");
+    expect(leer("news/sudan.json")[0]).toMatchObject({ titulo: TITULAR, medio: "e.org", idioma: "es" });
     expect(leer("meta.json")).toEqual(meta);
   });
 
@@ -71,7 +74,7 @@ describe("runUpdate", () => {
     const base = falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip("")),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T11:10:00Z" })),
     });
     const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
@@ -88,7 +91,7 @@ describe("runUpdate", () => {
     const base = falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip("")),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt(JSON.stringify(viejos)),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z", eventos_hasta: "2026-12-16T12:00:00Z" })),
     });
@@ -106,7 +109,7 @@ describe("runUpdate", () => {
     const base = falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip(filaCsv("1"))),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt(JSON.stringify(previo)),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T13:05:00Z", eventos_hasta: "2026-12-16T13:00:00.000Z" })),
     });
@@ -127,7 +130,7 @@ describe("runUpdate", () => {
     const base = falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip("")),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt(JSON.stringify(previo)),
       "prev.test/data/live/meta.json": txt("error", 502),
     });
@@ -142,14 +145,14 @@ describe("runUpdate", () => {
     expect(meta.eventos_hasta).toBe("2026-12-16T13:00:00.000Z");
   });
 
-  it("si las noticias publicadas de un conflicto fuera de turno fallan (no 404), aborta en vez de vaciarlas", async () => {
+  it("si las noticias publicadas no se pueden leer (no 404), aborta en vez de perderlas", async () => {
     const otro = (id: string) => ({ ...conflicto, id });
     writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify(["palestina", "a", "b", "c", "d", "e"].map(otro)));
     await expect(
       runUpdate(opts(falso({
         "lastupdate.txt": txt(LAST),
         ".export.CSV.zip": bin(zip("")),
-        "api.gdeltproject.org": txt(NOTICIAS),
+        "canal.test": txt(CANAL),
         "prev.test/data/live/news/": txt("error", 503),
       }))),
     ).rejects.toThrow(/news\//);
@@ -159,7 +162,7 @@ describe("runUpdate", () => {
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip(filaCsv("9"))),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
     })));
     expect(meta.ok).toBe(true);
     expect(leer("events.json").map((e: Evento) => e.n)).toEqual([1]);
@@ -169,22 +172,9 @@ describe("runUpdate", () => {
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip(filaCsv("9"))),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
     }), null));
     expect(meta.ok).toBe(true);
-  });
-
-  it("si la API de noticias limita el ritmo, reutiliza las noticias previas", async () => {
-    const previas = [{ titulo: "Antigua", medio: "e.org", fecha: "2026-12-15T00:00:00.000Z", idioma: "es", url: "https://e.org/v" }];
-    const meta = await runUpdate(opts(falso({
-      "lastupdate.txt": txt(LAST),
-      ".export.CSV.zip": bin(zip(filaCsv("9"))),
-      "api.gdeltproject.org": txt(LIMITE),
-      "prev.test/data/live/news/sudan.json": txt(JSON.stringify(previas)),
-    })));
-    expect(meta.ok).toBe(false);
-    expect(meta.errores.join()).toMatch(/sudan/);
-    expect(leer("news/sudan.json")).toEqual(previas);
   });
 
   it("si lastupdate.txt falla, conserva los eventos previos dentro de 72 h", async () => {
@@ -194,7 +184,7 @@ describe("runUpdate", () => {
     const previos = [ev("reciente", "2026-12-16T10:00:00.000Z"), ev("viejo", "2026-12-13T10:00:00.000Z")];
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt("caído", 500),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt(JSON.stringify(previos)),
     })));
     expect(meta.ok).toBe(false);
@@ -203,40 +193,9 @@ describe("runUpdate", () => {
     expect(meta.eventos_24h).toBe(3);
   });
 
-  it("solo pide las noticias de los conflictos de turno y copia las demás", async () => {
-    const otros = ["a", "b", "c", "d"].map((id) => ({ ...conflicto, id, terminos_gdelt: `termino-${id}` }));
-    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([{ ...conflicto, id: "palestina", terminos_gdelt: "termino-palestina" }, ...otros]));
-    const previas = [{ titulo: "De c", medio: "e.org", fecha: "2026-12-15T00:00:00.000Z", idioma: "es", url: "https://e.org/c" }];
-    const pedidas: string[] = [];
-    const base = falso({
-      "lastupdate.txt": txt(LAST),
-      ".export.CSV.zip": bin(zip("")),
-      "api.gdeltproject.org": txt(NOTICIAS),
-      "prev.test/data/live/news/c.json": txt(JSON.stringify(previas)),
-    });
-    const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
-      pedidas.push(decodeURIComponent(String(u)));
-      return base(u, i);
-    }) as typeof fetch;
-    // 13:10 UTC → turno 13: d, a, b
-    const meta = await runUpdate(opts(espia));
-    const consultas = pedidas.filter((u) => u.includes("api.gdeltproject.org")).map((u) => u.match(/termino-\w+/)![0]);
-    expect(consultas.sort()).toEqual(["termino-a", "termino-b", "termino-d", "termino-palestina"]);
-    expect(leer("news/c.json")).toEqual(previas);
-    expect(leer("news/a.json")[0].titulo).toBe("Titular");
-    expect(meta.ok).toBe(true);
-  });
-
-  it("fuera de turno y sin noticias previas publica una lista vacía", async () => {
-    const otros = ["a", "b", "c", "d"].map((id) => ({ ...conflicto, id, terminos_gdelt: `termino-${id}` }));
-    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([{ ...conflicto, id: "palestina" }, ...otros]));
-    await runUpdate(opts(falso({ "lastupdate.txt": txt(LAST), ".export.CSV.zip": bin(zip("")), "api.gdeltproject.org": txt(NOTICIAS) })));
-    expect(leer("news/c.json")).toEqual([]);
-  });
-
   it("descarta los eventos de medios bloqueados", async () => {
     const malo = filaCsv("1").replace("https://e.org/1", "https://www.malo.org/1");
-    await runUpdate(opts(falso({ "lastupdate.txt": txt(LAST), ".export.CSV.zip": bin(zip(malo)), "api.gdeltproject.org": txt(NOTICIAS) })));
+    await runUpdate(opts(falso({ "lastupdate.txt": txt(LAST), ".export.CSV.zip": bin(zip(malo)), "canal.test": txt(CANAL) })));
     expect(leer("events.json")).toEqual([]);
   });
 
@@ -253,7 +212,7 @@ describe("runUpdate", () => {
       "124500.export": bin(zip(filaCsv("2"))),
       "123000.export": bin(zip("")),
       "121500.export": bin(zip("")),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt("[]"),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z", eventos_hasta: "2026-12-16T12:00:00.000Z" })),
     })));
@@ -266,7 +225,7 @@ describe("runUpdate", () => {
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": txt("no", 404),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt("[]"),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z", eventos_hasta: "2026-12-16T12:00:00.000Z" })),
     })));
@@ -278,7 +237,7 @@ describe("runUpdate", () => {
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip(filaCsv("9"))),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
     })));
     expect(meta.eventos_hasta).toBe("2026-12-16T13:00:00.000Z");
   });
@@ -286,7 +245,7 @@ describe("runUpdate", () => {
   it("si fallan los eventos, conserva el cursor previo para recuperar el hueco después", async () => {
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt("caído", 500),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:07:00Z", eventos_hasta: "2026-12-16T11:00:00.000Z" })),
       "prev.test/data/live/events.json": txt("[]"),
     })));
@@ -298,7 +257,7 @@ describe("runUpdate", () => {
     const base = falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip("")),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T13:00:00Z", eventos_hasta: "2026-12-16T10:00:00.000Z" })),
       "prev.test/data/live/events.json": txt("[]"),
     });
@@ -315,31 +274,54 @@ describe("runUpdate", () => {
     await expect(runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip(filaCsv("9"))),
-      "api.gdeltproject.org": txt(NOTICIAS),
+      "canal.test": txt(CANAL),
       "prev.test/data/live/events.json": txt("error", 503),
     })))).rejects.toThrow(/events.json/);
   });
 
-  it("reintenta las noticias cuando GDELT limita el ritmo", async () => {
-    let llamadas = 0;
-    const meta = await runUpdate(opts(falso({
-      "lastupdate.txt": txt(LAST),
-      ".export.CSV.zip": bin(zip(filaCsv("9"))),
-      "api.gdeltproject.org": () => (++llamadas === 1 ? new Response(LIMITE, { status: 429 }) : new Response(NOTICIAS)),
-    })));
-    expect(meta.ok).toBe(true);
-    expect(leer("news/sudan.json")[0].titulo).toBe("Titular");
-  });
-
-  it("si un conflicto agota los reintentos, los demás solo lo intentan una vez", async () => {
-    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([conflicto, { ...conflicto, id: "otro" }, { ...conflicto, id: "tercero" }]));
-    let llamadas = 0;
-    const meta = await runUpdate(opts(falso({
+  it("reparte las noticias por conflicto según sus términos y suma las ya publicadas", async () => {
+    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([conflicto, { ...conflicto, id: "yemen", terminos: "Yemen Houthis" }]));
+    const previas = [{ titulo: "Antigua", medio: "e.org", fecha: "2026-12-15T00:00:00.000Z", idioma: "en", url: "https://e.org/v" }];
+    await runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip("")),
-      "api.gdeltproject.org": () => (llamadas++, new Response(LIMITE, { status: 429 })),
+      "canal.test": txt(canal([TITULAR, "https://e.org/n"], ["Ataque de los Houthis en Yemen", "https://e.org/y"], ["RSF en Sudán, de otro medio", "https://otro.org/x"])),
+      "prev.test/data/live/news/sudan.json": txt(JSON.stringify(previas)),
     })));
-    expect(llamadas).toBe(3 + 1 + 1);
-    expect(meta.errores).toHaveLength(3);
+    expect(leer("news/sudan.json").map((n: { url: string }) => n.url)).toEqual(["https://e.org/n", "https://e.org/v"]);
+    expect(leer("news/yemen.json").map((n: { url: string }) => n.url)).toEqual(["https://e.org/y"]);
+  });
+
+  it("reintenta una vez un canal que falla", async () => {
+    let llamadas = 0;
+    await runUpdate(opts(falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip("")),
+      "canal.test": () => (++llamadas === 1 ? new Response("no", { status: 404 }) : new Response(CANAL)),
+    })));
+    expect(llamadas).toBe(2);
+    expect(leer("news/sudan.json")[0].titulo).toBe(TITULAR);
+  });
+
+  it("un canal caído no es un error; si cae la mitad o más, sí, y se conservan las noticias publicadas", async () => {
+    const previas = [{ titulo: "Antigua", medio: "e.org", fecha: "2026-12-15T00:00:00.000Z", idioma: "es", url: "https://e.org/v" }];
+    const medios = (canales: object[]) =>
+      writeFileSync(join(dataDir, "medios.json"), JSON.stringify({ canales, confianza: ["e.org"], por_conflicto: {}, bloqueados: [] }));
+    const rutas = {
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip("")),
+      "canal.test": txt(CANAL),
+      "caido.test": txt("error", 500),
+      "prev.test/data/live/news/sudan.json": txt(JSON.stringify(previas)),
+    };
+    medios([...CANALES, { url: "https://caido.test/1", idioma: "en" }, { url: "https://canal.test/2", idioma: "es" }]);
+    expect((await runUpdate(opts(falso(rutas)))).ok).toBe(true);
+    medios([...CANALES, { url: "https://caido.test/1", idioma: "en" }]);
+    const meta = await runUpdate(opts(falso(rutas)));
+    expect(meta.ok).toBe(false);
+    expect(meta.errores.join()).toMatch(/1 de 2 canales/);
+    medios([{ url: "https://caido.test/1", idioma: "en" }]);
+    await runUpdate(opts(falso(rutas)));
+    expect(leer("news/sudan.json")).toEqual(previas);
   });
 });

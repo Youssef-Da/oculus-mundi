@@ -30,7 +30,7 @@ export interface Conflicto {
   tipo: "guerra" | "crimen";
   resumen: string;
   facciones: Faccion[];
-  terminos_gdelt: string;
+  terminos: string;
   /** YYYY-MM-DD */
   zonas_actualizadas: string;
   fuentes_zonas: Fuente[];

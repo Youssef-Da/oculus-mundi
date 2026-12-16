@@ -16,7 +16,7 @@ export function renderHeader(nodo: HTMLElement, totalConflictos: number, meta: M
     `Actualizado ${timeAgo(meta.actualizado, now)}.`;
   const eventosHasta = meta.eventos_hasta ?? meta.actualizado;
   if (edad <= ANTIGUO_MS && now.getTime() - Date.parse(eventosHasta) > ANTIGUO_MS) {
-    texto = `${totalConflictos} zonas vigiladas. GDELT no está respondiendo: los eventos y noticias son datos de ${timeAgo(eventosHasta, now)}.`;
+    texto = `${totalConflictos} zonas vigiladas. GDELT no está respondiendo: los eventos son datos de ${timeAgo(eventosHasta, now)}.`;
     nodo.classList.add("estado-aviso");
   }
   if (edad > ANTIGUO_MS) {

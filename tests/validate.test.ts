@@ -17,7 +17,7 @@ const valido = (): Conflicto => ({
     { id: "saf", nombre: "SAF", color: "#3b82f6" },
     { id: "rsf", nombre: "RSF", color: "#f59e0b" },
   ],
-  terminos_gdelt: "Sudan RSF",
+  terminos: "Sudan RSF",
   zonas_actualizadas: "2026-12-10",
   fuentes_zonas: [{ titulo: "Fuente", url: "https://example.org" }],
 });
@@ -61,9 +61,9 @@ describe("validateConflicts", () => {
   });
   it("rechaza paréntesis alrededor de un solo término (GDELT no los admite)", () => {
     const c = valido();
-    c.terminos_gdelt = "(Nigeria) (ISWAP OR bandits)";
-    expect(validateConflicts([c]).join()).toMatch(/terminos_gdelt/);
-    c.terminos_gdelt = 'Nigeria (ISWAP OR "Boko Haram")';
+    c.terminos = "(Nigeria) (ISWAP OR bandits)";
+    expect(validateConflicts([c]).join()).toMatch(/terminos/);
+    c.terminos = 'Nigeria (ISWAP OR "Boko Haram")';
     expect(validateConflicts([c])).toEqual([]);
   });
   it("rechaza algo que no es una lista", () => {
@@ -88,7 +88,10 @@ describe("validateZones", () => {
 });
 
 describe("validateMedios", () => {
-  const ok = { confianza: ["reuters.com"], por_conflicto: { palestina: ["wafa.ps"] }, bloqueados: ["jpost.com"] };
+  const ok = {
+    canales: [{ url: "https://e.org/rss", idioma: "es" }, { url: "https://f.org/feed", idioma: "en", contexto: "Sudan" }],
+    confianza: ["reuters.com"], por_conflicto: { palestina: ["wafa.ps"] }, bloqueados: ["jpost.com"],
+  };
   it("acepta una lista correcta", () => {
     expect(validateMedios(ok)).toEqual([]);
   });
@@ -102,6 +105,13 @@ describe("validateMedios", () => {
   });
   it("rechaza una lista general vacía", () => {
     expect(validateMedios({ ...ok, confianza: [] })).not.toEqual([]);
+  });
+  it("rechaza canales sin https, repetidos, con otro idioma o con contexto vacío", () => {
+    expect(validateMedios({ ...ok, canales: [] })).not.toEqual([]);
+    expect(validateMedios({ ...ok, canales: [{ url: "http://e.org/rss", idioma: "es" }] })).not.toEqual([]);
+    expect(validateMedios({ ...ok, canales: [ok.canales[0], ok.canales[0]] }).join()).toMatch(/repetido/);
+    expect(validateMedios({ ...ok, canales: [{ url: "https://e.org/rss", idioma: "fr" }] })).not.toEqual([]);
+    expect(validateMedios({ ...ok, canales: [{ url: "https://e.org/rss", idioma: "es", contexto: " " }] })).not.toEqual([]);
   });
 });
 

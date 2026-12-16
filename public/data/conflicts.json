@@ -27,7 +27,7 @@
         "color": "#b8574d"
       }
     ],
-    "terminos_gdelt": "(Ukraine OR Ucrania) (Russia OR Rusia) (front OR attack OR frente OR ataque)",
+    "terminos": "(Ukraine OR Ucrania) (Russia OR Rusia) (front OR attack OR frente OR ataque)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -71,7 +71,7 @@
         "color": "#6f9a7a"
       }
     ],
-    "terminos_gdelt": "(Iran OR Irán) (strike OR missile OR war OR ataque OR misil OR guerra)",
+    "terminos": "(Iran OR Irán) (strike OR missile OR war OR ataque OR misil OR guerra)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -117,7 +117,7 @@
         "color": "#5a9a72"
       }
     ],
-    "terminos_gdelt": "(Gaza OR \"West Bank\" OR Cisjordania OR Palestinians OR palestinos) (Israel OR Israeli OR settlers OR colonos)",
+    "terminos": "(Gaza OR \"West Bank\" OR Cisjordania OR Palestina OR Palestine OR Palestinian OR palestino OR Jenin OR Yenín OR Nablus OR Ramallah OR Ramala) (Israel OR Israeli OR settlers OR colonos OR ocupación OR occupation)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -176,7 +176,7 @@
         "color": "#9a7bb0"
       }
     ],
-    "terminos_gdelt": "(Sudan OR Sudán) (RSF OR \"Rapid Support Forces\" OR \"Fuerzas de Apoyo Rápido\" OR Darfur OR Kordofan)",
+    "terminos": "(Sudan OR Sudán) (RSF OR \"Rapid Support Forces\" OR \"Fuerzas de Apoyo Rápido\" OR Darfur OR Kordofan)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -225,7 +225,7 @@
         "color": "#5a9a72"
       }
     ],
-    "terminos_gdelt": "(Myanmar OR Birmania OR Burma) (junta OR military OR resistance OR \"Arakan Army\")",
+    "terminos": "(Myanmar OR Birmania OR Burma) (junta OR military OR resistance OR \"Arakan Army\")",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -273,7 +273,7 @@
         "color": "#8a6f9e"
       }
     ],
-    "terminos_gdelt": "(Mali OR Malí OR \"Burkina Faso\" OR Niger) (JNIM OR jihadist OR yihadista OR \"Islamic State\")",
+    "terminos": "(Mali OR Malí OR \"Burkina Faso\" OR Niger) (JNIM OR jihadist OR yihadista OR \"Islamic State\")",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -319,7 +319,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos_gdelt": "(Congo OR RDC OR DRC) (M23 OR Goma OR Bukavu OR Kivu)",
+    "terminos": "(Congo OR RDC OR DRC) (M23 OR Goma OR Bukavu OR Kivu)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -366,7 +366,7 @@
         "color": "#5f86a8"
       }
     ],
-    "terminos_gdelt": "Yemen (Houthi OR Houthis OR hutíes OR Saná OR Sanaa OR Aden)",
+    "terminos": "Yemen (Houthi OR Houthis OR hutíes OR Saná OR Sanaa OR Aden)",
     "zonas_actualizadas": "2026-10-20",
     "fuentes_zonas": [
       {
@@ -417,7 +417,7 @@
         "color": "#b8574d"
       }
     ],
-    "terminos_gdelt": "(Syria OR Siria) (Suwayda OR Sweida OR clashes OR enfrentamientos OR Israel)",
+    "terminos": "(Syria OR Siria) (Suwayda OR Sweida OR clashes OR enfrentamientos OR Israel)",
     "zonas_actualizadas": "2026-12-15",
     "fuentes_zonas": [
       {
@@ -462,7 +462,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos_gdelt": "(Haiti OR Haití) (gang OR gangs OR bandas OR \"Port-au-Prince\" OR \"Puerto Príncipe\")",
+    "terminos": "(Haiti OR Haití) (gang OR gangs OR bandas OR \"Port-au-Prince\" OR \"Puerto Príncipe\")",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -503,7 +503,7 @@
         "color": "#5a9a72"
       }
     ],
-    "terminos_gdelt": "Somalia (\"al-Shabaab\" OR \"al Shabaab\" OR Shabab OR Mogadishu OR Mogadiscio)",
+    "terminos": "Somalia (\"al-Shabaab\" OR \"al Shabaab\" OR Shabab OR Mogadishu OR Mogadiscio)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -554,7 +554,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos_gdelt": "Nigeria (ISWAP OR \"Boko Haram\" OR bandits OR bandidos OR Borno OR Zamfara)",
+    "terminos": "Nigeria (ISWAP OR \"Boko Haram\" OR bandits OR bandidos OR Borno OR Zamfara)",
     "zonas_actualizadas": "2026-12-14",
     "fuentes_zonas": [
       {
@@ -604,7 +604,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos_gdelt": "(Lebanon OR Líbano) (Israel OR Israeli OR strike OR ataque OR Hezbollah)",
+    "terminos": "(Lebanon OR Líbano) (Israel OR Israeli OR strike OR ataque OR Hezbollah)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -659,7 +659,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos_gdelt": "(Libya OR Libia) (Tripoli OR Haftar OR Dbeibah OR clashes OR enfrentamientos OR militia)",
+    "terminos": "(Libya OR Libia) (Tripoli OR Haftar OR Dbeibah OR clashes OR enfrentamientos OR militia)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -710,7 +710,7 @@
         "color": "#8a8f98"
       }
     ],
-    "terminos_gdelt": "(Iraq OR Irak) (attack OR ataque OR militia OR milicias OR ISIS OR drone)",
+    "terminos": "(Iraq OR Irak) (attack OR ataque OR militia OR milicias OR ISIS OR drone)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -761,7 +761,7 @@
         "color": "#5a9a72"
       }
     ],
-    "terminos_gdelt": "(\"Western Sahara\" OR \"Sahara Occidental\" OR Polisario) (Morocco OR Marruecos OR drone OR attack)",
+    "terminos": "(\"Western Sahara\" OR \"Sahara Occidental\" OR Polisario) (Morocco OR Marruecos OR drone OR attack)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -802,7 +802,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Sweden OR Suecia) (shooting OR explosion OR gang OR tiroteo OR bandas)",
+    "terminos": "(Sweden OR Suecia) (shooting OR explosion OR gang OR tiroteo OR bandas)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -839,7 +839,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Brussels OR Bruselas OR Antwerp OR Amberes) (shooting OR tiroteo OR drugs OR narcotráfico)",
+    "terminos": "(Brussels OR Bruselas OR Antwerp OR Amberes) (shooting OR tiroteo OR drugs OR narcotráfico)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -880,7 +880,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Netherlands OR Holanda OR Amsterdam OR Rotterdam) (explosion OR shooting OR gang OR explosión)",
+    "terminos": "(Netherlands OR Holanda OR Amsterdam OR Rotterdam) (explosion OR shooting OR gang OR explosión)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -917,7 +917,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Marseille OR Marsella) (shooting OR narcotrafic OR drug OR tiroteo)",
+    "terminos": "(Marseille OR Marsella) (shooting OR narcotrafic OR drug OR tiroteo)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -954,7 +954,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Naples OR Nápoles OR Napoli) (Camorra OR shooting OR clan OR agguato)",
+    "terminos": "(Naples OR Nápoles OR Napoli) (Camorra OR shooting OR clan OR agguato)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -992,7 +992,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Montenegro OR Serbia OR Belgrade) (clan OR Kavac OR Skaljari OR mafia)",
+    "terminos": "(Montenegro OR Serbia OR Belgrade) (clan OR Kavac OR Skaljari OR mafia)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -1029,7 +1029,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(\"Costa del Sol\" OR Marbella OR \"Campo de Gibraltar\" OR narcolancha) (tiroteo OR shooting OR narco)",
+    "terminos": "(\"Costa del Sol\" OR Marbella OR \"Campo de Gibraltar\" OR narcolancha) (tiroteo OR shooting OR narco)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -1070,7 +1070,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Berlin OR Berlín) (shooting OR clan OR Schüsse OR tiroteo)",
+    "terminos": "(Berlin OR Berlín) (shooting OR clan OR Schüsse OR tiroteo)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -1107,7 +1107,7 @@
         "color": "#c0485a"
       }
     ],
-    "terminos_gdelt": "(Dublin OR Dublín) (Kinahan OR Hutch OR gangland OR shooting)",
+    "terminos": "(Dublin OR Dublín) (Kinahan OR Hutch OR gangland OR shooting)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {

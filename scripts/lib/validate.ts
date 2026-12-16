@@ -18,7 +18,7 @@ export function validateConflicts(data: unknown): string[] {
     if (!esTexto(c?.id)) errores.push(`${p}: falta id`);
     else if (ids.has(c.id)) errores.push(`${p}: id duplicado`);
     else ids.add(c.id);
-    for (const campo of ["nombre", "resumen", "terminos_gdelt"]) {
+    for (const campo of ["nombre", "resumen", "terminos"]) {
       if (!esTexto(c?.[campo])) errores.push(`${p}: falta ${campo}`);
     }
     if (!Array.isArray(c?.paises) || c.paises.length === 0) errores.push(`${p}: faltan paises`);
@@ -43,8 +43,8 @@ export function validateConflicts(data: unknown): string[] {
         if (!COLOR.test(f?.color ?? "")) errores.push(`${p}: color inválido en ${f?.id}`);
       }
     }
-    for (const grupo of String(c?.terminos_gdelt ?? "").match(/\([^()]*\)/g) ?? []) {
-      if (!/\sOR\s/.test(grupo)) errores.push(`${p}: terminos_gdelt tiene paréntesis sin OR: ${grupo}`);
+    for (const grupo of String(c?.terminos ?? "").match(/\([^()]*\)/g) ?? []) {
+      if (!/\sOR\s/.test(grupo)) errores.push(`${p}: terminos tiene paréntesis sin OR: ${grupo}`);
     }
     if (c?.nota_zonas !== undefined && !esTexto(c.nota_zonas)) errores.push(`${p}: nota_zonas vacía`);
     if (!Array.isArray(c?.fuentes_zonas) || c.fuentes_zonas.length === 0) {
@@ -94,6 +94,18 @@ export function validateMedios(m: unknown): string[] {
   if (typeof por !== "object" || por === null || Array.isArray(por)) e.push("por_conflicto: debe ser un objeto");
   else for (const [id, v] of Object.entries(por)) for (const d of lista(v, `por_conflicto.${id}`)) permitidos.add(d);
   for (const d of lista(o?.bloqueados, "bloqueados", true)) if (permitidos.has(d)) e.push(`${d}: está a la vez permitido y bloqueado`);
+  if (!Array.isArray(o?.canales) || o.canales.length === 0) e.push("canales: debe ser una lista no vacía");
+  else {
+    const vistos = new Set<string>();
+    for (const c of o.canales as any[]) {
+      const url = typeof c?.url === "string" ? c.url : "";
+      if (!/^https:\/\/[^\s]+$/.test(url)) e.push(`canales: dirección no válida ${JSON.stringify(c?.url)}`);
+      if (vistos.has(url)) e.push(`canales: ${url} está repetido`);
+      vistos.add(url);
+      if (c?.idioma !== "es" && c?.idioma !== "en") e.push(`canales: ${url} tiene un idioma que no es es ni en`);
+      if (c?.contexto !== undefined && (typeof c.contexto !== "string" || !c.contexto.trim())) e.push(`canales: ${url} tiene un contexto vacío`);
+    }
+  }
   return e;
 }
 

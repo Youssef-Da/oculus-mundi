@@ -117,7 +117,7 @@ export function createMap(container: HTMLElement, lugares: LugarPalestino[], on:
     maxPitch: 0,
     attributionControl: false,
   });
-  map.addControl(new maplibregl.AttributionControl({ compact: false, customAttribution: "Eventos y noticias: GDELT Project" }), "bottom-left");
+  map.addControl(new maplibregl.AttributionControl({ compact: false, customAttribution: "Eventos: GDELT Project · Noticias: medios de confianza" }), "bottom-left");
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
   return new Promise((resolve) => {
     map.on("style.load", () => {

@@ -6,7 +6,8 @@ import type { Conflicto, Evento, Meta, Noticia } from "../src/types";
 import type { EventoCrudo } from "./lib/events";
 import { agrupar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
 import { httpFetch } from "./lib/http";
-import { conflictosDeTurno, docUrl, type Medios, mediosPara, parseArticles } from "./lib/news";
+import { type Canal, type Medios, mediosPara } from "./lib/news";
+import { type EntradaDeCanal, leerCanal, noticiasDe } from "./lib/rss";
 import { validateConflicts, validateMedios } from "./lib/validate";
 
 export interface UpdateOptions {
@@ -16,18 +17,13 @@ export interface UpdateOptions {
   prevBase: string | null;
   outDir: string;
   dataDir: string;
-  delayMs: number;
-  /** Espera antes de reintentar una petición de noticias que falla (p. ej. HTTP 429). */
-  reintentoMs: number;
   /** Mensajes de progreso (en el CLI, a stderr). */
   log?: (m: string) => void;
 }
 
 const TIEMPO_MAX = 30_000;
 const EN_PARALELO = 8;
-const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const mensaje = (e: unknown) => (e instanceof Error ? e.message : String(e));
-const REINTENTOS = 2;
 
 class NoExiste extends Error {}
 
@@ -133,36 +129,38 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
 
   log(`eventos: ${crudos.length} nuevos en ${nuevos.length} grupos, ${eventos.length} en la ventana de 72 h`);
 
-  // Noticias: Palestina y unos pocos más por turnos; el resto se copia de la web publicada.
-  const deTurno = new Set(conflictosDeTurno(conflictos.map((c) => c.id), o.now.getUTCHours()));
-  let limitado = false;
-  let pedidas = 0;
-  for (const c of conflictos) {
-    let noticias: Noticia[] | null = null;
+  // Noticias: se leen todos los canales de medios.json y se reparten por conflicto con sus términos.
+  const entradas: EntradaDeCanal[] = [];
+  const caidos: string[] = [];
+  const leerUno = async (c: Canal) => {
     let ultimoError: unknown;
-    if (deTurno.has(c.id)) {
-      if (pedidas++ > 0) await espera(o.delayMs);
-      // Si GDELT ya ha rechazado todos los reintentos de un conflicto, está limitando esta IP:
-      // los demás solo lo intentan una vez para no alargar la ejecución.
-      const reintentos = limitado ? 0 : REINTENTOS;
-      for (let intento = 0; intento <= reintentos && !noticias; intento++) {
-        if (intento > 0) await espera(o.reintentoMs * intento);
-        try {
-          noticias = parseArticles(await (await pedir(docUrl(c.terminos_gdelt))).text(), mediosPara(medios, c.id));
-        } catch (e) {
-          ultimoError = e;
-        }
-      }
-      if (!noticias) {
-        limitado = true;
-        errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
+    // Un reintento: algunos medios fallan de forma puntual (p. ej. un 404 de su caché a la primera).
+    for (let intento = 0; intento < 2; intento++) {
+      try {
+        const leidas = leerCanal(await (await pedir(c.url)).text());
+        if (!leidas.length) throw new Error("sin entradas");
+        entradas.push(...leidas.map((e) => ({ ...e, idioma: c.idioma, contexto: c.contexto })));
+        return;
+      } catch (e) {
+        ultimoError = e;
       }
     }
+    caidos.push(c.url);
+    log(`noticias: no se pudo leer ${c.url}: ${mensaje(ultimoError)}`);
+  };
+  for (let i = 0; i < medios.canales.length; i += EN_PARALELO) {
+    await Promise.all(medios.canales.slice(i, i + EN_PARALELO).map(leerUno));
+  }
+  log(`noticias: ${entradas.length} entradas de ${medios.canales.length - caidos.length} de ${medios.canales.length} canales`);
+  // Algún canal caído es normal; si fallan la mitad o más, algo va mal y se avisa.
+  if (caidos.length * 2 >= medios.canales.length) errores.push(`noticias: ${caidos.length} de ${medios.canales.length} canales no responden`);
+  for (const c of conflictos) {
     // Un fallo al leer las noticias publicadas aborta la ejecución (Pages conserva el último despliegue)
-    // en vez de publicar una lista vacía; solo un 404 (aún no existen) da [].
-    noticias ??= (await previo<Noticia[]>(`news/${c.id}.json`)) ?? [];
+    // en vez de perderlas; solo un 404 (aún no existen) empieza de cero.
+    const previas = (await previo<Noticia[]>(`news/${c.id}.json`)) ?? [];
+    const noticias = noticiasDe(entradas, c.terminos, mediosPara(medios, c.id), previas, o.now);
     writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
-    log(`noticias de ${c.id}: ${noticias.length}${deTurno.has(c.id) ? "" : " (copiadas, fuera de turno)"}${ultimoError ? " (fallo)" : ""}`);
+    log(`noticias de ${c.id}: ${noticias.length}`);
   }
 
   const hace24h = o.now.getTime() - 24 * 3600_000;
@@ -185,8 +183,6 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     prevBase: process.env.PAGES_URL ?? null,
     outDir: "public/data/live",
     dataDir: "public/data",
-    delayMs: 10_000,
-    reintentoMs: 20_000,
     log: (m) => console.error(m),
   }).then(
     (meta) => {
