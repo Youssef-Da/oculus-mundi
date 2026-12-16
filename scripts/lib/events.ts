@@ -1,6 +1,6 @@
 import type { Categoria, Conflicto, Evento } from "../../src/types";
 import { fipsAIso } from "./paises";
-import { dominioEn, tituloDesdeUrl } from "./titulos";
+import { dominioEn, esDeportes, tituloDesdeUrl } from "./titulos";
 
 /** Evento suelto de GDELT, antes de agruparlo. */
 export type EventoCrudo = Omit<Evento, "n" | "conflicto">;
@@ -58,13 +58,15 @@ export function parseEventsCsv(text: string, bloqueados: readonly string[] = [])
   for (const linea of text.split("\n")) {
     const c = linea.replace(/\r$/, "").split("\t");
     if (c.length < COLUMNAS) continue;
+    // Solo el evento principal de cada artículo: los secundarios suelen ser metáforas o contexto.
+    if (c[25] !== "1") continue;
     const cat = categoriaDe(c[26]);
     if (!cat) continue;
     if (c[56] === "" || c[57] === "") continue;
     const lat = Number(c[56]);
     const lon = Number(c[57]);
     if (!Number.isFinite(lat) || !Number.isFinite(lon) || !/^\d{14}$/.test(c[59])) continue;
-    if (bloqueados.length && dominioEn(c[60], bloqueados)) continue;
+    if ((bloqueados.length && dominioEn(c[60], bloqueados)) || esDeportes(c[60])) continue;
     out.push({
       id: c[0],
       fecha: marcaADate(c[59]).toISOString(),

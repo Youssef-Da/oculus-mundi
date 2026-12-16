@@ -3,13 +3,14 @@ import { agrupar, categoriaDe, exportUrls, ficherosPendientes, mergeWindow, pars
 import type { Conflicto, Evento } from "../src/types";
 
 function fila(
-  o: { id?: string; codigo?: string; lat?: string; lon?: string; added?: string; url?: string; fips?: string } = {},
+  o: { id?: string; codigo?: string; lat?: string; lon?: string; added?: string; url?: string; fips?: string; raiz?: string } = {},
 ): string {
   const c = new Array(61).fill("");
   const codigo = o.codigo ?? "193";
   c[0] = o.id ?? "1";
   c[6] = "SUDAN";
   c[16] = "REBEL";
+  c[25] = o.raiz ?? "1";
   c[26] = codigo;
   c[28] = codigo.slice(0, 2);
   c[52] = "Khartoum, Sudan";
@@ -112,6 +113,19 @@ describe("parseEventsCsv", () => {
       fila({ id: "3", url: "https://notimesofisrael.com/a-b-c" }),
     ].join("\n");
     expect(parseEventsCsv(texto, ["timesofisrael.com"]).map((e) => e.id)).toEqual(["3"]);
+  });
+  it("solo se queda con el evento principal de cada artículo", () => {
+    const texto = [fila({ id: "1", raiz: "1" }), fila({ id: "2", raiz: "0" })].join("\n");
+    expect(parseEventsCsv(texto).map((e) => e.id)).toEqual(["1"]);
+  });
+  it("descarta las noticias de deportes", () => {
+    const texto = [
+      fila({ id: "1", url: "https://e.com/sport/football/baldes-camp-contacts-liverpool-as-man-united-eye-move" }),
+      fila({ id: "2", url: "https://e.com/deportes/futbol/el-barca-ataca" }),
+      fila({ id: "3", url: "https://e.com/news/liverpool-transfer-battle-heats-up" }),
+      fila({ id: "4", url: "https://e.com/world/israeli-strike-hits-gaza-sports-hall" }),
+    ].join("\n");
+    expect(parseEventsCsv(texto).map((e) => e.id)).toEqual(["4"]);
   });
   it("pone la bandera de Palestina en Gaza, Cisjordania e Israel", () => {
     const texto = ["GZ", "WE", "IS", "XX"].map((f, i) => fila({ id: String(i), fips: f })).join("\n");

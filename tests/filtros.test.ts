@@ -1,0 +1,98 @@
+import { describe, expect, it } from "vitest";
+import { alertas, buscar, filtrarEventos, ordenarConflictos, paraCinta, textoEvento } from "../src/lib/filtros";
+import type { Conflicto, Evento } from "../src/types";
+
+const now = new Date("2026-12-16T14:00:00Z");
+const ev = (o: Partial<Evento>): Evento => ({
+  id: "x", fecha: "2026-12-16T13:00:00.000Z", lat: 1, lon: 1, cat: "combate", codigo: "193", pais: "sd",
+  lugar: "Khartoum, Khartoum, Sudan", titulo: null, url: "https://e.org", n: 1, conflicto: null, ...o,
+});
+const cf = (o: Partial<Conflicto>): Conflicto =>
+  ({ id: "x", nombre: "X", paises: ["X"], intensidad: "media", region: "africa", tipo: "guerra", ...o }) as Conflicto;
+
+describe("filtrarEventos", () => {
+  const evs = [
+    ev({ id: "a", fecha: "2026-12-16T12:00:00.000Z" }),
+    ev({ id: "b", fecha: "2026-12-15T10:00:00.000Z", cat: "protesta" }),
+    ev({ id: "c", fecha: "2026-12-13T10:00:00.000Z" }),
+  ];
+  it("recorta por horas", () => {
+    expect(filtrarEventos(evs, { horas: 24, cats: null }, now).map((e) => e.id)).toEqual(["a"]);
+    expect(filtrarEventos(evs, { horas: 72, cats: null }, now).map((e) => e.id)).toEqual(["a", "b"]);
+  });
+  it("recorta por categorías", () => {
+    expect(filtrarEventos(evs, { horas: 72, cats: new Set(["protesta"]) }, now).map((e) => e.id)).toEqual(["b"]);
+  });
+});
+
+describe("alertas", () => {
+  it("solo violencia grave de las últimas 24 h, la más reciente primero", () => {
+    const r = alertas(
+      [
+        ev({ id: "viejo", fecha: "2026-12-15T10:00:00.000Z", cat: "masacre" }),
+        ev({ id: "protesta", cat: "protesta" }),
+        ev({ id: "detencion", cat: "detencion" }),
+        ev({ id: "aereo", fecha: "2026-12-16T11:00:00.000Z", cat: "aereo" }),
+        ev({ id: "combate", fecha: "2026-12-16T13:30:00.000Z" }),
+      ],
+      now,
+    );
+    expect(r.map((e) => e.id)).toEqual(["combate", "aereo"]);
+  });
+});
+
+describe("textoEvento", () => {
+  it("usa el titular si lo hay", () => {
+    expect(textoEvento(ev({ titulo: "Rsf shells market" }))).toBe("Rsf shells market");
+  });
+  it("si no, la categoría y el lugar corto", () => {
+    expect(textoEvento(ev({ cat: "aereo" }))).toBe("Ataque aéreo o con drones en Khartoum");
+    expect(textoEvento(ev({ lugar: "" }))).toBe("Combate");
+  });
+});
+
+describe("ordenarConflictos", () => {
+  it("Palestina primero, luego Mediterráneo, Europa y el resto; guerras antes que crimen; más intensos antes", () => {
+    const r = ordenarConflictos([
+      cf({ id: "haiti", region: "america", intensidad: "alta" }),
+      cf({ id: "suecia", region: "europa", tipo: "crimen" }),
+      cf({ id: "ucrania", region: "europa", intensidad: "alta" }),
+      cf({ id: "libia", region: "mediterraneo", intensidad: "media" }),
+      cf({ id: "libano", region: "mediterraneo", intensidad: "alta" }),
+      cf({ id: "palestina", region: "mediterraneo", intensidad: "alta" }),
+      cf({ id: "sudan", region: "africa", intensidad: "alta" }),
+    ]);
+    expect(r.map((c) => c.id)).toEqual(["palestina", "libano", "libia", "ucrania", "suecia", "sudan", "haiti"]);
+  });
+});
+
+describe("buscar", () => {
+  const cs = [cf({ id: "libano", nombre: "Líbano", paises: ["Líbano"] }), cf({ id: "sudan", nombre: "Sudán", paises: ["Sudán"] })];
+  const evs = [ev({ id: "1", lugar: "Nabatieh, Liban-Sud, Lebanon", lat: 33.38, lon: 35.48 }), ev({ id: "2", lugar: "Nabatieh, Liban-Sud, Lebanon" })];
+  it("encuentra conflictos sin importar tildes ni mayúsculas", () => {
+    expect(buscar("libano", cs, evs).map((r) => r.etiqueta)).toEqual(["Líbano"]);
+  });
+  it("encuentra lugares de los eventos, sin repetirlos", () => {
+    const r = buscar("naba", cs, evs);
+    expect(r).toEqual([{ tipo: "lugar", etiqueta: "Nabatieh, Liban-Sud, Lebanon", lon: 35.48, lat: 33.38 }]);
+  });
+  it("menos de dos letras no busca", () => {
+    expect(buscar("l", cs, evs)).toEqual([]);
+  });
+});
+
+describe("paraCinta", () => {
+  it("no repite la misma noticia y prefiere los eventos con titular", () => {
+    const r = paraCinta([
+      ev({ id: "1", url: "https://a.org/1", titulo: "Uno" }),
+      ev({ id: "2", url: "https://a.org/1", titulo: "Uno", lugar: "Otro" }),
+      ev({ id: "3", url: "https://a.org/2", titulo: null, fecha: "2026-12-16T13:30:00.000Z" }),
+      ev({ id: "4", url: "https://a.org/3", titulo: "Tres", fecha: "2026-12-16T12:00:00.000Z" }),
+    ]);
+    expect(r.map((e) => e.id)).toEqual(["1", "4"]);
+  });
+  it("como mucho `max`", () => {
+    const evs = Array.from({ length: 50 }, (_, i) => ev({ id: String(i), url: `https://a.org/${i}`, titulo: `t${i}` }));
+    expect(paraCinta(evs, 30)).toHaveLength(30);
+  });
+});

@@ -37,3 +37,19 @@ export function tituloDesdeUrl(url: string): string | null {
   const texto = mejor.join(" ").toLowerCase().slice(0, 140);
   return texto.charAt(0).toUpperCase() + texto.slice(1);
 }
+
+const SECCION_DEPORTES = /^(sports?|deportes?|esports?|futbol|f[uú]tbol|football|soccer|calcio|nba|nfl|mlb|nhl|cricket|rugby|tennis|tenis|golf|boxing|boxeo|ufc|mma|motorsports?|motor|f1|formula-?1|cycling|ciclismo|athletics|olympics)$/i;
+const PALABRAS_DEPORTES =
+  /(^|[-_])(liverpool|man-united|manchester-united|manchester-city|real-madrid|atletico|barca|transfer|premier-league|la-liga|laliga|champions-league|europa-league|serie-a|bundesliga|ligue-1|world-cup|fifa|uefa|match-report|vs|playoffs?|quarterback|striker|midfielder)([-_]|$)/i;
+
+/** ¿La URL es de una sección o noticia de deportes? GDELT confunde «ataque» o «derrota» deportivos con violencia. */
+export function esDeportes(url: string): boolean {
+  let ruta: string;
+  try {
+    ruta = new URL(url).pathname;
+  } catch {
+    return false;
+  }
+  const tramos = ruta.split("/").filter(Boolean);
+  return tramos.some((t) => SECCION_DEPORTES.test(t) || PALABRAS_DEPORTES.test(t.replace(/\.\w+$/, "")));
+}

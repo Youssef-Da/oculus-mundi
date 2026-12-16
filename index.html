@@ -3,34 +3,65 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="Mapa mundial de conflictos armados activos, con zonas de control, eventos y noticias actualizados cada hora." />
-    <meta name="theme-color" content="#0b1520" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23e9e3d6' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23f0a23b'/%3E%3C/svg%3E" />
+    <meta name="description" content="Radar mundial de conflictos armados y crimen organizado: alertas, zonas de control y noticias de medios de confianza, actualizado cada hora." />
+    <meta name="theme-color" content="#050608" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23ff3b2f' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23ffffff'/%3E%3C/svg%3E" />
     <title>Oculus Mundi</title>
   </head>
-  <body>
-    <div id="mapa" aria-label="Mapa de conflictos" role="region"></div>
-    <div class="iris" aria-hidden="true"></div>
+  <body class="modo-normal">
+    <div class="espacio" aria-hidden="true"></div>
+    <div class="resplandor" aria-hidden="true"></div>
+    <div id="mapa" aria-label="Mapa mundial de conflictos" role="region"></div>
+    <div class="borde-globo" aria-hidden="true"></div>
 
-    <header class="cabecera">
-      <h1 class="marca"><span class="marca-ojo" aria-hidden="true"></span>Oculus Mundi</h1>
-      <p class="estado" id="estado">Cargando datos…</p>
+    <header class="barra">
+      <div class="marca-bloque">
+        <a class="marca" href="./" aria-label="Oculus Mundi, volver al mundo entero" id="marca"><span class="marca-ojo" aria-hidden="true"></span>Oculus Mundi</a>
+        <p class="estado" id="estado">Cargando datos…</p>
+      </div>
+      <nav class="chips" id="chips" aria-label="Conflictos"></nav>
+      <div class="menu-conflictos" id="menu-conflictos" hidden></div>
+      <div class="tiempo" id="tiempo" role="group" aria-label="Ventana de tiempo"></div>
     </header>
 
-    <nav class="lista" id="lista" aria-label="Conflictos activos">
-      <button class="hoja-asa" id="lista-asa" aria-expanded="false" aria-controls="lista-cuerpo">Conflictos</button>
-      <div class="lista-cuerpo" id="lista-cuerpo">
-        <h2 class="lista-titulo">Conflictos activos</h2>
-        <ol id="conflictos"></ol>
-        <button class="vista-global" id="vista-global" type="button">Ver el mundo entero</button>
-      </div>
-    </nav>
+    <div class="herramientas herramientas-izq">
+      <button class="boton-redondo" id="btn-buscar" type="button" aria-controls="hoja-buscar" aria-expanded="false" title="Buscar"><span class="visualmente-oculto">Buscar</span></button>
+      <button class="boton-redondo" id="btn-filtros" type="button" aria-controls="hoja-filtros" aria-expanded="false" title="Tipos de evento"><span class="visualmente-oculto">Tipos de evento</span><span class="insignia" id="insignia-filtros"></span></button>
+    </div>
+    <div class="herramientas herramientas-der">
+      <button class="boton-redondo boton-alertas" id="btn-alertas" type="button" aria-controls="hoja-alertas" aria-expanded="false" title="Alertas de las últimas 24 h"><span class="visualmente-oculto">Alertas de las últimas 24 h</span><span class="insignia insignia-roja" id="insignia-alertas"></span></button>
+    </div>
 
-    <aside class="panel" id="panel" aria-live="polite" hidden></aside>
+    <section class="hoja hoja-izq" id="hoja-buscar" aria-label="Buscar" hidden>
+      <div class="hoja-cab"><h2>Buscar</h2><button class="hoja-cerrar" type="button" data-cierra="hoja-buscar">Cerrar</button></div>
+      <input class="buscador" id="buscador" type="search" placeholder="País, conflicto o ciudad" autocomplete="off" aria-label="País, conflicto o ciudad" />
+      <ul class="resultados" id="resultados"></ul>
+    </section>
+
+    <section class="hoja hoja-izq" id="hoja-filtros" aria-label="Tipos de evento" hidden>
+      <div class="hoja-cab"><h2>Tipos de evento</h2><button class="hoja-cerrar" type="button" data-cierra="hoja-filtros">Cerrar</button></div>
+      <div id="filtros"></div>
+      <p class="hoja-nota">Los eventos se recogen de forma automática de GDELT, sin las fuentes de medios afines a la ocupación israelí. No están verificados uno a uno.</p>
+    </section>
+
+    <section class="hoja hoja-der" id="hoja-alertas" aria-label="Alertas" hidden>
+      <div class="hoja-cab"><h2>Alertas de las últimas 24 h</h2><button class="hoja-cerrar" type="button" data-cierra="hoja-alertas">Cerrar</button></div>
+      <div id="alertas"></div>
+    </section>
+
+    <aside class="hoja hoja-der panel" id="panel" aria-live="polite" hidden></aside>
 
     <footer class="pie">
-      Las zonas de control son aproximadas y se revisan a mano; los eventos y noticias se recogen automáticamente de GDELT y no están verificados.
-      <a href="https://github.com/Youssef-Da/oculus-mundi" rel="noopener">Código y fuentes</a>
+      <div class="modos" id="modos" role="group" aria-label="Modo de vista">
+        <button type="button" data-modo="normal" aria-pressed="true">Normal</button>
+        <button type="button" data-modo="nocturna" aria-pressed="false">Nocturna</button>
+        <button type="button" data-modo="termica" aria-pressed="false">Térmica</button>
+      </div>
+      <div class="cinta" aria-label="Últimos eventos">
+        <span class="en-directo">En directo</span>
+        <div class="cinta-ventana" id="cinta"></div>
+      </div>
+      <a class="pie-enlace" href="https://github.com/Youssef-Da/oculus-mundi" rel="noopener">Fuentes y código</a>
     </footer>
 
     <script type="module" src="/src/main.ts"></script>
