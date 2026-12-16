@@ -93,7 +93,7 @@
     "id": "palestina",
     "nombre": "Palestina",
     "paises": [
-      "Palestina"
+      "Estado de Palestina"
     ],
     "centro": [
       34.95,
@@ -111,14 +111,24 @@
     "resumen": "Ocupación israelí de Palestina. En Gaza, tras la ofensiva que la Comisión de Investigación de la ONU calificó de genocidio en 2025, Israel ocupa la franja al este de la llamada Línea Amarilla, más de la mitad del territorio, y sigue bombardeando pese al alto el fuego de octubre de 2025: más de 1.700 palestinos muertos desde la tregua, según el Ministerio de Salud de Gaza. En Cisjordania, 2026 es el peor año de violencia de colonos que registra la ONU (55 ataques por semana), con más de 5.150 desplazados, los campos de Yenín, Tulkarem y Nur Shams vaciados y una anexión de facto aprobada en febrero.",
     "facciones": [
       {
-        "id": "israel",
-        "nombre": "Ocupación israelí",
+        "id": "zona-a",
+        "nombre": "Zona A: control palestino civil y de seguridad",
+        "color": "#4e9a6a"
+      },
+      {
+        "id": "zona-b",
+        "nombre": "Zona B: administración palestina, seguridad israelí",
+        "color": "#c2a14a"
+      },
+      {
+        "id": "ocupacion",
+        "nombre": "Ocupación israelí total: zona C, Jerusalén Este y este de Gaza",
         "color": "#b8574d"
       },
       {
-        "id": "palestina",
-        "nombre": "Administración palestina (Gaza y zonas A y B)",
-        "color": "#5a9a72"
+        "id": "gaza",
+        "nombre": "Gaza cercada, bajo bombardeos",
+        "color": "#5f8fa6"
       }
     ],
     "terminos": "(Gaza OR \"West Bank\" OR Cisjordania OR Palestina OR Palestine OR Palestinian OR palestino OR Jenin OR Yenín OR Nablus OR Ramallah OR Ramala) (Israel OR Israeli OR settlers OR colonos OR ocupación OR occupation)",
@@ -153,7 +163,7 @@
         "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "En Cisjordania se dibujan las zonas A, B y C de los Acuerdos de Oslo; el ejército israelí entra también en la zona A. En Gaza, la Línea Amarilla según los mapas de evacuación israelíes recogidos en OpenStreetMap (agosto de 2026): Israel ocupa el 55 % de la franja y, según la ONU, sus restricciones llegan ya a cerca del 65 %."
+    "nota_zonas": "Todo el territorio dibujado es el Estado de Palestina, en las fronteras de 1967, reconocido por más de 150 de los 193 países de la ONU. Cisjordania sigue partida en las zonas de los Acuerdos de Oslo (1995): la A, las ciudades, es cerca del 18 %; la B, pueblos y aldeas, otro 18 %; y la C, más del 60 %, con todas las colonias, queda bajo control israelí total. El ejército israelí entra también en la zona A. En Gaza, la Línea Amarilla según los mapas de evacuación israelíes recogidos en OpenStreetMap (agosto de 2026): Israel ocupa el 55 % de la franja y, según la ONU, sus restricciones llegan ya a cerca del 65 %."
   },
   {
     "id": "sudan",

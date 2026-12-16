@@ -24,10 +24,11 @@ print('Gaza', round(km2(gaza)), 'ocupada', round(km2(gaza_ocupada)), f"{100*km2(
 
 ocupacion_cis = unary_union([oslo['C'], oslo['H2'], oslo['Israeli Declared East Jerusalem'], oslo['Nature Reserve'], oslo["No Man's Land"]])
 zona_a = unary_union([oslo['A'], oslo['H1']])
+# Todo lo dibujado es el Estado de Palestina (fronteras de 1967); cada zona dice quién manda en ella.
 escribir(REPO + '/palestina.geojson', [
-    (ocupacion_cis, {'faccion': 'israel', 'nota': 'Cisjordania: Zona C, Jerusalén Este anexionada, H2 de Al-Jalil (Hebrón), reservas y tierra de nadie'}),
-    (oslo['B'], {'faccion': 'palestina', 'estado': 'disputada', 'nota': 'Zona B: administración civil palestina bajo control militar israelí'}),
-    (zona_a, {'faccion': 'palestina', 'nota': 'Zona A y H1 de Al-Jalil (Hebrón); el ejército israelí entra igualmente'}),
-    (gaza_ocupada, {'faccion': 'israel', 'nota': 'Gaza: al este de la Línea Amarilla'}),
-    (gaza_resto, {'faccion': 'palestina', 'nota': 'Gaza: al oeste de la Línea Amarilla, bajo bombardeos'}),
+    (ocupacion_cis, {'faccion': 'ocupacion', 'nota': 'Zona C, Jerusalén Este anexionada, H2 de Al-Jalil (Hebrón), reservas y tierra de nadie: control israelí total, con las colonias'}),
+    (oslo['B'], {'faccion': 'zona-b', 'nota': 'Zona B: administración civil palestina, seguridad israelí'}),
+    (zona_a, {'faccion': 'zona-a', 'nota': 'Zona A y H1 de Al-Jalil (Hebrón): control civil y de seguridad palestino; el ejército israelí entra igualmente'}),
+    (gaza_ocupada, {'faccion': 'ocupacion', 'nota': 'Gaza al este de la Línea Amarilla: ocupación militar israelí'}),
+    (gaza_resto, {'faccion': 'gaza', 'nota': 'Gaza al oeste de la Línea Amarilla: población palestina cercada y bajo bombardeos'}),
 ], tolerancia=0.001, minimo_km2=0.1)
