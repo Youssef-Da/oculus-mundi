@@ -82,11 +82,10 @@
     "nota_zonas": "Es una guerra aérea, naval y de misiles, sin frente terrestre: no hay zonas de control que dibujar. Los puntos del mapa muestran dónde se han registrado ataques."
   },
   {
-    "id": "gaza",
-    "nombre": "Gaza",
+    "id": "palestina",
+    "nombre": "Palestina",
     "paises": [
-      "Palestina",
-      "Israel"
+      "Palestina"
     ],
     "centro": [
       34.39,
@@ -98,21 +97,21 @@
       34.65,
       31.65
     ],
-    "intensidad": "media",
-    "resumen": "Desde el alto el fuego de octubre de 2025, las fuerzas israelíes controlan la franja al este de la llamada Línea Amarilla, que ha avanzado hacia el oeste. Siguen los ataques y las muertes, y la fuerza internacional de estabilización solo está desplegada en parte.",
+    "intensidad": "alta",
+    "resumen": "Ocupación israelí de Palestina. En Gaza, tras la ofensiva que la Comisión de Investigación de la ONU calificó de genocidio en 2025, Israel sigue ocupando la franja al este de la llamada Línea Amarilla, más de la mitad del territorio, y los ataques continúan pese al alto el fuego de octubre de 2025: unos 1.785 palestinos muertos desde la tregua. La ayuda humanitaria sigue restringida.",
     "facciones": [
       {
         "id": "israel",
-        "nombre": "Fuerzas israelíes (este de la Línea Amarilla)",
-        "color": "#6f8fb0"
+        "nombre": "Ocupación israelí (al este de la Línea Amarilla)",
+        "color": "#b8574d"
       },
       {
-        "id": "hamas",
-        "nombre": "Hamás y administración local",
+        "id": "palestina",
+        "nombre": "Gaza bajo administración palestina",
         "color": "#5a9a72"
       }
     ],
-    "terminos_gdelt": "Gaza (Israel OR Hamas OR Hamás)",
+    "terminos_gdelt": "Gaza (Israel OR Hamas OR Palestinians OR palestinos OR Palestine)",
     "zonas_actualizadas": "2026-12-15",
     "fuentes_zonas": [
       {
@@ -124,7 +123,7 @@
         "url": "https://www.ynetnews.com/article/syyjkm31xg"
       }
     ],
-    "nota_zonas": "La ONU estima que las restricciones israelíes cubren ya en torno al 65 % de la franja."
+    "nota_zonas": "Según la ONU, las restricciones israelíes cubren ya en torno al 65 % de la franja. Cisjordania se añadirá próximamente."
   },
   {
     "id": "sudan",
@@ -361,8 +360,7 @@
     "id": "siria",
     "nombre": "Siria",
     "paises": [
-      "Siria",
-      "Israel"
+      "Siria"
     ],
     "centro": [
       38.5,
@@ -375,20 +373,25 @@
       37.4
     ],
     "intensidad": "baja",
-    "resumen": "Dos años después de la caída de Assad, el Gobierno de transición controla casi todo el país tras integrar a las fuerzas kurdas (SDF). Suwayda sigue fuera de su control, con choques recientes, e Israel mantiene tropas en el sur.",
+    "resumen": "Siria, reunificada bajo el Gobierno de Ahmed al-Sharaa tras la caída de Assad en diciembre de 2024 y la integración de las fuerzas kurdas (SDF) en 2026. Persisten choques en Suwayda, donde milicias drusas rechazan la autoridad de Damasco, e Israel ocupa una franja del sur del país.",
     "facciones": [
       {
+        "id": "gobierno",
+        "nombre": "Gobierno sirio (Ahmed al-Sharaa)",
+        "color": "#5a9a72"
+      },
+      {
         "id": "suwayda",
-        "nombre": "Guardia Nacional drusa (Suwayda)",
+        "nombre": "Milicias drusas de Suwayda",
         "color": "#9a7bb0"
       },
       {
         "id": "israel",
-        "nombre": "Fuerzas israelíes",
-        "color": "#6f8fb0"
+        "nombre": "Ocupación israelí",
+        "color": "#b8574d"
       }
     ],
-    "terminos_gdelt": "(Syria OR Siria) (Suwayda OR Sweida OR SDF OR clashes OR enfrentamientos)",
+    "terminos_gdelt": "(Syria OR Siria) (Suwayda OR Sweida OR clashes OR enfrentamientos OR Israel)",
     "zonas_actualizadas": "2026-12-15",
     "fuentes_zonas": [
       {
@@ -404,7 +407,7 @@
         "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain"
       }
     ],
-    "nota_zonas": "El resto del país está bajo el Gobierno de transición. Las antiguas SDF aún conservan algunos barrios de Hasaka y Qamishli. No se incluyen los Altos del Golán, ocupados desde 1967."
+    "nota_zonas": "Suwayda es la provincia drusa del sur: allí la «Guardia Nacional» del jeque Hikmat al-Hijri no reconoce al Gobierno y hay choques con las fuerzas de seguridad. Los Altos del Golán, ocupados por Israel desde 1967, no se dibujan."
   },
   {
     "id": "haiti",
