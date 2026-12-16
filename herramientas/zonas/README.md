@@ -5,8 +5,9 @@ Estos scripts construyen `public/data/zones/*.geojson` con geometría real en lu
 | Script | Zonas | Geometría |
 |---|---|---|
 | `sahara.py` | Sáhara Occidental | El muro marroquí de OpenStreetMap parte el territorio (Natural Earth, al sur del paralelo 27º40' N) |
-| `palestina.py` | Palestina | Zonas A, B y C de Oslo del Ministerio de Planificación palestino y la Línea Amarilla de Gaza de OpenStreetMap |
-| `ucrania.py` | Ucrania | Último mapa de DeepState: ocupado, Crimea, Donbás de 2014 y zona gris |
+| `palestina.py` | Palestina | Zonas A, B y C de Oslo del Ministerio de Planificación palestino y la Línea Amarilla de Gaza de OpenStreetMap; y lo ocupado en cada gobernación (`detalle/palestina.json`, textos en `textos/palestina.json`) |
+| `paises.py` | Fichas de país | Regiones de `../paises/regiones.json` con geoBoundaries, Natural Earth y las zonas de los conflictos; después, `python3 ../paises/construir.py` |
+| `ucrania.py` | Ucrania | Último mapa de DeepState: Crimea, Donbás de 2014, lo ocupado desde 2022 y zona gris; y el porcentaje ocupado de cada óblast (`public/data/detalle/ucrania.json`, con los textos de `textos/ucrania.json`) |
 | `mediterraneo.py` | Líbano, Siria, Libia, Irak | geoBoundaries, el Golán y la zona de la UNDOF de Natural Earth, y franjas a distancia de la frontera |
 | `yemen.py` | Yemen | Distritos de geoBoundaries |
 | `resto.py` | Sudán, RD Congo, Somalia, Nigeria, Haití, Sahel, Myanmar | Provincias, distritos y municipios de geoBoundaries |

@@ -1,0 +1,190 @@
+[
+ {
+  "iso": "es",
+  "iso3": "ESP",
+  "nombre": "España"
+ },
+ {
+  "iso": "fr",
+  "iso3": "FRA",
+  "nombre": "Francia"
+ },
+ {
+  "iso": "mc",
+  "iso3": "MCO",
+  "nombre": "Mónaco"
+ },
+ {
+  "iso": "it",
+  "iso3": "ITA",
+  "nombre": "Italia"
+ },
+ {
+  "iso": "mt",
+  "iso3": "MLT",
+  "nombre": "Malta"
+ },
+ {
+  "iso": "si",
+  "iso3": "SVN",
+  "nombre": "Eslovenia"
+ },
+ {
+  "iso": "hr",
+  "iso3": "HRV",
+  "nombre": "Croacia"
+ },
+ {
+  "iso": "ba",
+  "iso3": "BIH",
+  "nombre": "Bosnia y Herzegovina"
+ },
+ {
+  "iso": "me",
+  "iso3": "MNE",
+  "nombre": "Montenegro"
+ },
+ {
+  "iso": "al",
+  "iso3": "ALB",
+  "nombre": "Albania"
+ },
+ {
+  "iso": "gr",
+  "iso3": "GRC",
+  "nombre": "Grecia"
+ },
+ {
+  "iso": "cy",
+  "iso3": "CYP",
+  "nombre": "Chipre",
+  "ne": [
+   "CYP",
+   "CYN",
+   "CNM"
+  ]
+ },
+ {
+  "iso": "tr",
+  "iso3": "TUR",
+  "nombre": "Turquía"
+ },
+ {
+  "iso": "rs",
+  "iso3": "SRB",
+  "nombre": "Serbia"
+ },
+ {
+  "iso": "xk",
+  "iso3": "KOS",
+  "nombre": "Kosovo"
+ },
+ {
+  "iso": "md",
+  "iso3": "MDA",
+  "nombre": "Moldavia"
+ },
+ {
+  "iso": "ge",
+  "iso3": "GEO",
+  "nombre": "Georgia"
+ },
+ {
+  "iso": "sy",
+  "iso3": "SYR",
+  "nombre": "Siria"
+ },
+ {
+  "iso": "lb",
+  "iso3": "LBN",
+  "nombre": "Líbano"
+ },
+ {
+  "iso": "ps",
+  "iso3": "PSE",
+  "nombre": "Estado de Palestina",
+  "ne": [
+   "PSX"
+  ]
+ },
+ {
+  "iso": "il",
+  "iso3": "ISR",
+  "nombre": "Israel"
+ },
+ {
+  "iso": "eg",
+  "iso3": "EGY",
+  "nombre": "Egipto"
+ },
+ {
+  "iso": "ly",
+  "iso3": "LBY",
+  "nombre": "Libia"
+ },
+ {
+  "iso": "tn",
+  "iso3": "TUN",
+  "nombre": "Túnez"
+ },
+ {
+  "iso": "dz",
+  "iso3": "DZA",
+  "nombre": "Argelia"
+ },
+ {
+  "iso": "ma",
+  "iso3": "MAR",
+  "nombre": "Marruecos"
+ },
+ {
+  "iso": "iq",
+  "iso3": "IRQ",
+  "nombre": "Irak"
+ },
+ {
+  "iso": "ir",
+  "iso3": "IRN",
+  "nombre": "Irán"
+ },
+ {
+  "iso": "jo",
+  "iso3": "JOR",
+  "nombre": "Jordania"
+ },
+ {
+  "iso": "sa",
+  "iso3": "SAU",
+  "nombre": "Arabia Saudí"
+ },
+ {
+  "iso": "ye",
+  "iso3": "YEM",
+  "nombre": "Yemen"
+ },
+ {
+  "iso": "om",
+  "iso3": "OMN",
+  "nombre": "Omán"
+ },
+ {
+  "iso": "ae",
+  "iso3": "ARE",
+  "nombre": "Emiratos Árabes Unidos"
+ },
+ {
+  "iso": "qa",
+  "iso3": "QAT",
+  "nombre": "Catar"
+ },
+ {
+  "iso": "bh",
+  "iso3": "BHR",
+  "nombre": "Baréin"
+ },
+ {
+  "iso": "kw",
+  "iso3": "KWT",
+  "nombre": "Kuwait"
+ }
+]

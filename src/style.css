@@ -1152,3 +1152,221 @@ body.acercado .borde-globo {
     transition: none;
   }
 }
+
+/* Zona por zona (óblasts, gobernaciones) */
+.zonas-lista,
+.regiones {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.zona-item {
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.zona-cab {
+  all: unset;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  width: 100%;
+}
+
+.zona-cab:focus-visible,
+.region-cab:focus-visible {
+  outline: 2px solid var(--enlace);
+  outline-offset: 2px;
+}
+
+.zona-nombre {
+  font-weight: 700;
+}
+
+.zona-cab:hover .zona-nombre,
+.region-cab:hover .region-nombre {
+  text-decoration: underline;
+}
+
+.zona-cifra {
+  margin-left: auto;
+  font-size: 12.5px;
+  color: var(--ambar);
+  text-align: right;
+}
+
+.zona-texto,
+.region-resumen,
+.region-quien {
+  margin: 5px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.region-quien {
+  color: var(--tenue);
+  font-size: 12.5px;
+}
+
+.zona-fuentes {
+  margin: 5px 0 0;
+  font-size: 11.5px;
+  color: var(--tenue);
+}
+
+/* Ficha de país */
+.pestanas {
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.pestana {
+  flex: 1;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--linea);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--texto);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pestana[aria-selected="true"] {
+  background: var(--rojo);
+  border-color: var(--rojo);
+}
+
+.pestana:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.regiones {
+  margin-top: 12px;
+}
+
+.region {
+  padding: 9px 11px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border-left: 3px solid var(--color);
+}
+
+.region-cab {
+  all: unset;
+  cursor: pointer;
+  display: block;
+}
+
+.region-tipo {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color);
+}
+
+.region-nombre {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.cargo {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--linea);
+}
+
+.cargo:last-child {
+  border-bottom: 0;
+}
+
+.cargo-lider {
+  grid-template-columns: 88px 1fr;
+}
+
+.foto {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  display: grid;
+  place-items: center;
+}
+
+.foto-grande {
+  width: 88px;
+  height: 108px;
+}
+
+.foto img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.foto-iniciales {
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--tenue);
+}
+
+.cargo-datos p {
+  margin: 0;
+}
+
+.cargo-puesto {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ambar);
+}
+
+.cargo-nombre {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+a.cargo-nombre:hover {
+  text-decoration: underline;
+}
+
+.cargo-lider .cargo-nombre {
+  font-size: 19px;
+}
+
+.cargo-partido,
+.cargo-desde {
+  font-size: 12.5px;
+  color: var(--tenue);
+}
+
+.cargo-info {
+  margin-top: 5px !important;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.pestanas + .panel-resumen {
+  margin-top: 14px;
+}

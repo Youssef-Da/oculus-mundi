@@ -1,0 +1,930 @@
+[
+ {
+  "iso": "iq",
+  "nombre": "Irak",
+  "sistema": "República parlamentaria federal",
+  "resumen": "Tras las elecciones de noviembre de 2025 (lista más votada: la de al-Sudani, 46 escaños), el chií Marco de Coordinación formó el bloque mayoritario y propuso como primer ministro de consenso a Ali al-Zaidi, investido el 14 de mayo de 2026; el gabinete se completó casi entero el 15 de octubre de 2026 e incluye a figuras de milicias proiraníes como Laith al-Jazali (Asaib Ahl al-Haq). El Kurdistán iraquí tiene su propio Gobierno Regional (GRK), presidido por Nechirvan Barzani y con Masrour Barzani como primer ministro en funciones, porque el décimo gabinete sigue sin formarse desde las elecciones regionales de octubre de 2024. Próximas elecciones generales previstas hacia 2029.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Nizar Amedi",
+    "partido": "Unión Patriótica del Kurdistán (UPK)",
+    "ideologia": "Nacionalismo kurdo, socialdemocracia",
+    "desde": "2026-04-12",
+    "wiki": "es:Nizar Amidi",
+    "info": "Ingeniero kurdo y exministro de Medio Ambiente (2022-2024); elegido por el Parlamento el 11 de abril de 2026. Cargo en gran parte ceremonial, reservado por costumbre a un kurdo."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Ali al-Zaidi",
+    "partido": "Independiente (candidato del Marco de Coordinación)",
+    "ideologia": "Tecnócrata; respaldado por la alianza chií",
+    "desde": "2026-05-14",
+    "wiki": "es:Ali al-Zaidi",
+    "info": "Banquero y empresario de 40 años, sin experiencia política previa; es el primer ministro más joven de Irak. Promete el monopolio estatal de las armas bajo presión de EE. UU. para desarmar a las milicias proiraníes."
+   },
+   {
+    "cargo": "Presidente de la Región del Kurdistán",
+    "nombre": "Nechirvan Barzani",
+    "partido": "Partido Democrático del Kurdistán (PDK)",
+    "ideologia": "Nacionalismo kurdo, conservadurismo",
+    "desde": "2019-06-10",
+    "wiki": "es:Nechirvan Barzani",
+    "info": "Jefe de la región autónoma kurda."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Exteriores",
+    "nombre": "Fuad Hussein",
+    "partido": "Partido Democrático del Kurdistán (PDK)",
+    "ideologia": "Nacionalismo kurdo",
+    "desde": "2020-06-06",
+    "wiki": "en:Fuad Hussein",
+    "info": "Mantenido en el cargo por el gobierno de al-Zaidi; antes fue ministro de Finanzas."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Nayef al-Shammari",
+    "desde": "2026-10-15",
+    "info": "Aprobado en la segunda votación del gabinete, tras cinco meses con la cartera vacante."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Yasir al-Maliki",
+    "desde": "2026-10-15",
+    "info": "Aprobado el 15 de octubre de 2026."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Faleh al-Sari",
+    "partido": "Movimiento al-Hikma (Marco de Coordinación)",
+    "ideologia": "Islamismo chií moderado",
+    "desde": "2026-05-14",
+    "info": "Sustituyó a Taif Sami."
+   },
+   {
+    "cargo": "Ministro del Petróleo",
+    "nombre": "Basim Mohammed Khudair",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-05-14",
+    "info": "Antes viceministro del Petróleo con al-Sudani."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Iraq's parliament approves new Ali al-Zaidi government (14/05/2026)",
+    "url": "https://www.aljazeera.com/news/2026/5/14/iraqs-parliament-approves-new-ali-al-zaidi-government"
+   },
+   {
+    "titulo": "The National: Who are the ministers in Iraq's new government (14/05/2026)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/05/14/who-are-the-ministers-in-iraqs-new-government/"
+   },
+   {
+    "titulo": "AFP/Yahoo: Iraq parliament approves al-Zaidi's cabinet (16/10/2026)",
+    "url": "https://www.yahoo.com/news/politics/articles/iraq-parliament-approves-al-zaidi-003118466.html"
+   },
+   {
+    "titulo": "Wikipedia: Nizar Amedi",
+    "url": "https://en.wikipedia.org/wiki/Nizar_Amedi"
+   },
+   {
+    "titulo": "Shafaq News: Top Iraqi court delays KRG cabinet dispute (09/2026)",
+    "url": "https://shafaq.com/en/Kurdistan/Top-Iraqi-court-delays-KRG-cabinet-dispute"
+   }
+  ]
+ },
+ {
+  "iso": "ir",
+  "nombre": "Irán",
+  "sistema": "República islámica teocrática (velayat-e faqih) con presidente electo",
+  "resumen": "Ali Jamenei murió el 28 de febrero de 2026 en los ataques de EE. UU. e Israel que abrieron la guerra de 2026; la Asamblea de Expertos eligió a su hijo Mojtaba Jamenei como líder supremo el 8 de marzo. El presidente Pezeshkian sigue en el cargo, pero varios altos cargos murieron en la guerra (el ministro de Defensa Nasirzadeh, el de Inteligencia Khatib, el secretario del Consejo Supremo de Seguridad Nacional Larijani). El alto el fuego de abril y el memorando de Islamabad de junio colapsaron en julio; en diciembre de 2026 continúan los choques y el bloqueo en Ormuz mientras se negocia un nuevo alto el fuego. Próximas presidenciales previstas en 2028.",
+  "lideres": [
+   {
+    "cargo": "Líder supremo",
+    "nombre": "Mojtaba Jamenei",
+    "partido": "Sin partido (clero chií)",
+    "ideologia": "Principalismo, islamismo chií revolucionario",
+    "desde": "2026-03-08",
+    "wiki": "es:Mochtabá Jameneí",
+    "info": "Hijo de Ali Jamenei; herido en el ataque que mató a su padre, no se ha difundido ningún vídeo suyo confirmado desde su nombramiento y se comunica por escrito. En noviembre de 2026 ordenó reestructurar el sistema de inteligencia."
+   },
+   {
+    "cargo": "Presidente",
+    "nombre": "Masud Pezeshkián",
+    "partido": "Independiente (apoyado por el Frente Reformista)",
+    "ideologia": "Reformismo moderado",
+    "desde": "2024-07-28",
+    "wiki": "es:Masud Pezeshkián",
+    "info": "Cardiocirujano; ganó las elecciones anticipadas de 2024 tras la muerte de Raisi."
+   },
+   {
+    "cargo": "Primer vicepresidente",
+    "nombre": "Mohammad Reza Aref",
+    "partido": "Reformista",
+    "ideologia": "Reformismo",
+    "desde": "2024-07-28",
+    "wiki": "es:Mohamed Rezá Aref"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Exteriores",
+    "nombre": "Abbas Araghchi",
+    "partido": "Independiente",
+    "ideologia": "Diplomacia pragmática",
+    "desde": "2024-08-21",
+    "wiki": "es:Abbas Araghchi",
+    "info": "Principal negociador con EE. UU. en las conversaciones nucleares y de alto el fuego."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Mehrdad Akhlaghi Ketabchi",
+    "partido": "Sin partido",
+    "ideologia": "Militar (industria de misiles)",
+    "desde": "2026-10-18",
+    "wiki": "en:Mehrdad Akhlaghi",
+    "info": "Veterano de la industria de misiles, sancionado por EE. UU. y la ONU; sustituye a Aziz Nasirzadeh, muerto el primer día de la guerra."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Eskandar Momeni",
+    "partido": "Sin partido",
+    "ideologia": "Exmando policial",
+    "desde": "2024-08-21",
+    "wiki": "en:Eskandar Momeni"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Seyed Ali Madanizadeh",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-06-16",
+    "wiki": "en:Seyed Ali Madanizadeh"
+   },
+   {
+    "cargo": "Ministro del Petróleo (en funciones)",
+    "nombre": "Hamid Bovard",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-10-04",
+    "wiki": "en:Hamid Bovard",
+    "info": "Ex director de la Compañía Nacional Iraní del Petróleo; interino tras la dimisión de Mohsen Paknejad con las exportaciones hundidas por el bloqueo naval de EE. UU."
+   },
+   {
+    "cargo": "Secretario del Consejo Supremo de Seguridad Nacional",
+    "nombre": "Mohammad Bagher Zolghadr",
+    "partido": "Sin partido",
+    "ideologia": "Principalismo; exmando de la Guardia Revolucionaria",
+    "desde": "2026-03-24",
+    "wiki": "en:Mohammad Bagher Zolghadr",
+    "info": "Sucedió a Ali Larijani, muerto en un ataque israelí el 17 de marzo de 2026. El Ministerio de Inteligencia sigue sin titular permanente desde la muerte de Esmaeil Khatib (18/03/2026)."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Mojtaba Khamenei",
+    "url": "https://en.wikipedia.org/wiki/Mojtaba_Khamenei"
+   },
+   {
+    "titulo": "Wikipedia: Government of Masoud Pezeshkian",
+    "url": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian"
+   },
+   {
+    "titulo": "Al Jazeera: Who is Mehrdad Akhlaghi, Iran's new defence minister? (18/10/2026)",
+    "url": "https://aljazeera.com/news/2026/10/18/who-is-mehrdad-akhlagh-irans-new-tech-focused-defence-minister"
+   },
+   {
+    "titulo": "Khaleej Times: Iran's oil minister resigns; acting minister named (10/2026)",
+    "url": "https://www.khaleejtimes.com/world/mena/iran-oil-minister-resigns-personal-reasons"
+   },
+   {
+    "titulo": "Al Jazeera: Iran confirms killing of intel minister (18/03/2026)",
+    "url": "https://aljazeera.com/news/2026/3/18/israel-says-it-killed-iran-intel-minister-in-third-assassination-in-2-days"
+   },
+   {
+    "titulo": "Al-Monitor: Iran's supreme leader orders intelligence ministry overhaul (11/2026)",
+    "url": "https://www.al-monitor.com/originals/2026/11/irans-supreme-leader-orders-intelligence-ministry-overhaul"
+   },
+   {
+    "titulo": "Wikipedia: Ali Larijani",
+    "url": "https://en.wikipedia.org/wiki/Ali_Larijani"
+   },
+   {
+    "titulo": "CFR Global Conflict Tracker: Confrontation between the US and Iran",
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and---iran/alerts"
+   }
+  ]
+ },
+ {
+  "iso": "jo",
+  "nombre": "Jordania",
+  "sistema": "Monarquía constitucional (el rey concentra amplios poderes ejecutivos)",
+  "resumen": "El rey Abdalá II nombra al primer ministro; desde septiembre de 2024 gobierna el economista Jafar Hassan, con un gabinete tecnocrático retocado en agosto de 2025 y en julio y agosto de 2026 (dos nuevos viceprimeros ministros). El Parlamento salió de las elecciones de septiembre de 2024, en las que el Frente de Acción Islámica fue el partido más votado; las próximas están previstas para 2028.",
+  "lideres": [
+   {
+    "cargo": "Rey",
+    "nombre": "Abdalá II",
+    "partido": "Casa real (hachemí)",
+    "ideologia": "Monarquía, prooccidental",
+    "desde": "1999-02-07",
+    "wiki": "es:Abdalá II de Jordania",
+    "info": "Jefe del Estado y de las Fuerzas Armadas; nombra y cesa al gobierno."
+   },
+   {
+    "cargo": "Primer ministro y ministro de Defensa",
+    "nombre": "Jafar Hassan",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata, reformismo económico",
+    "desde": "2024-09-18",
+    "wiki": "es:Jafar Hassan",
+    "info": "Ex jefe de gabinete del rey y exministro de Planificación; centrado en la Visión de Modernización Económica."
+   },
+   {
+    "cargo": "Príncipe heredero",
+    "nombre": "Hussein bin Abdalá",
+    "partido": "Casa real (hachemí)",
+    "ideologia": "Monarquía",
+    "desde": "2009-07-02",
+    "wiki": "es:Hussein, príncipe heredero de Jordania"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Exteriores",
+    "nombre": "Ayman Safadi",
+    "partido": "Independiente",
+    "ideologia": "Nacionalismo jordano, diplomacia proárabe",
+    "desde": "2017-01-15",
+    "wiki": "es:Ayman Safadi",
+    "info": "Voz principal de Jordania sobre Gaza y Cisjordania."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Mazen al-Farrayeh",
+    "partido": "Sin partido",
+    "ideologia": "Exmilitar",
+    "wiki": "en:Mazin Al-Farrayeh"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Abdulhakim al-Shibli",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2024-09-18",
+    "info": "Economista; sustituyó a Mohammad al-Ississ."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Administración Local",
+    "nombre": "Walid al-Masri",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-08-11"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Estado de Asuntos Económicos",
+    "nombre": "Muhannad Shehadeh",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-08-11",
+    "info": "Dirige el comité de la Visión de Modernización Económica."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Jordan News: Royal Decree approves cabinet reshuffle under PM Hassan (11/08/2026)",
+    "url": "https://www.jordannews.jo/Section-109/News/Royal-Decree-Approves-Cabinet-Reshuffle-Under-Prime-Minister-Hassan-54095"
+   },
+   {
+    "titulo": "Jordan Times: Royal Decree approves new Cabinet headed by PM Hassan",
+    "url": "https://jordantimes.com/news/local/royal-decree-approves-new-cabinet-headed-pm-hassan"
+   },
+   {
+    "titulo": "Petra: Royal decree approves reshuffle of PM Hassan's cabinet (07/2026)",
+    "url": "https://petra.gov.jo/en/news/royal-decree-approves-reshuffle-of-pm-hassans-cabinet-1"
+   }
+  ]
+ },
+ {
+  "iso": "sa",
+  "nombre": "Arabia Saudí",
+  "sistema": "Monarquía absoluta",
+  "resumen": "El rey Salmán (90 años, con problemas de salud) es el jefe del Estado, pero el poder efectivo lo ejerce el príncipe heredero y primer ministro Mohamed bin Salmán, que preside ya las sesiones del Consejo de Ministros. El 13 de agosto de 2026 el rey reconstituyó el gabinete bajo su presidencia manteniendo a todos los ministros. No hay partidos ni elecciones nacionales.",
+  "lideres": [
+   {
+    "cargo": "Rey y Custodio de las Dos Sagradas Mezquitas",
+    "nombre": "Salmán bin Abdulaziz",
+    "partido": "Casa real (Al Saud)",
+    "ideologia": "Monarquía absoluta, islam suní wahabí",
+    "desde": "2015-01-23",
+    "wiki": "es:Salmán bin Abdulaziz",
+    "info": "Hospitalizado para pruebas en enero de 2026; delega el día a día en su hijo."
+   },
+   {
+    "cargo": "Príncipe heredero y primer ministro",
+    "nombre": "Mohamed bin Salmán",
+    "partido": "Casa real (Al Saud)",
+    "ideologia": "Autoritarismo modernizador (Visión 2030)",
+    "desde": "2022-09-27",
+    "wiki": "es:Mohamed bin Salmán",
+    "info": "Gobernante de facto; príncipe heredero desde el 21 de junio de 2017."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Exteriores",
+    "nombre": "Faisal bin Farhan",
+    "partido": "Casa real (Al Saud)",
+    "ideologia": "Monarquía",
+    "desde": "2019-10-23",
+    "wiki": "es:Faisal bin Farhan Al Saud"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Jálid bin Salmán",
+    "partido": "Casa real (Al Saud)",
+    "ideologia": "Monarquía",
+    "desde": "2022-09-27",
+    "wiki": "en:Khalid bin Salman Al Saud",
+    "info": "Hermano de Mohamed bin Salmán; ex embajador en EE. UU."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Abdulaziz bin Saud bin Nayef",
+    "partido": "Casa real (Al Saud)",
+    "ideologia": "Monarquía",
+    "desde": "2017-06-21",
+    "wiki": "en:Abdulaziz bin Saud Al Saud"
+   },
+   {
+    "cargo": "Ministro de Energía",
+    "nombre": "Abdulaziz bin Salmán",
+    "partido": "Casa real (Al Saud)",
+    "ideologia": "Monarquía",
+    "desde": "2019-09-08",
+    "wiki": "en:Abdulaziz bin Salman Al Saud",
+    "info": "Hermanastro de MBS; figura clave en la OPEP+."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Mohammed al-Jadaan",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2016-11-01",
+    "wiki": "en:Mohammed Al-Jadaan"
+   },
+   {
+    "cargo": "Ministro de Economía y Planificación",
+    "nombre": "Faisal Alibrahim",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2021-05-03",
+    "wiki": "en:Faisal F. Alibrahim"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "The National: Saudi king reconstitutes cabinet under Crown Prince Mohammed bin Salman (13/08/2026)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/08/13/saudi-king-reconstitutes-cabinet-under-crown-prince-mohammed-bin-salman/"
+   },
+   {
+    "titulo": "Arab News: King Salman leaves hospital after medical checkup (01/2026)",
+    "url": "https://www.arabnews.pk/node/2629544/saudi-arabia"
+   },
+   {
+    "titulo": "Wikipedia: Cabinet of Saudi Arabia",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Saudi_Arabia"
+   },
+   {
+    "titulo": "Saudi Gazette: Cabinet session chaired by the Crown Prince (11/2026)",
+    "url": "https://saudigazette.com.sa/article/666326/saudi-arabia/saudi-arabia-reaffirms-commitment-to-regional-security-energy-stability-and-safe-navigation"
+   }
+  ]
+ },
+ {
+  "iso": "ye",
+  "nombre": "Yemen",
+  "sistema": "República en guerra civil; poder dividido entre el gobierno reconocido (Consejo de Liderazgo Presidencial) y las autoridades hutíes",
+  "resumen": "El gobierno reconocido internacionalmente, respaldado por Arabia Saudí, lo dirige el Consejo de Liderazgo Presidencial de Rashad al-Alimi desde Adén, con Shaya al-Zindani como primer ministro desde enero de 2026. En Saná y el norte gobiernan los hutíes (Ansar Allah) de Abdulmalik al-Houthi, con el Consejo Político Supremo de Mahdi al-Mashat y un gobierno propio encabezado por Mohamed Miftah; en la segunda mitad de 2026 han ganado terreno, controlan toda la costa del mar Rojo, asedian Taiz y amenazan Adén. El Consejo de Transición del Sur (STC, separatista y apoyado por EAU) fue derrotado en enero de 2026: su líder al-Zubaidi fue expulsado del Consejo Presidencial por traición y huyó, y una parte de su dirección anunció su disolución, aunque sus seguidores siguen activos.",
+  "lideres": [
+   {
+    "cargo": "Presidente del Consejo de Liderazgo Presidencial",
+    "nombre": "Rashad al-Alimi",
+    "partido": "Congreso General del Pueblo",
+    "ideologia": "Nacionalismo yemení, alineado con Arabia Saudí",
+    "desde": "2022-04-07",
+    "wiki": "es:Rashad al-Alimi",
+    "info": "En diciembre de 2026 reconoció retrocesos militares; crecen las presiones para reformar o reducir el Consejo."
+   },
+   {
+    "cargo": "Primer ministro y ministro de Exteriores",
+    "nombre": "Shaya al-Zindani",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2026-01-15",
+    "wiki": "es:Shaya Al Zindani",
+    "info": "Sustituyó a Salem bin Braik; su gabinete de 34-35 miembros juró el 9 de febrero de 2026."
+   },
+   {
+    "cargo": "Líder de Ansar Allah (hutíes), autoridad de facto en Saná",
+    "nombre": "Abdulmalik al-Houthi",
+    "partido": "Ansar Allah (hutíes)",
+    "ideologia": "Islamismo chií zaidí, antisaudí y antiisraelí; aliado de Irán",
+    "desde": "2004",
+    "wiki": "es:Abdul-Malik al-Houthi",
+    "info": "No reconocido internacionalmente; el Parlamento leal a Adén declaró a los hutíes organización terrorista en noviembre de 2026."
+   },
+   {
+    "cargo": "Presidente del Consejo Político Supremo (hutí)",
+    "nombre": "Mahdi al-Mashat",
+    "partido": "Ansar Allah (hutíes)",
+    "ideologia": "Islamismo zaidí",
+    "desde": "2018-04-25",
+    "wiki": "es:Mahdi al-Mashat"
+   },
+   {
+    "cargo": "Primer ministro del gobierno hutí de Saná",
+    "nombre": "Mohamed Ahmed Miftah",
+    "partido": "Ansar Allah (hutíes)",
+    "ideologia": "Islamismo zaidí",
+    "desde": "2025-08-30",
+    "wiki": "es:Mohamed Ahmed Miftá",
+    "info": "Asumió tras la muerte de Ahmed al-Rahawi en un ataque israelí."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Taher al-Aqili",
+    "partido": "Sin partido",
+    "ideologia": "Militar",
+    "desde": "2026-02-06",
+    "wiki": "en:Taher al-Aqili"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ibrahim Haidan",
+    "partido": "Sin partido",
+    "ideologia": "Militar",
+    "info": "Mantenido en el gabinete de 2026."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Marwan bin Ghanem",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-02-06",
+    "info": "Economista; sustituyó a Salem bin Braik."
+   },
+   {
+    "cargo": "Ministro del Petróleo",
+    "nombre": "Mohamed Abdullah Ali",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-02-06"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Military setbacks cloud future of Yemen's Presidential Leadership Council (01/12/2026)",
+    "url": "https://aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council"
+   },
+   {
+    "titulo": "Al Jazeera: New Yemen government formed with Shaya Mohsin al-Zindani as PM (06/02/2026)",
+    "url": "https://www.aljazeera.com/news/2026/2/6/new-yemen-government-formed-with-shaya-mohsin-al-zindani-as-prime-minister"
+   },
+   {
+    "titulo": "Yeni Şafak: Yemen forms new government under PM al-Zindani (07/02/2026)",
+    "url": "https://en.yenisafak.com/world/yemen-forms-new-government-under-pm-shaya-al-zindani-3714284"
+   },
+   {
+    "titulo": "Asharq Al-Awsat: Yemen's Presidential Council fills vacancies (01/2026)",
+    "url": "https://english.aawsat.com/arab-world/5230329-yemen%E2%80%99s-presidential-council-fills-vacancies-council-membership"
+   },
+   {
+    "titulo": "Wikipedia: 2026 in Yemen",
+    "url": "https://en.wikipedia.org/wiki/2026_in_Yemen"
+   }
+  ]
+ },
+ {
+  "iso": "om",
+  "nombre": "Omán",
+  "sistema": "Monarquía absoluta (sultanato)",
+  "resumen": "El sultán Haitham bin Tariq es a la vez jefe del Estado y primer ministro y gobierna por decreto; el 12 de enero de 2026 reestructuró el Consejo de Ministros y nombró a su hijo y heredero, Theyazin, viceprimer ministro de Asuntos Económicos. Existe un Consejo Consultivo (Majlis al-Shura) electo sin poder legislativo pleno; no hay partidos.",
+  "lideres": [
+   {
+    "cargo": "Sultán y primer ministro",
+    "nombre": "Haitham bin Tariq",
+    "partido": "Casa real (Al Said)",
+    "ideologia": "Monarquía absoluta, neutralidad y mediación diplomática",
+    "desde": "2020-01-11",
+    "wiki": "es:Haitham de Omán"
+   },
+   {
+    "cargo": "Príncipe heredero y viceprimer ministro de Asuntos Económicos",
+    "nombre": "Theyazin bin Haitham",
+    "partido": "Casa real (Al Said)",
+    "ideologia": "Monarquía",
+    "desde": "2026-01-12",
+    "wiki": "es:Theyazin bin Haitham Al Said",
+    "info": "Heredero desde enero de 2021."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro de Asuntos de Defensa",
+    "nombre": "Shihab bin Tariq",
+    "partido": "Casa real (Al Said)",
+    "ideologia": "Monarquía",
+    "desde": "2020",
+    "wiki": "en:Shihab bin Tariq",
+    "info": "Hermano del sultán; Omán no tiene ministro de Defensa separado."
+   },
+   {
+    "cargo": "Viceprimer ministro para el Consejo de Ministros",
+    "nombre": "Fahd bin Mahmud al Said",
+    "partido": "Casa real (Al Said)",
+    "ideologia": "Monarquía",
+    "wiki": "en:Fahd bin Mahmoud al Said"
+   },
+   {
+    "cargo": "Ministro de Exteriores",
+    "nombre": "Badr al-Busaidi",
+    "partido": "Sin partido",
+    "ideologia": "Diplomacia de mediación",
+    "desde": "2020-08-18",
+    "wiki": "en:Badr bin Hamad Al Busaidi",
+    "info": "Mediador clave entre EE. UU. e Irán."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Hamud bin Faisal al-Busaidi",
+    "partido": "Sin partido",
+    "ideologia": "Monarquía",
+    "desde": "2011",
+    "wiki": "en:Hamoud bin Faisal al Busaidi"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Sultan bin Salem al-Habsi",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2020",
+    "wiki": "en:Sultan bin Salem al-Habsi"
+   },
+   {
+    "cargo": "Ministro de Energía y Minerales",
+    "nombre": "Salim al-Aufi",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2022",
+    "wiki": "en:Salim Al Aufi"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Times of Oman: His Majesty reshuffles Cabinet, new ministers appointed (12/01/2026)",
+    "url": "https://timesofoman.com/article/167118-his-majesty-reshuffles-cabinet-new-ministers-appointed"
+   },
+   {
+    "titulo": "Wikipedia: Cabinet of Oman",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Oman"
+   }
+  ]
+ },
+ {
+  "iso": "ae",
+  "nombre": "Emiratos Árabes Unidos",
+  "sistema": "Federación de siete monarquías absolutas (presidencia federal electa por el Consejo Supremo de gobernantes)",
+  "resumen": "El presidente Mohamed bin Zayed (emir de Abu Dabi) concentra el poder; el vicepresidente y primer ministro es Mohamed bin Rashid (emir de Dubái). El gabinete federal ha tenido retoques menores (el último confirmado, en septiembre de 2025). No hay partidos; el Consejo Nacional Federal es consultivo y semielegido.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Mohamed bin Zayed Al Nahyan",
+    "partido": "Casa real (Al Nahyan)",
+    "ideologia": "Monarquía absoluta, antiislamismo político",
+    "desde": "2022-05-14",
+    "wiki": "es:Mohamed bin Zayed Al Nahayan",
+    "info": "Emir de Abu Dabi; gobernante de facto desde mucho antes."
+   },
+   {
+    "cargo": "Vicepresidente y primer ministro",
+    "nombre": "Mohamed bin Rashid Al Maktoum",
+    "partido": "Casa real (Al Maktoum)",
+    "ideologia": "Monarquía absoluta",
+    "desde": "2006",
+    "wiki": "es:Mohammed bin Rashid Al Maktoum",
+    "info": "Emir de Dubái."
+   },
+   {
+    "cargo": "Vicepresidente y viceprimer ministro",
+    "nombre": "Mansur bin Zayed Al Nahyan",
+    "partido": "Casa real (Al Nahyan)",
+    "ideologia": "Monarquía",
+    "desde": "2023-03-29",
+    "wiki": "es:Mansour bin Zayed Al Nahayan",
+    "info": "Hermano del presidente; jefe de la Corte Presidencial."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Exteriores",
+    "nombre": "Abdalá bin Zayed Al Nahyan",
+    "partido": "Casa real (Al Nahyan)",
+    "ideologia": "Monarquía",
+    "desde": "2006",
+    "wiki": "es:Abdullah bin Zayed Al Nahayan"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Defensa",
+    "nombre": "Hamdan bin Mohamed Al Maktoum",
+    "partido": "Casa real (Al Maktoum)",
+    "ideologia": "Monarquía",
+    "desde": "2024-07-14",
+    "wiki": "es:Hamdan bin Mohammed Al Maktoum",
+    "info": "Príncipe heredero de Dubái."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro del Interior",
+    "nombre": "Saif bin Zayed Al Nahyan",
+    "partido": "Casa real (Al Nahyan)",
+    "ideologia": "Monarquía",
+    "desde": "2004",
+    "wiki": "en:Saif bin Zayed Al Nahyan"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Finanzas",
+    "nombre": "Maktum bin Mohamed Al Maktoum",
+    "partido": "Casa real (Al Maktoum)",
+    "ideologia": "Monarquía",
+    "desde": "2021-09",
+    "wiki": "en:Maktoum bin Mohammed Al Maktoum"
+   },
+   {
+    "cargo": "Asesor de Seguridad Nacional",
+    "nombre": "Tahnun bin Zayed Al Nahyan",
+    "partido": "Casa real (Al Nahyan)",
+    "ideologia": "Monarquía",
+    "desde": "2016",
+    "wiki": "en:Tahnoun bin Zayed Al Nahyan (national security advisor)",
+    "info": "Hermano del presidente; controla grandes fondos soberanos."
+   },
+   {
+    "cargo": "Ministro de Industria y Tecnología Avanzada",
+    "nombre": "Sultan al-Jaber",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2020-07",
+    "wiki": "en:Sultan Al Jaber",
+    "info": "Consejero delegado de ADNOC."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of the United Arab Emirates",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_the_United_Arab_Emirates"
+   },
+   {
+    "titulo": "WAM: Mohammed bin Rashid announces cabinet reshuffle (09/2025)",
+    "url": "https://www.wam.ae/en/article/blhmzl6-mohammed-bin-rashid-announces-cabinet-reshuffle"
+   }
+  ]
+ },
+ {
+  "iso": "qa",
+  "nombre": "Catar",
+  "sistema": "Monarquía absoluta (emirato) con Consejo de la Shura parcialmente consultivo",
+  "resumen": "El emir Tamim bin Hamad gobierna con un gabinete encabezado por Mohamed bin Abdulrahmán Al Thani, primer ministro y ministro de Exteriores desde 2023 y principal mediador en Gaza y entre EE. UU. e Irán. No se han hallado cambios de gabinete en 2026; Catar sufrió ataques iraníes durante la guerra de 2026. No hay partidos ni elecciones nacionales.",
+  "lideres": [
+   {
+    "cargo": "Emir",
+    "nombre": "Tamim bin Hamad Al Thani",
+    "partido": "Casa real (Al Thani)",
+    "ideologia": "Monarquía absoluta",
+    "desde": "2013-06-25",
+    "wiki": "es:Tamim bin Hamad Al Thani"
+   },
+   {
+    "cargo": "Primer ministro y ministro de Exteriores",
+    "nombre": "Mohamed bin Abdulrahmán Al Thani",
+    "partido": "Casa real (Al Thani)",
+    "ideologia": "Monarquía, diplomacia de mediación",
+    "desde": "2023-03-07",
+    "wiki": "es:Mohammed bin Abdulrahman Al Thani",
+    "info": "Ministro de Exteriores desde enero de 2016."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Estado de Defensa",
+    "nombre": "Saud bin Abdulrahmán Al Thani",
+    "partido": "Casa real (Al Thani)",
+    "ideologia": "Monarquía",
+    "desde": "2024-11",
+    "wiki": "en:Saoud bin Abdulrahman Al Thani"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Jalifa bin Hamad bin Jalifa Al Thani",
+    "partido": "Casa real (Al Thani)",
+    "ideologia": "Monarquía",
+    "desde": "2023-03",
+    "wiki": "en:Khalifa bin Hamad Al Thani (born 1991)",
+    "info": "Hermano del emir."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Ali bin Ahmed al-Kuwari",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2021",
+    "wiki": "en:Ali bin Ahmed al-Kuwari"
+   },
+   {
+    "cargo": "Ministro de Estado de Energía",
+    "nombre": "Saad Sherida al-Kaabi",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2018",
+    "wiki": "en:Saad Sherida al-Kaabi",
+    "info": "Presidente de QatarEnergy."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Qatar",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Qatar"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Iranian strikes on Qatar",
+    "url": "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Qatar"
+   }
+  ]
+ },
+ {
+  "iso": "bh",
+  "nombre": "Baréin",
+  "sistema": "Monarquía constitucional en la práctica autoritaria",
+  "resumen": "El rey Hamad bin Isa gobierna con su hijo, el príncipe heredero Salmán, como primer ministro desde 2020. Las elecciones parlamentarias previstas para noviembre de 2026 se aplazaron: un decreto real de abril de 2026 prorrogó la legislatura hasta diciembre de 2027. La mayoría chií sigue sin oposición legal desde la disolución de Al-Wefaq.",
+  "lideres": [
+   {
+    "cargo": "Rey",
+    "nombre": "Hamad bin Isa Al Jalifa",
+    "partido": "Casa real (Al Jalifa)",
+    "ideologia": "Monarquía, alineada con Arabia Saudí",
+    "desde": "2002-02-14",
+    "wiki": "es:Hamad bin Isa Al Jalifa",
+    "info": "Emir desde 1999; se proclamó rey en 2002."
+   },
+   {
+    "cargo": "Príncipe heredero y primer ministro",
+    "nombre": "Salmán bin Hamad Al Jalifa",
+    "partido": "Casa real (Al Jalifa)",
+    "ideologia": "Monarquía, reformismo económico",
+    "desde": "2020-11-11",
+    "wiki": "es:Salman bin Hamad bin Isa Al Jalifa"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Exteriores",
+    "nombre": "Abdullatif al-Zayani",
+    "partido": "Sin partido",
+    "ideologia": "Diplomático",
+    "desde": "2020-02-11",
+    "wiki": "es:Abdullatif bin Rashid Al Zayani",
+    "info": "Ex secretario general del Consejo de Cooperación del Golfo."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Rashid bin Abdullah Al Jalifa",
+    "partido": "Casa real (Al Jalifa)",
+    "ideologia": "Monarquía",
+    "desde": "2004-05-22",
+    "wiki": "es:Rashid bin Abdullah Al Khalifa"
+   },
+   {
+    "cargo": "Ministro de Finanzas y Economía Nacional",
+    "nombre": "Salmán bin Jalifa Al Jalifa",
+    "partido": "Casa real (Al Jalifa)",
+    "ideologia": "Monarquía",
+    "desde": "2018-12-04",
+    "wiki": "en:Salman bin Khalifa Al Khalifa"
+   },
+   {
+    "cargo": "Ministro de Petróleo y Medio Ambiente",
+    "nombre": "Mohammed bin Mubarak bin Daina",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2022-06-13"
+   },
+   {
+    "cargo": "Ministro de Asuntos de Defensa",
+    "nombre": "Abdulla bin Hasan al-Nuaimi",
+    "partido": "Sin partido",
+    "ideologia": "Militar",
+    "desde": "2018-12-04"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Bahrain",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Bahrain"
+   },
+   {
+    "titulo": "IFES ElectionGuide: Bahrain 2026 (aplazadas)",
+    "url": "https://www.electionguide.org/elections/id/5100/"
+   },
+   {
+    "titulo": "International IDEA Democracy Tracker: Bahrain, April 2026",
+    "url": "https://www.idea.int/democracytracker/report/bahrain/april-2026"
+   }
+  ]
+ },
+ {
+  "iso": "kw",
+  "nombre": "Kuwait",
+  "sistema": "Monarquía constitucional (emirato) con el Parlamento suspendido",
+  "resumen": "El emir Mishal al-Ahmad disolvió la Asamblea Nacional en mayo de 2024 y suspendió partes de la Constitución hasta por cuatro años, por lo que gobierna por decreto con el primer ministro Ahmad al-Abdullah. El 1 de febrero de 2026 remodeló el gabinete con nuevos ministros de Exteriores y Finanzas. No hay partidos legales.",
+  "lideres": [
+   {
+    "cargo": "Emir",
+    "nombre": "Mishal al-Ahmad al-Jaber al-Sabah",
+    "partido": "Casa real (Al Sabah)",
+    "ideologia": "Monarquía, centralización del poder",
+    "desde": "2023-12-16",
+    "wiki": "es:Mishal Al-Áhmad Al-Yáber Al-Sabah"
+   },
+   {
+    "cargo": "Príncipe heredero",
+    "nombre": "Sabah al-Jalid al-Sabah",
+    "partido": "Casa real (Al Sabah)",
+    "ideologia": "Monarquía",
+    "desde": "2024-06-01",
+    "wiki": "es:Sabah Al-Jálid Al-Sabah",
+    "info": "Ex primer ministro (2019-2022)."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Ahmad al-Abdullah al-Sabah",
+    "partido": "Casa real (Al Sabah)",
+    "ideologia": "Monarquía, tecnócrata económico",
+    "desde": "2024-04-15",
+    "wiki": "es:Ahmad Al-Abdullah Al-Sabah"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro del Interior",
+    "nombre": "Fahad Yusuf Saud al-Sabah",
+    "partido": "Casa real (Al Sabah)",
+    "ideologia": "Monarquía",
+    "desde": "2024-05-12"
+   },
+   {
+    "cargo": "Ministro de Exteriores",
+    "nombre": "Jarrah Jaber al-Ahmad al-Sabah",
+    "partido": "Casa real (Al Sabah)",
+    "ideologia": "Monarquía",
+    "desde": "2026-02-01",
+    "wiki": "en:Jarrah Jaber Al-Ahmad Al-Sabah"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Abdullah Ali Abdullah al-Salem al-Sabah",
+    "partido": "Casa real (Al Sabah)",
+    "ideologia": "Monarquía",
+    "desde": "2025-02-04"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Yaqub al-Rifai",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-02-01"
+   },
+   {
+    "cargo": "Ministro del Petróleo",
+    "nombre": "Tareq al-Roumi",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2024-10-29"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "The National: Kuwait appoints new foreign and finance ministers (02/02/2026)",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/02/02/kuwait-appoints-new-foreign-and-finance-ministers-in-cabinet-reshuffle/"
+   },
+   {
+    "titulo": "Wikipedia: 46th Cabinet of Kuwait",
+    "url": "https://en.wikipedia.org/wiki/46th_Cabinet_of_Kuwait"
+   },
+   {
+    "titulo": "Kuwait Government Online: Council of Ministers",
+    "url": "https://e.gov.kw/sites/KGOEnglish/Pages/OtherTopics/Ministers.aspx"
+   }
+  ]
+ }
+]

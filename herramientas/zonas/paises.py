@@ -1,0 +1,134 @@
+"""Geometría de las fichas de país: el territorio bajo control del Gobierno y cada región especial.
+
+Lee ../paises/regiones.json (qué regiones tiene cada país y cómo dibujarlas en su campo «geometria») y escribe:
+- public/data/paises/<iso>.geojson: una feature «estado» y una por región;
+- public/data/paises-contorno.geojson: el contorno de cada país, para poder pulsar en él;
+- ../paises/geo.json: encuadre del país y encuadre y punto interior de cada región, que usa construir.py.
+
+«geometria» admite, separadas por «;»:
+  ADM1: <nombre>   unidad ADM1 de geoBoundaries (también ADM2 y ADM3)
+  zona: <c>/<f>    zonas de la facción <f> del conflicto <c> (public/data/zones)
+  NE: <nombre>     zona de Natural Earth (disputadas y escindidas, por BRK_NAME, o un país por ADM0_A3 con «NE: país ABC»)
+  punto: lat,lon   círculo de unos 8 km
+  menos ...        resta lo que sigue (p. ej. «ADM1: X; menos NE: Y»)
+"""
+import json, os, sys, urllib.request
+from pathlib import Path
+sys.path.insert(0, '.')
+from shapely.geometry import box, mapping, Point, shape
+from shapely.ops import unary_union
+from zonas_lib import km2, limpiar, redondear
+
+AQUI = Path(__file__).resolve().parent
+DATOS = AQUI.parents[1] / 'public' / 'data'
+LISTA = AQUI.parent / 'paises' / 'lista.json'
+REGIONES = AQUI.parent / 'paises' / 'regiones.json'
+# Solo la parte de cada país en esta caja: deja fuera ultramar (Guayana Francesa, Reunión...).
+CAJA = box(-20, 10, 65, 50)
+UA = {'User-Agent': 'oculus-mundi'}
+
+ne10 = json.load(open('z/ne10.geojson'))['features']
+ne_disp = json.load(open('z/ne_disp.geojson'))['features']
+
+
+def ne_pais(a3):
+    return unary_union([shape(f['geometry']).buffer(0) for f in ne10 if f['properties']['ADM0_A3'] == a3]).intersection(CAJA)
+
+
+def ne(nombre):
+    g = [shape(f['geometry']).buffer(0) for f in ne_disp if f['properties']['BRK_NAME'].lstrip('﻿') == nombre]
+    if not g: raise SystemExit(f'Natural Earth: no existe {nombre!r}')
+    return unary_union(g)
+
+
+def capa(iso3, nivel):
+    destino = f'z/gb/{iso3}-{nivel}.geojson'
+    if not os.path.exists(destino):
+        meta = json.load(urllib.request.urlopen(urllib.request.Request(f'https://www.geoboundaries.org/api/current/gbOpen/{iso3}/{nivel}/', headers=UA), timeout=120))
+        print('descargando', destino)
+        open(destino, 'wb').write(urllib.request.urlopen(urllib.request.Request(meta.get('simplifiedGeometryGeoJSON') or meta['gjDownloadURL'], headers=UA), timeout=300).read())
+    return [(f['properties']['shapeName'], shape(f['geometry']).buffer(0)) for f in json.load(open(destino))['features']]
+
+
+def geometria(texto, iso3):
+    suma, resta = [], []
+    for parte in [p.strip() for p in texto.split(';') if p.strip()]:
+        lista = suma
+        if parte.startswith('menos '):
+            lista, parte = resta, parte[6:].strip()
+        clave, _, valor = parte.partition(':')
+        clave, valor = clave.strip(), valor.strip()
+        if clave in ('ADM1', 'ADM2', 'ADM3'):
+            sel = [g for n, g in capa(iso3, clave) if n == valor]
+            if not sel: raise SystemExit(f'{iso3} {clave}: no existe {valor!r}; hay: {sorted(n for n, _ in capa(iso3, clave))[:80]}')
+            lista.append(unary_union(sel))
+        elif clave == 'zona':
+            conflicto, _, faccion = valor.partition('/')
+            fc = json.load(open(AQUI.parents[1] / 'public' / 'data' / 'zones' / f'{conflicto}.geojson'))['features']
+            sel = [shape(f['geometry']).buffer(0) for f in fc if f['properties']['faccion'] == faccion]
+            if not sel: raise SystemExit(f'zona {valor!r} vacía')
+            lista.append(unary_union(sel))
+        elif clave == 'NE':
+            lista.append(ne_pais(valor[5:].strip()) if valor.startswith('país ') else ne(valor))
+        elif clave == 'punto':
+            lat, lon = (float(x) for x in valor.split(','))
+            lista.append(Point(lon, lat).buffer(0.07))
+        else:
+            raise SystemExit(f'geometría no entendida: {parte!r}')
+    g = unary_union(suma).buffer(0)
+    if resta: g = g.difference(unary_union(resta))
+    return g
+
+
+def encuadre(g):
+    """Encuadre de las partes grandes (sin islas lejanas pequeñas)."""
+    partes = list(getattr(g, 'geoms', [g]))
+    mayor = max(p.area for p in partes)
+    o, s, e, n = unary_union([p for p in partes if p.area >= mayor * 0.04]).bounds
+    return [round(o, 3), round(s, 3), round(e, 3), round(n, 3)]
+
+
+def feature(g, props, tolerancia):
+    g2 = limpiar(g, tolerancia, minimo_km2=0.05)
+    if g2 is None: return None
+    m = mapping(g2)
+    return {'type': 'Feature', 'properties': props, 'geometry': {'type': m['type'], 'coordinates': redondear(json.loads(json.dumps(m['coordinates'])))}}
+
+
+lista = json.load(open(LISTA))
+regiones = {p['iso']: p['regiones'] for p in json.load(open(REGIONES))}
+os.makedirs(DATOS / 'paises', exist_ok=True)
+geo, contornos = {}, []
+for p in lista:
+    iso, iso3 = p['iso'], p['iso3']
+    base = unary_union([ne_pais(a3) for a3 in p.get('ne', [iso3])]).buffer(0)
+    tol = 0.0003 if km2(base) < 1000 else 0.004 if km2(base) < 60000 else 0.01
+    regs, feats = [], []
+    for r in regiones.get(iso, []):
+        g = geometria(r['geometria'], iso3)
+        if g.is_empty: raise SystemExit(f'{iso} {r["id"]}: geometría vacía')
+        if km2(g) < 40:  # demasiado pequeña para verse: un círculo alrededor
+            g = g.union(g.centroid.buffer(0.06))
+        regs.append((r, g))
+    # Lo que el Gobierno no controla se resta del «estado».
+    fuera = unary_union([g for r, g in regs if r['tipo'] in ('de-facto', 'ocupada', 'ocupa', 'grupos-armados')] or [Point(0, 0).buffer(0)])
+    estado = base.difference(fuera)
+    f = feature(estado, {'region': 'estado', 'tipo': 'estado'}, tol)
+    if f: feats.append(f)
+    info = {'encuadre': encuadre(base.union(fuera) if regs else base), 'regiones': {}}
+    for r, g in regs:
+        f = feature(g, {'region': r['id'], 'tipo': r['tipo']}, min(tol, 0.004))
+        if not f: print('  (vacía)', iso, r['id']); continue
+        feats.append(f)
+        pt = g.representative_point()
+        info['regiones'][r['id']] = {'encuadre': encuadre(g), 'centro': [round(pt.x, 3), round(pt.y, 3)]}
+    with open(DATOS / 'paises' / f'{iso}.geojson', 'w') as fh:
+        json.dump({'type': 'FeatureCollection', 'features': feats}, fh, ensure_ascii=False, separators=(',', ':'))
+    c = feature(base.union(fuera).buffer(0), {'iso': iso}, min(tol, 0.03) if km2(base) < 1000 else 0.03)
+    if c: contornos.append(c)
+    geo[iso] = info
+    print(f"{iso}: {len(regs)} regiones, {os.path.getsize(DATOS / 'paises' / f'{iso}.geojson') // 1024} KB")
+with open(DATOS / 'paises-contorno.geojson', 'w') as fh:
+    json.dump({'type': 'FeatureCollection', 'features': contornos}, fh, ensure_ascii=False, separators=(',', ':'))
+print('contornos', os.path.getsize(DATOS / 'paises-contorno.geojson') // 1024, 'KB')
+json.dump(geo, open(AQUI.parent / 'paises' / 'geo.json', 'w'), ensure_ascii=False, indent=1)

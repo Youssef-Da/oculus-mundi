@@ -32,3 +32,25 @@ escribir(REPO + '/palestina.geojson', [
     (gaza_ocupada, {'faccion': 'ocupacion', 'nota': 'Gaza al este de la Línea Amarilla: ocupación militar israelí'}),
     (gaza_resto, {'faccion': 'gaza', 'nota': 'Gaza al oeste de la Línea Amarilla: población palestina cercada y bajo bombardeos'}),
 ], tolerancia=0.001, minimo_km2=0.1)
+
+# Zona por zona: qué parte de cada gobernación está bajo ocupación total.
+from detalle import escribir_detalle
+NOMBRES = {
+    'Jenin': ('yenin', 'Yenín'), 'Tubas': ('tubas', 'Tubas'), 'Tulkarm': ('tulkarem', 'Tulkarem'), 'Nablus': ('nablus', 'Nablus'),
+    'Qalqiliya': ('qalqilya', 'Qalqilya'), 'Salfit': ('salfit', 'Salfit'), 'Ramallah & Al Bireh': ('ramala', 'Ramala y Al-Bira'),
+    'Jericho & Al Aghwar': ('jerico', 'Jericó y el valle del Jordán'), 'Jerusalem': ('al-quds', 'Al-Quds (Jerusalén)'), 'Bethlehem': ('belen', 'Belén'),
+    'Hebron': ('al-jalil', 'Al-Jalil (Hebrón)'), 'North Gaza': ('gaza-norte', 'Gaza Norte'), 'Gaza': ('gaza', 'Gaza'),
+    'Deir Al Balah': ('deir-al-balah', 'Deir al-Balah'), 'Khan Yunis': ('jan-yunis', 'Jan Yunis'), 'Rafah': ('rafah', 'Rafah'),
+}
+ORDEN = list(NOMBRES)
+ocupacion_total = unary_union([ocupacion_cis, gaza_ocupada])
+filas = []
+for f in json.load(open('z/gb/PSE-ADM2.geojson'))['features']:
+    n = f['properties']['shapeName']
+    g = shape(f['geometry']).buffer(0)
+    id_, es = NOMBRES[n]
+    pct = min(100, 100 * km2(g.intersection(ocupacion_total)) / km2(g))
+    en_gaza = g.intersection(gaza).area > g.area / 2
+    cifra = f"{pct:.0f} % ocupado (Línea Amarilla)" if en_gaza else f"{pct:.0f} % bajo ocupación total"
+    filas.append({'id': id_, 'nombre': es, 'cifra': cifra, 'orden': ORDEN.index(n), 'geom': g})
+escribir_detalle('palestina', filas)

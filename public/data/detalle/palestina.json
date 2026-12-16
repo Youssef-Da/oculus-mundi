@@ -1,0 +1,426 @@
+[
+ {
+  "id": "yenin",
+  "nombre": "Yenín",
+  "cifra": "33 % bajo ocupación total",
+  "encuadre": [
+   35.072,
+   32.3,
+   35.429,
+   32.552
+  ],
+  "texto": "El campo de refugiados de Yenín está vacío desde la operación israelí «Muro de Hierro» de enero de 2025; el ejército sigue dentro, ha abierto carreteras militares e impide el regreso. En septiembre de 2026, la ONU (ACNUDH) lo calificó de traslado forzoso. El 3 de diciembre de 2026 Israel demolió 17 estructuras en Jaba', que ya sufría el acoso de colonos desde el nuevo puesto avanzado de Sanur Este.",
+  "fuentes": [
+   {
+    "titulo": "ACNUDH: Israel expulsó a los refugiados de tres campos de Cisjordania (sep-2026)",
+    "url": "https://www.ohchr.org/en/press-releases/2026/09/israeli-forces-expelled-palestinian-refugees-three-west-bank-camps-violation"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   },
+   {
+    "titulo": "+972: carreteras militares para controlar los campos de forma permanente",
+    "url": "https://www.972mag.com/west-bank-camps-israel-permanent-control/"
+   }
+  ]
+ },
+ {
+  "id": "tubas",
+  "nombre": "Tubas",
+  "cifra": "78 % bajo ocupación total",
+  "encuadre": [
+   35.31,
+   32.176,
+   35.573,
+   32.413
+  ],
+  "texto": "Hay incursiones frecuentes en Tubas, Tammun y el campo de Al-Far'a; en noviembre de 2025 empezó una operación militar a gran escala en el norte de la gobernación. En el norte del valle del Jordán, el ejército y los colonos cortan el agua a comunidades de pastores como Ras al-Ahmar: según B'Tselem, 47 familias están en riesgo de expulsión. El 4 de diciembre de 2026, los colonos destrozaron transformadores y placas solares en Jirbet ar-Ras al-Ahmar.",
+  "fuentes": [
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   },
+   {
+    "titulo": "News24: Israel lanza una operación en la región de Tubas (26-nov-2025)",
+    "url": "https://www.news24.com/world/israel-launches-new-counter-terrorism-operation-in-west-banks-tubas-region-20251126-0949"
+   },
+   {
+    "titulo": "B'Tselem",
+    "url": "https://www.btselem.org/node/217712"
+   }
+  ]
+ },
+ {
+  "id": "tulkarem",
+  "nombre": "Tulkarem",
+  "cifra": "41 % bajo ocupación total",
+  "encuadre": [
+   35.007,
+   32.197,
+   35.168,
+   32.458
+  ],
+  "texto": "Los campos de Tulkarem y Nur Shams siguen vaciados desde comienzos de 2025, con órdenes militares de cierre prorrogadas hasta finales de septiembre de 2026; hasta octubre de 2025 se habían destruido o dañado el 36 % y el 48 % de sus estructuras. En julio de 2026, más de 33.000 refugiados de los campos de Yenín, Tulkarem y Nur Shams seguían sin poder volver; en octubre, el ministro Katz llamó «permanente» a la presencia militar. Un preso de Tulkarem en detención administrativa murió el 29 de noviembre en la cárcel israelí de Néguev.",
+  "fuentes": [
+   {
+    "titulo": "ACNUDH: Israel expulsó a los refugiados de tres campos de Cisjordania (sep-2026)",
+    "url": "https://www.ohchr.org/en/press-releases/2026/09/israeli-forces-expelled-palestinian-refugees-three-west-bank-camps-violation"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   },
+   {
+    "titulo": "PIC: 33.000 palestinos siguen fuera de los campos del norte (sep-2026)",
+    "url": "https://english.palinfo.com/news/2026/09/05/369599/"
+   }
+  ]
+ },
+ {
+  "id": "nablus",
+  "nombre": "Nablus",
+  "cifra": "43 % bajo ocupación total",
+  "encuadre": [
+   35.138,
+   32.033,
+   35.471,
+   32.325
+  ],
+  "texto": "El 24 de julio de 2026, en Tal, murieron cuatro palestinos y dos soldados israelíes en un enfrentamiento con el ejército y colonos; después, Israel cercó la ciudad y los colonos quemaron seis casas en Sarra. Las incursiones en el campo de Balata y en los pueblos del sur (Huwara, Beita) son constantes. En una sola redada de principios de diciembre, 64 personas fueron atendidas por gases lacrimógenos.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Cisjordania en llamas tras los asesinatos de Tal (28-jul-2026)",
+    "url": "https://www.aljazeera.com/news/2026/7/28/palestine-weekly-west-bank-in-flames-after-tal-killings"
+   },
+   {
+    "titulo": "Al Jazeera: 11 heridos en las redadas de Nablus (31-jul-2026)",
+    "url": "https://www.aljazeera.com/news/2026/7/31/at-least-11-including-children-injured-in-israeli-raids-near-nablus"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  ]
+ },
+ {
+  "id": "qalqilya",
+  "nombre": "Qalqilya",
+  "cifra": "73 % bajo ocupación total",
+  "encuadre": [
+   34.957,
+   32.107,
+   35.195,
+   32.254
+  ],
+  "texto": "La ciudad está casi rodeada por el muro de separación y por las colonias de los alrededores, y el acceso de los agricultores a sus tierras depende de puertas y permisos militares. En julio de 2026 hubo redadas con heridos, por ejemplo en Far'ata. El último informe de OCHA no da cifras específicas de esta gobernación.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Israel detiene a decenas de palestinos entre ataques de colonos (25-jul-2026)",
+    "url": "https://www.aljazeera.com/news/2026/7/25/israel-arrests-dozens-of-palestinians-in-west-bank-amid-settler-attacks"
+   },
+   {
+    "titulo": "OCHA oPt: cifras de 2026 (portada)",
+    "url": "https://www.ochaopt.org/"
+   }
+  ]
+ },
+ {
+  "id": "salfit",
+  "nombre": "Salfit",
+  "cifra": "75 % bajo ocupación total",
+  "encuadre": [
+   34.983,
+   32.046,
+   35.263,
+   32.179
+  ],
+  "texto": "Es una de las gobernaciones con más tierra ocupada por colonias, con el gran bloque de Ariel y su zona industrial. En 2026 hubo ataques de colonos y robos de ganado: en septiembre, dos heridos en Farkha. También continúan las demoliciones punitivas de viviendas, como en Kafr ad-Dik en noviembre.",
+  "fuentes": [
+   {
+    "titulo": "The New Arab: los colonos intensifican los ataques en Cisjordania",
+    "url": "https://www.newarab.com/news/israeli-settlers-escalate-attacks-across-west-bank"
+   },
+   {
+    "titulo": "OCHA oPt: cifras de 2026 (portada)",
+    "url": "https://www.ochaopt.org/"
+   }
+  ]
+ },
+ {
+  "id": "ramala",
+  "nombre": "Ramala y Al-Bira",
+  "cifra": "64 % bajo ocupación total",
+  "encuadre": [
+   34.962,
+   31.821,
+   35.431,
+   32.07
+  ],
+  "texto": "Es el epicentro de la violencia de colonos en 2026, con palestinos asesinados por colonos en Abu Falah (marzo), Al-Mughayyir y Deir Dibwan (abril) y Deir Jarir (abril y julio). Cerca de la mitad de los 474 ataques de colonos de la cosecha de aceituna (septiembre-diciembre, récord) ocurrieron en esta gobernación. El 1 de diciembre, una operación de 15 horas en el campo de Al-Jalazun desplazó a más de 90 personas, y ese mismo día los colonos dañaron la tubería de agua de Al-Mughayyir.",
+  "fuentes": [
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   },
+   {
+    "titulo": "Al Jazeera: los colonos matan a otros tres palestinos (8-mar-2026)",
+    "url": "https://aljazeera.com/news/2026/3/8/israeli-settlers-kill-two-palestinians-in-occupied-west-bank"
+   },
+   {
+    "titulo": "Al Jazeera: los colonos matan a un palestino en Deir Jarir (11-abr-2026)",
+    "url": "https://www.aljazeera.com/amp/news/2026/4/11/israeli-settlers-kill-palestinian-during-raid-on-occupied-west-bank-village"
+   }
+  ]
+ },
+ {
+  "id": "jerico",
+  "nombre": "Jericó y el valle del Jordán",
+  "cifra": "88 % bajo ocupación total",
+  "encuadre": [
+   35.362,
+   31.74,
+   35.569,
+   32.196
+  ],
+  "texto": "En el valle del Jordán, los colonos están expulsando a las comunidades beduinas de pastores. En enero de 2026, 26 familias de Ras Ein al-Auja (la última gran comunidad de pastores del sur del valle) se vieron obligadas a irse tras ataques diarios respaldados por el ejército, después de Al-Mu'arrajat en 2025. Para ACNUDH y B'Tselem se trata de traslado forzoso.",
+  "fuentes": [
+   {
+    "titulo": "AP (vía Yahoo): la violencia de colonos expulsa a los palestinos del valle del Jordán (ene-2026)",
+    "url": "https://www.yahoo.com/news/articles/settler-violence-jordan-valley-expels-145623583.html"
+   },
+   {
+    "titulo": "HRW: la violencia de colonos respaldada por Israel causa desplazamiento (ago-2026)",
+    "url": "https://www.hrw.org/news/2026/08/20/west-bank-israel-backed-settler-violence-drives-displacement"
+   },
+   {
+    "titulo": "B'Tselem",
+    "url": "https://www.btselem.org/node/217399"
+   }
+  ]
+ },
+ {
+  "id": "al-quds",
+  "nombre": "Al-Quds (Jerusalén)",
+  "cifra": "91 % bajo ocupación total",
+  "encuadre": [
+   35.064,
+   31.713,
+   35.492,
+   31.887
+  ],
+  "texto": "Jerusalén Este está ocupada y anexionada ilegalmente. El 10 de diciembre de 2026 Israel licitó 3.401 viviendas en la colonia E1, que partiría Cisjordania en dos; en noviembre demolió casas en Bir al-Maskub, dentro de E1, y la comunidad de Jan al-Ahmar tiene orden de desalojo. En Silwan siguen los desalojos (Batn al-Hawa) y al barrio de Al-Bustan, con unas 1.500 personas, lo amenaza la demolición. En 2026 Israel cerró Al-Aqsa durante 40 días durante la guerra con Irán, incluido el final del Ramadán, y emitió más de 1.000 órdenes de alejamiento.",
+  "fuentes": [
+   {
+    "titulo": "ONU Palestina: nota de prensa sobre E1",
+    "url": "https://palestine.un.org/en/node/316159"
+   },
+   {
+    "titulo": "Al Jazeera: las licitaciones de E1 provocan indignación (ago-2026)",
+    "url": "https://www.aljazeera.com/news/2026/8/21/why-israeli-tenders-for-illegal-e1-west-bank-settlement-prompted-outrage"
+   },
+   {
+    "titulo": "Al Jazeera: crecen las prohibiciones de acceso a Al-Aqsa (29-oct-2026)",
+    "url": "https://www.aljazeera.com/news/2026/10/29/palestinians-face-growing-bans-from-al-aqsa-as-israel-tightens-control"
+   },
+   {
+    "titulo": "The National: Israel consolida su control de Jerusalén (may-2026)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/05/15/with-bulldozers-and-bricks-instead-of-bullets-israel-cements-its-control-of-jerusalem/"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  ]
+ },
+ {
+  "id": "belen",
+  "nombre": "Belén",
+  "cifra": "87 % bajo ocupación total",
+  "encuadre": [
+   35.049,
+   31.463,
+   35.482,
+   31.745
+  ],
+  "texto": "La colonia de Nahal Heletz se levanta sobre tierras de Battir, dentro de la zona protegida por la UNESCO: en abril de 2026 empezaron las obras sobre más de 100 dunams y la construcción de una carretera de circunvalación. En marzo los colonos montaron un puesto avanzado en Abu Nujaym y atacaron Tuqu' y Jurat ash-Shamma; en noviembre Israel empezó una carretera de colonos desde Tuqu'. El 5 de diciembre de 2026 el ejército mató a un hombre en Beit Fajjar.",
+  "fuentes": [
+   {
+    "titulo": "WAFA",
+    "url": "https://english.wafa.ps/Pages/Details/169908"
+   },
+   {
+    "titulo": "Yeni Şafak/Anadolu: nueva carretera de colonos al sureste de Belén (27-nov-2026)",
+    "url": "https://en.yenisafak.com/world/israel-starts-new-settlement-road-southeast-of-bethlehem-3726040"
+   },
+   {
+    "titulo": "Peace Now",
+    "url": "https://peacenow.org.il/en/wp-json/wp/v2/posts/57472"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  ]
+ },
+ {
+  "id": "al-jalil",
+  "nombre": "Al-Jalil (Hebrón)",
+  "cifra": "50 % bajo ocupación total",
+  "encuadre": [
+   34.881,
+   31.342,
+   35.356,
+   31.671
+  ],
+  "texto": "En junio de 2026 el ministro Smotrich quitó al municipio palestino las competencias de urbanismo en la zona H2, que incluye la Mezquita Ibrahimi y la Ciudad Vieja, en violación del Acuerdo de Hebrón de 1997; la mezquita se cierra repetidamente a los musulmanes. En Masafer Yatta continúan los ataques de colonos y las demoliciones: el ejército arrasó la aldea de Al-Taban el 2 de septiembre de 2026, y en Yatta unos 1.000 dunams siguen inaccesibles.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Israel se hace con el control de la Mezquita Ibrahimi (17-jun-2026)",
+    "url": "https://aljazeera.com/news/2026/6/17/israel-takes-control-of-hebrons-ibrahimi-mosque-what-next"
+   },
+   {
+    "titulo": "+972: demoliciones en Al-Taban y Fakhit, Masafer Yatta",
+    "url": "https://www.972mag.com/al-taban-fakhit-israeli-demolitions-masafer-yatta/"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  ]
+ },
+ {
+  "id": "gaza-norte",
+  "nombre": "Gaza Norte",
+  "cifra": "68 % ocupado (Línea Amarilla)",
+  "encuadre": [
+   34.454,
+   31.502,
+   34.568,
+   31.595
+  ],
+  "texto": "Beit Hanún y buena parte del este de Beit Lahia y de Yabalia quedan al este de la Línea Amarilla, bajo control militar israelí, arrasadas y despobladas; en enero de 2026 Israel extendió la ocupación más allá de la línea en el norte. La línea se sigue desplazando hacia el oeste sin aviso, y cruzarla puede costar la vida. La laguna de aguas pluviales de Abu Rashed, en Yabalia, estaba a 30 cm de desbordarse en diciembre.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Israel extiende la ocupación más allá de la Línea Amarilla en el norte (5-ene-2026)",
+    "url": "https://aljazeera.com/news/2026/1/5/israel-extends-gaza-occupation-beyond-yellow-line-in-north-bombs-south"
+   },
+   {
+    "titulo": "Wikipedia: Yellow Line (Gaza)",
+    "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Gaza)"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  ]
+ },
+ {
+  "id": "gaza",
+  "nombre": "Gaza",
+  "cifra": "38 % ocupado (Línea Amarilla)",
+  "encuadre": [
+   34.373,
+   31.427,
+   34.52,
+   31.547
+  ],
+  "texto": "Los barrios orientales (Shuyaiya, Tuffah, Zeitún) son el frente de la Línea Amarilla: Israel ha movido los bloques varias veces hacia el oeste (la última documentada, en octubre de 2026 en Shuyaiya) y sigue demoliendo casas. Cerca del 35 % de las fuentes de agua de la ciudad quedaron dentro de la línea y fueron destruidas. Cientos de miles de desplazados se hacinan en el oeste de la ciudad, en tiendas dañadas por las tormentas.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: la Línea Amarilla avanza y deja a los desplazados sin adónde ir (oct-2026)",
+    "url": "https://aljazeera.com/news/2026/10/13/gazas-yellow-line-advances-leaving-displaced-families-with-nowhere-to-go"
+   },
+   {
+    "titulo": "Middle East Eye: la Línea Amarilla se traga barrios de Gaza",
+    "url": "https://www.middleeasteye.net/news/israels-expanding-yellow-line-swallows-gaza-districts-and-uproots-families"
+   },
+   {
+    "titulo": "HRW: Israel obstaculiza la ayuda junto a la cambiante Línea Amarilla (15-dic-2026)",
+    "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  ]
+ },
+ {
+  "id": "deir-al-balah",
+  "nombre": "Deir al-Balah",
+  "cifra": "21 % ocupado (Línea Amarilla)",
+  "encuadre": [
+   34.311,
+   31.374,
+   34.426,
+   31.466
+  ],
+  "texto": "Es la zona central, la que más tierra conserva al oeste de la Línea Amarilla, saturada de desplazados en tiendas. A pesar del alto el fuego, los ataques israelíes continúan: en julio de 2026, un bombardeo contra un funeral en Nuseirat mató al menos a ocho personas, y ha habido más ataques en Bureij y Deir al-Balah. Junto a la línea, en Al-Maghazi, se multiplican las demoliciones.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: cuatro muertos, entre ellos un niño (5-nov-2026)",
+    "url": "https://www.aljazeera.com/news/2026/11/05/four-people-including-a-child-killed-in-israeli-attacks-on-gaza"
+   },
+   {
+    "titulo": "Drop Site: demoliciones en Al-Maghazi",
+    "url": "https://www.dropsitenews.com/p/gaza-maghazi-israeli-quadcopters-homes-destruction-displacement"
+   },
+   {
+    "titulo": "HRW: Israel obstaculiza la ayuda junto a la cambiante Línea Amarilla (15-dic-2026)",
+    "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
+   }
+  ]
+ },
+ {
+  "id": "jan-yunis",
+  "nombre": "Jan Yunis",
+  "cifra": "56 % ocupado (Línea Amarilla)",
+  "encuadre": [
+   34.242,
+   31.257,
+   34.374,
+   31.403
+  ],
+  "texto": "El este de Jan Yunis (Juzaa, Bani Suheila y otras zonas) queda tras la Línea Amarilla, con demoliciones masivas y fuego de artillería; la población se concentra en la franja costera de Al-Mawasi. A principios de diciembre de 2026, casi la mitad de los 510 asentamientos de desplazados cuyas tiendas dañaron las tormentas estaban en esta gobernación, el 22 % solo en Al-Mawasi.",
+  "fuentes": [
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   },
+   {
+    "titulo": "Al Jazeera: la Línea Amarilla avanza y deja a los desplazados sin adónde ir (oct-2026)",
+    "url": "https://aljazeera.com/news/2026/10/13/gazas-yellow-line-advances-leaving-displaced-families-with-nowhere-to-go"
+   },
+   {
+    "titulo": "HRW: Israel obstaculiza la ayuda junto a la cambiante Línea Amarilla (15-dic-2026)",
+    "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line"
+   }
+  ]
+ },
+ {
+  "id": "rafah",
+  "nombre": "Rafah",
+  "cifra": "89 % ocupado (Línea Amarilla)",
+  "encuadre": [
+   34.219,
+   31.224,
+   34.329,
+   31.343
+  ],
+  "texto": "Casi toda la gobernación está al este de la Línea Amarilla, bajo control militar israelí, y despoblada; en julio de 2026 Israel adelantó los bloques en el norte de Rafah. El paso a Egipto reabrió el 2 de febrero de 2026 solo para el tránsito de personas, con supervisión de la UE y aprobación previa israelí, y apenas se han autorizado evacuaciones médicas: la OMS estima que unas 20.000 personas necesitan salir para recibir tratamiento.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: alivio para los pacientes al abrirse Rafah, pero miles esperan (2-feb-2026)",
+    "url": "https://www.aljazeera.com/news/2026/2/2/relief-for-patients-leaving-gaza-as-rafah-opens-but-thousands-still-wait"
+   },
+   {
+    "titulo": "Wikipedia: Yellow Line (Gaza)",
+    "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Gaza)"
+   },
+   {
+    "titulo": "OCHA: Humanitarian Situation Report, 10-dic-2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+   }
+  ]
+ }
+]

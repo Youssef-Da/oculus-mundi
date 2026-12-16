@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { validateConflicts, validateMedios, validateNombres, validateZones } from "../scripts/lib/validate";
+import { validateConflicts, validateMedios, validateNombres, validatePaises, validateZones } from "../scripts/lib/validate";
 import type { Conflicto } from "../src/types";
 
 const ruta = "public/data/conflicts.json";
@@ -25,5 +25,24 @@ describe.runIf(existsSync(ruta))("datos reales de public/data", () => {
     const fichero = `public/data/zones/${id}.geojson`;
     expect(existsSync(fichero), `falta ${fichero}`).toBe(true);
     expect(validateZones(c, JSON.parse(readFileSync(fichero, "utf8")))).toEqual([]);
+  });
+
+  it("paises.json es válido y cada país tiene sus regiones dibujadas", () => {
+    const paises = JSON.parse(readFileSync("public/data/paises.json", "utf8"));
+    expect(validatePaises(paises)).toEqual([]);
+    for (const p of paises) {
+      const fc = JSON.parse(readFileSync(`public/data/paises/${p.iso}.geojson`, "utf8"));
+      const dibujadas = new Set(fc.features.map((f: any) => f.properties.region));
+      for (const r of p.regiones) expect(dibujadas.has(r.id), `${p.iso}/${r.id}`).toBe(true);
+    }
+  });
+
+  it.each(["ucrania", "palestina"])("detalle/%s.json tiene zonas con cifra y encuadre", (id) => {
+    const d = JSON.parse(readFileSync(`public/data/detalle/${id}.json`, "utf8"));
+    expect(d.length).toBeGreaterThan(5);
+    for (const z of d) {
+      expect(z.cifra).toMatch(/\S/);
+      expect(z.encuadre[0]).toBeLessThan(z.encuadre[2]);
+    }
   });
 });

@@ -1,0 +1,162 @@
+[
+ {
+  "id": "crimea",
+  "texto": "Ocupada y anexionada ilegalmente por Rusia desde marzo de 2014; no hay combates terrestres, pero es objetivo constante de drones y misiles ucranianos. En 2026 Ucrania atacó bases aéreas, defensas antiaéreas y el mando de la Flota del Mar Negro, que ha trasladado el grueso de sus buques a Novorosíisk. Ciudad ocupada por Rusia desde 2014 y sede histórica de la Flota del Mar Negro. En abril de 2026 Ucrania alcanzó buques de desembarco en la bahía y el puesto de mando de Streletski, y el 27 de mayo el cuartel de la aviación de la flota; los daños los informa sobre todo la parte ucraniana.",
+  "fuentes": [
+   {
+    "titulo": "Naval News: Ucrania intensifica los ataques a la flota rusa (mar-2026)",
+    "url": "https://www.navalnews.com/naval-news/2026/03/ukraine-intensifies-strikes-on-russian-naval-assets-across-black-sea-region/"
+   },
+   {
+    "titulo": "Euromaidan Press: ataque al cuartel de la aviación de la Flota (27-may-2026)",
+    "url": "https://euromaidanpress.com/2026/05/27/ukraine-targets-a-su-34-base-aircraft-repair-plant-and-black-sea-fleet-air-force-hq-in-one-night/"
+   },
+   {
+    "titulo": "Ukrinform: la Armada ucraniana ataca una instalación de la Flota en Sebastopol",
+    "url": "https://ukrinform.net/rubric-ato/4132932-ukrainian-navy-strikes-russian-black-sea-fleet-military-facility-in-sevastopol.html"
+   },
+   {
+    "titulo": "Naval News (mar-2026)",
+    "url": "https://www.navalnews.com/naval-news/2026/03/ukraine-intensifies-strikes-on-russian-naval-assets-across-black-sea-region/"
+   }
+  ]
+ },
+ {
+  "id": "donetsk",
+  "texto": "Es el principal objetivo ruso y está ocupado en su mayor parte: Pokrovsk y Myrnohrad cayeron entre finales de 2025 y comienzos de 2026, y Ucrania se retiró de Siversk el 23 de diciembre de 2025. En 2026 se combate dentro de Kostiantynivka, que Moscú dio por tomada en julio aunque sigue disputada, y Rusia avanza hacia Dobropillia. Ucrania conserva Kramatorsk y Sloviansk, bajo fuego ruso. La operación ucraniana «Vivaldi» (sep.-oct.) hizo retroceder a Rusia al norte de Lyman. Según el ISW, Putin quiere tomar todo el óblast en los próximos meses.",
+  "fuentes": [
+   {
+    "titulo": "ISW, evaluación de la campaña ofensiva rusa, 15-dic-2026 (vía Kyiv Post)",
+    "url": "https://www.kyivpost.com/post/93076"
+   },
+   {
+    "titulo": "Meduza: la batalla principal es en torno a Kramatorsk (jun-2026)",
+    "url": "https://meduza.io/en/feature/2026/06/06/putin-says-russian-troops-are-advancing-on-every-front-in-reality-the-main-battle-is-around-kramatorsk-and-ukraine-could-hold-the-city-through-2026"
+   },
+   {
+    "titulo": "Novaya Gazeta Europe: Ucrania confirma la retirada de Siversk (24-dic-2025)",
+    "url": "https://novayagazeta.eu/amp/en/articles/2025/12/24/ukraines-military-confirms-withdrawal-from-key-eastern-city-of-siversk-en-news"
+   },
+   {
+    "titulo": "Ukrinform: DeepState, situación en Kostiantynivka",
+    "url": "https://www.ukrinform.net/rubric-ato/4193461-ukrainian-forces-have-reached-parity-with-russian-troops-along-entire-front-line-deepstate.html"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Ukrainian counteroffensive",
+    "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensive"
+   }
+  ]
+ },
+ {
+  "id": "luhansk",
+  "texto": "Más del 99 % está ocupado por Rusia; la parte oriental, desde 2014. El 1 de abril de 2026 Moscú anunció por tercera vez el control total del óblast, pero Kiev lo niega y DeepState aún muestra una pequeña franja en manos ucranianas cerca del límite con Járkov y Donetsk. Los drones ucranianos hostigan las rutas de suministro rusas.",
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Rusia afirma controlar todo Luhansk (1-abr-2026)",
+    "url": "https://www.aljazeera.com/news/2026/4/1/russia-claims-to-take-full-control-of-ukraines-luhansk-region"
+   },
+   {
+    "titulo": "Meduza: Ucrania aún retiene una pequeña franja (1-abr-2026)",
+    "url": "https://meduza.io/en/news/2026/04/01/russia-s-defense-ministry-says-it-has-completed-capture-of-luhansk-region-but-ukrainian-forces-hold-a-small-stretch-of-territory"
+   }
+  ]
+ },
+ {
+  "id": "zaporiyia",
+  "texto": "El sur está ocupado desde 2022, con Melitópol, Berdiansk, Energodar y la central nuclear (la mayor de Europa), cuya conexión eléctrica sigue siendo frágil. Rusia tomó Huliaipole en enero de 2026 y luego presionó hacia Orijiv. Gerásimov aseguró haber tomado Orijiv, pero el ISW y DeepState lo desmienten y sitúan el frente a unos 20 km de la capital del óblast. La contraofensiva ucraniana de 2026 («Ballena», revelada en diciembre) frena a Rusia al oeste de Huliaipole.",
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Huliaipole offensive",
+    "url": "https://en.wikipedia.org/wiki/Huliaipole_offensive"
+   },
+   {
+    "titulo": "Kyiv Post: se desmienten las afirmaciones de Gerásimov sobre Zaporiyia",
+    "url": "https://www.kyivpost.com/post/92904"
+   },
+   {
+    "titulo": "Ukrinform: Rusia intenta avanzar hacia Zaporiyia por tres localidades (dic-2026)",
+    "url": "https://www.ukrinform.net/rubric-ato/4195004-russian-forces-keep-trying-to-advance-toward-zaporizhzhia-via-three-settlements-military.html"
+   },
+   {
+    "titulo": "Ukrainska Pravda: OIEA y la línea eléctrica de la central (jun-2026)",
+    "url": "https://www.pravda.com.ua/eng/news/2026/06/26/8041243/"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Ukrainian counteroffensive",
+    "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensive"
+   }
+  ]
+ },
+ {
+  "id": "jerson",
+  "texto": "El río Dniéper hace de frontera: la orilla izquierda (sur), con Oleshky, Nova Kajovka y Skadovsk, está ocupada desde 2022. La capital, liberada en noviembre de 2022, sufre a diario artillería y la «caza de personas» con drones FPV rusos, que matan civiles. En 2026 no hubo cambios importantes en el frente.",
+  "fuentes": [
+   {
+    "titulo": "LB.ua: Rusia ataca Jersón con drones (26-jul-2026)",
+    "url": "https://en.lb.ua/news/2026/07/26/38976_russia_attacks_kherson_drones.html"
+   },
+   {
+    "titulo": "Kent Larson: estado del frente en 2026 (análisis independiente)",
+    "url": "https://kentlarson.substack.com/p/the-status-of-the-front-line-in-ukraine"
+   }
+  ]
+ },
+ {
+  "id": "jarkov",
+  "texto": "Rusia ocupa franjas del norte y el este. Tomó las ruinas de Vovchansk a comienzos de 2026, aunque Ucrania aún resiste en las afueras del sur, y en Kupiansk solo tiene grupos infiltrados: la ciudad no ha caído. Una ofensiva rusa iniciada en junio hacia Velykyi Burluk fue revertida casi por completo por Ucrania en noviembre. La capital, Járkov, sufre ataques recurrentes contra la red eléctrica, y en noviembre de 2026 hubo cortes masivos.",
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Kharkiv Oblast campaign (2024–present)",
+    "url": "https://en.wikipedia.org/wiki/Kharkiv_Oblast_campaign_(2024%E2%80%93present)"
+   },
+   {
+    "titulo": "Ukrinform: Rusia reanuda los asaltos en Járkov (dic-2026)",
+    "url": "https://www.ukrinform.net/rubric-ato/4195422-russian-forces-resume-assaults-in-kharkiv-region-after-operational-pause-military.html"
+   },
+   {
+    "titulo": "Meduza: grupos de asalto tras las líneas enemigas (ago-2026)",
+    "url": "https://meduza.io/en/feature/2026/08/20/russia-and-ukraine-are-sending-assault-groups-deep-behind-enemy-lines-blurring-the-front-line"
+   },
+   {
+    "titulo": "Al Jazeera: ataques rusos dejan sin luz a cientos de miles (8-nov-2026)",
+    "url": "https://www.aljazeera.com/news/2026/11/8/russian-strikes-on-ukraine-leave-hundreds-of-thousands-without-electricity"
+   }
+  ]
+ },
+ {
+  "id": "dnipropetrovsk",
+  "texto": "A comienzos de 2026 Rusia ocupaba unos 450 km² y unas 30 localidades del este del óblast. La contraofensiva ucraniana iniciada el 11 de febrero recuperó casi todo: a finales de noviembre quedaban menos de 25 km², y Rusia solo disputaba la aldea de Dachne. La ciudad de Dnipro y la red eléctrica siguen bajo bombardeos.",
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Russian occupation of Dnipropetrovsk Oblast",
+    "url": "https://en.wikipedia.org/wiki/Russian_occupation_of_Dnipropetrovsk_Oblast"
+   },
+   {
+    "titulo": "Gwara Media: Ucrania libera otra aldea en Dnipropetrovsk (nov-2026)",
+    "url": "https://gwaramedia.com/en/ukraine-liberates-village-in-dnepropetrovsk-region-as-russia-reportedly-continues-to-lose-ground/"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Ukrainian counteroffensive",
+    "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensive"
+   }
+  ]
+ },
+ {
+  "id": "sumy",
+  "texto": "Rusia mantiene una «zona de amortiguación» en la franja fronteriza: ocupó varias aldeas en 2025 y otras en 2026, como Potapivka en marzo; en abril, DeepState estimaba unos 150 km² ocupados o infiltrados. La capital, Sumy, sigue en manos ucranianas y es atacada con drones. A finales de año Ucrania recuperó algo de terreno.",
+  "fuentes": [
+   {
+    "titulo": "Ukrainska Pravda: Rusia sigue creando una zona de amortiguación en Sumy (14-abr-2026)",
+    "url": "https://www.pravda.com.ua/eng/news/2026/04/14/8030164/"
+   },
+   {
+    "titulo": "Moscow Times: Rusia reclama avances en Sumy (27-jul-2026)",
+    "url": "https://www.themoscowtimes.com/2026/07/27/russian-army-claims-advances-in-sumy-as-ukraine-orders-evacuations"
+   },
+   {
+    "titulo": "Kyiv Independent: de zona de amortiguación a nuevo frente",
+    "url": "https://kyivindependent.com/from-buffer-zone-to-new-front-russia-pushes-deeper-into-sumy-oblast"
+   }
+  ]
+ }
+]

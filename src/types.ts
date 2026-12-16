@@ -84,3 +84,76 @@ export interface Meta {
   /** Hora del fichero de GDELT más reciente incorporado con éxito. */
   eventos_hasta: string | null;
 }
+
+/** Una zona de un conflicto (óblast, gobernación) con lo que se calcula de su geometría. */
+export interface Detalle {
+  id: string;
+  nombre: string;
+  /** p. ej. "73 % ocupado" */
+  cifra: string;
+  /** [oeste, sur, este, norte] */
+  encuadre: [number, number, number, number];
+  texto: string;
+  fuentes: Fuente[];
+}
+
+export type TipoRegion = "de-facto" | "ocupada" | "ocupa" | "disputada" | "independentista" | "autonoma" | "grupos-armados";
+
+export interface Region {
+  id: string;
+  nombre: string;
+  tipo: TipoRegion;
+  /** Quién la gobierna de hecho. */
+  controla: string;
+  /** Quién la reclama, si alguien. */
+  reclama?: string;
+  desde?: string;
+  resumen: string;
+  fuentes: Fuente[];
+  /** [oeste, sur, este, norte], calculado de su geometría. */
+  encuadre?: [number, number, number, number];
+  /** Punto interior para el nombre en el mapa. */
+  centro?: [number, number];
+}
+
+export interface Cargo {
+  cargo: string;
+  nombre: string;
+  partido?: string;
+  ideologia?: string;
+  /** YYYY-MM-DD o YYYY-MM */
+  desde?: string;
+  info?: string;
+  /** "es:Título" o "en:Título" */
+  wiki?: string;
+  /** Miniatura de Wikipedia, resuelta al generar los datos. */
+  foto?: string;
+}
+
+export interface Gobierno {
+  sistema: string;
+  resumen: string;
+  lideres: Cargo[];
+  ministros: Cargo[];
+  fuentes: Fuente[];
+  /** YYYY-MM-DD */
+  actualizado: string;
+}
+
+export interface Pais {
+  /** ISO 3166-1 alfa-2 en minúsculas (Kosovo: xk). */
+  iso: string;
+  nombre: string;
+  /** [oeste, sur, este, norte] */
+  encuadre: [number, number, number, number];
+  regiones: Region[];
+  gobierno: Gobierno | null;
+}
+
+export interface PropiedadesPais {
+  /** Id de la región, o "estado" para el territorio que controla el Gobierno. */
+  region: string;
+  tipo: TipoRegion | "estado";
+}
+
+export type ZonasPais = FeatureCollection<Polygon | MultiPolygon, PropiedadesPais>;

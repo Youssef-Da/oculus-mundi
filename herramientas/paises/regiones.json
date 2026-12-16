@@ -1,0 +1,1054 @@
+[
+ {
+  "iso": "es",
+  "regiones": [
+   {
+    "id": "cataluna",
+    "nombre": "Cataluña",
+    "tipo": "independentista",
+    "controla": "Generalitat de Cataluña (autonomía dentro de España), presidida por Salvador Illa (PSC)",
+    "reclama": "",
+    "desde": "2017",
+    "resumen": "Tras el referéndum del 1-O y la declaración unilateral de 2017, el independentismo perdió la mayoría y gobierna el PSC de Salvador Illa. Carles Puigdemont volvió a Cataluña el 12 de diciembre de 2026 tras aplicársele la amnistía y ha anunciado un nuevo impulso independentista. El apoyo a la independencia ronda el 43-45 % según los últimos sondeos.",
+    "geometria": "ADM1: Cataluña/Catalunya",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Puigdemont returns to Catalonia. Can he revive its independence push? (12/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push"
+     },
+     {
+      "titulo": "Euronews: Puigdemont returns to Barcelona a free man (12/12/2026)",
+      "url": "https://euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum"
+     },
+     {
+      "titulo": "Wikipedia: Proceso independentista de Cataluña",
+      "url": "https://es.wikipedia.org/wiki/Proceso_independentista_de_Catalu%C3%B1a"
+     }
+    ]
+   },
+   {
+    "id": "pais-vasco",
+    "nombre": "País Vasco",
+    "tipo": "independentista",
+    "controla": "Gobierno Vasco (autonomía con concierto económico propio), lehendakari Imanol Pradales (PNV)",
+    "reclama": "",
+    "desde": "1979",
+    "resumen": "Comunidad autónoma con amplio autogobierno y régimen fiscal propio. El soberanismo (PNV y EH Bildu) suma la mayoría del Parlamento Vasco, aunque el apoyo a la independencia en encuestas es minoritario; ETA se disolvió en 2018. El nacionalismo vasco reivindica también Navarra y el País Vasco francés (Iparralde).",
+    "geometria": "ADM1: País Vasco/Euskadi",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Independentismo vasco",
+      "url": "https://es.wikipedia.org/wiki/Independentismo_vasco"
+     },
+     {
+      "titulo": "Wikipedia: País Vasco",
+      "url": "https://es.wikipedia.org/wiki/Pa%C3%ADs_Vasco"
+     }
+    ]
+   },
+   {
+    "id": "galicia",
+    "nombre": "Galicia",
+    "tipo": "independentista",
+    "controla": "Xunta de Galicia (autonomía dentro de España), gobernada por el PP",
+    "reclama": "",
+    "desde": "",
+    "resumen": "Nacionalidad histórica con autonomía. El nacionalismo gallego (BNG, soberanista) es la segunda fuerza del Parlamento gallego desde 2024, pero el apoyo explícito a la independencia es bajo. Movimiento de peso menor que el catalán o el vasco.",
+    "geometria": "ADM1: Galicia",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Nacionalismo gallego",
+      "url": "https://es.wikipedia.org/wiki/Nacionalismo_gallego"
+     }
+    ]
+   },
+   {
+    "id": "ceuta",
+    "nombre": "Ceuta",
+    "tipo": "disputada",
+    "controla": "España (ciudad autónoma)",
+    "reclama": "Marruecos",
+    "desde": "1668",
+    "resumen": "Ciudad autónoma española en la costa norteafricana, bajo soberanía española desde el Tratado de Lisboa de 1668. Marruecos la reclama como territorio ocupado, aunque no lo plantea activamente desde el acercamiento hispano-marroquí de 2022.",
+    "geometria": "ADM1: Ciudad Autónoma de Ceuta",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Ceuta",
+      "url": "https://es.wikipedia.org/wiki/Ceuta"
+     },
+     {
+      "titulo": "Wikipedia: Reclamaciones territoriales de Marruecos",
+      "url": "https://es.wikipedia.org/wiki/Gran_Marruecos"
+     }
+    ]
+   },
+   {
+    "id": "melilla",
+    "nombre": "Melilla",
+    "tipo": "disputada",
+    "controla": "España (ciudad autónoma)",
+    "reclama": "Marruecos",
+    "desde": "1497",
+    "resumen": "Ciudad autónoma española desde 1497, rodeada por territorio marroquí. Marruecos la reclama junto a Ceuta y las plazas de soberanía; la frontera es un punto crítico de la migración hacia la UE.",
+    "geometria": "ADM1: Ciudad Autónoma de Melilla",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Melilla",
+      "url": "https://es.wikipedia.org/wiki/Melilla"
+     }
+    ]
+   },
+   {
+    "id": "plazas-de-soberania",
+    "nombre": "Plazas de soberanía (Peñón de Vélez, Alhucemas, Chafarinas, Perejil)",
+    "tipo": "disputada",
+    "controla": "España (guarniciones militares; Perejil deshabitada)",
+    "reclama": "Marruecos",
+    "desde": "2002",
+    "resumen": "Peñones e islotes españoles frente a la costa marroquí, con presencia solo militar. Marruecos los reclama; en 2002 ocupó brevemente la isla de Perejil, lo que provocó una crisis con España.",
+    "geometria": "punto: 35.17,-4.30; punto: 35.21,-3.89; punto: 35.18,-2.43; punto: 35.91,-5.42",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Plazas de soberanía",
+      "url": "https://es.wikipedia.org/wiki/Plazas_de_soberan%C3%ADa"
+     }
+    ]
+   },
+   {
+    "id": "gibraltar",
+    "nombre": "Gibraltar",
+    "tipo": "disputada",
+    "controla": "Reino Unido (territorio británico de ultramar)",
+    "reclama": "España",
+    "desde": "1713",
+    "resumen": "Cedido a Gran Bretaña en el Tratado de Utrecht (1713), España reclama su soberanía. El acuerdo UE-Reino Unido sobre Gibraltar se firmó el 14 de julio de 2026 y se aplica provisionalmente desde el 15 de julio: elimina la verja y aplica controles Schengen en el puerto y el aeropuerto, sin cambiar las posiciones de soberanía de ninguna de las partes.",
+    "geometria": "NE: Gibraltar",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Gibraltar border controls lifted (15/07/2026)",
+      "url": "https://www.aljazeera.com/news/2026/7/15/gibraltar-border-controls-lifted-is-it-part-of-schengen-the-uk-or-both"
+     },
+     {
+      "titulo": "La Moncloa: Acuerdo UE-Reino Unido sobre Gibraltar (14/07/2026)",
+      "url": "https://www.lamoncloa.gob.es/lang/en/gobierno/news/paginas/2026/20260714-gibraltar-eu-agreement.aspx"
+     },
+     {
+      "titulo": "Euronews: Spain ratifies Gibraltar deal but stresses no change in sovereignty claims",
+      "url": "https://www.euronews.com/2026/07/14/spain-ratifies-gibraltar-deal-but-stresses-no-change-in-sovereignty-claims-over-the-territ"
+     }
+    ]
+   },
+   {
+    "id": "olivenza",
+    "nombre": "Olivenza",
+    "tipo": "disputada",
+    "controla": "España (municipio de la provincia de Badajoz)",
+    "reclama": "Portugal (oficialmente no reconoce la soberanía española)",
+    "desde": "1801",
+    "resumen": "Ocupada por España en la Guerra de las Naranjas (1801) y cedida en el Tratado de Badajoz. Portugal sostiene que el Congreso de Viena (1815) obligaba a devolverla y nunca ha reconocido formalmente la soberanía española, aunque la disputa está latente y no afecta a las relaciones bilaterales.",
+    "geometria": "NE: Olivenza",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Cuestión de Olivenza",
+      "url": "https://es.wikipedia.org/wiki/Cuesti%C3%B3n_de_Olivenza"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "pt",
+  "regiones": []
+ },
+ {
+  "iso": "fr",
+  "regiones": [
+   {
+    "id": "corcega",
+    "nombre": "Córcega",
+    "tipo": "independentista",
+    "controla": "Colectividad de Córcega (gobierno autonomista de Gilles Simeoni, dentro de Francia)",
+    "reclama": "",
+    "desde": "1976",
+    "resumen": "Gobernada por nacionalistas desde 2015. La reforma constitucional para dar a Córcega autonomía fue aprobada por la Asamblea Nacional en junio de 2026, pero el Senado la rechazó/enmendó en octubre de 2026 y los autonomistas abandonaron el debate; el proceso queda bloqueado. El FLNC abandonó la lucha armada en 2014, aunque hay atentados esporádicos.",
+    "geometria": "ADM1: Corse",
+    "fuentes": [
+     {
+      "titulo": "DH/Belga: Statut de la Corse, le Sénat rejette la réforme (27/10/2026)",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/10/27/statut-de-la-corse-le-senat-rejette-la-reforme-le-camp-autonomiste-claque-la-porte-Q3UWD74WANA5XKCEF5ZOHNS7IU/"
+     },
+     {
+      "titulo": "Wikipedia: Corsican autonomy",
+      "url": "https://en.wikipedia.org/wiki/Corsican_autonomy"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "it",
+  "regiones": [
+   {
+    "id": "tirol-del-sur",
+    "nombre": "Tirol del Sur (Alto Adigio)",
+    "tipo": "autonoma",
+    "controla": "Provincia autónoma de Bolzano (dentro de Italia)",
+    "reclama": "",
+    "desde": "1972",
+    "resumen": "Provincia de mayoría germanófona con uno de los estatutos de autonomía más amplios de Europa, bajo protección internacional de Austria. Existen partidos que piden la reunificación con Austria o la autodeterminación (Süd-Tiroler Freiheit), pero son minoritarios frente al autonomista SVP.",
+    "geometria": "ADM3: Bolzano",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: South Tyrol",
+      "url": "https://en.wikipedia.org/wiki/South_Tyrol"
+     }
+    ]
+   },
+   {
+    "id": "cerdena",
+    "nombre": "Cerdeña",
+    "tipo": "independentista",
+    "controla": "Región autónoma de Cerdeña (estatuto especial dentro de Italia)",
+    "reclama": "",
+    "desde": "1948",
+    "resumen": "Región con estatuto especial desde 1948. Existe un nacionalismo sardo con varios partidos independentistas, pero de peso electoral limitado.",
+    "geometria": "ADM2: Sardegna",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Sardinian nationalism",
+      "url": "https://en.wikipedia.org/wiki/Sardinian_nationalism"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "mt",
+  "regiones": []
+ },
+ {
+  "iso": "si",
+  "regiones": []
+ },
+ {
+  "iso": "hr",
+  "regiones": []
+ },
+ {
+  "iso": "ba",
+  "regiones": [
+   {
+    "id": "republika-srpska",
+    "nombre": "República Srpska",
+    "tipo": "independentista",
+    "controla": "Gobierno de la República Srpska (entidad de Bosnia y Herzegovina), dominado por el SNSD de Milorad Dodik",
+    "reclama": "",
+    "desde": "1992",
+    "resumen": "Entidad serbia creada por los acuerdos de Dayton. Dodik fue inhabilitado en 2025 tras ser condenado por desobedecer al Alto Representante; su aliado Siniša Karan ganó la presidencia en la repetición electoral de febrero de 2026. Dodik y el SNSD siguen amenazando con la secesión y con desvincularse de las instituciones estatales.",
+    "geometria": "ADM1: Republika Srpska",
+    "fuentes": [
+     {
+      "titulo": "European Western Balkans: Siniša Karan wins the repeat vote (09/02/2026)",
+      "url": "https://europeanwesternbalkans.com/2026/02/09/sinisa-karan-wins-the-repeat-vote-securing-the-position-of-president-of-republika-srpska/"
+     },
+     {
+      "titulo": "Al Jazeera: Barred Bosnian Serb leader Dodik's ally wins snap presidential election",
+      "url": "https://www.aljazeera.com/news/2025/11/23/barred-bosnian-serb-leader-dodiks-party-wins-presidential-election"
+     },
+     {
+      "titulo": "Wikipedia: Republika Srpska",
+      "url": "https://en.wikipedia.org/wiki/Republika_Srpska"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "me",
+  "regiones": []
+ },
+ {
+  "iso": "al",
+  "regiones": []
+ },
+ {
+  "iso": "gr",
+  "regiones": []
+ },
+ {
+  "iso": "cy",
+  "regiones": [
+   {
+    "id": "chipre-del-norte",
+    "nombre": "Chipre del Norte",
+    "tipo": "de-facto",
+    "controla": "República Turca del Norte de Chipre (solo reconocida por Turquía), con unos 30.000-40.000 soldados turcos",
+    "reclama": "República de Chipre",
+    "desde": "1974",
+    "resumen": "Tercio norte de la isla ocupado por Turquía desde la invasión de 1974; se declaró independiente en 1983. El líder turcochipriota Tufan Erhürman, elegido en octubre de 2025, abandonó la tesis de los dos Estados y apoya una federación con igualdad política; en 2026 se reunió varias veces con Nikos Christodoulides y la ONU intenta convocar una conferencia informal antes de fin de año, sin negociación formal reanudada.",
+    "geometria": "NE: N. Cyprus",
+    "fuentes": [
+     {
+      "titulo": "Euronews: UN envoy pushes for renewed Cyprus talks before end of 2026 (30/10/2026)",
+      "url": "https://www.euronews.com/2026/10/30/un-envoy-pushes-for-renewed-cyprus-talks-before-end-of-2026"
+     },
+     {
+      "titulo": "Wikipedia: Northern Cyprus",
+      "url": "https://en.wikipedia.org/wiki/Northern_Cyprus"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "tr",
+  "regiones": [
+   {
+    "id": "kurdistan-turco",
+    "nombre": "Kurdistán turco (sudeste de Turquía)",
+    "tipo": "independentista",
+    "controla": "Turquía",
+    "reclama": "",
+    "desde": "1984",
+    "resumen": "Región de mayoría kurda escenario del conflicto entre el Estado turco y el PKK desde 1984. El PKK anunció su disolución y desarme en 2025 a petición de Öcalan; en agosto de 2026 Erdogan firmó una ley de indulto condicional que entra en vigor cuando se verifique el desarme. Las reivindicaciones kurdas (derechos lingüísticos, autonomía local, estatus de Öcalan) siguen sin resolver.",
+    "geometria": "ADM1: Diyarbakır; ADM1: Şanlıurfa; ADM1: Mardin; ADM1: Batman; ADM1: Şırnak; ADM1: Hakkâri; ADM1: Van; ADM1: Siirt; ADM1: Bitlis; ADM1: Muş; ADM1: Ağrı; ADM1: Bingöl; ADM1: Tunceli",
+    "fuentes": [
+     {
+      "titulo": "AP: Turkey's Erdogan signs law offering conditional pardon for PKK militants (18/08/2026)",
+      "url": "https://www.local10.com/news/world/2026/08/18/turkeys-erdogan-signs-law-offering-conditional-pardon-for-thousands-of-pkk-militants/"
+     },
+     {
+      "titulo": "Al-Monitor: Turkey's Kurdish peace process moves to implementation",
+      "url": "https://al-monitor.com/originals/2026/08/turkeys-kurdish-peace-process-moves-implementation-what-know-and-whats-next"
+     },
+     {
+      "titulo": "Wikipedia: Kurdistán turco",
+      "url": "https://en.wikipedia.org/wiki/Turkish_Kurdistan"
+     }
+    ]
+   },
+   {
+    "id": "hatay",
+    "nombre": "Hatay (Iskenderun)",
+    "tipo": "disputada",
+    "controla": "Turquía",
+    "reclama": "Siria (reclamación histórica, hoy latente)",
+    "desde": "1939",
+    "resumen": "El sanjacado de Alejandreta fue cedido por Francia a Turquía en 1939 tras un referéndum discutido. Siria nunca reconoció formalmente la anexión, aunque la reclamación está congelada y el gobierno de al-Sharaa mantiene relaciones estrechas con Ankara.",
+    "geometria": "ADM1: Hatay",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Hatay State / Hatay dispute",
+      "url": "https://en.wikipedia.org/wiki/Hatay_State"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "rs",
+  "regiones": [
+   {
+    "id": "kosovo",
+    "nombre": "Kosovo",
+    "tipo": "de-facto",
+    "controla": "República de Kosovo (gobierno de Albin Kurti), reconocida por unos 100 Estados",
+    "reclama": "Serbia (la considera su provincia autónoma de Kosovo y Metohija)",
+    "desde": "2008",
+    "resumen": "Declaró la independencia en 2008 tras la guerra de 1998-99 y la administración de la ONU; Serbia y España, entre otros, no la reconocen. En febrero de 2026 el Parlamento aprobó un nuevo gobierno de Kurti, que sigue integrando y cerrando instituciones paralelas serbias en el norte; la Asociación de municipios de mayoría serbia sigue sin crearse.",
+    "geometria": "NE: Kosovo",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Kosovo parliament backs Albin Kurti-led government (12/02/2026)",
+      "url": "https://www.aljazeera.com/news/2026/2/12/kosovos-parliament-approves-new-govt-ending-yearlong-political-deadlock"
+     },
+     {
+      "titulo": "Wikipedia: Kosovo",
+      "url": "https://en.wikipedia.org/wiki/Kosovo"
+     }
+    ]
+   },
+   {
+    "id": "voivodina",
+    "nombre": "Voivodina",
+    "tipo": "autonoma",
+    "controla": "Provincia autónoma de Voivodina (dentro de Serbia)",
+    "reclama": "",
+    "desde": "1974",
+    "resumen": "Provincia autónoma multiétnica del norte de Serbia, con importante minoría húngara. Tiene parlamento y gobierno propios, sin movimiento secesionista relevante.",
+    "geometria": "ADM1: Syrmia District; ADM1: South Banat District; ADM1: North Banat District; ADM1: North Backa District; ADM1: Central Banat District; ADM1: West Backa District; ADM1: South Backa District",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Vojvodina",
+      "url": "https://en.wikipedia.org/wiki/Vojvodina"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "md",
+  "regiones": [
+   {
+    "id": "transnistria",
+    "nombre": "Transnistria",
+    "tipo": "de-facto",
+    "controla": "República Moldava Pridnestroviana (no reconocida), con tropas rusas (Grupo Operativo de Fuerzas Rusas)",
+    "reclama": "Moldavia",
+    "desde": "1990",
+    "resumen": "Franja al este del Dniéster separada tras la guerra de 1992 y sostenida por Rusia. Desde el corte del tránsito de gas ruso por Ucrania en enero de 2025 vive una crisis energética y económica, recibe gas ruso por vías indirectas y su comercio depende cada vez más de la UE. Chisináu promueve una reintegración gradual; Kaja Kallas afirmó en 2026 que Transnistria no bloqueará la adhesión de Moldavia a la UE.",
+    "geometria": "ADM1: Transnistria; ADM1: Bender",
+    "fuentes": [
+     {
+      "titulo": "OSW: Moldova – a convergence fund instead of a reintegration plan (17/02/2026)",
+      "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-02-17/moldova-a-convergence-fund-instead-a-reintegration-plan"
+     },
+     {
+      "titulo": "CSIS: Transnistria – A Conflict Unfrozen but Not Thawed",
+      "url": "https://www.csis.org/analysis/transnistria-conflict-unfrozen-not-thawed"
+     },
+     {
+      "titulo": "Wikipedia: Transnistria",
+      "url": "https://en.wikipedia.org/wiki/Transnistria"
+     }
+    ]
+   },
+   {
+    "id": "gagauzia",
+    "nombre": "Gagauzia",
+    "tipo": "autonoma",
+    "controla": "Unidad territorial autónoma de Gagauzia (dentro de Moldavia)",
+    "reclama": "",
+    "desde": "1994",
+    "resumen": "Región autónoma túrquica y prorrusa con derecho a autodeterminación si Moldavia perdiera su independencia. La bashkan Evghenia Gutsul fue condenada a 7 años por financiación ilegal (afín a Ilan Shor) y el Tribunal Constitucional recortó competencias electorales en julio de 2026. En las elecciones de finales de noviembre de 2026 ganó el ex fiscal general Alexandr Stoianoglo, que derrotó al candidato socialista prorruso.",
+    "geometria": "ADM1: Gagauzia",
+    "fuentes": [
+     {
+      "titulo": "Meduza: Moldova's former prosecutor general elected governor of Gagauzia (30/11/2026)",
+      "url": "https://meduza.io/en/news/2026/11/30/moldova-s-former-prosecutor-general-elected-governor-of-gagauzia-defeating-candidate-from-pro-russian-party-of-socialists"
+     },
+     {
+      "titulo": "Wikipedia: Gagauzia",
+      "url": "https://en.wikipedia.org/wiki/Gagauzia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ge",
+  "regiones": [
+   {
+    "id": "abjasia",
+    "nombre": "Abjasia",
+    "tipo": "de-facto",
+    "controla": "República de Abjasia (reconocida por Rusia y pocos Estados), con bases militares rusas",
+    "reclama": "Georgia (territorio ocupado por Rusia)",
+    "desde": "1992",
+    "resumen": "Se separó de Georgia en la guerra de 1992-93; Rusia la reconoció tras la guerra de 2008 y mantiene tropas. Georgia y la UE la consideran territorio ocupado por Rusia. En 2026 Moscú aumenta la integración económica, con resistencia local, y en septiembre se votaron allí las elecciones a la Duma rusa.",
+    "geometria": "NE: Abkhazia",
+    "fuentes": [
+     {
+      "titulo": "Moscow Times: Some Georgians think Russia just annexed part of their country (06/2026)",
+      "url": "https://www.themoscowtimes.com/2026/06/23/some-georgians-think-russia-just-annexed-part-of-their-country"
+     },
+     {
+      "titulo": "Consejo de Europa: Consolidated report on the conflict in Georgia (abr-sep 2026)",
+      "url": "https://rm.coe.int/sg-inf-2026-33-georgia-report/48802f2d49"
+     },
+     {
+      "titulo": "Wikipedia: Abkhazia",
+      "url": "https://en.wikipedia.org/wiki/Abkhazia"
+     }
+    ]
+   },
+   {
+    "id": "osetia-del-sur",
+    "nombre": "Osetia del Sur",
+    "tipo": "de-facto",
+    "controla": "República de Osetia del Sur (reconocida por Rusia), con bases militares rusas",
+    "reclama": "Georgia (territorio ocupado por Rusia)",
+    "desde": "1991",
+    "resumen": "Separada de Georgia desde 1991-92 y reconocida por Rusia tras la guerra de agosto de 2008. Está cada vez más integrada en Rusia: en 2026 permitió que ciudadanos rusos ocupen cargos de su administración y Moscú endurece el control financiero. Rusia sigue avanzando la línea de separación ('borderización').",
+    "geometria": "NE: South Ossetia",
+    "fuentes": [
+     {
+      "titulo": "Moscow Times: Some Georgians think Russia just annexed part of their country (06/2026)",
+      "url": "https://www.themoscowtimes.com/2026/06/23/some-georgians-think-russia-just-annexed-part-of-their-country"
+     },
+     {
+      "titulo": "Wikipedia: South Ossetia",
+      "url": "https://en.wikipedia.org/wiki/South_Ossetia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "sy",
+  "regiones": [
+   {
+    "id": "golan-ocupado",
+    "nombre": "Altos del Golán (ocupado)",
+    "tipo": "ocupada",
+    "controla": "Israel (ocupación)",
+    "reclama": "Siria",
+    "desde": "1967",
+    "resumen": "Ocupado por Israel en 1967 y anexionado unilateralmente en 1981, anexión declarada nula por la resolución 497 del Consejo de Seguridad. Israel amplía los asentamientos; solo EE. UU. reconoce la anexión.",
+    "geometria": "NE: Golan Heights",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Israeli-occupied territories – Golan Heights",
+      "url": "https://en.wikipedia.org/wiki/Golan_Heights"
+     },
+     {
+      "titulo": "ONU: Resolución 497 (1981)",
+      "url": "https://undocs.org/S/RES/497(1981)"
+     }
+    ]
+   },
+   {
+    "id": "sur-de-siria-ocupado",
+    "nombre": "Zona de separación y sur de Siria (Quneitra, Hermón)",
+    "tipo": "ocupada",
+    "controla": "Israel (ocupación)",
+    "reclama": "Siria",
+    "desde": "2024",
+    "resumen": "Tras la caída de Assad en diciembre de 2024, Israel declaró nulo el acuerdo de 1974, invadió la zona de separación de la ONU y el monte Hermón. En 2026 controla unos 235 km² dentro de la zona, tiene al menos nueve bases y puestos en Quneitra y Daraa (algunos fuera de la zona) y realiza incursiones casi diarias, detenciones y arrasamiento de tierras; las negociaciones de seguridad con el gobierno de al-Sharaa no han producido retirada.",
+    "geometria": "zona: siria/israel; menos NE: Golan Heights",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Israel redrawing the Syrian border under the guise of security",
+      "url": "https://acleddata.com/expert-comment/israel-redrawing-syrian-border-under-guise-security"
+     },
+     {
+      "titulo": "Al Jazeera: Israel carries out military incursion into Syria's Quneitra (26/02/2026)",
+      "url": "https://www.aljazeera.com/news/2026/2/26/israel-carries-out-military-incursion-into-syrias-quneitra-in-the-golan"
+     },
+     {
+      "titulo": "Syria Direct: Israel's occupation of southern Syria persists",
+      "url": "https://syriadirect.org/israels-occupation-of-southern-syria-persists-nearly-a-year-on/"
+     }
+    ]
+   },
+   {
+    "id": "sweida",
+    "nombre": "Sweida (As-Suwayda)",
+    "tipo": "grupos-armados",
+    "controla": "Facciones drusas (Guardia Nacional y Consejo Jurídico Supremo del jeque Hikmat al-Hijri)",
+    "reclama": "Siria (gobierno de Ahmed al-Sharaa)",
+    "desde": "2025",
+    "resumen": "Tras los enfrentamientos de julio de 2025 entre drusos, beduinos y fuerzas gubernamentales, y los bombardeos israelíes, la provincia quedó fuera del control de Damasco. Al-Hijri creó en agosto de 2025 un órgano de gobierno propio y pide la 'independencia' con apoyo de Israel, aunque otros sectores drusos defienden la unidad de Siria. A 2026 no hay acuerdo que restablezca la autoridad estatal.",
+    "geometria": "ADM1: As-Sweida",
+    "fuentes": [
+     {
+      "titulo": "EUAA: Druze armed groups controlling Sweida",
+      "url": "https://www.euaa.europa.eu/syria-security-situation/124-druze-armed-groups-controlling-sweida"
+     },
+     {
+      "titulo": "The National: Syria's fragile unity faces new test in Sweida (08/02/2026)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/02/08/syrias-fragile-unity-faces-a-new-test-in-sweidas-druze-heartland"
+     },
+     {
+      "titulo": "Asharq Al-Awsat: Al-Hijri renews call for Sweida's independence",
+      "url": "https://english.aawsat.com/node/5295735"
+     }
+    ]
+   },
+   {
+    "id": "noreste-kurdo",
+    "nombre": "Noreste de Siria (antigua Administración Autónoma / Rojava)",
+    "tipo": "autonoma",
+    "controla": "Gobierno sirio (integración en curso de las instituciones de la antigua Administración Autónoma)",
+    "reclama": "",
+    "desde": "2026",
+    "resumen": "Una ofensiva del gobierno en enero de 2026 recuperó cerca del 80 % del territorio de las FDS; el acuerdo del 30 de enero pactó la integración militar y civil. Las FDS anunciaron su disolución el 25 de agosto de 2026 al fusionarse con el ejército sirio, y las instituciones civiles se transfieren a los ministerios. Persisten dudas sobre la cohesión real y sobre el grado de autogobierno local en las zonas kurdas (Hasaka, Qamishli, Kobani).",
+    "geometria": "ADM1: Al-Hasakeh",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Kurdish-led SDF agrees integration with Syrian government forces (30/01/2026)",
+      "url": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"
+     },
+     {
+      "titulo": "Al Jazeera: Kurdish-led SDF announces dissolution after merging with Syria's military (25/08/2026)",
+      "url": "https://aljazeera.com/news/2026/8/25/kurdish-led-forces-in-syria-dissolve-after-merging-with-the-army"
+     },
+     {
+      "titulo": "EUAA: Developments in the relationship between the transitional government and SDF",
+      "url": "https://www.euaa.europa.eu/syria-country-focus/113-developments-relationship-between-transitional-government-and-sdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "lb",
+  "regiones": [
+   {
+    "id": "sur-del-libano-ocupado",
+    "nombre": "Sur del Líbano (posiciones ocupadas por Israel)",
+    "tipo": "ocupada",
+    "controla": "Israel (ocupación)",
+    "reclama": "Líbano",
+    "desde": "2024",
+    "resumen": "Pese al alto el fuego de noviembre de 2024, Israel no se retiró: mantuvo cinco posiciones, luego amplió una 'zona tampón' y en abril de 2026 proclamó una 'línea amarilla' en el sur, con unas 23 nuevas posiciones según fuentes libanesas. Desde julio de 2026, en un marco trilateral con mediación de EE. UU., se ha retirado de algunas aldeas ('zonas piloto') a favor del ejército libanés, pero conserva las alturas y sigue atacando y demoliendo casas.",
+    "geometria": "zona: libano/israel",
+    "fuentes": [
+     {
+      "titulo": "The National: A year after the deadline to withdraw, Israel beds down in southern Lebanon (01/02/2026)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/02/01/israel-beds-down-in-south-lebanon-a-year-after-deadline-to-withdraw"
+     },
+     {
+      "titulo": "Al Jazeera: Lebanon's military starts 'pilot zone' takeover in south (20/07/2026)",
+      "url": "https://www.aljazeera.com/news/2026/7/20/lebanons-military-starts-pilot-zone-takeover-in-south"
+     },
+     {
+      "titulo": "The National: Lebanese army says Israel obstructing pilot zone scheme (27/07/2026)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/07/27/lebanese-army-says-israel-obstructing-implementation-of-pilot-zone-scheme/"
+     }
+    ]
+   },
+   {
+    "id": "granjas-de-shebaa",
+    "nombre": "Granjas de Shebaa y colinas de Kfarshouba",
+    "tipo": "ocupada",
+    "controla": "Israel (ocupación)",
+    "reclama": "Líbano (la ONU las considera parte del Golán sirio ocupado)",
+    "desde": "1967",
+    "resumen": "Pequeña zona ocupada por Israel en 1967 que el Líbano reclama como propia; la ONU las trata como territorio sirio ocupado pendiente de demarcación entre Siria y Líbano. Israel no se retiró de ellas en 2000.",
+    "geometria": "NE: Shebaa Farms",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Shebaa Farms",
+      "url": "https://en.wikipedia.org/wiki/Shebaa_Farms"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ps",
+  "regiones": [
+   {
+    "id": "gaza",
+    "nombre": "Franja de Gaza",
+    "tipo": "ocupada",
+    "controla": "Israel (ocupación militar de cerca de dos tercios); el resto, bajo administración palestina en ruinas",
+    "reclama": "Estado de Palestina",
+    "desde": "1967",
+    "resumen": "Tras dos años de genocidio, el alto el fuego de octubre de 2025 dejó al ejército israelí tras la 'línea amarilla' con cerca del 53 % de la Franja. Israel ha ido empujando esa línea: según OCHA la zona restringida llegaba al 64,9 % en junio de 2026, a la que se suma una 'línea naranja', y en octubre de 2026 casi dos tercios de Gaza estaban bajo control militar israelí o con acceso restringido. Más de dos millones de personas se hacinan en el resto.",
+    "geometria": "ADM1: Gaza",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Maps show how Israel's 'Yellow Line' keeps squeezing Palestinians in Gaza (12/10/2026)",
+      "url": "https://aljazeera.com/news/2026/10/12/maps-show-how-israels-yellow-line-keeps-squeezing-palestinians-in-gaza"
+     },
+     {
+      "titulo": "NPR: 9 months into a ceasefire, Israel now controls nearly 70% of Gaza (10/07/2026)",
+      "url": "https://www.npr.org/2026/07/10/nx-s1-5887357/israel-gaza-war-trump-ceasefire-military-control"
+     },
+     {
+      "titulo": "Al Jazeera: 'Creeping death': Israel weaponises 'Yellow Line' to annex Gaza (22/07/2026)",
+      "url": "https://www.aljazeera.com/news/2026/7/22/creeping-death-israel-weaponises-yellow-line-to-annex-gaza"
+     }
+    ]
+   },
+   {
+    "id": "cisjordania",
+    "nombre": "Cisjordania",
+    "tipo": "ocupada",
+    "controla": "Israel (ocupación militar y colonias); la Autoridad Palestina administra las Áreas A y B",
+    "reclama": "Estado de Palestina",
+    "desde": "1967",
+    "resumen": "Ocupada desde 1967. Israel controla totalmente el Área C (alrededor del 60 %), donde están las colonias ilegales según el derecho internacional; la Corte Internacional de Justicia declaró ilegal la ocupación en su opinión consultiva de julio de 2024. La violencia de colonos y del ejército y la expansión de asentamientos se han intensificado desde 2023.",
+    "geometria": "ADM1: West Bank; menos NE: East Jerusalem",
+    "fuentes": [
+     {
+      "titulo": "CIJ: Opinión consultiva sobre las políticas y prácticas de Israel en el Territorio Palestino Ocupado (19/07/2024)",
+      "url": "https://www.icj-cij.org/case/186"
+     },
+     {
+      "titulo": "Wikipedia: Israeli occupation of the West Bank",
+      "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_West_Bank"
+     }
+    ]
+   },
+   {
+    "id": "jerusalen-este",
+    "nombre": "Jerusalén Este",
+    "tipo": "ocupada",
+    "controla": "Israel (ocupación y anexión ilegal)",
+    "reclama": "Estado de Palestina (capital)",
+    "desde": "1967",
+    "resumen": "Ocupada en 1967 y anexionada por Israel en 1980, anexión declarada nula por la resolución 478 del Consejo de Seguridad. Palestina la reclama como capital; continúan los desalojos y la expansión de colonias.",
+    "geometria": "NE: East Jerusalem",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: East Jerusalem",
+      "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "il",
+  "regiones": [
+   {
+    "id": "territorios-palestinos-ocupados",
+    "nombre": "Territorios palestinos ocupados",
+    "tipo": "ocupa",
+    "controla": "Israel (ocupación)",
+    "reclama": "Estado de Palestina",
+    "desde": "1967",
+    "resumen": "Cisjordania, Jerusalén Este y Gaza, ocupadas desde 1967. La CIJ declaró ilegal la ocupación en 2024. En 2026 Israel controla cerca de dos tercios de Gaza más allá de la 'línea amarilla' del alto el fuego y sigue expandiendo colonias en Cisjordania.",
+    "geometria": "NE: Gaza; NE: West Bank; NE: East Jerusalem",
+    "fuentes": [
+     {
+      "titulo": "CIJ: Opinión consultiva sobre el Territorio Palestino Ocupado (2024)",
+      "url": "https://www.icj-cij.org/case/186"
+     },
+     {
+      "titulo": "Al Jazeera: Maps show how Israel's 'Yellow Line' keeps squeezing Palestinians in Gaza (12/10/2026)",
+      "url": "https://aljazeera.com/news/2026/10/12/maps-show-how-israels-yellow-line-keeps-squeezing-palestinians-in-gaza"
+     }
+    ]
+   },
+   {
+    "id": "golan-sirio-ocupado",
+    "nombre": "Altos del Golán (sirio, ocupado)",
+    "tipo": "ocupa",
+    "controla": "Israel (ocupación)",
+    "reclama": "Siria",
+    "desde": "1967",
+    "resumen": "Territorio sirio ocupado en 1967 y anexionado en 1981 contra la resolución 497 de la ONU. Desde diciembre de 2024 Israel ocupa además la zona de separación y partes del sur de Siria.",
+    "geometria": "NE: Golan Heights",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Golan Heights",
+      "url": "https://en.wikipedia.org/wiki/Golan_Heights"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "eg",
+  "regiones": [
+   {
+    "id": "triangulo-de-halaib",
+    "nombre": "Triángulo de Halaib",
+    "tipo": "disputada",
+    "controla": "Egipto",
+    "reclama": "Sudán",
+    "desde": "1958",
+    "resumen": "Territorio en la costa del mar Rojo reclamado por Egipto y Sudán por las diferencias entre la frontera política de 1899 y la administrativa de 1902. Egipto lo controla y administra de hecho desde mediados de los noventa.",
+    "geometria": "NE: Halayib Triangle",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Halaib Triangle",
+      "url": "https://en.wikipedia.org/wiki/Hala%27ib_Triangle"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ly",
+  "regiones": [
+   {
+    "id": "este-y-sur-de-libia",
+    "nombre": "Este y sur de Libia (Cirenaica y Fezán)",
+    "tipo": "de-facto",
+    "controla": "Ejército Nacional Libio de Jalifa Haftar y gobierno paralelo del este (Cámara de Representantes)",
+    "reclama": "Gobierno de Unidad Nacional de Trípoli (Dbeibah), reconocido por la ONU",
+    "desde": "2014",
+    "resumen": "Libia sigue dividida entre el gobierno de Trípoli de Abdulhamid Dbeibah y el este controlado por la familia Haftar, que domina también Sirte, Jufra y gran parte del sur. En 2026 hubo conversaciones de unificación militar y un posible pacto de reparto de poder respaldado por EE. UU. que daría a Saddam Haftar la Presidencia; a finales de noviembre de 2026 no había acuerdo firmado.",
+    "geometria": "zona: libia/lna",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Libya rivals test a new path towards unity (21/08/2026)",
+      "url": "https://www.aljazeera.com/economy/2026/8/21/libya-rivals-test-a-new-path-towards-unity-15-years-after-gadaffi-overthrow"
+     },
+     {
+      "titulo": "The National: Libya's rival militaries hold landmark unification talks (13/07/2026)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/07/13/libyas-rival-militaries-hold-landmark-unification-talks-on-home-soil/"
+     },
+     {
+      "titulo": "Wikipedia: Libyan civil war (2014–2020) y división posterior",
+      "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014%E2%80%932020)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "tn",
+  "regiones": []
+ },
+ {
+  "iso": "dz",
+  "regiones": [
+   {
+    "id": "cabilia",
+    "nombre": "Cabilia",
+    "tipo": "independentista",
+    "controla": "Argelia",
+    "reclama": "",
+    "desde": "2025",
+    "resumen": "Región bereber con fuerte identidad propia. El MAK de Ferhat Mehenni, en el exilio y declarado organización terrorista por Argelia en 2021, proclamó simbólicamente en París el 14 de diciembre de 2025 una 'República Federal de Cabilia', sin reconocimiento internacional. Argelia reprime el movimiento y el apoyo real en la región es difícil de medir.",
+    "geometria": "ADM1: Tizi Ouzou; ADM1: Bejaia; ADM1: Bouira",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Movement for the Self-Determination of Kabylie",
+      "url": "https://en.wikipedia.org/wiki/Movement_for_the_Self-Determination_of_Kabylie"
+     },
+     {
+      "titulo": "APA News: Kabyle movement unilaterally proclaims independence in Paris",
+      "url": "https://apanews.net/kabyle-movement-unilaterally-proclaims-independence-in-paris/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ma",
+  "regiones": [
+   {
+    "id": "sahara-occidental",
+    "nombre": "Sáhara Occidental",
+    "tipo": "ocupada",
+    "controla": "Marruecos (ocupación de cerca del 80 % al oeste del muro); el Frente Polisario controla la franja oriental",
+    "reclama": "República Árabe Saharaui Democrática / Frente Polisario",
+    "desde": "1975",
+    "resumen": "Territorio no autónomo según la ONU, ocupado por Marruecos desde la Marcha Verde de 1975; el Polisario reanudó la guerra en 2020. La resolución 2797 del Consejo de Seguridad (31/10/2025) sitúa el plan de autonomía marroquí como base de negociación; en el primer trimestre de 2026 hubo rondas impulsadas por EE. UU. en Washington y Madrid. El Polisario y Argelia insisten en el derecho a la autodeterminación y no hay acuerdo.",
+    "geometria": "NE: W. Sahara",
+    "fuentes": [
+     {
+      "titulo": "Africanews: US hosts new Western Sahara talks amid deep divergences (23/02/2026)",
+      "url": "https://www.africanews.com/2026/02/23/us-hosts-new-western-sahara-talks-amid-deep-divergences/"
+     },
+     {
+      "titulo": "The New Arab: Sahara autonomy plan revealed after Morocco-Polisario meeting",
+      "url": "https://www.newarab.com/news/sahara-autonomy-plan-revealed-after-morocco-polisario-meeting"
+     },
+     {
+      "titulo": "Wikipedia: Western Sahara",
+      "url": "https://en.wikipedia.org/wiki/Western_Sahara"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "iq",
+  "regiones": [
+   {
+    "id": "kurdistan-iraqui",
+    "nombre": "Kurdistán iraquí",
+    "tipo": "autonoma",
+    "controla": "Gobierno Regional del Kurdistán (KRG), dominado por el PDK (Barzani) y la UPK (Talabani)",
+    "reclama": "",
+    "desde": "1992",
+    "resumen": "Región federal autónoma reconocida por la Constitución de 2005, con parlamento, gobierno y fuerzas peshmerga propias; votó la independencia en el referéndum de 2017, sin efecto. Tras las elecciones de octubre de 2024, el décimo gabinete seguía sin formarse a finales de 2026 por el bloqueo entre PDK y UPK, con Masrour Barzani en funciones.",
+    "geometria": "ADM1: Erbil; ADM1: Dohuk; ADM1: Al-Sulaimaniyah",
+    "fuentes": [
+     {
+      "titulo": "Shafaq News: Qubad Talabani expects new Kurdistan government this autumn",
+      "url": "https://www.shafaq.com/en/Kurdistan/Qubad-Talabani-expects-new-Kurdistan-government-this-autumn"
+     },
+     {
+      "titulo": "Wikipedia: Kurdistan Region",
+      "url": "https://en.wikipedia.org/wiki/Kurdistan_Region"
+     }
+    ]
+   },
+   {
+    "id": "territorios-disputados-iraq",
+    "nombre": "Territorios disputados (Kirkuk, Sinjar, llanura de Nínive, Jánaqin)",
+    "tipo": "disputada",
+    "controla": "Gobierno federal de Irak (desde 2017)",
+    "reclama": "Gobierno Regional del Kurdistán",
+    "desde": "2003",
+    "resumen": "Zonas multiétnicas reclamadas por Bagdad y Erbil cuyo estatus debía resolverse con el artículo 140 de la Constitución, nunca aplicado. Bagdad las recuperó tras el referéndum kurdo de 2017; en Sinjar siguen presentes milicias yazidíes afines al PKK.",
+    "geometria": "ADM1: Kirkuk; ADM2: Sinjar; ADM2: Al-Hamdaniya; ADM2: Al-Shikhan; ADM2: Makhmour; ADM2: Khanaqin; ADM2: Tooz Khurmato",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Disputed territories of Northern Iraq",
+      "url": "https://en.wikipedia.org/wiki/Disputed_territories_of_Northern_Iraq"
+     }
+    ]
+   },
+   {
+    "id": "bases-turcas-norte-irak",
+    "nombre": "Franja fronteriza con bases turcas (norte de Duhok)",
+    "tipo": "ocupada",
+    "controla": "Turquía (decenas de bases y puestos militares)",
+    "reclama": "Irak",
+    "desde": "2019",
+    "resumen": "Desde las operaciones Garra (2019-2022) Turquía mantiene una red de bases en la franja montañosa fronteriza de Duhok y una base en Bashiqa, contra la voluntad declarada de Bagdad. Su futuro depende del desarme del PKK pactado en 2025-2026; no consta retirada a diciembre de 2026.",
+    "geometria": "zona: irak/turquia",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Turkish military operations in Iraqi Kurdistan / Operation Claw-Lock",
+      "url": "https://en.wikipedia.org/wiki/Operation_Claw-Lock"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ir",
+  "regiones": [
+   {
+    "id": "kurdistan-irani",
+    "nombre": "Kurdistán iraní",
+    "tipo": "independentista",
+    "controla": "Irán",
+    "reclama": "",
+    "desde": "1979",
+    "resumen": "Región de mayoría kurda con partidos armados en el exilio en Irak (PDKI, Komala, PJAK), que en febrero de 2026 formaron una coalición. Durante la guerra de EE. UU. e Israel contra Irán, iniciada el 28 de febrero de 2026, Teherán militarizó la zona, endureció la represión y bombardeó bases kurdas en Irak; ha habido ataques contra la Guardia Revolucionaria.",
+    "geometria": "ADM1: Kurdistan; ADM1: Kermanshah; ADM1: West Azerbaijan; ADM1: Ilam",
+    "fuentes": [
+     {
+      "titulo": "GOV.UK: Country bulletin Iran – Kurds and Kurdish political groups (mayo 2026)",
+      "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-bulletin-iran-kurds-and-kurdish-political-groups-may-2026-accessible"
+     },
+     {
+      "titulo": "Al-Monitor: Iran tightens wartime crackdown across Kurdish, Baluch ethnic regions (05/2026)",
+      "url": "https://www.al-monitor.com/originals/2026/05/iran-tightens-wartime-crackdown-across-kurdish-baluch-ethnic-regions"
+     }
+    ]
+   },
+   {
+    "id": "baluchistan-irani",
+    "nombre": "Sistán y Baluchistán",
+    "tipo": "independentista",
+    "controla": "Irán",
+    "reclama": "",
+    "desde": "2005",
+    "resumen": "Provincia de mayoría baluche y suní, la más pobre de Irán, con insurgencia armada (Jaish al-Adl y otros). En diciembre de 2025 cuatro grupos se unieron en el Frente Popular de Combatientes (Mobarizoun); la insurgencia y la represión se han intensificado durante la guerra de 2026.",
+    "geometria": "ADM1: Sistan and Baluchestan",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: The domestic armed threat facing Iran (07/09/2026)",
+      "url": "https://www.aljazeera.com/news/2026/9/7/the-domestic-armed-threat-facing-iran"
+     },
+     {
+      "titulo": "Al-Monitor: Iran tightens wartime crackdown across Kurdish, Baluch ethnic regions (05/2026)",
+      "url": "https://www.al-monitor.com/originals/2026/05/iran-tightens-wartime-crackdown-across-kurdish-baluch-ethnic-regions"
+     }
+    ]
+   },
+   {
+    "id": "juzestan",
+    "nombre": "Juzestán (Al-Ahwaz)",
+    "tipo": "independentista",
+    "controla": "Irán",
+    "reclama": "",
+    "desde": "1925",
+    "resumen": "Provincia petrolera con gran población árabe; grupos separatistas árabes ahwazíes, algunos armados, reclaman autonomía o independencia. Su peso es menor que el kurdo o el baluche y sufren fuerte represión.",
+    "geometria": "ADM1: Khuzestan",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Arab separatism in Khuzestan",
+      "url": "https://en.wikipedia.org/wiki/Arab_separatism_in_Khuzestan"
+     }
+    ]
+   },
+   {
+    "id": "tunb-y-abu-musa",
+    "nombre": "Islas Tunb Mayor, Tunb Menor y Abu Musa",
+    "tipo": "disputada",
+    "controla": "Irán",
+    "reclama": "Emiratos Árabes Unidos",
+    "desde": "1971",
+    "resumen": "Islas estratégicas en la entrada del estrecho de Ormuz tomadas por Irán en 1971, justo antes de la independencia de los EAU, que las reclaman con el apoyo del Consejo de Cooperación del Golfo y de la Liga Árabe.",
+    "geometria": "punto: 26.26,55.30; punto: 26.24,55.14; punto: 25.87,55.03",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Abu Musa and the Tunbs",
+      "url": "https://en.wikipedia.org/wiki/Abu_Musa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "jo",
+  "regiones": []
+ },
+ {
+  "iso": "sa",
+  "regiones": []
+ },
+ {
+  "iso": "ye",
+  "regiones": [
+   {
+    "id": "norte-huti",
+    "nombre": "Norte de Yemen (zona hutí)",
+    "tipo": "de-facto",
+    "controla": "Ansarolá (hutíes), gobierno de Saná",
+    "reclama": "Gobierno reconocido internacionalmente (Consejo de Liderazgo Presidencial), respaldado por Arabia Saudí",
+    "desde": "2014",
+    "resumen": "Los hutíes controlan Saná y la mayor parte del noroeste, donde vive la mayoría de la población. En 2026 reanudaron la guerra contra el gobierno y los ataques en el mar Rojo tras la guerra de EE. UU. contra Irán, y en septiembre tomaron Mocha y buena parte de la costa del mar Rojo hasta Bab el-Mandeb.",
+    "geometria": "zona: yemen/hutis",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Yemen – maps show 10 years of changing control (20/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control"
+     },
+     {
+      "titulo": "Al Jazeera: Houthis control key shipping route after gains along Yemen's Red Sea coast (11/09/2026)",
+      "url": "https://www.aljazeera.com/news/2026/9/11/houthis-take-control-of-yemens-red-sea-coast-key-shipping-route"
+     }
+    ]
+   },
+   {
+    "id": "sur-de-yemen",
+    "nombre": "Sur de Yemen",
+    "tipo": "independentista",
+    "controla": "Gobierno reconocido (Consejo de Liderazgo Presidencial) y fuerzas respaldadas por Arabia Saudí",
+    "reclama": "",
+    "desde": "2017",
+    "resumen": "El Consejo de Transición del Sur (STC), separatista y apoyado por los EAU, tomó en diciembre de 2025 Hadramaut, Mahra y el palacio presidencial de Adén, pero fuerzas respaldadas por Arabia Saudí recuperaron el sur y su líder Aidarous al-Zubaidi huyó a los EAU. El 9 de enero de 2026 se anunció en Riad la disolución del STC, que sus portavoces en el exterior rechazan; el sentimiento secesionista persiste con manifestaciones.",
+    "geometria": "ADM1: ‘Adan Governorate; ADM1: Lahij Governorate; ADM1: Ad Dali' Governorate; ADM1: Abyan Governorate; ADM1: Shabwah Governorate; ADM1: Hadhramaut; ADM1: Al Mahrah Governorate; ADM1: Socotra",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Yemeni southern separatists in Riyadh announce disputed disbanding of STC (09/01/2026)",
+      "url": "https://aljazeera.com/news/2026/1/9/yemens-separatist-southern-transitional-council-announces-its-dissolution"
+     },
+     {
+      "titulo": "Stimson Center: Saudi Arabia takes full control of Yemen's south",
+      "url": "https://www.stimson.org/2026/saudi-arabia-takes-full-control-of-yemens-south/"
+     },
+     {
+      "titulo": "Wikipedia: Southern Movement",
+      "url": "https://en.wikipedia.org/wiki/Southern_Movement"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "om",
+  "regiones": []
+ },
+ {
+  "iso": "ae",
+  "regiones": []
+ },
+ {
+  "iso": "qa",
+  "regiones": []
+ },
+ {
+  "iso": "bh",
+  "regiones": []
+ },
+ {
+  "iso": "kw",
+  "regiones": []
+ }
+]

@@ -4,3 +4,4 @@ public/data/live
 .superpowers
 herramientas/zonas/z
 __pycache__
+.venv

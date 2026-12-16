@@ -25,7 +25,7 @@ bajar(NE + 'ne_10m_admin_0_disputed_areas.geojson', 'z/ne_disp.geojson')
 
 # Límites administrativos de geoBoundaries (CC BY 4.0), versión simplificada.
 for iso, niveles in {'SDN': [1, 2], 'MMR': [1, 2, 3], 'MLI': [1, 2], 'BFA': [1, 2], 'NER': [1, 2], 'COD': [1, 2], 'YEM': [1, 2], 'SYR': [1, 2],
-                     'HTI': [1, 2, 3], 'SOM': [1, 2], 'NGA': [1, 2], 'LBN': [1, 2], 'LBY': [1], 'IRQ': [1, 2], 'UKR': [1], 'PSE': [1]}.items():
+                     'HTI': [1, 2, 3], 'SOM': [1, 2], 'NGA': [1, 2], 'LBN': [1, 2], 'LBY': [1], 'IRQ': [1, 2], 'UKR': [1], 'PSE': [1, 2]}.items():
     for n in niveles:
         destino = f'z/gb/{iso}-ADM{n}.geojson'
         if os.path.exists(destino):

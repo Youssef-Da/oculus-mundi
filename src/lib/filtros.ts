@@ -49,14 +49,18 @@ export function ordenarConflictos(cs: Conflicto[]): Conflicto[] {
 
 export type Resultado =
   | { tipo: "conflicto"; etiqueta: string; id: string }
+  | { tipo: "pais"; etiqueta: string; id: string }
   | { tipo: "lugar"; etiqueta: string; lon: number; lat: number };
 
 const normal = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 
-export function buscar(q: string, cs: Conflicto[], evs: Evento[], max = 8): Resultado[] {
+export function buscar(q: string, cs: Conflicto[], evs: Evento[], max = 8, paises: { iso: string; nombre: string; regiones: { nombre: string }[] }[] = []): Resultado[] {
   const t = normal(q.trim());
   if (t.length < 2) return [];
   const out: Resultado[] = [];
+  for (const p of paises) {
+    if ([p.nombre, ...p.regiones.map((r) => r.nombre)].some((x) => normal(x).includes(t))) out.push({ tipo: "pais", etiqueta: p.nombre, id: p.iso });
+  }
   for (const c of cs) {
     if ([c.nombre, ...c.paises].some((x) => normal(x).includes(t))) out.push({ tipo: "conflicto", etiqueta: c.nombre, id: c.id });
   }

@@ -1,0 +1,1055 @@
+[
+ {
+  "iso": "tr",
+  "nombre": "Turquía",
+  "sistema": "República presidencialista",
+  "resumen": "Gobierna el presidente Recep Tayyip Erdoğan (AKP), con mayoría parlamentaria de la Alianza Popular (AKP + MHP). En febrero de 2026 sustituyó a los ministros de Interior y Justicia; el nuevo ministro de Justicia, Akın Gürlek, era el fiscal jefe de Estambul que dirigió causas contra la oposición. Próximas elecciones generales previstas para 2028.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Recep Tayyip Erdoğan",
+    "partido": "AKP (Partido de la Justicia y el Desarrollo)",
+    "ideologia": "Conservadurismo islamista, nacionalismo",
+    "desde": "2014-08-28",
+    "wiki": "es:Recep Tayyip Erdoğan",
+    "info": "Fue primer ministro de 2003 a 2014; desde 2018 el sistema es presidencialista y concentra la jefatura del Estado y del Gobierno."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Cevdet Yılmaz",
+    "partido": "AKP",
+    "ideologia": "Conservadurismo",
+    "desde": "2023-06-04",
+    "wiki": "es:Cevdet Yılmaz"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Hakan Fidan",
+    "partido": "AKP",
+    "ideologia": "Conservadurismo",
+    "desde": "2023-06-04",
+    "wiki": "en:Hakan Fidan",
+    "info": "Exjefe de la inteligencia turca (MİT) entre 2010 y 2023."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Yaşar Güler",
+    "partido": "Independiente",
+    "ideologia": "Militar de carrera",
+    "desde": "2023-06-04",
+    "wiki": "en:Yaşar Güler",
+    "info": "Exjefe del Estado Mayor General."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Mustafa Çiftçi",
+    "partido": "Independiente",
+    "ideologia": "Alto funcionario (exgobernador de Erzurum)",
+    "desde": "2026-02-11",
+    "wiki": "en:Mustafa Çiftçi",
+    "info": "Sustituyó a Ali Yerlikaya en la remodelación de febrero de 2026."
+   },
+   {
+    "cargo": "Ministro de Hacienda y Tesoro",
+    "nombre": "Mehmet Şimşek",
+    "partido": "AKP",
+    "ideologia": "Liberalismo económico",
+    "desde": "2023-06-04",
+    "wiki": "en:Mehmet Şimşek"
+   },
+   {
+    "cargo": "Ministro de Justicia",
+    "nombre": "Akın Gürlek",
+    "partido": "Independiente",
+    "ideologia": "Fiscal (exfiscal jefe de Estambul)",
+    "desde": "2026-02-11",
+    "wiki": "en:Akın Gürlek",
+    "info": "Su nombramiento provocó una pelea en el Parlamento por su papel en los juicios contra la oposición."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet Erdoğan V",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_Erdo%C4%9Fan_V"
+   },
+   {
+    "titulo": "Al-Monitor: Turkey's Erdogan appoints new justice and interior ministers (feb. 2026)",
+    "url": "https://www.al-monitor.com/originals/2026/02/turkeys-erdogan-appoints-new-justice-and-interior-ministers"
+   },
+   {
+    "titulo": "The New Arab: Erdogan replaces justice and interior ministers",
+    "url": "https://www.newarab.com/news/turkeys-erdogan-replaces-justice-and-interior-ministers"
+   }
+  ]
+ },
+ {
+  "iso": "sy",
+  "nombre": "Siria",
+  "sistema": "República presidencialista (transición)",
+  "resumen": "Gobierno de transición del presidente Ahmed al-Sharaa, sin primer ministro (cargo suprimido en marzo de 2025). La Declaración Constitucional de marzo de 2025 fija un periodo de transición de cinco años (2025-2030). En 2026 hubo remodelaciones parciales (mayo, octubre, noviembre y diciembre) y en julio se reorganizó la cúpula de seguridad bajo el ministro del Interior.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Ahmed al-Sharaa",
+    "partido": "Sin partido",
+    "ideologia": "Islamismo suní conservador; nacionalismo sirio",
+    "desde": "2025-01-29",
+    "wiki": "es:Ahmed al-Charaa",
+    "info": "Líder de la ofensiva que derrocó a Bashar al-Asad en diciembre de 2024; preside el gobierno de transición formado el 29 de marzo de 2025."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Expatriados",
+    "nombre": "Asaad al-Shaibani",
+    "partido": "Sin partido",
+    "ideologia": "Islamismo conservador",
+    "desde": "2024-12-21",
+    "wiki": "es:Asaad al-Shaibani"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Murhaf Abu Qasra",
+    "partido": "Sin partido",
+    "ideologia": "Militar",
+    "desde": "2024-12-21",
+    "wiki": "en:Murhaf Abu Qasra",
+    "info": "Exjefe militar de Hayat Tahrir al-Sham; dirige la integración de las facciones en el nuevo ejército."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Anas Khattab",
+    "partido": "Sin partido",
+    "ideologia": "Islamismo conservador",
+    "desde": "2025-03-29",
+    "wiki": "en:Anas Khattab",
+    "info": "Desde julio de 2026 también dirige la Oficina de Seguridad Nacional, de la que depende la Inteligencia General."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Mohammed Yisr Barnieh",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (economista)",
+    "desde": "2025-03-29",
+    "wiki": "en:Mohammed Yisr Barnieh"
+   },
+   {
+    "cargo": "Ministro de Economía",
+    "nombre": "Ahmad Rawad Ramadan",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-11-05",
+    "info": "Sustituyó a Mohammad Nidal al-Shaar."
+   },
+   {
+    "cargo": "Ministro de Energía",
+    "nombre": "Mohammed al-Bashir",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-03-29",
+    "wiki": "es:Mohamed al-Bashir",
+    "info": "Fue primer ministro del gobierno provisional entre diciembre de 2024 y marzo de 2025."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Syrian transitional government",
+    "url": "https://en.wikipedia.org/wiki/Syrian_transitional_government"
+   },
+   {
+    "titulo": "Al Jazeera: Syria sees first government reshuffle since al-Assad's ouster (mayo 2026)",
+    "url": "https://www.aljazeera.com/news/2026/5/10/syria-sees-first-government-reshuffle-since-al-assads-ouster-state-media"
+   },
+   {
+    "titulo": "Al Jazeera: Syria's Al-Sharaa reshuffles security and intelligence leadership (julio 2026)",
+    "url": "https://www.aljazeera.com/news/2026/7/19/syrias-al-sharaa-reshuffles-security-and-intelligence-leadership"
+   }
+  ]
+ },
+ {
+  "iso": "lb",
+  "nombre": "Líbano",
+  "sistema": "República parlamentaria confesional",
+  "resumen": "Presidente Joseph Aoun y gobierno del primer ministro Nawaf Salam (24 ministros con reparto confesional, formado en febrero de 2025). Tras la reanudación de la guerra entre Israel y Hezbolá, el Parlamento aplazó el 9 de marzo de 2026 las legislativas de mayo de 2026 dos años, hasta 2028.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Joseph Aoun",
+    "partido": "Independiente",
+    "ideologia": "Independiente (excomandante del ejército)",
+    "desde": "2025-01-09",
+    "wiki": "es:Joseph Aoun",
+    "info": "Elegido por el Parlamento tras más de dos años de vacío presidencial; por el sistema confesional, el presidente es cristiano maronita."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Nawaf Salam",
+    "partido": "Independiente",
+    "ideologia": "Reformismo, independiente",
+    "desde": "2025-02-08",
+    "wiki": "es:Nawaf Salam",
+    "info": "Expresidente de la Corte Internacional de Justicia; su gobierno prohibió en 2026 la actividad militar de Hezbolá."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro",
+    "nombre": "Tarek Mitri",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2025-02-08",
+    "wiki": "es:Tarek Mitri"
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Emigrantes",
+    "nombre": "Youssef Rajji",
+    "partido": "Fuerzas Libanesas",
+    "ideologia": "Derecha cristiana",
+    "desde": "2025-02-08",
+    "wiki": "en:Youssef Rajji"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Michel Menassa",
+    "partido": "Independiente",
+    "ideologia": "Militar retirado",
+    "desde": "2025-02-08",
+    "wiki": "en:Michel Menassa"
+   },
+   {
+    "cargo": "Ministro del Interior y Municipios",
+    "nombre": "Ahmad al-Hajjar",
+    "partido": "Independiente",
+    "ideologia": "General de brigada retirado",
+    "desde": "2025-02-08",
+    "wiki": "en:Ahmad al-Hajjar"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Yassine Jaber",
+    "partido": "Movimiento Amal",
+    "ideologia": "Chiismo político",
+    "desde": "2025-02-08",
+    "wiki": "en:Yassine Jaber"
+   },
+   {
+    "cargo": "Ministro de Economía y Comercio",
+    "nombre": "Amer Bisat",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-02-08",
+    "wiki": "en:Amer Bisat"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Nawaf Salam",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Nawaf_Salam"
+   },
+   {
+    "titulo": "The National: Lebanon postpones parliamentary elections for two years (mar. 2026)",
+    "url": "https://www.thenationalnews.com/news/2026/03/09/lebanon-postpones-parliamentary-elections-for-two-years"
+   },
+   {
+    "titulo": "Carnegie: Lebanon's parliament extends its term under fire",
+    "url": "https://carnegieendowment.org/middle-east/diwan/2026/03/lebanons-parliament-extends-its-term-under-fire"
+   }
+  ]
+ },
+ {
+  "iso": "ps",
+  "nombre": "Estado de Palestina",
+  "sistema": "República semipresidencialista (Autoridad Nacional Palestina, bajo ocupación)",
+  "resumen": "La ANP la preside Mahmud Abás, con Hussein al-Sheikh como vicepresidente y sucesor interino designado, y un gobierno tecnocrático del primer ministro Mohammad Mustafa. En Gaza, tras el alto el fuego de octubre de 2025, la gestión civil corresponde desde enero de 2026 al Comité Nacional para la Administración de Gaza (tecnócratas palestinos presididos por Ali Shaath), supervisado por la Junta de Paz que preside Donald Trump. Las elecciones al Consejo Nacional Palestino previstas para el 1 de noviembre de 2026 no se celebraron; las legislativas y presidenciales se fijaron para el 11 de septiembre de 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Mahmud Abás",
+    "partido": "Fatah",
+    "ideologia": "Nacionalismo palestino, laicismo",
+    "desde": "2005-01-15",
+    "wiki": "es:Mahmud Abás",
+    "info": "Preside también la OLP; no ha habido elecciones presidenciales desde 2005."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Hussein al-Sheikh",
+    "partido": "Fatah",
+    "ideologia": "Nacionalismo palestino",
+    "desde": "2025-04-26",
+    "wiki": "es:Hussein al-Sheikh",
+    "info": "Designado por decreto para asumir la presidencia interina hasta 90 días en caso de vacante."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Mohammad Mustafa",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (economista)",
+    "desde": "2024-03-31",
+    "wiki": "es:Mohammad Mustafa",
+    "info": "Expresidente del Fondo de Inversión de Palestina; su gobierno se centra en la reconstrucción de Gaza y en reformas."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores y Expatriados",
+    "nombre": "Varsen Aghabekian",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-06-23",
+    "wiki": "en:Varsen Aghabekian"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ziad Hab al-Rih",
+    "partido": "Fatah",
+    "ideologia": "Nacionalismo palestino",
+    "info": "Mantenido en el cargo al formarse el gobierno Mustafa en 2024."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Estephan Salameh",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (economista)",
+    "desde": "2025-11-09",
+    "wiki": "en:Estephan Salameh"
+   },
+   {
+    "cargo": "Ministro de Economía Nacional",
+    "nombre": "Mohammad al-Amour",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2024-03-31"
+   },
+   {
+    "cargo": "Presidente del Comité Nacional para la Administración de Gaza",
+    "nombre": "Ali Shaath",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-01-14",
+    "wiki": "en:Ali Shaath",
+    "info": "Exviceministro de la ANP; dirige la administración civil de Gaza bajo supervisión de la Junta de Paz."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Mustafa Government",
+    "url": "https://en.wikipedia.org/wiki/Mustafa_Government"
+   },
+   {
+    "titulo": "Wikipedia: National Committee for the Administration of Gaza",
+    "url": "https://en.wikipedia.org/wiki/National_Committee_for_the_Administration_of_Gaza"
+   },
+   {
+    "titulo": "Al Jazeera: US-backed Palestinian committee shares mission statement on Gaza governance (ene. 2026)",
+    "url": "https://www.aljazeera.com/news/2026/1/18/us-backed-palestinian-committee-shares-mission-statement-on-gaza-governance"
+   },
+   {
+    "titulo": "The National: Palestinian president announces end of year elections (jun. 2026)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/06/16/palestinian-president-announces-end-of-year-elections/"
+   },
+   {
+    "titulo": "Chatham House: elecciones palestinas",
+    "url": "https://www.chathamhouse.org/node/39590/nojs"
+   }
+  ]
+ },
+ {
+  "iso": "il",
+  "nombre": "Israel",
+  "sistema": "República parlamentaria (potencia ocupante de los territorios palestinos)",
+  "resumen": "Tras las elecciones del 27 de octubre de 2026, sin mayoría para ningún bloque, Gadi Eisenkot (Yashar) formó un gobierno en minoría (Yashar, Yisrael Beiteinu, Los Demócratas, Yesh Atid y Judaísmo Unido de la Torá) que superó la investidura el 10 de diciembre de 2026 por 58 votos a 50, con apoyo externo del partido árabe Ra'am. Benjamín Netanyahu pasa a la oposición; sobre él pesa desde noviembre de 2024 una orden de arresto de la Corte Penal Internacional por presuntos crímenes de guerra y de lesa humanidad en Gaza. La Corte Internacional de Justicia declaró ilegal la ocupación de los territorios palestinos en su opinión consultiva de julio de 2024.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Isaac Herzog",
+    "partido": "Sin partido (cargo no partidista; procede del Partido Laborista)",
+    "ideologia": "Centroizquierda sionista",
+    "desde": "2021-07-07",
+    "wiki": "es:Isaac Herzog",
+    "info": "Cargo mayoritariamente ceremonial; encargó a Eisenkot formar gobierno."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Gadi Eisenkot",
+    "partido": "Yashar",
+    "ideologia": "Centro, sionismo",
+    "desde": "2026-12-10",
+    "wiki": "es:Gadi Eisenkot",
+    "info": "Jefe del Estado Mayor del ejército israelí entre 2015 y 2019. Gobierna en minoría (menos de 61 de 120 escaños) y ocupa también, de forma nominal, Interior."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Defensa y primer ministro en funciones (sustituto)",
+    "nombre": "Avigdor Lieberman",
+    "partido": "Yisrael Beiteinu",
+    "ideologia": "Nacionalismo de derecha, laicismo",
+    "desde": "2026-12-10",
+    "wiki": "es:Avigdor Lieberman",
+    "info": "Colono residente en Nokdim (Cisjordania ocupada); ya fue ministro de Defensa en 2016-2018."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Yair Lapid",
+    "partido": "Yesh Atid",
+    "ideologia": "Centro liberal",
+    "desde": "2026-12-10",
+    "wiki": "es:Yair Lapid",
+    "info": "Ex primer ministro (2022)."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Liran Avishar Ben-Horin",
+    "partido": "Yashar",
+    "ideologia": "Centro",
+    "desde": "2026-12-10",
+    "wiki": "en:Liran Avishar Ben-Horin"
+   },
+   {
+    "cargo": "Ministro de Justicia",
+    "nombre": "Oded Forer",
+    "partido": "Yisrael Beiteinu",
+    "ideologia": "Nacionalismo de derecha, laicismo",
+    "desde": "2026-12-10",
+    "wiki": "en:Oded Forer"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Seguridad Pública",
+    "nombre": "Yair Golan",
+    "partido": "Los Demócratas",
+    "ideologia": "Centroizquierda sionista",
+    "desde": "2026-12-10",
+    "wiki": "es:Yair Golan"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Thirty-eighth government of Israel",
+    "url": "https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Israeli legislative election",
+    "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+   },
+   {
+    "titulo": "AP (vía OPB): Gadi Eisenkot wins vote to become Israel's prime minister (10 dic. 2026)",
+    "url": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/"
+   },
+   {
+    "titulo": "Wikipedia: ICC arrest warrants for Israeli leaders (órdenes del 21 nov. 2024)",
+    "url": "https://en.wikipedia.org/wiki/International_Criminal_Court_arrest_warrants_for_Israeli_leaders"
+   }
+  ]
+ },
+ {
+  "iso": "eg",
+  "nombre": "Egipto",
+  "sistema": "República presidencialista",
+  "resumen": "Gobierna el presidente Abdelfatah el-Sisi; el primer ministro Mostafa Madbuli dirige el gabinete, remodelado en febrero de 2026 con 13 ministros nuevos (entre ellos el de Defensa, ahora fusionado con Producción Militar). El Parlamento salido de las elecciones de finales de 2025 está dominado por partidos afines al presidente. Próximas presidenciales previstas para 2030.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Abdelfatah el-Sisi",
+    "partido": "Independiente",
+    "ideologia": "Nacionalismo, autoritarismo militar",
+    "desde": "2014-06-08",
+    "wiki": "es:Abdelfatah el-Sisi",
+    "info": "Llegó al poder tras el golpe militar de 2013 contra Mohamed Morsi; reelegido en 2018 y 2023."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Mostafa Madbuli",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2018-06-07",
+    "wiki": "es:Mostafá Madbuli"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores, Cooperación Internacional y Expatriados",
+    "nombre": "Badr Abdelatty",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2024-07-03",
+    "wiki": "es:Badr Abdelatty",
+    "info": "Egipto es mediador clave en el alto el fuego de Gaza."
+   },
+   {
+    "cargo": "Ministro de Defensa y Producción Militar",
+    "nombre": "Ashraf Salem Zaher",
+    "partido": "Independiente",
+    "ideologia": "Militar (teniente general)",
+    "desde": "2026-02-11",
+    "wiki": "en:Ashraf Salem Zaher",
+    "info": "Exdirector de la Academia Militar; sustituyó a Abdelmeguid Saqr."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Mahmoud Tawfik",
+    "partido": "Independiente",
+    "ideologia": "Policía de carrera",
+    "desde": "2018-06-14",
+    "wiki": "en:Mahmoud Tawfik"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Ahmed Kouchouk",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (economista)",
+    "desde": "2024-07-03",
+    "wiki": "en:Ahmed Kouchouk"
+   },
+   {
+    "cargo": "Viceprimer ministro de Asuntos Económicos",
+    "nombre": "Hussein Eissa",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-02-11"
+   },
+   {
+    "cargo": "Ministro de Planificación y Desarrollo Económico",
+    "nombre": "Ahmed Rostom",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (execonomista del Banco Mundial)",
+    "desde": "2026-02-11"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Africanews: Egypt's Sisi names new defence minister in limited reshuffle (feb. 2026)",
+    "url": "https://www.africanews.com/2026/02/11/egypts-sisi-names-new-defence-minister-in-limited-reshuffle/"
+   },
+   {
+    "titulo": "The New Arab: Egypt's parliament approves cabinet reshuffle",
+    "url": "https://www.newarab.com/news/egypts-parliament-approves-cabinet-reshuffle"
+   },
+   {
+    "titulo": "CIA World Leaders: Egypt (jun. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/egypt"
+   }
+  ]
+ },
+ {
+  "iso": "ly",
+  "nombre": "Libia",
+  "sistema": "Transición; dos autoridades rivales",
+  "resumen": "En Trípoli gobierna el Gobierno de Unidad Nacional de Abdul Hamid Dbeibé, reconocido por la ONU, junto al Consejo Presidencial de Mohamed Menfi. El este y el sur los controla el mariscal Jalifa Hafter (Ejército Nacional Libio), cuyo hijo Saddam es subcomandante general desde agosto de 2025, con el gobierno paralelo de Osama Hammad nombrado por la Cámara de Representantes de Tobruk. En 2026 se aprobó el primer presupuesto unificado en más de una década y en agosto se firmó el acuerdo «4+4» respaldado por la ONU para unificar instituciones y preparar elecciones, pero a diciembre de 2026 no existe un ejecutivo unificado.",
+  "lideres": [
+   {
+    "cargo": "Presidente del Consejo Presidencial",
+    "nombre": "Mohamed Menfi",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2021-03-15",
+    "wiki": "es:Mohamed Menfi",
+    "info": "Jefe del Estado colegiado reconocido internacionalmente; le acompañan como vicepresidentes Abdullah al-Lafi y Musa al-Koni."
+   },
+   {
+    "cargo": "Primer ministro (Gobierno de Unidad Nacional, Trípoli)",
+    "nombre": "Abdul Hamid Dbeibé",
+    "partido": "Independiente",
+    "ideologia": "Independiente (empresario)",
+    "desde": "2021-03-15",
+    "wiki": "es:Abdul Hamid Dbeibé",
+    "info": "Reconocido por la ONU; también ocupa la cartera de Defensa."
+   },
+   {
+    "cargo": "Comandante general del Ejército Nacional Libio (autoridad de facto del este)",
+    "nombre": "Jalifa Hafter",
+    "partido": "Sin partido",
+    "ideologia": "Militarismo, nacionalismo",
+    "desde": "2015-03-02",
+    "wiki": "es:Jalifa Hafter",
+    "info": "Controla el este y gran parte del sur; su hijo Saddam Hafter es su sucesor designado."
+   },
+   {
+    "cargo": "Primer ministro del Gobierno de Estabilidad Nacional (este, no reconocido por la ONU)",
+    "nombre": "Osama Hammad",
+    "partido": "Independiente",
+    "ideologia": "Alineado con Hafter",
+    "desde": "2023-05-16",
+    "wiki": "en:Osama Hammad"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores (en funciones, GUN)",
+    "nombre": "Taher al-Baour",
+    "partido": "Independiente",
+    "ideologia": "Independiente"
+   },
+   {
+    "cargo": "Ministro del Interior (GUN)",
+    "nombre": "Imad Trabelsi",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "info": "Excomandante de milicia de Zintán."
+   },
+   {
+    "cargo": "Ministro de Petróleo y Gas (en funciones, GUN)",
+    "nombre": "Khalifa Abdulsadek",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata"
+   },
+   {
+    "cargo": "Subcomandante general del Ejército Nacional Libio (este)",
+    "nombre": "Saddam Hafter",
+    "partido": "Sin partido",
+    "ideologia": "Militar, alineado con su padre",
+    "desde": "2025-08",
+    "wiki": "en:Saddam Haftar",
+    "info": "Un plan apoyado por EE. UU. le situaría al frente del Consejo Presidencial en un ejecutivo unificado; no se ha concretado."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Could 4+4 make 1 in Libya? (sep. 2026)",
+    "url": "https://www.aljazeera.com/news/2026/9/1/could-44-make-1-in-libya-un-backed-agreement-looks-to-unite-rival-camps"
+   },
+   {
+    "titulo": "Al Jazeera: Libya approves first unified budget in more than a decade (abr. 2026)",
+    "url": "https://www.aljazeera.com/news/2026/4/11/libya-approves-first-unified-budget-in-more-than-a-decade"
+   },
+   {
+    "titulo": "Horn Review: Saddam Haftar, Dbeibah and Libya's dual sovereignty (13 dic. 2026)",
+    "url": "https://hornreview.org/2026/12/13/saddam-haftar-abdulhamid-dbeibah-and-the-entrenchment-of-libyas-dual-sovereignty/"
+   },
+   {
+    "titulo": "CIA World Leaders: Libya (abr. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/libya"
+   }
+  ]
+ },
+ {
+  "iso": "tn",
+  "nombre": "Túnez",
+  "sistema": "República presidencialista",
+  "resumen": "El presidente Kaïs Saied concentra el poder desde su autogolpe de julio de 2021 y la Constitución de 2022; nombra y cesa a los ministros por decreto. La jefa de Gobierno es Sara Zaafrani Zenzri desde marzo de 2025. En abril de 2026 Saied destituyó a la ministra de Industria, Minas y Energía.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Kaïs Saied",
+    "partido": "Independiente",
+    "ideologia": "Populismo, conservadurismo social, soberanismo",
+    "desde": "2019-10-23",
+    "wiki": "es:Kaïs Saied",
+    "info": "Reelegido en 2024 en unas elecciones con la oposición encarcelada o excluida."
+   },
+   {
+    "cargo": "Jefa de Gobierno",
+    "nombre": "Sara Zaafrani Zenzri",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (ingeniera)",
+    "desde": "2025-03-21",
+    "wiki": "es:Sara Zaafarani",
+    "info": "Sustituyó a Kamel Madouri; antes era ministra de Equipamiento y Vivienda."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores, Migración y Tunecinos en el Extranjero",
+    "nombre": "Mohamed Ali Nafti",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2024-08-25",
+    "wiki": "en:Mohamed Ali Nafti"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Khaled Sehili",
+    "partido": "Independiente",
+    "ideologia": "Independiente"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Khaled Nouri",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2024-05"
+   },
+   {
+    "cargo": "Ministra de Finanzas",
+    "nombre": "Mechket Slama Khaldi",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "info": "Defendió ante el Parlamento la ley de presupuestos de 2027 en noviembre de 2026."
+   },
+   {
+    "cargo": "Ministro de Economía y Planificación",
+    "nombre": "Samir Abdelhafidh",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Zaafarani Cabinet",
+    "url": "https://en.wikipedia.org/wiki/Zaafarani_Cabinet"
+   },
+   {
+    "titulo": "Business News: Kaïs Saïed limoge la ministre de l'Industrie (abr. 2026)",
+    "url": "https://businessnews.com.tn/2026/04/28/a-laube-kais-saied-limoge-la-ministre-de-lindustrie/1398887/"
+   },
+   {
+    "titulo": "Business News: Budget 2027, la ministre des Finances (nov. 2026)",
+    "url": "https://businessnews.com.tn/2026/11/30/budget-2027-apres-lappel-a-leffort-des-tunisiens-la-ministre-des-finances-se-veut-rassurante/1431434/embed/"
+   }
+  ]
+ },
+ {
+  "iso": "dz",
+  "nombre": "Argelia",
+  "sistema": "República semipresidencialista",
+  "resumen": "Gobierna el presidente Abdelmadjid Tebboune, con el primer ministro Sifi Ghrieb. En las legislativas del 2 de julio de 2026 (participación récord baja, en torno al 21 %) ganaron los partidos afines al presidente (FLN 91 escaños, RND 74); Tebboune mantuvo a Ghrieb y solo hizo remodelaciones parciales: cuatro ministros el 1 de septiembre (entre ellos Finanzas) y la vuelta de Brahim Merad a Interior el 13 de octubre de 2026.",
+  "lideres": [
+   {
+    "cargo": "Presidente (y ministro de Defensa Nacional)",
+    "nombre": "Abdelmadjid Tebboune",
+    "partido": "Independiente",
+    "ideologia": "Nacionalismo, apoyado por el FLN y el RND",
+    "desde": "2019-12-19",
+    "wiki": "es:Abdelmadjid Tebboune",
+    "info": "Reelegido en 2024; Argelia es el principal apoyo del Frente Polisario."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Sifi Ghrieb",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (químico)",
+    "desde": "2025-08-28",
+    "wiki": "es:Sifi Ghrieb",
+    "info": "Interino desde el 28 de agosto de 2025 y confirmado el 14 de septiembre de 2025; antes ministro de Industria."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Estado de Asuntos Exteriores, Comunidad en el Extranjero y Asuntos Africanos",
+    "nombre": "Ahmed Attaf",
+    "partido": "RND (Agrupación Nacional Democrática)",
+    "ideologia": "Nacionalismo",
+    "desde": "2023-03-18",
+    "wiki": "en:Ahmed Attaf"
+   },
+   {
+    "cargo": "Ministro delegado de Defensa Nacional y jefe del Estado Mayor",
+    "nombre": "Saïd Chengriha",
+    "partido": "Sin partido",
+    "ideologia": "Militar (general de cuerpo de ejército)",
+    "desde": "2024-11-18",
+    "wiki": "es:Saïd Chengriha"
+   },
+   {
+    "cargo": "Ministro de Estado del Interior y Colectividades Locales",
+    "nombre": "Brahim Merad",
+    "partido": "Independiente",
+    "ideologia": "Alto funcionario",
+    "desde": "2026-10-13",
+    "wiki": "en:Brahim Merad",
+    "info": "Vuelve a Interior al separarse de nuevo esta cartera de la de Transportes."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Mohamed Lamine Lebbou",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-09-01",
+    "info": "Era gobernador del Banco de Argelia desde febrero de 2026; sustituyó a Abdelkrim Bouzred."
+   },
+   {
+    "cargo": "Ministro de Energía y Energías Renovables",
+    "nombre": "Mourad Adjal",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-09"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "APS: resultados definitivos de las legislativas de 2026",
+    "url": "https://www.aps.dz/en/algeria/national-news/mrqn6ytw-final-results-confirm-new-lower-house-political-landscape"
+   },
+   {
+    "titulo": "Algérie360: Tebboune procède à un remaniement ministériel (13 oct. 2026)",
+    "url": "https://www.algerie360.com/tebboune-procede-a-un-remaniement-ministeriel-et-nomme-un-nouveau-directeur-de-son-cabinet/"
+   },
+   {
+    "titulo": "Maghreb Emergent: Lebbou nommé aux Finances (sep. 2026)",
+    "url": "https://maghrebemergent.news/fr/six-mois-a-la-banque-dalgerie-lebbou-nomme-aux-finances/"
+   },
+   {
+    "titulo": "Wikipedia: Ghrieb government",
+    "url": "https://en.wikipedia.org/wiki/Ghrieb_government"
+   }
+  ]
+ },
+ {
+  "iso": "ma",
+  "nombre": "Marruecos",
+  "sistema": "Monarquía constitucional (con amplios poderes del rey)",
+  "resumen": "El rey Mohamed VI retiene los resortes clave (Exteriores, Interior y Defensa los ocupan tecnócratas de palacio). Tras las legislativas de septiembre de 2026, ganadas por el PAM (97 de 395 escaños), el rey nombró el 29 de septiembre a Fatima Ezzahra El Mansouri primera mujer jefa de Gobierno; su coalición (PAM, Istiqlal, USFP y PPS) suma 207 escaños y el gabinete juró el 16 de octubre de 2026. El PJD (54 escaños) queda en la oposición.",
+  "lideres": [
+   {
+    "cargo": "Rey",
+    "nombre": "Mohamed VI",
+    "partido": "Casa real",
+    "ideologia": "Monarquía",
+    "desde": "1999-07-23",
+    "wiki": "es:Mohamed VI de Marruecos",
+    "info": "Mantiene la ocupación del Sáhara Occidental, que Marruecos considera parte de su territorio."
+   },
+   {
+    "cargo": "Jefa de Gobierno",
+    "nombre": "Fatima Ezzahra El Mansouri",
+    "partido": "PAM (Partido Autenticidad y Modernidad)",
+    "ideologia": "Centro, monárquico liberal",
+    "desde": "2026-09-29",
+    "wiki": "es:Fatima Ezzahra El Mansouri",
+    "info": "Exalcaldesa de Marrakech y exministra de Urbanismo y Vivienda (2021-2026); sucede a Aziz Ajanuch."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores, Cooperación Africana y Marroquíes Residentes en el Extranjero",
+    "nombre": "Nasser Bourita",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata de palacio",
+    "desde": "2017-04-05",
+    "wiki": "es:Nasser Bourita"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Abdelouafi Laftit",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata de palacio",
+    "desde": "2017-04-05",
+    "wiki": "es:Abdelouafi Laftit"
+   },
+   {
+    "cargo": "Ministro delegado encargado de la Administración de la Defensa Nacional",
+    "nombre": "Abdellatif Loudiyi",
+    "partido": "Sin partido",
+    "ideologia": "Alto funcionario",
+    "desde": "2010-12-02",
+    "wiki": "en:Abdellatif Loudiyi"
+   },
+   {
+    "cargo": "Ministro de Economía, Finanzas y Rendimiento Público",
+    "nombre": "Fouzi Lekjaa",
+    "partido": "PAM",
+    "ideologia": "Centro, monárquico liberal",
+    "desde": "2026-10-16",
+    "wiki": "es:Fouzi Lekjaa",
+    "info": "Presidente de la Federación Marroquí de Fútbol; antes ministro delegado de Presupuesto."
+   },
+   {
+    "cargo": "Ministro de Justicia",
+    "nombre": "Abdellatif Ouahbi",
+    "partido": "PAM",
+    "ideologia": "Centro, monárquico liberal",
+    "desde": "2021-10-07",
+    "wiki": "es:Abdellatif Ouahbi"
+   },
+   {
+    "cargo": "Ministro de Educación Nacional",
+    "nombre": "Nabil Benabdallah",
+    "partido": "PPS (Partido del Progreso y del Socialismo)",
+    "ideologia": "Izquierda, socialismo",
+    "desde": "2026-10-16",
+    "wiki": "en:Nabil Benabdallah"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Morocco's king appoints first woman prime minister (sep. 2026)",
+    "url": "https://www.aljazeera.com/news/2026/9/29/truly-historic-moroccos-king-appoints-first-woman-prime-minister"
+   },
+   {
+    "titulo": "Al Jazeera: PAM wins big in Morocco parliament elections",
+    "url": "https://www.aljazeera.com/news/2026/9/26/pam-wins-big-in-morocco-parliament-elections-but-falls-short-of-majority"
+   },
+   {
+    "titulo": "The National: Morocco government sworn in under Fatima El Mansouri (16 oct. 2026)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/10/16/morocco-government-sworn-in-under-first-female-prime-minister-fatima-el-mansouri/"
+   },
+   {
+    "titulo": "Le360: composition du gouvernement El Mansouri",
+    "url": "https://fr.le360.ma/politique/voici-la-composition-du-nouveau-gouvernement-el-mansouri_SNGAYD2HWVDXFBRKXQDDPL44PU/"
+   }
+  ]
+ },
+ {
+  "iso": "md",
+  "nombre": "Moldavia",
+  "sistema": "República parlamentaria",
+  "resumen": "La presidenta Maia Sandu y el partido proeuropeo PAS, con mayoría absoluta, gobiernan el país. El primer ministro Alexandru Munteanu dimitió por sorpresa el 3 de julio de 2026 y el 22 de julio juró el gobierno de Vasile Tofan, solo con votos del PAS (53). El ministro de Defensa, Anatolie Nosatîi, dimitió en diciembre de 2026 por una investigación de corrupción en compras militares y a mediados de mes el cargo seguía sin titular. Transnistria sigue fuera del control de Chisináu, con presencia de tropas rusas.",
+  "lideres": [
+   {
+    "cargo": "Presidenta",
+    "nombre": "Maia Sandu",
+    "partido": "PAS (Partido Acción y Solidaridad)",
+    "ideologia": "Liberalismo, europeísmo",
+    "desde": "2020-12-24",
+    "wiki": "es:Maia Sandu",
+    "info": "Reelegida en 2024; impulsa la adhesión a la UE."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Vasile Tofan",
+    "partido": "Independiente (apoyado por el PAS)",
+    "ideologia": "Europeísmo, tecnócrata (empresario)",
+    "desde": "2026-07-22",
+    "wiki": "es:Vasile Tofan",
+    "info": "Programa de gobierno «Economía europea, Estado eficiente»."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Asuntos Exteriores",
+    "nombre": "Mihai Popșoi",
+    "partido": "PAS",
+    "ideologia": "Liberalismo, europeísmo",
+    "desde": "2024-01-29",
+    "wiki": "en:Mihai Popșoi"
+   },
+   {
+    "cargo": "Ministra del Interior",
+    "nombre": "Daniella Misail-Nichitin",
+    "partido": "Independiente",
+    "ideologia": "Europeísmo",
+    "desde": "2024-11-19",
+    "wiki": "en:Daniella Misail-Nichitin"
+   },
+   {
+    "cargo": "Ministra de Finanzas",
+    "nombre": "Victoria Belous",
+    "partido": "PAS",
+    "ideologia": "Liberalismo, europeísmo",
+    "desde": "2026-07-22",
+    "wiki": "en:Victoria Belous"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Desarrollo Económico y Digitalización",
+    "nombre": "Claudiu Năsui",
+    "partido": "Independiente",
+    "ideologia": "Liberalismo económico",
+    "desde": "2026-08-28",
+    "wiki": "en:Claudiu Năsui",
+    "info": "Político rumano de la USR, exministro de Economía de Rumanía."
+   },
+   {
+    "cargo": "Viceprimer ministro para la Reintegración",
+    "nombre": "Valeriu Chiveri",
+    "partido": "Independiente",
+    "ideologia": "Diplomático",
+    "desde": "2025-11-01",
+    "wiki": "en:Valeriu Chiveri",
+    "info": "Responsable de las negociaciones sobre Transnistria."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Tofan Cabinet",
+    "url": "https://en.wikipedia.org/wiki/Tofan_Cabinet"
+   },
+   {
+    "titulo": "Al Jazeera: Moldova's prime minister quits, triggering government's resignation (jul. 2026)",
+    "url": "https://www.aljazeera.com/news/2026/7/3/moldovas-prime-minister-quits-triggering-governments-resignation"
+   },
+   {
+    "titulo": "Moldpres: Tofan government takes oath of office (jul. 2026)",
+    "url": "https://moldpres.md/eng/official/guvernul-condus-de-primministrul-vasile-tofan-a-depus-juramantul-de-investire-eng"
+   },
+   {
+    "titulo": "Logos Press: Maia Sandu signs decree on Nosatîi's resignation (dic. 2026)",
+    "url": "https://logos-pres.md/en/news/maia-sandu-has-signed-the-decree-on-the-resignation-of-anatolie-nosatii/"
+   }
+  ]
+ },
+ {
+  "iso": "ge",
+  "nombre": "Georgia",
+  "sistema": "República parlamentaria",
+  "resumen": "Gobierna Sueño Georgiano con el primer ministro Irakli Kobajidze; su victoria en las legislativas de 2024 fue denunciada como fraudulenta por la oposición y provocó protestas masivas y la congelación del proceso de adhesión a la UE. El presidente Míjeil Kavelashvili, elegido por un colegio electoral controlado por el partido gobernante, no es reconocido por la oposición ni por la expresidenta Salomé Zurabishvili. En abril de 2026 hubo una remodelación en Interior y seguridad. Abjasia y Osetia del Sur siguen bajo control ruso.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Míjeil Kavelashvili",
+    "partido": "Poder Popular (aliado de Sueño Georgiano)",
+    "ideologia": "Nacionalismo conservador, euroescepticismo",
+    "desde": "2024-12-29",
+    "wiki": "es:Míjeil Kavelashvili",
+    "info": "Exfutbolista; su legitimidad la disputan la oposición y Zurabishvili."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Irakli Kobajidze",
+    "partido": "Sueño Georgiano",
+    "ideologia": "Conservadurismo, populismo, euroescepticismo",
+    "desde": "2024-02-08",
+    "wiki": "es:Irakli Kobajidze",
+    "info": "Anunció en noviembre de 2024 la suspensión de las negociaciones de adhesión a la UE hasta 2028."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimera ministra y ministra de Asuntos Exteriores",
+    "nombre": "Maka Bochorishvili",
+    "partido": "Sueño Georgiano",
+    "ideologia": "Conservadurismo",
+    "desde": "2024-11-28",
+    "wiki": "en:Maka Bochorishvili",
+    "info": "Rango de viceprimera ministra desde abril de 2026."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Defensa",
+    "nombre": "Irakli Chikovani",
+    "partido": "Sueño Georgiano",
+    "ideologia": "Conservadurismo",
+    "desde": "2024-02-09",
+    "wiki": "es:Irakli Chikovani"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Sulkhan Tamazashvili",
+    "partido": "Sueño Georgiano",
+    "ideologia": "Conservadurismo",
+    "desde": "2026-04",
+    "info": "Expresidente del gobierno de Ayaria; sancionado por Reino Unido, Lituania y Estonia."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Lasha Khutsishvili",
+    "partido": "Sueño Georgiano",
+    "ideologia": "Conservadurismo",
+    "desde": "2021-04-01",
+    "wiki": "en:Lasha Khutsishvili"
+   },
+   {
+    "cargo": "Viceprimera ministra y ministra de Economía y Desarrollo Sostenible",
+    "nombre": "Mariam Kvrivishvili",
+    "partido": "Sueño Georgiano",
+    "ideologia": "Conservadurismo",
+    "desde": "2025-06-24",
+    "wiki": "en:Mariam Kvrivishvili"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Georgia (oct. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/georgia"
+   },
+   {
+    "titulo": "JAMnews: Reshuffle in Georgian government (abr. 2026)",
+    "url": "https://jam-news.net/reshuffle-in-georgian-government/"
+   },
+   {
+    "titulo": "Wikipedia: Second Kobakhidze government",
+    "url": "https://en.wikipedia.org/wiki/Second_Kobakhidze_government"
+   }
+  ]
+ }
+]

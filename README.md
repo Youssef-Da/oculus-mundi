@@ -75,7 +75,10 @@
 | **Botones de conflictos** | Palestina, Líbano, Libia, Yemen, Irak… arriba, con el resto en el desplegable, ordenados por región: el Mediterráneo y Europa primero. |
 | **Ventana de tiempo** | Últimas 24 h, 48 h o 3 días. |
 | **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión y protesta. Cada uno se puede ocultar. |
-| **Buscador** | Por país, conflicto o ciudad con eventos. |
+| **Buscador** | Por país, región, conflicto o ciudad con eventos. |
+| **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. |
+| **Fichas de país** | Pulse el nombre de un país del Mediterráneo, Irak u Oriente Medio: el territorio que controla su Gobierno, las zonas ocupadas, disputadas o independientes de facto (Transnistria, Chipre del Norte, Abjasia…) y los movimientos independentistas (Cataluña, Córcega, Cabilia…). |
+| **Gobiernos** | Desde la ficha de país, «Ver gobierno»: jefes de Estado y de Gobierno y ministros importantes, con foto, partido, ideología y tiempo en el cargo. |
 | **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
 | **Nombres palestinos** | Las ciudades y pueblos de la Palestina histórica aparecen con su nombre palestino y el actual entre paréntesis: «Al-Majdal (Ashkelon)», «Isdud (Asdod)», «Bir al-Sab' (Beerseba)». |
 
@@ -171,9 +174,13 @@ oculus-mundi/
 ├── src/                        la web: mapa, marcadores, alertas, filtros y estilos
 ├── scripts/                    descarga de GDELT y de las noticias
 ├── herramientas/zonas/         generación de las zonas de control con geometría real
+├── herramientas/paises/        datos de las fichas de país (regiones y gobiernos)
 ├── public/data/
 │   ├── conflicts.json          conflictos: resumen, facciones, región y fuentes
 │   ├── zones/*.geojson         zonas de control de cada conflicto
+│   ├── detalle/*.json          zona por zona de Ucrania y Palestina
+│   ├── paises.json             fichas de país: regiones y gobiernos
+│   ├── paises/*.geojson        regiones de cada país
 │   ├── medios.json             medios de confianza y medios bloqueados
 │   └── nombres-palestinos.json nombres palestinos de ciudades y pueblos
 ├── tests/                      pruebas, incluida la validación de los datos

@@ -131,3 +131,44 @@ export function validateNombres(data: unknown): string[] {
   }
   return e;
 }
+
+const TIPOS_REGION = ["de-facto", "ocupada", "ocupa", "disputada", "independentista", "autonoma", "grupos-armados"];
+const esCaja = (e: any) => Array.isArray(e) && e.length === 4 && e.every(esNumero) && e[0] < e[2] && e[1] < e[3];
+const esFuente = (f: any) => esTexto(f?.titulo) && /^https?:\/\//.test(f?.url ?? "");
+
+/** paises.json: fichas de país con sus regiones y su Gobierno. */
+export function validatePaises(data: unknown): string[] {
+  if (!Array.isArray(data)) return ["paises.json debe ser una lista"];
+  const errores: string[] = [];
+  const isos = new Set<string>();
+  for (const p of data as any[]) {
+    const n = `país ${p?.iso}`;
+    if (!/^[a-z]{2}$/.test(p?.iso ?? "")) errores.push(`${n}: iso inválido`);
+    else if (isos.has(p.iso)) errores.push(`${n}: iso duplicado`);
+    else isos.add(p.iso);
+    if (!esTexto(p?.nombre)) errores.push(`${n}: falta nombre`);
+    if (!esCaja(p?.encuadre)) errores.push(`${n}: encuadre inválido`);
+    const ids = new Set<string>();
+    for (const r of p?.regiones ?? []) {
+      if (!esTexto(r?.id) || ids.has(r.id)) errores.push(`${n}: región sin id o repetida`);
+      ids.add(r?.id);
+      if (!TIPOS_REGION.includes(r?.tipo)) errores.push(`${n}: tipo de región inválido en ${r?.id}`);
+      for (const c of ["nombre", "controla", "resumen"]) if (!esTexto(r?.[c])) errores.push(`${n}: falta ${c} en ${r?.id}`);
+      if (!esCaja(r?.encuadre)) errores.push(`${n}: ${r?.id} sin geometría`);
+      if (!(r?.fuentes ?? []).every(esFuente)) errores.push(`${n}: fuente inválida en ${r?.id}`);
+    }
+    const g = p?.gobierno;
+    if (g === null) continue;
+    if (!esTexto(g?.sistema) || !esTexto(g?.resumen)) errores.push(`${n}: gobierno sin sistema o resumen`);
+    if (!Array.isArray(g?.lideres) || !g.lideres.length) errores.push(`${n}: gobierno sin líderes`);
+    for (const c of [...(g?.lideres ?? []), ...(g?.ministros ?? [])]) {
+      if (!esTexto(c?.cargo) || !esTexto(c?.nombre)) errores.push(`${n}: cargo sin nombre`);
+      if (c?.desde !== undefined && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(c.desde)) errores.push(`${n}: fecha inválida de ${c?.nombre}`);
+      if (c?.wiki !== undefined && !/^[a-z]{2}:.+/.test(c.wiki)) errores.push(`${n}: wiki inválido de ${c?.nombre}`);
+      if (c?.foto !== undefined && !/^https:\/\/(upload|thumb)\.wikimedia\.org\/[^?]+$/.test(c.foto)) errores.push(`${n}: foto inválida de ${c?.nombre}`);
+    }
+    if (!(g?.fuentes ?? []).every(esFuente)) errores.push(`${n}: fuente de gobierno inválida`);
+    if (!FECHA.test(g?.actualizado ?? "")) errores.push(`${n}: actualizado no es YYYY-MM-DD`);
+  }
+  return errores;
+}

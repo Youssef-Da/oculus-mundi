@@ -22,8 +22,18 @@
     "resumen": "Guerra a gran escala desde la invasión rusa de febrero de 2022. Rusia ocupa en torno al 19 % de Ucrania, incluida Crimea. En 2026 el frente apenas se ha movido y las negociaciones con mediación de EE. UU. siguen sin alto el fuego.",
     "facciones": [
       {
+        "id": "crimea",
+        "nombre": "Crimea y Sebastopol, ocupadas desde 2014",
+        "color": "#8c3150"
+      },
+      {
+        "id": "donbas",
+        "nombre": "Donbás ocupado desde 2014",
+        "color": "#d0743c"
+      },
+      {
         "id": "rusia",
-        "nombre": "Ocupado por Rusia",
+        "nombre": "Ocupado desde la invasión de 2022",
         "color": "#b8574d"
       }
     ],

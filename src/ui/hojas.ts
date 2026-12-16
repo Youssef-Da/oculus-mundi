@@ -2,7 +2,7 @@ import { CATEGORIAS, etiquetaDe } from "../lib/categorias";
 import { buscar, lugarDe, textoEvento } from "../lib/filtros";
 import { timeAgo } from "../lib/time";
 import { urlBandera } from "../marcadores";
-import type { Categoria, Conflicto, Evento } from "../types";
+import type { Categoria, Conflicto, Evento, Pais } from "../types";
 import { el, enlace } from "./dom";
 import { svgIcono } from "./iconos";
 
@@ -80,23 +80,24 @@ export function renderFiltros(
 export function activarBuscador(
   input: HTMLInputElement,
   lista: HTMLElement,
-  datos: () => { conflictos: Conflicto[]; eventos: Evento[] },
+  datos: () => { conflictos: Conflicto[]; eventos: Evento[]; paises?: Pais[] },
   onConflicto: (id: string) => void,
   onLugar: (lon: number, lat: number) => void,
+  onPais: (iso: string) => void = () => {},
 ): void {
   input.addEventListener("input", () => {
-    const { conflictos, eventos } = datos();
-    const r = buscar(input.value, conflictos, eventos);
+    const { conflictos, eventos, paises } = datos();
+    const r = buscar(input.value, conflictos, eventos, 8, paises ?? []);
     if (input.value.trim().length >= 2 && !r.length) {
-      lista.replaceChildren(el("li", "sin-datos", "Ningún conflicto ni lugar con eventos coincide."));
+      lista.replaceChildren(el("li", "sin-datos", "Ningún país, conflicto ni lugar con eventos coincide."));
       return;
     }
     lista.replaceChildren(
       ...r.map((x) => {
         const b = el("button", `resultado resultado-${x.tipo}`);
         b.type = "button";
-        b.append(el("span", "resultado-tipo", x.tipo === "conflicto" ? "Conflicto" : "Lugar"), el("span", "", x.etiqueta));
-        b.addEventListener("click", () => (x.tipo === "conflicto" ? onConflicto(x.id) : onLugar(x.lon, x.lat)));
+        b.append(el("span", "resultado-tipo", x.tipo === "conflicto" ? "Conflicto" : x.tipo === "pais" ? "País" : "Lugar"), el("span", "", x.etiqueta));
+        b.addEventListener("click", () => (x.tipo === "conflicto" ? onConflicto(x.id) : x.tipo === "pais" ? onPais(x.id) : onLugar(x.lon, x.lat)));
         const li = el("li");
         li.append(b);
         return li;

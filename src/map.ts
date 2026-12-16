@@ -5,7 +5,8 @@ import { CATEGORIAS } from "./lib/categorias";
 import { agruparPorPunto } from "./lib/filtros";
 import { expresionNombres, type LugarPalestino } from "./lib/nombres";
 import { activarMarcadores } from "./marcadores";
-import type { Conflicto, Evento, Zonas } from "./types";
+import type { Conflicto, Evento, Pais, Zonas, ZonasPais } from "./types";
+import { COLOR_TIPO } from "./ui/pais";
 
 // MapLibre 6 carga su worker desde un fichero aparte: Vite lo publica y aquí se indica su URL.
 maplibregl.setWorkerUrl(workerUrl);
@@ -104,6 +105,8 @@ export interface Manejadores {
   /** Ids de los grupos del lugar pulsado, del más grave al menos. */
   evento: (ids: string[]) => void;
   conflicto: (id: string) => void;
+  /** Pulsación en el nombre o el territorio de un país con ficha. */
+  pais: (iso: string) => void;
 }
 
 export function createMap(container: HTMLElement, lugares: LugarPalestino[], on: Manejadores): Promise<MapaML> {
@@ -143,7 +146,52 @@ export function createMap(container: HTMLElement, lugares: LugarPalestino[], on:
 
 const vacio = { type: "FeatureCollection" as const, features: [] };
 
+/** Países con ficha; los rellena main.ts. Sirve para saber si un clic cae en uno. */
+export const PAISES_CON_FICHA = new Set<string>();
+
+const ETIQUETAS_PAIS = ["place_country_major", "place_country_minor", "place_country_other"];
+
 function prepararCapas(map: MapaML, on: Manejadores) {
+  // Contorno de todos los países con ficha: invisible, solo para pulsar en ellos.
+  map.addSource("paises-toque", { type: "geojson", data: vacio });
+  map.addLayer({ id: "paises-toque", type: "fill", source: "paises-toque", paint: { "fill-color": "#000000", "fill-opacity": 0 } });
+  // Regiones del país abierto.
+  map.addSource("pais", { type: "geojson", data: vacio });
+  const colorTipo = ["match", ["get", "tipo"], ...[...COLOR_TIPO].flat(), "#888888"] as unknown as maplibregl.ExpressionSpecification;
+  map.addLayer({
+    id: "pais-relleno",
+    type: "fill",
+    source: "pais",
+    paint: { "fill-color": colorTipo, "fill-opacity": ["case", ["==", ["get", "tipo"], "estado"], 0.07, 0.42] },
+  });
+  map.addLayer({
+    id: "pais-reclamada",
+    type: "fill",
+    source: "pais",
+    filter: ["==", ["get", "tipo"], "disputada"],
+    paint: { "fill-pattern": "trama-disputada", "fill-opacity": 0.6 },
+  });
+  map.addLayer({
+    id: "pais-borde",
+    type: "line",
+    source: "pais",
+    paint: { "line-color": colorTipo, "line-width": ["case", ["==", ["get", "tipo"], "estado"], 2.4, 1.8], "line-opacity": 0.95 },
+  });
+  map.addSource("pais-nombres", { type: "geojson", data: vacio });
+  map.addLayer({
+    id: "pais-nombres",
+    type: "symbol",
+    source: "pais-nombres",
+    layout: {
+      "text-field": ["get", "nombre"],
+      "text-font": ["Noto Sans Bold"],
+      "text-size": 12,
+      "text-max-width": 9,
+      "text-allow-overlap": false,
+    },
+    paint: { "text-color": "#ffffff", "text-halo-color": "rgba(0,0,0,0.9)", "text-halo-width": 1.6 },
+  });
+
   map.addSource("zonas", { type: "geojson", data: vacio });
   const activo: maplibregl.ExpressionSpecification = ["boolean", ["get", "activo"], false];
   map.addLayer({
@@ -270,13 +318,64 @@ function prepararCapas(map: MapaML, on: Manejadores) {
     ];
     const ev = map.queryRenderedFeatures(caja, { layers: ["eventos-marcas"] })[0];
     if (ev?.properties?.ids) return on.evento(String(ev.properties.ids).split("|"));
+    const iso = paisEnEtiqueta(map, caja);
+    if (iso) return on.pais(iso);
     const zona = map.queryRenderedFeatures(e.point, { layers: ["zonas-relleno"] })[0];
-    if (zona?.properties?.conflicto) on.conflicto(String(zona.properties.conflicto));
+    if (zona?.properties?.conflicto) return on.conflicto(String(zona.properties.conflicto));
+    const pais = map.queryRenderedFeatures(e.point, { layers: ["paises-toque"] })[0];
+    if (pais?.properties?.iso) on.pais(String(pais.properties.iso));
   });
   map.on("mousemove", (e) => {
-    const sobre = map.queryRenderedFeatures(e.point, { layers: ["eventos-marcas", "zonas-relleno"] }).length > 0;
+    const caja: [maplibregl.PointLike, maplibregl.PointLike] = [
+      [e.point.x - 6, e.point.y - 6],
+      [e.point.x + 6, e.point.y + 6],
+    ];
+    const sobre =
+      map.queryRenderedFeatures(e.point, { layers: ["eventos-marcas", "zonas-relleno", "paises-toque"] }).length > 0 || paisEnEtiqueta(map, caja) !== null;
     map.getCanvas().style.cursor = sobre ? "pointer" : "";
   });
+}
+
+/** ISO del país con ficha cuyo nombre está bajo el puntero, si lo hay. */
+function paisEnEtiqueta(map: MapaML, caja: [maplibregl.PointLike, maplibregl.PointLike]): string | null {
+  const capas = ETIQUETAS_PAIS.filter((id) => map.getLayer(id));
+  for (const f of map.queryRenderedFeatures(caja, { layers: capas })) {
+    const iso = String(f.properties?.iso_a2 ?? "").toLowerCase();
+    if (PAISES_CON_FICHA.has(iso)) return iso;
+  }
+  return null;
+}
+
+/** Contornos de los países con ficha, para pulsar en ellos. */
+export function showPaisesToque(map: MapaML, contornos: ZonasPais): void {
+  (map.getSource("paises-toque") as GeoJSONSource).setData(contornos);
+}
+
+/** Pinta las regiones del país abierto (o nada) con sus nombres. */
+export function showPais(map: MapaML, pais: Pais | null, zonas: ZonasPais | null): void {
+  (map.getSource("pais") as GeoJSONSource).setData(pais && zonas ? zonas : vacio);
+  const nombres = new Map(pais?.regiones.map((r) => [r.id, r.nombre]) ?? []);
+  (map.getSource("pais-nombres") as GeoJSONSource).setData({
+    type: "FeatureCollection",
+    features: (pais?.regiones ?? []).flatMap((r) =>
+      r.centro && nombres.has(r.id)
+        ? [{ type: "Feature" as const, properties: { nombre: r.nombre }, geometry: { type: "Point" as const, coordinates: r.centro } }]
+        : [],
+    ),
+  });
+}
+
+/** Encuadra un rectángulo [oeste, sur, este, norte]. */
+export function flyToBox(map: MapaML, caja: [number, number, number, number], padding: maplibregl.PaddingOptions, maxZoom = 9): void {
+  (map as MapaConRotacion).pararRotacion?.();
+  pausarRotacion(map, true);
+  map.fitBounds(
+    [
+      [caja[0], caja[1]],
+      [caja[2], caja[3]],
+    ],
+    { padding, duration: reducirMovimiento() ? 0 : 1800, essential: false, maxZoom },
+  );
 }
 
 /** Pinta las zonas de todos los conflictos; las del activo, más marcadas. */

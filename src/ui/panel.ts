@@ -1,5 +1,5 @@
 import { formatDate, timeAgo } from "../lib/time";
-import type { Conflicto, Noticia, Zonas } from "../types";
+import type { Conflicto, Detalle, Noticia, Zonas } from "../types";
 import { el, enlace } from "./dom";
 
 export interface DatosPanel {
@@ -11,6 +11,9 @@ export interface DatosPanel {
   /** "24 h", "48 h" o "3 días". */
   ventana: string;
   now: Date;
+  /** Zona por zona (óblasts, gobernaciones), si el conflicto lo tiene. */
+  detalle?: Detalle[] | null;
+  onZona?: (d: Detalle) => void;
   onClose: () => void;
 }
 
@@ -55,6 +58,9 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
   fecha.append(document.createTextNode("."));
   zonas.append(fecha);
 
+  // Zona por zona
+  const porZona = d.detalle?.length ? seccionDetalle(d.detalle, d.onZona) : null;
+
   // Noticias
   const noticias = el("section", "panel-seccion");
   noticias.append(el("h3", "", "Últimas noticias"));
@@ -72,7 +78,34 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
     noticias.append(el("p", "sin-datos", "Sin noticias recientes de medios de confianza para este conflicto."));
   }
 
-  panel.replaceChildren(cerrar, titulo, paises, resumen, zonas, noticias);
+  panel.replaceChildren(...[cerrar, titulo, paises, resumen, zonas, porZona, noticias].filter((x): x is HTMLElement => x !== null));
   panel.hidden = false;
   panel.scrollTop = 0;
+}
+
+/** Lista de zonas del conflicto con su cifra; al pulsar una, el mapa va a ella. */
+function seccionDetalle(detalle: Detalle[], onZona?: (d: Detalle) => void): HTMLElement {
+  const s = el("section", "panel-seccion");
+  s.append(el("h3", "", "Zona por zona"));
+  const ul = el("ul", "zonas-lista");
+  for (const z of detalle) {
+    const li = el("li", "zona-item");
+    const cab = el("button", "zona-cab");
+    cab.type = "button";
+    cab.append(el("span", "zona-nombre", z.nombre), el("span", "zona-cifra", z.cifra));
+    cab.addEventListener("click", () => onZona?.(z));
+    li.append(cab);
+    if (z.texto) li.append(el("p", "zona-texto", z.texto));
+    if (z.fuentes.length) {
+      const f = el("p", "zona-fuentes");
+      z.fuentes.forEach((x, i) => {
+        if (i) f.append(document.createTextNode(" · "));
+        f.append(enlace(x.url, x.titulo));
+      });
+      li.append(f);
+    }
+    ul.append(li);
+  }
+  s.append(ul);
+  return s;
 }
