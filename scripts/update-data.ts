@@ -18,9 +18,12 @@ export interface UpdateOptions {
   delayMs: number;
   /** Espera antes de reintentar una petición de noticias que falla (p. ej. HTTP 429). */
   reintentoMs: number;
+  /** Mensajes de progreso (en el CLI, a stderr). */
+  log?: (m: string) => void;
 }
 
-const TIEMPO_MAX = 60_000;
+const TIEMPO_MAX = 30_000;
+const EN_PARALELO = 8;
 const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const mensaje = (e: unknown) => (e instanceof Error ? e.message : String(e));
 const REINTENTOS = 2;
@@ -68,6 +71,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   };
 
   const errores: string[] = [];
+  const log = o.log ?? (() => {});
   mkdirSync(join(o.outDir, "news"), { recursive: true });
 
   // Eventos
@@ -79,7 +83,8 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   let nuevos: Evento[] = [];
   try {
     const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes);
-    for (const url of urls) {
+    log(`eventos: descargando ${urls.length} ficheros de GDELT`);
+    const procesar = async (url: string) => {
       try {
         const ficheros = unzipSync(new Uint8Array(await (await pedir(url)).arrayBuffer()));
         for (const contenido of Object.values(ficheros)) {
@@ -89,6 +94,9 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
         // GDELT a veces no publica algún fichero de 15 min: se sigue con el resto.
         if (url === urls[0]) throw e;
       }
+    };
+    for (let i = 0; i < urls.length; i += EN_PARALELO) {
+      await Promise.all(urls.slice(i, i + EN_PARALELO).map(procesar));
     }
     eventosHasta = marcaDeUrl(urls[0]);
   } catch (e) {
@@ -98,12 +106,18 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const eventos = mergeWindow(eventosPrevios, nuevos, o.now);
   writeFileSync(join(o.outDir, "events.json"), JSON.stringify(eventos));
 
+  log(`eventos: ${nuevos.length} nuevos, ${eventos.length} en la ventana de 48 h`);
+
   // Noticias
+  let limitado = false;
   for (const [i, c] of conflictos.entries()) {
     if (i > 0) await espera(o.delayMs);
     let noticias: Noticia[] | null = null;
     let ultimoError: unknown;
-    for (let intento = 0; intento <= REINTENTOS && !noticias; intento++) {
+    // Si GDELT ya ha rechazado todos los reintentos de un conflicto, está limitando esta IP:
+    // los demás solo lo intentan una vez para no alargar la ejecución.
+    const reintentos = limitado ? 0 : REINTENTOS;
+    for (let intento = 0; intento <= reintentos && !noticias; intento++) {
       if (intento > 0) await espera(o.reintentoMs * intento);
       try {
         noticias = parseArticles(await (await pedir(docUrl(c.terminos_gdelt))).text());
@@ -112,10 +126,12 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
       }
     }
     if (!noticias) {
+      limitado = true;
       errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
       noticias = (await previoTolerante<Noticia[]>(`news/${c.id}.json`)) ?? [];
     }
     writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
+    log(`noticias de ${c.id}: ${noticias.length}${ultimoError && !noticias.length ? " (fallo)" : ""}`);
   }
 
   const hace24h = o.now.getTime() - 24 * 3600_000;
@@ -140,6 +156,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     dataDir: "public/data",
     delayMs: 10_000,
     reintentoMs: 20_000,
+    log: (m) => console.error(m),
   }).then(
     (meta) => {
       console.log(JSON.stringify(meta, null, 2));

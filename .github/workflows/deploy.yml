@@ -19,6 +19,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.despliegue.outputs.page_url }}
@@ -32,6 +33,7 @@ jobs:
       - run: npm test
       - name: Descargar eventos y noticias de GDELT
         run: npm run update-data
+        timeout-minutes: 20
         env:
           PAGES_URL: https://youssef-da.github.io/oculus-mundi
       - run: npm run build

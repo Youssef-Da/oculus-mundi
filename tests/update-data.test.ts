@@ -187,4 +187,16 @@ describe("runUpdate", () => {
     expect(meta.ok).toBe(true);
     expect(leer("news/sudan.json")[0].titulo).toBe("Titular");
   });
+
+  it("si un conflicto agota los reintentos, los demás solo lo intentan una vez", async () => {
+    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([conflicto, { ...conflicto, id: "otro" }, { ...conflicto, id: "tercero" }]));
+    let llamadas = 0;
+    const meta = await runUpdate(opts(falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip("")),
+      "api.gdeltproject.org": () => (llamadas++, new Response(LIMITE, { status: 429 })),
+    })));
+    expect(llamadas).toBe(3 + 1 + 1);
+    expect(meta.errores).toHaveLength(3);
+  });
 });
