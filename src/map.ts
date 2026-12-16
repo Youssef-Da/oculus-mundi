@@ -1,38 +1,51 @@
 import * as maplibregl from "maplibre-gl";
 import type { GeoJSONSource, Map as MapaML } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
+import { CATEGORIAS } from "./lib/categorias";
+import { agruparPorPunto } from "./lib/filtros";
+import { expresionNombres, type LugarPalestino } from "./lib/nombres";
+import { activarMarcadores } from "./marcadores";
 import type { Conflicto, Evento, Zonas } from "./types";
 
 // MapLibre 6 carga su worker desde un fichero aparte: Vite lo publica y aquí se indica su URL.
 maplibregl.setWorkerUrl(workerUrl);
 
 const ESTILO = "https://tiles.openfreemap.org/styles/dark";
-const TINTA = {
-  tierra: "#122130",
-  mar: "#08111a",
-  frontera: "#3d5568",
-  region: "#24384a",
-  texto: "#7f93a3",
-};
-const AMBAR = "#f0a23b";
+const SATELITE = "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2023_3857/default/g/{z}/{y}/{x}.jpg";
+const ATRIBUCION_SATELITE =
+  '<a href="https://s2maps.eu" target="_blank" rel="noopener">Sentinel-2 cloudless</a> de EOX IT Services GmbH (datos de Copernicus Sentinel 2023)';
+const ROJO = "#ff3b2f";
 const reducirMovimiento = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+export const VISTA_INICIAL = { center: [24, 34] as [number, number], zoom: () => (innerWidth < 768 ? 1.15 : 1.9) };
 
-/** Tiñe el estilo gris de OpenFreeMap con la paleta de tinta y pone los nombres en español. */
-function teñir(map: MapaML) {
-  const pintar = (id: string, prop: string, valor: unknown) => {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    if (map.getLayer(id)) map.setPaintProperty(id, prop as any, valor);
-  };
-  pintar("background", "background-color", TINTA.tierra);
-  pintar("water", "fill-color", TINTA.mar);
-  pintar("waterway", "line-color", TINTA.mar);
-  for (const id of ["boundary_country_z0-4", "boundary_country_z5-"]) pintar(id, "line-color", TINTA.frontera);
-  pintar("boundary_state", "line-color", TINTA.region);
-  for (const capa of map.getStyle().layers) {
+/** Rellenos del estilo vectorial que taparían el satélite. */
+const RELLENOS = /^(water|landcover_|landuse_|building|aeroway-area|road_area_pier)/;
+
+/** Convierte el estilo oscuro de OpenFreeMap en una capa de fronteras y nombres sobre el satélite. */
+function prepararBase(map: MapaML, lugares: LugarPalestino[]) {
+  const estilo = map.getStyle();
+  const primera = estilo.layers.find((l) => l.id !== "background")?.id;
+  map.addSource("satelite", { type: "raster", tiles: [SATELITE], tileSize: 256, maxzoom: 14, attribution: ATRIBUCION_SATELITE });
+  map.addLayer({ id: "satelite", type: "raster", source: "satelite", paint: { "raster-saturation": -0.15, "raster-contrast": 0.08 } }, primera);
+  map.setPaintProperty("background", "background-color", "#04070b");
+  const nombres = expresionNombres(lugares);
+  for (const capa of estilo.layers) {
+    if (RELLENOS.test(capa.id) && capa.type === "fill") map.setLayoutProperty(capa.id, "visibility", "none");
+    else if (capa.type === "line" && capa.id.startsWith("highway_")) map.setPaintProperty(capa.id, "line-opacity", 0.35);
+    else if (capa.type === "line" && /^(railway|waterway|aeroway|road_pier)/.test(capa.id)) map.setLayoutProperty(capa.id, "visibility", "none");
+    else if (capa.type === "symbol" && /^(road_oneway|water_name)/.test(capa.id)) map.setLayoutProperty(capa.id, "visibility", "none");
+  }
+  for (const id of ["boundary_country_z0-4", "boundary_country_z5-"]) {
+    if (!map.getLayer(id)) continue;
+    map.setPaintProperty(id, "line-color", "rgba(255,255,255,0.55)");
+  }
+  if (map.getLayer("boundary_state")) map.setPaintProperty("boundary_state", "line-color", "rgba(255,255,255,0.18)");
+  for (const capa of estilo.layers) {
     if (capa.type !== "symbol" || !capa.id.startsWith("place_")) continue;
-    map.setLayoutProperty(capa.id, "text-field", ["coalesce", ["get", "name:es"], ["get", "name:latin"], ["get", "name"]]);
-    pintar(capa.id, "text-color", TINTA.texto);
-    pintar(capa.id, "text-halo-color", "rgba(8,17,26,0.85)");
+    map.setLayoutProperty(capa.id, "text-field", nombres);
+    map.setPaintProperty(capa.id, "text-color", capa.id.startsWith("place_country") ? "#ffffff" : "#e8edf2");
+    map.setPaintProperty(capa.id, "text-halo-color", "rgba(0,0,0,0.85)");
+    map.setPaintProperty(capa.id, "text-halo-width", 1.4);
   }
 }
 
@@ -60,12 +73,11 @@ function rotar(map: MapaML) {
   const paso = () => {
     if (quieto && !(map as MapaConRotacion).rotacionPausada && map.getZoom() < 3 && !map.isMoving()) {
       const c = map.getCenter();
-      map.jumpTo({ center: [c.lng + 0.04, c.lat] });
+      map.jumpTo({ center: [c.lng + 0.03, c.lat] });
     }
     requestAnimationFrame(paso);
   };
   requestAnimationFrame(paso);
-  // Que la rotación se pare también al volar a un conflicto desde la lista.
   (map as MapaConRotacion).pararRotacion = parar;
 }
 
@@ -75,7 +87,7 @@ function trama(): ImageData {
   const c = document.createElement("canvas");
   c.width = c.height = lado;
   const ctx = c.getContext("2d")!;
-  ctx.strokeStyle = "rgba(233,227,214,0.55)";
+  ctx.strokeStyle = "rgba(255,255,255,0.6)";
   ctx.lineWidth = 1.5;
   ctx.beginPath();
   ctx.moveTo(0, lado);
@@ -88,178 +100,227 @@ function trama(): ImageData {
   return ctx.getImageData(0, 0, lado, lado);
 }
 
-export function createMap(container: HTMLElement): Promise<MapaML> {
+export interface Manejadores {
+  /** Ids de los grupos del lugar pulsado, del más grave al menos. */
+  evento: (ids: string[]) => void;
+  conflicto: (id: string) => void;
+}
+
+export function createMap(container: HTMLElement, lugares: LugarPalestino[], on: Manejadores): Promise<MapaML> {
   const map = new maplibregl.Map({
     container,
     style: ESTILO,
-    center: [30, 22],
-    zoom: innerWidth < 768 ? 1.1 : 1.8,
-    minZoom: 1,
+    center: VISTA_INICIAL.center,
+    zoom: VISTA_INICIAL.zoom(),
+    minZoom: 0.8,
+    maxZoom: 15,
     maxPitch: 0,
-    attributionControl: { compact: true, customAttribution: "Eventos y noticias: GDELT Project" },
+    attributionControl: false,
   });
+  map.addControl(new maplibregl.AttributionControl({ compact: false, customAttribution: "Eventos y noticias: GDELT Project" }), "bottom-left");
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
   return new Promise((resolve) => {
     map.on("style.load", () => {
       map.setProjection({ type: "globe" });
       map.setSky({
-        "sky-color": "#0b1520",
-        "horizon-color": "#1f3a4f",
-        "fog-color": "#0b1520",
-        "sky-horizon-blend": 0.6,
-        "horizon-fog-blend": 0.5,
-        "fog-ground-blend": 0.8,
-        "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 5, 1, 7, 0],
+        "sky-color": "#ff2a1a",
+        "horizon-color": "#ff5a3a",
+        "fog-color": "#3a0804",
+        "sky-horizon-blend": 0.9,
+        "horizon-fog-blend": 0.6,
+        "fog-ground-blend": 0.9,
+        "atmosphere-blend": 0,
       });
-      teñir(map);
+      prepararBase(map, lugares);
       map.addImage("trama-disputada", trama());
-      prepararCapas(map);
+      activarMarcadores(map);
+      prepararCapas(map, on);
       rotar(map);
       resolve(map);
     });
   });
 }
 
-function prepararCapas(map: MapaML) {
-  const vacio = { type: "FeatureCollection" as const, features: [] };
+const vacio = { type: "FeatureCollection" as const, features: [] };
+
+function prepararCapas(map: MapaML, on: Manejadores) {
   map.addSource("zonas", { type: "geojson", data: vacio });
-  map.addLayer({ id: "zonas-relleno", type: "fill", source: "zonas", paint: { "fill-color": ["get", "color"], "fill-opacity": 0.32 } });
+  const activo: maplibregl.ExpressionSpecification = ["boolean", ["get", "activo"], false];
+  map.addLayer({
+    id: "zonas-relleno",
+    type: "fill",
+    source: "zonas",
+    paint: { "fill-color": ["get", "color"], "fill-opacity": ["case", activo, 0.5, 0.36] },
+  });
   map.addLayer({
     id: "zonas-disputadas",
     type: "fill",
     source: "zonas",
     filter: ["==", ["get", "estado"], "disputada"],
-    paint: { "fill-pattern": "trama-disputada" },
+    paint: { "fill-pattern": "trama-disputada", "fill-opacity": ["case", activo, 0.9, 0.45] },
+  });
+  map.addLayer({
+    id: "zonas-brillo",
+    type: "line",
+    source: "zonas",
+    paint: { "line-color": ["get", "color"], "line-width": ["case", activo, 9, 6], "line-blur": 6, "line-opacity": 0.55 },
   });
   map.addLayer({
     id: "zonas-borde",
     type: "line",
     source: "zonas",
-    paint: { "line-color": ["get", "color"], "line-width": 1.2, "line-opacity": 0.9 },
+    paint: { "line-color": ["get", "color"], "line-width": ["case", activo, 2.6, 1.8], "line-opacity": 1 },
   });
 
   map.addSource("eventos", { type: "geojson", data: vacio });
+  // Resplandor rojo donde se concentran los eventos.
   map.addLayer({
-    id: "eventos-halo",
-    type: "circle",
+    id: "eventos-calor",
+    type: "heatmap",
     source: "eventos",
-    paint: { "circle-color": AMBAR, "circle-opacity": 0, "circle-radius": 4, "circle-blur": 0.6 },
-  });
-  map.addLayer({
-    id: "eventos",
-    type: "circle",
-    source: "eventos",
+    maxzoom: 9,
     paint: {
-      "circle-color": AMBAR,
-      "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 2.2, 8, 4.5],
-      "circle-stroke-color": "#08111a",
-      "circle-stroke-width": 0.8,
-      "circle-opacity": ["interpolate", ["linear"], ["get", "edad_h"], 0, 1, 48, 0.35],
+      "heatmap-weight": ["min", 1, ["/", ["ln", ["+", 1, ["get", "n"]]], 3]],
+      "heatmap-intensity": ["interpolate", ["linear"], ["zoom"], 1, 0.6, 8, 1.4],
+      "heatmap-radius": ["interpolate", ["linear"], ["zoom"], 1, 14, 5, 30, 9, 45],
+      "heatmap-color": [
+        "interpolate",
+        ["linear"],
+        ["heatmap-density"],
+        0,
+        "rgba(255,40,20,0)",
+        0.2,
+        "rgba(255,40,20,0.18)",
+        0.5,
+        "rgba(255,50,25,0.38)",
+        1,
+        "rgba(255,110,60,0.6)",
+      ],
+      "heatmap-opacity": ["interpolate", ["linear"], ["zoom"], 6, 1, 9, 0],
     },
   });
-
-  map.addSource("conflictos", { type: "geojson", data: vacio });
+  // Ondas que laten en los eventos de las últimas 6 h.
+  for (const fase of [0, 1]) {
+    map.addLayer({
+      id: `eventos-onda-${fase}`,
+      type: "circle",
+      source: "eventos",
+      filter: ["<", ["get", "edad_h"], 6],
+      paint: {
+        "circle-color": "rgba(0,0,0,0)",
+        "circle-radius": 6,
+        "circle-stroke-color": ROJO,
+        "circle-stroke-width": 1.4,
+        "circle-stroke-opacity": 0,
+        "circle-pitch-alignment": "map",
+      },
+    });
+  }
   map.addLayer({
-    id: "conflictos-iris",
-    type: "circle",
-    source: "conflictos",
-    maxzoom: 5,
-    paint: {
-      "circle-radius": ["match", ["get", "intensidad"], "alta", 16, "media", 12, 9],
-      "circle-color": "rgba(0,0,0,0)",
-      "circle-stroke-color": "#e9e3d6",
-      "circle-stroke-width": 1,
-      "circle-stroke-opacity": ["case", ["boolean", ["feature-state", "activo"], false], 1, 0.45],
-    },
-  });
-  map.addLayer({
-    id: "conflictos-pupila",
-    type: "circle",
-    source: "conflictos",
-    maxzoom: 5,
-    paint: {
-      "circle-radius": ["match", ["get", "intensidad"], "alta", 4.5, "media", 3.5, 2.5],
-      "circle-color": "#e9e3d6",
-    },
-  });
-  map.addLayer({
-    id: "conflictos-nombre",
+    id: "eventos-marcas",
     type: "symbol",
-    source: "conflictos",
-    maxzoom: 5,
+    source: "eventos",
     layout: {
-      "text-field": ["get", "nombre"],
+      "icon-image": ["concat", "m-", ["coalesce", ["get", "pais"], "xx"], "-", ["get", "cat"]],
+      "icon-size": ["interpolate", ["linear"], ["zoom"], 1, 0.55, 4, 0.75, 9, 0.95],
+      "icon-anchor": "bottom",
+      "icon-padding": 0,
+      "icon-allow-overlap": ["step", ["zoom"], false, 10, true],
+      "symbol-sort-key": ["get", "prio"],
+      "symbol-z-order": "source",
+      // Número de eventos del lugar, al lado de la bandera, cuando hay más de uno.
+      "text-field": ["case", [">", ["get", "n"], 1], ["to-string", ["get", "n"]], ""],
       "text-font": ["Noto Sans Regular"],
-      "text-size": 12,
-      "text-offset": [0, 1.7],
-      "text-anchor": "top",
+      "text-size": ["interpolate", ["linear"], ["zoom"], 1, 9, 6, 11],
+      "text-anchor": "bottom-left",
+      "text-offset": ["literal", [0.7, -2.2]],
+      "text-allow-overlap": true,
+      "text-optional": true,
     },
-    paint: { "text-color": "#e9e3d6", "text-halo-color": "#08111a", "text-halo-width": 1.4 },
+    paint: {
+      "icon-opacity": ["interpolate", ["linear"], ["get", "edad_h"], 0, 1, 72, 0.55],
+      "text-color": "#ffffff",
+      "text-halo-color": ROJO,
+      "text-halo-width": 2.2,
+    },
   });
 
   if (!reducirMovimiento()) {
-    // Un único pulso compartido por todos los eventos: un halo que se expande y se apaga.
+    // Unos 20 fotogramas por segundo, y solo si hay eventos recientes: cada cambio repinta el globo entero.
+    let ultimo = 0;
     const pulso = (t: number) => {
-      const f = (t % 2400) / 2400;
-      map.setPaintProperty("eventos-halo", "circle-radius", 3 + f * 12);
-      map.setPaintProperty("eventos-halo", "circle-opacity", 0.45 * (1 - f));
       requestAnimationFrame(pulso);
+      if (!(map as MapaConOndas).hayRecientes || t - ultimo < 50) return;
+      ultimo = t;
+      for (const fase of [0, 1]) {
+        const f = ((t + fase * 1200) % 2400) / 2400;
+        const id = `eventos-onda-${fase}`;
+        map.setPaintProperty(id, "circle-radius", ["interpolate", ["linear"], ["zoom"], 1, 3 + f * 14, 8, 6 + f * 26]);
+        map.setPaintProperty(id, "circle-stroke-opacity", 0.85 * (1 - f));
+      }
     };
     requestAnimationFrame(pulso);
   }
-}
 
-export function showConflictMarkers(map: MapaML, conflicts: Conflicto[], onSelect: (id: string) => void): void {
-  (map.getSource("conflictos") as GeoJSONSource).setData({
-    type: "FeatureCollection",
-    features: conflicts.map((c, i) => ({
-      type: "Feature",
-      id: i,
-      properties: { id: c.id, nombre: c.nombre, intensidad: c.intensidad },
-      geometry: { type: "Point", coordinates: c.centro },
-    })),
+  // Un solo manejador de clic: primero eventos, después zonas de conflicto.
+  map.on("click", (e) => {
+    const caja: [maplibregl.PointLike, maplibregl.PointLike] = [
+      [e.point.x - 6, e.point.y - 6],
+      [e.point.x + 6, e.point.y + 6],
+    ];
+    const ev = map.queryRenderedFeatures(caja, { layers: ["eventos-marcas"] })[0];
+    if (ev?.properties?.ids) return on.evento(String(ev.properties.ids).split("|"));
+    const zona = map.queryRenderedFeatures(e.point, { layers: ["zonas-relleno"] })[0];
+    if (zona?.properties?.conflicto) on.conflicto(String(zona.properties.conflicto));
   });
-  for (const capa of ["conflictos-iris", "conflictos-pupila", "conflictos-nombre"]) {
-    map.on("click", capa, (e) => {
-      const id = e.features?.[0]?.properties?.id;
-      if (id) onSelect(id);
-    });
-    map.on("mouseenter", capa, () => (map.getCanvas().style.cursor = "pointer"));
-    map.on("mouseleave", capa, () => (map.getCanvas().style.cursor = ""));
-  }
+  map.on("mousemove", (e) => {
+    const sobre = map.queryRenderedFeatures(e.point, { layers: ["eventos-marcas", "zonas-relleno"] }).length > 0;
+    map.getCanvas().style.cursor = sobre ? "pointer" : "";
+  });
 }
 
-export function markActiveConflict(map: MapaML, conflicts: Conflicto[], id: string | null): void {
-  conflicts.forEach((c, i) => map.setFeatureState({ source: "conflictos", id: i }, { activo: c.id === id }));
-}
-
-export function showZones(map: MapaML, conflict: Conflicto | null, fc: Zonas | null): void {
-  const colores = new Map(conflict?.facciones.map((f) => [f.id, f.color]) ?? []);
+/** Pinta las zonas de todos los conflictos; las del activo, más marcadas. */
+export function showZones(map: MapaML, todas: { conflicto: Conflicto; zonas: Zonas }[], activo: string | null): void {
   (map.getSource("zonas") as GeoJSONSource).setData({
     type: "FeatureCollection",
-    features: (fc?.features ?? []).map((f) => ({
-      ...f,
-      properties: { ...f.properties, color: colores.get(f.properties.faccion) ?? "#888888" },
-    })),
+    features: todas.flatMap(({ conflicto: c, zonas }) => {
+      const colores = new Map(c.facciones.map((f) => [f.id, f.color]));
+      return zonas.features.map((f) => ({
+        ...f,
+        properties: { ...f.properties, color: colores.get(f.properties.faccion) ?? "#888888", conflicto: c.id, activo: c.id === activo },
+      }));
+    }),
   });
 }
 
-export function showEvents(map: MapaML, events: Evento[], now: Date, onClick: (e: Evento) => void): void {
-  const porId = new Map(events.map((e) => [e.id, e]));
+const RANGO = new Map(CATEGORIAS.map((c, i) => [c.id, i]));
+
+type MapaConOndas = MapaML & { hayRecientes?: boolean };
+
+/** Pinta los eventos, un marcador por lugar. Los más graves, numerosos y recientes ganan sitio al alejarse. */
+export function showEvents(map: MapaML, events: Evento[], now: Date): void {
+  const puntos = agruparPorPunto(events);
+  let recientes = false;
   (map.getSource("eventos") as GeoJSONSource).setData({
     type: "FeatureCollection",
-    features: events.map((e) => ({
-      type: "Feature",
-      properties: { id: e.id, edad_h: Math.max(0, (now.getTime() - Date.parse(e.fecha)) / 3600_000) },
-      geometry: { type: "Point", coordinates: [e.lon, e.lat] },
-    })),
+    features: puntos.map((p) => {
+      const edad = Math.max(0, (now.getTime() - Date.parse(p.fecha)) / 3600_000);
+      if (edad < 6) recientes = true;
+      return {
+        type: "Feature",
+        properties: {
+          ids: p.ids.join("|"),
+          pais: p.pais,
+          cat: p.cat,
+          n: p.n,
+          edad_h: edad,
+          prio: (RANGO.get(p.cat) ?? 9) * 4 - Math.log2(p.n + 1) + edad / 24,
+        },
+        geometry: { type: "Point", coordinates: [p.lon, p.lat] },
+      };
+    }),
   });
-  map.on("click", "eventos", (ev) => {
-    const e = porId.get(String(ev.features?.[0]?.properties?.id));
-    if (e) onClick(e);
-  });
-  map.on("mouseenter", "eventos", () => (map.getCanvas().style.cursor = "pointer"));
-  map.on("mouseleave", "eventos", () => (map.getCanvas().style.cursor = ""));
+  (map as MapaConOndas).hayRecientes = recientes;
 }
 
 export function flyToConflict(map: MapaML, c: Conflicto, padding: maplibregl.PaddingOptions): void {
@@ -271,10 +332,15 @@ export function flyToConflict(map: MapaML, c: Conflicto, padding: maplibregl.Pad
       [o, s],
       [e, n],
     ],
-    { padding, duration: reducirMovimiento() ? 0 : 2200, essential: false },
+    { padding, duration: reducirMovimiento() ? 0 : 2200, essential: false, maxZoom: 10 },
   );
 }
 
+export function flyToPoint(map: MapaML, lon: number, lat: number, zoom = 8): void {
+  (map as MapaConRotacion).pararRotacion?.();
+  map.flyTo({ center: [lon, lat], zoom: Math.max(zoom, map.getZoom()), duration: reducirMovimiento() ? 0 : 2000 });
+}
+
 export function flyHome(map: MapaML): void {
-  map.flyTo({ center: [30, 22], zoom: innerWidth < 768 ? 1.1 : 1.8, duration: reducirMovimiento() ? 0 : 1800 });
+  map.flyTo({ center: VISTA_INICIAL.center, zoom: VISTA_INICIAL.zoom(), duration: reducirMovimiento() ? 0 : 1800 });
 }

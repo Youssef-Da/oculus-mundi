@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"faccion": "bandas", "estado": "disputada", "nota": "Marsella"}, "geometry": {"type": "Polygon", "coordinates": [[[5.5, 43.32], [5.479, 43.367], [5.424, 43.396], [5.356, 43.396], [5.301, 43.367], [5.28, 43.32], [5.301, 43.273], [5.356, 43.244], [5.424, 43.244], [5.479, 43.273], [5.5, 43.32]]]}}]}

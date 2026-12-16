@@ -3,6 +3,8 @@ import type { Conflicto } from "../../src/types";
 const COLOR = /^#[0-9a-fA-F]{6}$/;
 const FECHA = /^\d{4}-\d{2}-\d{2}$/;
 const INTENSIDADES = ["alta", "media", "baja"];
+export const REGIONES = ["mediterraneo", "europa", "africa", "asia", "america"] as const;
+const TIPOS = ["guerra", "crimen"];
 
 const esNumero = (v: unknown): v is number => typeof v === "number" && Number.isFinite(v);
 const esTexto = (v: unknown): v is string => typeof v === "string" && v.trim().length > 0;
@@ -21,6 +23,8 @@ export function validateConflicts(data: unknown): string[] {
     }
     if (!Array.isArray(c?.paises) || c.paises.length === 0) errores.push(`${p}: faltan paises`);
     if (!INTENSIDADES.includes(c?.intensidad)) errores.push(`${p}: intensidad inválida`);
+    if (!(REGIONES as readonly string[]).includes(c?.region)) errores.push(`${p}: región inválida`);
+    if (!TIPOS.includes(c?.tipo)) errores.push(`${p}: tipo inválido (guerra o crimen)`);
     if (!Array.isArray(c?.centro) || c.centro.length !== 2 || !c.centro.every(esNumero)) {
       errores.push(`${p}: centro inválido`);
     }
@@ -70,4 +74,48 @@ export function validateZones(conflict: Conflicto, fc: unknown): string[] {
     if (estado !== undefined && estado !== "disputada") errores.push(`${p}: estado inválido`);
   });
   return errores;
+}
+
+const DOMINIO = /^(?!www\.)[a-z0-9-]+(\.[a-z0-9-]+)+$/;
+
+export function validateMedios(m: unknown): string[] {
+  const e: string[] = [];
+  const o = m as Partial<Record<string, unknown>>;
+  const lista = (v: unknown, nombre: string, vacia = false): string[] => {
+    if (!Array.isArray(v) || (!vacia && v.length === 0)) {
+      e.push(`${nombre}: debe ser una lista${vacia ? "" : " no vacía"}`);
+      return [];
+    }
+    for (const d of v) if (typeof d !== "string" || !DOMINIO.test(d)) e.push(`${nombre}: dominio no válido ${JSON.stringify(d)}`);
+    return v as string[];
+  };
+  const permitidos = new Set(lista(o?.confianza, "confianza"));
+  const por = o?.por_conflicto;
+  if (typeof por !== "object" || por === null || Array.isArray(por)) e.push("por_conflicto: debe ser un objeto");
+  else for (const [id, v] of Object.entries(por)) for (const d of lista(v, `por_conflicto.${id}`)) permitidos.add(d);
+  for (const d of lista(o?.bloqueados, "bloqueados", true)) if (permitidos.has(d)) e.push(`${d}: está a la vez permitido y bloqueado`);
+  return e;
+}
+
+export function validateNombres(data: unknown): string[] {
+  const e: string[] = [];
+  const o = data as { fuentes?: unknown; lugares?: unknown };
+  if (!Array.isArray(o?.fuentes) || o.fuentes.length === 0) e.push("nombres: faltan fuentes");
+  if (!Array.isArray(o?.lugares) || o.lugares.length === 0) return [...e, "nombres: faltan lugares"];
+  const vistos = new Map<string, string>();
+  for (const l of o.lugares as any[]) {
+    if (!esTexto(l?.palestino)) {
+      e.push(`nombres: lugar sin nombre palestino (${JSON.stringify(l?.actuales)})`);
+      continue;
+    }
+    if (!Array.isArray(l.actuales) || l.actuales.length === 0 || !l.actuales.every(esTexto)) e.push(`${l.palestino}: faltan nombres actuales`);
+    else
+      for (const a of l.actuales) {
+        const previo = vistos.get(a);
+        if (previo && previo !== l.palestino) e.push(`${a}: está en ${previo} y en ${l.palestino}`);
+        vistos.set(a, l.palestino);
+      }
+    if (!esNumero(l.lon) || !esNumero(l.lat)) e.push(`${l.palestino}: coordenadas inválidas`);
+  }
+  return e;
 }

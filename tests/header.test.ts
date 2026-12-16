@@ -5,7 +5,7 @@ import type { Meta } from "../src/types";
 
 const now = new Date("2026-12-16T13:30:00Z");
 const meta = (m: Partial<Meta>): Meta => ({
-  actualizado: "2026-12-16T13:10:00Z", ok: true, errores: [], eventos_24h: 1200, eventos_48h: 2000,
+  actualizado: "2026-12-16T13:10:00Z", ok: true, errores: [], eventos_24h: 1200, eventos_72h: 2000,
   eventos_hasta: "2026-12-16T13:00:00Z", ...m,
 });
 

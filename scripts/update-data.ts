@@ -3,10 +3,11 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { strFromU8, unzipSync } from "fflate";
 import type { Conflicto, Evento, Meta, Noticia } from "../src/types";
-import { assignConflicts, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
+import type { EventoCrudo } from "./lib/events";
+import { agrupar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
 import { httpFetch } from "./lib/http";
-import { docUrl, parseArticles } from "./lib/news";
-import { validateConflicts } from "./lib/validate";
+import { conflictosDeTurno, docUrl, type Medios, mediosPara, parseArticles } from "./lib/news";
+import { validateConflicts, validateMedios } from "./lib/validate";
 
 export interface UpdateOptions {
   fetch: typeof fetch;
@@ -30,6 +31,8 @@ const REINTENTOS = 2;
 
 class NoExiste extends Error {}
 
+const suma = (evs: Evento[]) => evs.reduce((t, e) => t + e.n, 0);
+
 /** Marca "YYYYMMDDHHMMSS" del nombre de un fichero de GDELT → ISO. */
 function marcaDeUrl(url: string): string {
   const m = url.match(/(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\.export/)!;
@@ -40,6 +43,9 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const conflictos: Conflicto[] = JSON.parse(readFileSync(join(o.dataDir, "conflicts.json"), "utf8"));
   const invalidos = validateConflicts(conflictos);
   if (invalidos.length) throw new Error(`conflicts.json inválido: ${invalidos.join("; ")}`);
+  const medios: Medios = JSON.parse(readFileSync(join(o.dataDir, "medios.json"), "utf8"));
+  const mediosInvalidos = validateMedios(medios);
+  if (mediosInvalidos.length) throw new Error(`medios.json inválido: ${mediosInvalidos.join("; ")}`);
 
   const pedir = async (url: string): Promise<Response> => {
     const r = await o.fetch(url, { signal: AbortSignal.timeout(TIEMPO_MAX) });
@@ -71,6 +77,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   };
 
   const errores: string[] = [];
+  const bloqueados = medios.bloqueados;
   const log = o.log ?? (() => {});
   mkdirSync(join(o.outDir, "news"), { recursive: true });
 
@@ -78,17 +85,27 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   // Si la ventana publicada no se puede leer, se aborta: Pages conserva el último despliegue bueno.
   const eventosPrevios = (await previo<Evento[]>("events.json")) ?? [];
   const metaPrevia = await previoTolerante<Partial<Meta>>("meta.json");
-  let eventosHasta: string | null = metaPrevia?.eventos_hasta ?? null;
-  const pendientes = ficherosPendientes(eventosHasta ?? metaPrevia?.actualizado ?? null, o.now);
+  // Si la ventana publicada solo tiene eventos de un formato antiguo, se reconstruye desde cero.
+  const actuales = eventosPrevios.filter((e) => typeof e?.cat === "string");
+  const ventanaVacia = eventosPrevios.length > 0 && actuales.length === 0;
+  // Sin meta.json, el evento más reciente marca el último fichero contado (su fecha es la del fichero).
+  const masReciente = actuales.reduce<string | null>((m, e) => (m && m >= e.fecha ? m : e.fecha), null);
+  let eventosHasta: string | null = ventanaVacia ? null : (metaPrevia?.eventos_hasta ?? masReciente);
+  const cursor = ventanaVacia ? null : (eventosHasta ?? metaPrevia?.actualizado ?? null);
+  const pendientes = ficherosPendientes(cursor, o.now);
   let nuevos: Evento[] = [];
+  const crudos: EventoCrudo[] = [];
   try {
-    const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes);
+    // Solo los ficheros posteriores al cursor: los anteriores ya están sumados en la ventana publicada.
+    const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes).filter(
+      (u) => !cursor || Date.parse(marcaDeUrl(u)) > Date.parse(cursor),
+    );
     log(`eventos: descargando ${urls.length} ficheros de GDELT`);
     const procesar = async (url: string) => {
       try {
         const ficheros = unzipSync(new Uint8Array(await (await pedir(url)).arrayBuffer()));
         for (const contenido of Object.values(ficheros)) {
-          nuevos.push(...assignConflicts(parseEventsCsv(strFromU8(contenido)), conflictos));
+          crudos.push(...parseEventsCsv(strFromU8(contenido), bloqueados));
         }
       } catch (e) {
         // GDELT a veces no publica algún fichero de 15 min: se sigue con el resto.
@@ -98,7 +115,8 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     for (let i = 0; i < urls.length; i += EN_PARALELO) {
       await Promise.all(urls.slice(i, i + EN_PARALELO).map(procesar));
     }
-    eventosHasta = marcaDeUrl(urls[0]);
+    nuevos = agrupar(crudos, conflictos);
+    if (urls.length) eventosHasta = marcaDeUrl(urls[0]);
   } catch (e) {
     errores.push(`eventos: ${mensaje(e)}`);
     nuevos = [];
@@ -106,32 +124,38 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const eventos = mergeWindow(eventosPrevios, nuevos, o.now);
   writeFileSync(join(o.outDir, "events.json"), JSON.stringify(eventos));
 
-  log(`eventos: ${nuevos.length} nuevos, ${eventos.length} en la ventana de 48 h`);
+  log(`eventos: ${crudos.length} nuevos en ${nuevos.length} grupos, ${eventos.length} en la ventana de 72 h`);
 
-  // Noticias
+  // Noticias: Palestina y unos pocos más por turnos; el resto se copia de la web publicada.
+  const deTurno = new Set(conflictosDeTurno(conflictos.map((c) => c.id), o.now.getUTCHours()));
   let limitado = false;
-  for (const [i, c] of conflictos.entries()) {
-    if (i > 0) await espera(o.delayMs);
+  let pedidas = 0;
+  for (const c of conflictos) {
     let noticias: Noticia[] | null = null;
     let ultimoError: unknown;
-    // Si GDELT ya ha rechazado todos los reintentos de un conflicto, está limitando esta IP:
-    // los demás solo lo intentan una vez para no alargar la ejecución.
-    const reintentos = limitado ? 0 : REINTENTOS;
-    for (let intento = 0; intento <= reintentos && !noticias; intento++) {
-      if (intento > 0) await espera(o.reintentoMs * intento);
-      try {
-        noticias = parseArticles(await (await pedir(docUrl(c.terminos_gdelt))).text());
-      } catch (e) {
-        ultimoError = e;
+    if (deTurno.has(c.id)) {
+      if (pedidas++ > 0) await espera(o.delayMs);
+      // Si GDELT ya ha rechazado todos los reintentos de un conflicto, está limitando esta IP:
+      // los demás solo lo intentan una vez para no alargar la ejecución.
+      const reintentos = limitado ? 0 : REINTENTOS;
+      for (let intento = 0; intento <= reintentos && !noticias; intento++) {
+        if (intento > 0) await espera(o.reintentoMs * intento);
+        try {
+          noticias = parseArticles(await (await pedir(docUrl(c.terminos_gdelt))).text(), mediosPara(medios, c.id));
+        } catch (e) {
+          ultimoError = e;
+        }
+      }
+      if (!noticias) {
+        limitado = true;
+        errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
       }
     }
-    if (!noticias) {
-      limitado = true;
-      errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
-      noticias = (await previoTolerante<Noticia[]>(`news/${c.id}.json`)) ?? [];
-    }
+    // Un fallo al leer las noticias publicadas aborta la ejecución (Pages conserva el último despliegue)
+    // en vez de publicar una lista vacía; solo un 404 (aún no existen) da [].
+    noticias ??= (await previo<Noticia[]>(`news/${c.id}.json`)) ?? [];
     writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
-    log(`noticias de ${c.id}: ${noticias.length}${ultimoError && !noticias.length ? " (fallo)" : ""}`);
+    log(`noticias de ${c.id}: ${noticias.length}${deTurno.has(c.id) ? "" : " (copiadas, fuera de turno)"}${ultimoError ? " (fallo)" : ""}`);
   }
 
   const hace24h = o.now.getTime() - 24 * 3600_000;
@@ -139,8 +163,8 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     actualizado: o.now.toISOString(),
     ok: errores.length === 0,
     errores,
-    eventos_24h: eventos.filter((e) => Date.parse(e.fecha) >= hace24h).length,
-    eventos_48h: eventos.length,
+    eventos_24h: suma(eventos.filter((e) => Date.parse(e.fecha) >= hace24h)),
+    eventos_72h: suma(eventos),
     eventos_hasta: eventosHasta,
   };
   writeFileSync(join(o.outDir, "meta.json"), JSON.stringify(meta, null, 2));

@@ -9,13 +9,13 @@ import type { Conflicto, Evento } from "../src/types";
 const now = new Date("2026-12-16T13:10:00Z");
 const conflicto: Conflicto = {
   id: "sudan", nombre: "Sudán", paises: ["Sudán"], centro: [30, 15], encuadre: [21, 8, 39, 23],
-  intensidad: "alta", resumen: "r", facciones: [{ id: "saf", nombre: "SAF", color: "#3b82f6" }],
+  intensidad: "alta", region: "africa", tipo: "guerra", resumen: "r", facciones: [{ id: "saf", nombre: "SAF", color: "#3b82f6" }],
   terminos_gdelt: "Sudan RSF", zonas_actualizadas: "2026-12-10", fuentes_zonas: [{ titulo: "f", url: "https://e.org" }],
 };
 
 function filaCsv(id: string): string {
   const c = new Array(61).fill("");
-  Object.assign(c, { 0: id, 6: "A", 26: "190", 28: "19", 52: "Jartum", 56: "15.5", 57: "32.5", 59: "20261216130000", 60: "https://e.org/x" });
+  Object.assign(c, { 0: id, 6: "A", 25: "1", 51: "4", 26: "190", 28: "19", 52: "Jartum", 53: "SU", 56: "15.5", 57: "32.5", 59: "20261216130000", 60: `https://e.org/${id}` });
   return c.join("\t");
 }
 const zip = (txt: string) => zipSync({ "x.export.CSV": strToU8(txt) });
@@ -39,6 +39,7 @@ beforeEach(() => {
   dataDir = mkdtempSync(join(tmpdir(), "om-"));
   outDir = join(dataDir, "live");
   writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([conflicto]));
+  writeFileSync(join(dataDir, "medios.json"), JSON.stringify({ confianza: ["e.org"], por_conflicto: {}, bloqueados: ["malo.org"] }));
 });
 const leer = (f: string) => JSON.parse(readFileSync(join(outDir, f), "utf8"));
 const opts = (f: typeof fetch, prevBase: string | null = "https://prev.test") => ({ fetch: f, now, prevBase, outDir, dataDir, delayMs: 0, reintentoMs: 0 });
@@ -56,8 +57,10 @@ describe("runUpdate", () => {
     })));
     expect(meta.ok).toBe(true);
     expect(meta.actualizado).toBe(now.toISOString());
-    expect(leer("events.json").map((e: Evento) => e.id).sort()).toEqual(["1", "2"]);
-    expect(meta.eventos_48h).toBe(2);
+    const evs: Evento[] = leer("events.json");
+    expect(evs).toHaveLength(1);
+    expect(evs[0]).toMatchObject({ id: "15.50,32.50,combate,20261216", n: 2, pais: "sd", conflicto: "sudan" });
+    expect(meta.eventos_72h).toBe(2);
     expect(meta.eventos_24h).toBe(2);
     expect(leer("news/sudan.json")[0].titulo).toBe("Titular");
     expect(leer("meta.json")).toEqual(meta);
@@ -76,7 +79,80 @@ describe("runUpdate", () => {
       return base(u, i);
     }) as typeof fetch;
     await runUpdate(opts(espia));
-    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(9);
+    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(8);
+  });
+
+  it("si los eventos publicados son del formato antiguo, recupera 24 h enteras", async () => {
+    const pedidas: string[] = [];
+    const viejos = [{ id: "1", fecha: "2026-12-16T12:00:00.000Z", lat: 1, lon: 1, codigo: "190", lugar: "", actores: "", url: "", conflicto: "sudan" }];
+    const base = falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip("")),
+      "api.gdeltproject.org": txt(NOTICIAS),
+      "prev.test/data/live/events.json": txt(JSON.stringify(viejos)),
+      "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z", eventos_hasta: "2026-12-16T12:00:00Z" })),
+    });
+    const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
+      pedidas.push(String(u));
+      return base(u, i);
+    }) as typeof fetch;
+    await runUpdate(opts(espia));
+    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(96);
+  });
+
+  it("no vuelve a sumar los ficheros de GDELT ya contados", async () => {
+    const pedidas: string[] = [];
+    const previo: Evento[] = [{ id: "15.50,32.50,combate,20261216", fecha: "2026-12-16T13:00:00.000Z", lat: 15.5, lon: 32.5, cat: "combate", codigo: "190", pais: "sd", lugar: "Jartum", titulo: null, url: "https://e.org/1", n: 1, conflicto: "sudan" }];
+    const base = falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip(filaCsv("1"))),
+      "api.gdeltproject.org": txt(NOTICIAS),
+      "prev.test/data/live/events.json": txt(JSON.stringify(previo)),
+      "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T13:05:00Z", eventos_hasta: "2026-12-16T13:00:00.000Z" })),
+    });
+    const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
+      pedidas.push(String(u));
+      return base(u, i);
+    }) as typeof fetch;
+    const meta = await runUpdate(opts(espia));
+    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(0);
+    expect(leer("events.json")[0].n).toBe(1);
+    expect(meta.eventos_hasta).toBe("2026-12-16T13:00:00.000Z");
+    expect(meta.ok).toBe(true);
+  });
+
+  it("si meta.json no se puede leer, sigue desde el evento publicado más reciente en vez de sumar 24 h", async () => {
+    const pedidas: string[] = [];
+    const previo: Evento[] = [{ id: "15.50,32.50,combate,20261216", fecha: "2026-12-16T12:00:00.000Z", lat: 15.5, lon: 32.5, cat: "combate", codigo: "190", pais: "sd", lugar: "Jartum", titulo: null, url: "https://e.org/1", n: 3, conflicto: "sudan" }];
+    const base = falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip("")),
+      "api.gdeltproject.org": txt(NOTICIAS),
+      "prev.test/data/live/events.json": txt(JSON.stringify(previo)),
+      "prev.test/data/live/meta.json": txt("error", 502),
+    });
+    const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
+      pedidas.push(String(u));
+      return base(u, i);
+    }) as typeof fetch;
+    const meta = await runUpdate(opts(espia));
+    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(4);
+    expect(leer("events.json")[0].n).toBe(3);
+    expect(meta.ok).toBe(false);
+    expect(meta.eventos_hasta).toBe("2026-12-16T13:00:00.000Z");
+  });
+
+  it("si las noticias publicadas de un conflicto fuera de turno fallan (no 404), aborta en vez de vaciarlas", async () => {
+    const otro = (id: string) => ({ ...conflicto, id });
+    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify(["palestina", "a", "b", "c", "d", "e"].map(otro)));
+    await expect(
+      runUpdate(opts(falso({
+        "lastupdate.txt": txt(LAST),
+        ".export.CSV.zip": bin(zip("")),
+        "api.gdeltproject.org": txt(NOTICIAS),
+        "prev.test/data/live/news/": txt("error", 503),
+      }))),
+    ).rejects.toThrow(/news\//);
   });
 
   it("primer despliegue: sin eventos previos (404) empieza vacío", async () => {
@@ -86,7 +162,7 @@ describe("runUpdate", () => {
       "api.gdeltproject.org": txt(NOTICIAS),
     })));
     expect(meta.ok).toBe(true);
-    expect(leer("events.json").map((e: Evento) => e.id)).toEqual(["9"]);
+    expect(leer("events.json").map((e: Evento) => e.n)).toEqual([1]);
   });
 
   it("sin prevBase también funciona", async () => {
@@ -111,8 +187,10 @@ describe("runUpdate", () => {
     expect(leer("news/sudan.json")).toEqual(previas);
   });
 
-  it("si lastupdate.txt falla, conserva los eventos previos dentro de 48 h", async () => {
-    const ev = (id: string, fecha: string): Evento => ({ id, fecha, lat: 15, lon: 30, codigo: "190", lugar: "", actores: "", url: "", conflicto: "sudan" });
+  it("si lastupdate.txt falla, conserva los eventos previos dentro de 72 h", async () => {
+    const ev = (id: string, fecha: string): Evento => ({
+      id, fecha, lat: 15, lon: 30, cat: "combate", codigo: "190", pais: "sd", lugar: "", titulo: null, url: "", n: 3, conflicto: "sudan",
+    });
     const previos = [ev("reciente", "2026-12-16T10:00:00.000Z"), ev("viejo", "2026-12-13T10:00:00.000Z")];
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt("caído", 500),
@@ -122,7 +200,44 @@ describe("runUpdate", () => {
     expect(meta.ok).toBe(false);
     expect(meta.errores.join()).toMatch(/eventos/);
     expect(leer("events.json").map((e: Evento) => e.id)).toEqual(["reciente"]);
-    expect(meta.eventos_24h).toBe(1);
+    expect(meta.eventos_24h).toBe(3);
+  });
+
+  it("solo pide las noticias de los conflictos de turno y copia las demás", async () => {
+    const otros = ["a", "b", "c", "d"].map((id) => ({ ...conflicto, id, terminos_gdelt: `termino-${id}` }));
+    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([{ ...conflicto, id: "palestina", terminos_gdelt: "termino-palestina" }, ...otros]));
+    const previas = [{ titulo: "De c", medio: "e.org", fecha: "2026-12-15T00:00:00.000Z", idioma: "es", url: "https://e.org/c" }];
+    const pedidas: string[] = [];
+    const base = falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip("")),
+      "api.gdeltproject.org": txt(NOTICIAS),
+      "prev.test/data/live/news/c.json": txt(JSON.stringify(previas)),
+    });
+    const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
+      pedidas.push(decodeURIComponent(String(u)));
+      return base(u, i);
+    }) as typeof fetch;
+    // 13:10 UTC → turno 13: d, a, b
+    const meta = await runUpdate(opts(espia));
+    const consultas = pedidas.filter((u) => u.includes("api.gdeltproject.org")).map((u) => u.match(/termino-\w+/)![0]);
+    expect(consultas.sort()).toEqual(["termino-a", "termino-b", "termino-d", "termino-palestina"]);
+    expect(leer("news/c.json")).toEqual(previas);
+    expect(leer("news/a.json")[0].titulo).toBe("Titular");
+    expect(meta.ok).toBe(true);
+  });
+
+  it("fuera de turno y sin noticias previas publica una lista vacía", async () => {
+    const otros = ["a", "b", "c", "d"].map((id) => ({ ...conflicto, id, terminos_gdelt: `termino-${id}` }));
+    writeFileSync(join(dataDir, "conflicts.json"), JSON.stringify([{ ...conflicto, id: "palestina" }, ...otros]));
+    await runUpdate(opts(falso({ "lastupdate.txt": txt(LAST), ".export.CSV.zip": bin(zip("")), "api.gdeltproject.org": txt(NOTICIAS) })));
+    expect(leer("news/c.json")).toEqual([]);
+  });
+
+  it("descarta los eventos de medios bloqueados", async () => {
+    const malo = filaCsv("1").replace("https://e.org/1", "https://www.malo.org/1");
+    await runUpdate(opts(falso({ "lastupdate.txt": txt(LAST), ".export.CSV.zip": bin(zip(malo)), "api.gdeltproject.org": txt(NOTICIAS) })));
+    expect(leer("events.json")).toEqual([]);
   });
 
   it("un conflicts.json inválido aborta", async () => {
@@ -165,7 +280,7 @@ describe("runUpdate", () => {
     }) as typeof fetch;
     await runUpdate(opts(espia));
     // 10:00 → 13:10 son 13 ficheros de 15 min más el actual
-    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(14);
+    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(12);
   });
 
   it("si los eventos publicados no se pueden leer (error distinto de 404), aborta sin pisar la ventana", async () => {

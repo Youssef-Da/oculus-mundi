@@ -6,7 +6,10 @@ export interface DatosPanel {
   conflicto: Conflicto;
   zonas: Zonas | null;
   noticias: Noticia[] | null;
-  eventos48h: number;
+  /** Eventos del conflicto en la ventana de tiempo elegida. */
+  eventos: number;
+  /** "24 h", "48 h" o "3 días". */
+  ventana: string;
   now: Date;
   onClose: () => void;
 }
@@ -18,7 +21,7 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
   cerrar.addEventListener("click", d.onClose);
 
   const titulo = el("h2", "panel-titulo", c.nombre);
-  const paises = el("p", "panel-paises", c.paises.join(", "));
+  const paises = el("p", "panel-paises", c.paises.join(", ") + (c.tipo === "crimen" ? ". Crimen organizado" : ""));
   const resumen = el("p", "panel-resumen", c.resumen);
 
   // Leyenda y zonas
@@ -55,7 +58,7 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
   // Noticias
   const noticias = el("section", "panel-seccion");
   noticias.append(el("h3", "", "Últimas noticias"));
-  noticias.append(el("p", "panel-nota", `${d.eventos48h} eventos violentos registrados en las últimas 48 h.`));
+  noticias.append(el("p", "panel-nota", `${new Intl.NumberFormat("es-ES").format(d.eventos)} eventos registrados en ${d.ventana === "3 días" ? "los últimos 3 días" : `las últimas ${d.ventana}`}. Noticias solo de medios de confianza.`));
   if (d.noticias && d.noticias.length) {
     const ul = el("ul", "noticias");
     for (const n of d.noticias) {
@@ -66,7 +69,7 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
     }
     noticias.append(ul);
   } else {
-    noticias.append(el("p", "sin-datos", "Sin noticias recientes para este conflicto."));
+    noticias.append(el("p", "sin-datos", "Sin noticias recientes de medios de confianza para este conflicto."));
   }
 
   panel.replaceChildren(cerrar, titulo, paises, resumen, zonas, noticias);
