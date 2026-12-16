@@ -37,9 +37,13 @@
       {
         "titulo": "CFR Global Conflict Tracker",
         "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      },
+      {
+        "titulo": "DeepState, 15 dic 2026",
+        "url": "https://deepstatemap.live/"
       }
     ],
-    "nota_zonas": "El resto del país está bajo control ucraniano. La línea del frente es aproximada; para el detalle diario conviene consultar DeepState o ISW."
+    "nota_zonas": "El resto del país está bajo control ucraniano. Territorio ocupado y zona gris según el mapa de DeepState del 15 de diciembre de 2026: unos 117.000 km², el 18 % del país."
   },
   {
     "id": "iran",
@@ -113,7 +117,7 @@
       },
       {
         "id": "palestina",
-        "nombre": "Administración palestina (Gaza y Zona A)",
+        "nombre": "Administración palestina (Gaza y zonas A y B)",
         "color": "#5a9a72"
       }
     ],
@@ -135,9 +139,21 @@
       {
         "titulo": "+972: control permanente de los campos de Cisjordania",
         "url": "https://www.972mag.com/west-bank-camps-israel-permanent-control/"
+      },
+      {
+        "titulo": "Ministerio de Planificación palestino: zonas de Oslo (HDX)",
+        "url": "https://data.humdata.org/dataset/d3a843df-a640-4e9d-b867-8ca974c2aa74"
+      },
+      {
+        "titulo": "Línea Amarilla en OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1313327399"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "En Cisjordania, la Zona A (unos 160 enclaves) se dibuja como cajas alrededor de las ciudades; el resto vive bajo control militar israelí. En Gaza, según la ONU, las restricciones israelíes cubren ya en torno al 65 % de la franja."
+    "nota_zonas": "En Cisjordania se dibujan las zonas A, B y C de los Acuerdos de Oslo; el ejército israelí entra también en la zona A. En Gaza, la Línea Amarilla según los mapas de evacuación israelíes recogidos en OpenStreetMap (agosto de 2026): Israel ocupa el 55 % de la franja y, según la ONU, sus restricciones llegan ya a cerca del 65 %."
   },
   {
     "id": "sudan",
@@ -190,8 +206,13 @@
       {
         "titulo": "Al Jazeera, 16 dic 2026",
         "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
-    ]
+    ],
+    "nota_zonas": "Por estados y localidades. Abyei, disputado con Sudán del Sur y administrado por la ONU, no se asigna a ningún bando."
   },
   {
     "id": "myanmar",
@@ -235,9 +256,13 @@
       {
         "titulo": "Armed Conflicts: Myanmar briefing 2026",
         "url": "https://armedconflicts.org/briefings/myanmar-civil-war-2026.html"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "Zonas muy aproximadas: el control cambia con rapidez y hay más de 50 grupos armados. La junta mantiene Sittwe, Kyaukphyu y el valle central."
+    "nota_zonas": "Por municipios. El control cambia con rapidez y hay más de 50 grupos armados; la junta mantiene Sittwe, Kyaukphyu, Manaung y el valle central."
   },
   {
     "id": "sahel",
@@ -287,9 +312,13 @@
       {
         "titulo": "ADF: Burkina Faso, dic 2026",
         "url": "https://adf-magazine.com/2026/12/terror-deaths-drop-in-burkina-faso-but-threat-remains-high/"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "No hay frentes fijos: las zonas marcan dónde los grupos armados controlan el campo o asedian ciudades, no un control exclusivo."
+    "nota_zonas": "Por cercles, regiones y departamentos. No hay frentes fijos: las zonas marcan dónde los grupos armados controlan el campo o asedian ciudades, no un control exclusivo."
   },
   {
     "id": "rdcongo",
@@ -329,9 +358,13 @@
       {
         "titulo": "Daily News Egypt: el conflicto del M23",
         "url": "https://africa.dailynewsegypt.com/m23-conflict-explained/"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "El resto de la región sigue bajo el Gobierno y milicias aliadas (wazalendo). Algunas fuentes hablan de una reorganización política de la alianza en Goma en octubre de 2026 que no se ha podido confirmar."
+    "nota_zonas": "Por territorios. El resto de la región sigue bajo el Gobierno y milicias aliadas (wazalendo)."
   },
   {
     "id": "yemen",
@@ -367,7 +400,7 @@
       }
     ],
     "terminos": "Yemen (Houthi OR Houthis OR hutíes OR Saná OR Sanaa OR Aden)",
-    "zonas_actualizadas": "2026-10-20",
+    "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
         "titulo": "Al Jazeera: 10 años de mapas de Yemen, 20 oct 2026",
@@ -376,9 +409,13 @@
       {
         "titulo": "Political Geography Now",
         "url": "https://www.polgeonow.com/search/label/yemen"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "El bando progubernamental agrupa fuerzas distintas (Escudo Nacional, Brigadas de los Gigantes, fuerzas de Tareq Saleh). Los avances hutíes en la costa oeste de los últimos meses no están confirmados."
+    "nota_zonas": "Por distritos. El bando progubernamental agrupa fuerzas distintas (Escudo Nacional, Brigadas de los Gigantes, fuerzas de Tareq Saleh). Las rayas marcan los distritos partidos por el frente."
   },
   {
     "id": "siria",
@@ -418,7 +455,7 @@
       }
     ],
     "terminos": "(Syria OR Siria) (Suwayda OR Sweida OR clashes OR enfrentamientos OR Israel)",
-    "zonas_actualizadas": "2026-12-15",
+    "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
         "titulo": "Enab Baladi: choques en Suwayda, dic 2026",
@@ -431,9 +468,17 @@
       {
         "titulo": "Al Jazeera, 9 dic 2026",
         "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
+      },
+      {
+        "titulo": "Golán: Natural Earth",
+        "url": "https://www.naturalearthdata.com/"
       }
     ],
-    "nota_zonas": "Suwayda es la provincia drusa del sur: allí la «Guardia Nacional» del jeque Hikmat al-Hijri no reconoce al Gobierno y hay choques con las fuerzas de seguridad. Los Altos del Golán, ocupados por Israel desde 1967, no se dibujan."
+    "nota_zonas": "Suwayda es la provincia drusa del sur: allí la «Guardia Nacional» del jeque Hikmat al-Hijri no reconoce al Gobierno y hay choques con las fuerzas de seguridad. Israel ocupa los Altos del Golán desde 1967 y, desde diciembre de 2024, la zona de separación, el monte Hermón y una franja de Quneitra."
   },
   {
     "id": "haiti",
@@ -472,9 +517,13 @@
       {
         "titulo": "Jamaica Observer: casi 300 muertos en nueve días",
         "url": "https://www.jamaicaobserver.com/2026/12/15/nearly-300-killed-nine-days-haiti-gangs-crackdown-un/"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "El control de las bandas no tiene fronteras nítidas: las zonas marcan dónde dominan barrios y carreteras."
+    "nota_zonas": "Por municipios. El control de las bandas no tiene fronteras nítidas: las zonas marcan los municipios donde dominan barrios y carreteras."
   },
   {
     "id": "somalia",
@@ -513,9 +562,13 @@
       {
         "titulo": "ICT: Al Shabab, visión general",
         "url": "https://ict.org.il/al-shabaab-in-somalia-a-situational-overview/"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "No hay un mapa acordado del control de Al Shabab; la zona marca su área de dominio rural aproximada."
+    "nota_zonas": "Por distritos. No hay un mapa acordado del control de Al Shabab: se marcan los distritos donde domina el campo, aunque el Gobierno conserve algunas ciudades."
   },
   {
     "id": "nigeria",
@@ -555,7 +608,7 @@
       }
     ],
     "terminos": "Nigeria (ISWAP OR \"Boko Haram\" OR bandits OR bandidos OR Borno OR Zamfara)",
-    "zonas_actualizadas": "2026-12-14",
+    "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
         "titulo": "CTC Sentinel, ene 2026",
@@ -568,9 +621,13 @@
       {
         "titulo": "UPI: ACLED Conflict Index 2026",
         "url": "https://www.upi.com/Top_News/World-News/2026/12/14/acled-conflict-index-report-myanmar-nigeria-yemen-palestine/3641797280922"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "Zonas de presencia armada sostenida, no de control exclusivo."
+    "nota_zonas": "Por áreas de gobierno local. Zonas de presencia armada sostenida, no de control exclusivo."
   },
   {
     "id": "libano",
@@ -618,9 +675,17 @@
       {
         "titulo": "Al Jazeera, 15 dic 2026",
         "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
+      },
+      {
+        "titulo": "Golán: Natural Earth",
+        "url": "https://www.naturalearthdata.com/"
       }
     ],
-    "nota_zonas": "La profundidad de la zona ocupada varía según la fuente; en septiembre el ejército israelí avanzó más allá de su propia línea en varios pueblos."
+    "nota_zonas": "La franja ocupada se dibuja con la profundidad de unos 10 km que dan las fuentes, que varía de un pueblo a otro; la de bombardeos, por distritos."
   },
   {
     "id": "libia",
@@ -673,9 +738,13 @@
       {
         "titulo": "Jamestown: la insurgencia del Fezzan, nov 2026",
         "url": "https://jamestown.org/fezzan-revolutionaries-force-contests-haftars-control-in-southern-libya/"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "La división sigue la línea Sirte–Jufra de 2020. No se han encontrado combates de noviembre o diciembre de 2026."
+    "nota_zonas": "Por distritos. La división sigue la línea Sirte–Jufra de 2020."
   },
   {
     "id": "irak",
@@ -724,9 +793,13 @@
       {
         "titulo": "Carnegie: reforma de las PMF, sep 2026",
         "url": "https://carnegieendowment.org/middle-east/diwan/2026/09/iraqs-disarmament-path-begins-with-pmf-reform"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "El resto del país está bajo el Gobierno federal y el Gobierno Regional del Kurdistán. La zona del ISIS marca actividad residual, no control."
+    "nota_zonas": "El resto del país está bajo el Gobierno federal y el Gobierno Regional del Kurdistán. La franja turca se dibuja hasta unos 35 km de la frontera; la zona del ISIS, por distritos, marca actividad residual, no control."
   },
   {
     "id": "sahara",
@@ -771,9 +844,17 @@
       {
         "titulo": "Africanews: fin de la MINURSO, 5 nov 2026",
         "url": "https://www.africanews.com/2026/11/05/morocco-say-it-remains-committed-to-western-sahara-ceasefire-as-peacekeeping-mission-ends/"
+      },
+      {
+        "titulo": "Muro marroquí en OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/405500705"
+      },
+      {
+        "titulo": "Contorno: Natural Earth",
+        "url": "https://www.naturalearthdata.com/"
       }
     ],
-    "nota_zonas": "El muro marroquí separa ambas zonas; el trazado es aproximado."
+    "nota_zonas": "El muro marroquí, de unos 2.700 km, separa la zona ocupada (el 71 % del territorio) de la zona liberada. Trazado del muro según imagen satelital, recogido en OpenStreetMap."
   },
   {
     "id": "suecia",
@@ -808,9 +889,13 @@
       {
         "titulo": "Euronews, 4 may 2026",
         "url": "https://www.euronews.com/2026/05/04/more-than-20-bystanders-killed-in-sweden-gangland-shootings-in-three-years-police-say"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "belgica",
@@ -849,9 +934,13 @@
       {
         "titulo": "VRT, 28 ago 2026",
         "url": "https://www.vrt.be/vrtnws/fr/2026/08/28/150-fusillades-et-22-explosions-a-bruxelles-en-un-an-le-resul/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "paisesbajos",
@@ -886,9 +975,13 @@
       {
         "titulo": "NL Times, 22 jul 2026",
         "url": "https://nltimes.nl/2026/07/22/fewer-explosive-attacks-first-half-2026-years-increase"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "marsella",
@@ -923,9 +1016,13 @@
       {
         "titulo": "Made in Marseille",
         "url": "https://madeinmarseille.net/politique/191603-marseille-etat-defend-bilan-narcotrafic-meurtre-mehdi-kessaci/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "napoles",
@@ -960,9 +1057,13 @@
       {
         "titulo": "LaPresse, 30 ago 2026",
         "url": "https://www.lapresse.it/cronaca/2026/08/30/camorra-ucciso-nel-napoletano-il-boss-raffaele-afeltra-indagini-in-corso/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "balcanes",
@@ -998,9 +1099,13 @@
       {
         "titulo": "OCCRP",
         "url": "https://www.occrp.org/en/news/montenegrin-court-sentences-fugitive-kavac-clan-boss-to-40-years-in-prison"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "costadelsol",
@@ -1039,9 +1144,13 @@
       {
         "titulo": "Euronews, 23 ago 2026",
         "url": "https://es.euronews.com/my-europe/2026/08/23/armas-y-nuevas-rutas-la-transformacion-del-narco-en-andalucia"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "berlin",
@@ -1076,9 +1185,13 @@
       {
         "titulo": "Global Initiative",
         "url": "https://globalinitiative.net/analysis/berlin-europe-trend-rising-criminal-violence/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   },
   {
     "id": "dublin",
@@ -1113,8 +1226,12 @@
       {
         "titulo": "Al Jazeera, 9 ago 2026",
         "url": "https://www.aljazeera.com/news/2026/8/9/uae-extradites-alleged-international-crime-boss-daniel-kinahan-to-ireland"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca dónde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
   }
 ]

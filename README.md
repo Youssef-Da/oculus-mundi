@@ -88,7 +88,7 @@
 
 | | Conflicto | Qué muestra el mapa |
 |:-:|---|---|
-| 🔴 | **Palestina** | La ocupación israelí de Gaza al este de la Línea Amarilla y de Cisjordania, con la Zona A bajo administración palestina |
+| 🔴 | **Palestina** | La ocupación israelí de Gaza al este de la Línea Amarilla y de Cisjordania, con las zonas A, B y C de Oslo |
 | 🔴 | **Líbano** | La franja del sur ocupada por Israel y la zona de bombardeos diarios hasta el Litani |
 | 🔴 | **Guerra de Irán** | Los ataques en Irán, Israel y el Golfo |
 | 🟠 | **Libia** | El Gobierno de Unidad Nacional, el Ejército de Haftar y la insurgencia del Fezzan |
@@ -133,7 +133,7 @@ flowchart LR
     G1["GDELT<br/>eventos cada 15 min"] --> A
     R["RSS de los medios<br/>de confianza"] --> A
     P["Web ya publicada<br/>ventana de 72 h"] --> A
-    Z["Zonas de control<br/>revisadas a mano"] --> A
+    Z["Zonas de control<br/>límites reales, revisadas a mano"] --> A
     A{{"GitHub Actions<br/>cada hora"}} --> W(["GitHub Pages<br/>el radar"])
 ```
 
@@ -156,14 +156,14 @@ Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. 
 |---|---|---|
 | Eventos | [GDELT 2.0 Events](https://www.gdeltproject.org/) | Cada hora, automático |
 | Noticias | Canales RSS de los medios de confianza, en [`medios.json`](public/data/medios.json) | Cada hora, automático |
-| Zonas de control | Revisión manual de las fuentes citadas en cada conflicto | Periódica, con la fecha visible |
+| Zonas de control | Revisión manual de las fuentes citadas en cada conflicto, dibujadas con [geoBoundaries](https://www.geoboundaries.org/), [OpenStreetMap](https://www.openstreetmap.org/copyright), [Natural Earth](https://www.naturalearthdata.com/), las zonas de Oslo del [Ministerio de Planificación palestino](https://data.humdata.org/dataset/d3a843df-a640-4e9d-b867-8ca974c2aa74) y el frente de [DeepState](https://deepstatemap.live/) | Periódica, con la fecha visible |
 | Nombres palestinos | [Palestine Remembered](https://www.palestineremembered.com/), [Zochrot](https://www.zochrot.org/) y la lista de pueblos despoblados en 1948 | Tabla revisada a mano |
 | Imagen satelital | [Sentinel-2 cloudless](https://s2maps.eu) de EOX (datos de Copernicus Sentinel 2023) | — |
 | Fronteras y nombres | [OpenFreeMap](https://openfreemap.org/) con datos de © [OpenStreetMap](https://www.openstreetmap.org/copyright) | — |
 | Banderas | [flag-icons](https://github.com/lipis/flag-icons) | — |
 
 > [!IMPORTANT]
-> Las zonas de control son **aproximadas** y se dibujan a escala regional. Los eventos se recogen de forma automática: GDELT extrae lugares y actores de la prensa y comete errores de ubicación y de clasificación. Los filtros quitan buena parte del ruido, pero **cada evento no está verificado uno a uno**. Los titulares de los eventos salen de la dirección de la noticia, en su idioma original.
+> Las zonas de control siguen límites reales (provincias, distritos, barrios, el muro del Sáhara, las zonas de Oslo, la Línea Amarilla, el frente de Ucrania), pero **el reparto entre bandos es una valoración** a partir de las fuentes citadas: donde no hay líneas nítidas se marca la zona como disputada. Los eventos se recogen de forma automática: GDELT extrae lugares y actores de la prensa y comete errores de ubicación y de clasificación. Los filtros quitan buena parte del ruido, pero **cada evento no está verificado uno a uno**. Los titulares de los eventos salen de la dirección de la noticia, en su idioma original.
 
 ## Tecnología
 
@@ -171,6 +171,7 @@ Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. 
 oculus-mundi/
 ├── src/                        la web: mapa, marcadores, alertas, filtros y estilos
 ├── scripts/                    descarga de GDELT y de las noticias
+├── herramientas/zonas/         generación de las zonas de control con geometría real
 ├── public/data/
 │   ├── conflicts.json          conflictos: resumen, facciones, región y fuentes
 │   ├── zones/*.geojson         zonas de control de cada conflicto
@@ -207,7 +208,7 @@ npm run dev
 <br>
 
 1. Edite su registro en `public/data/conflicts.json`: resumen, región (`mediterraneo`, `europa`, `africa`, `asia` o `america`), tipo (`guerra` o `crimen`), facciones con su color, `zonas_actualizadas` y `fuentes_zonas`.
-2. Edite `public/data/zones/<id>.geojson`. Cada polígono lleva `faccion` y, si procede, `"estado": "disputada"`.
+2. Genere `public/data/zones/<id>.geojson` con las herramientas de [`herramientas/zonas`](herramientas/zonas/README.md), que construyen cada zona con límites reales en vez de dibujarla a mano. Cada polígono lleva `faccion` y, si procede, `"estado": "disputada"`.
 3. Ejecute `npm test` para validarlo.
 
 </details>

@@ -1,0 +1,34 @@
+# Generación de las zonas de control
+
+Estos scripts construyen `public/data/zones/*.geojson` con geometría real en lugar de polígonos dibujados a mano. El reparto entre bandos (qué distrito es de quién) es una decisión editorial que está escrita en cada script, junto a la fuente que la respalda en `conflicts.json`.
+
+| Script | Zonas | Geometría |
+|---|---|---|
+| `sahara.py` | Sáhara Occidental | El muro marroquí de OpenStreetMap parte el territorio (Natural Earth, al sur del paralelo 27º40' N) |
+| `palestina.py` | Palestina | Zonas A, B y C de Oslo del Ministerio de Planificación palestino y la Línea Amarilla de Gaza de OpenStreetMap |
+| `ucrania.py` | Ucrania | Último mapa de DeepState: ocupado, Crimea, Donbás de 2014 y zona gris |
+| `mediterraneo.py` | Líbano, Siria, Libia, Irak | geoBoundaries, el Golán y la zona de la UNDOF de Natural Earth, y franjas a distancia de la frontera |
+| `yemen.py` | Yemen | Distritos de geoBoundaries |
+| `resto.py` | Sudán, RD Congo, Somalia, Nigeria, Haití, Sahel, Myanmar | Provincias, distritos y municipios de geoBoundaries |
+| `mafias.py` | Crimen organizado en Europa | Barrios y municipios de OpenStreetMap (Nominatim) |
+
+## Uso
+
+Hace falta Python 3 con las dependencias de `requirements.txt`. Desde esta carpeta:
+
+```sh
+uv venv && uv pip install -r requirements.txt   # o: python -m venv .venv && pip install -r requirements.txt
+.venv/bin/python descargar.py                    # descarga las fuentes en z/ (ignorada por git)
+.venv/bin/python palestina.py                    # regenera una zona; cada script dice superficies y vértices
+cd ../.. && npm test                             # valida las zonas
+```
+
+Para actualizar una fuente que cambia (la Línea Amarilla, el frente de Ucrania), borre su fichero en `z/` (`z/yl.json`, `z/ds.json`) y vuelva a ejecutar `descargar.py`. `ajustar.py <conflicto> <ISO> <ADM1|ADM2>` dice qué unidades administrativas cubre cada zona de un fichero, útil para pasar una zona dibujada a mano a límites reales.
+
+Recuerde actualizar `zonas_actualizadas`, `nota_zonas` y `fuentes_zonas` del conflicto en `conflicts.json`.
+
+## Licencias de los datos
+
+geoBoundaries (CC BY 4.0), OpenStreetMap (ODbL, © colaboradores de OpenStreetMap), Natural Earth (dominio público), zonas de Oslo (Ministerio de Planificación palestino vía HDX de OCHA) y DeepState (citado en la web con la fecha del mapa).
+
+En el fichero de Oslo, el registro con `OBJECTID` 2 está etiquetado «A» pero es la zona B; `palestina.py` lo corrige.

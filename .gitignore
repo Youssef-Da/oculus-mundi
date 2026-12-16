@@ -2,3 +2,5 @@ node_modules
 dist
 public/data/live
 .superpowers
+herramientas/zonas/z
+__pycache__
