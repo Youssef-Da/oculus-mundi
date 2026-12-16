@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="docs/img/globo.gif" alt="Oculus Mundi: el globo gira mostrando los conflictos armados activos, sus zonas de control y los eventos violentos de las últimas 24 horas" width="100%">
+  <img src="docs/img/globo.gif" alt="Oculus Mundi: el globo satelital gira con las alertas de todo el mundo, cada una con su bandera y su icono, rodeado de un resplandor rojo" width="100%">
 </p>
 
-<h3 align="center">El ojo que vigila las guerras del mundo, actualizado cada hora.</h3>
+<h3 align="center">Radar mundial de guerras y crimen organizado, actualizado cada hora.</h3>
 
 <p align="center">
-  <a href="https://youssef-da.github.io/oculus-mundi/"><img src="https://img.shields.io/badge/Abrir_el_mapa-f0a23b?style=for-the-badge&logo=googleearth&logoColor=0b1520" alt="Abrir el mapa"></a>
-  <a href="#cómo-se-mantiene-al-día"><img src="https://img.shields.io/badge/Cómo_funciona-0b1520?style=for-the-badge&logo=githubactions&logoColor=86b6c6" alt="Cómo funciona"></a>
-  <a href="#ejecutar-en-local"><img src="https://img.shields.io/badge/Ejecutar_en_local-0b1520?style=for-the-badge&logo=nodedotjs&logoColor=86b6c6" alt="Ejecutar en local"></a>
+  <a href="https://youssef-da.github.io/oculus-mundi/"><img src="https://img.shields.io/badge/Abrir_el_radar-ff3b2f?style=for-the-badge&logo=googleearth&logoColor=white" alt="Abrir el radar"></a>
+  <a href="#cómo-se-mantiene-al-día"><img src="https://img.shields.io/badge/Cómo_funciona-0b0f14?style=for-the-badge&logo=githubactions&logoColor=white" alt="Cómo funciona"></a>
+  <a href="#ejecutar-en-local"><img src="https://img.shields.io/badge/Ejecutar_en_local-0b0f14?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Ejecutar en local"></a>
 </p>
 
 <p align="center">
@@ -16,68 +16,115 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0b1520?style=flat-square&logo=typescript&logoColor=86b6c6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/MapLibre_GL-0b1520?style=flat-square&logo=maplibre&logoColor=86b6c6" alt="MapLibre GL">
-  <img src="https://img.shields.io/badge/Vite-0b1520?style=flat-square&logo=vite&logoColor=86b6c6" alt="Vite">
-  <img src="https://img.shields.io/badge/Vitest-0b1520?style=flat-square&logo=vitest&logoColor=86b6c6" alt="Vitest">
-  <img src="https://img.shields.io/badge/GitHub_Actions-0b1520?style=flat-square&logo=githubactions&logoColor=86b6c6" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/GitHub_Pages-0b1520?style=flat-square&logo=github&logoColor=86b6c6" alt="GitHub Pages">
+  <img src="https://img.shields.io/badge/TypeScript-0b0f14?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/MapLibre_GL-0b0f14?style=flat-square&logo=maplibre&logoColor=white" alt="MapLibre GL">
+  <img src="https://img.shields.io/badge/Vite-0b0f14?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Vitest-0b0f14?style=flat-square&logo=vitest&logoColor=white" alt="Vitest">
+  <img src="https://img.shields.io/badge/GitHub_Actions-0b0f14?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/GitHub_Pages-0b0f14?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
 </p>
 
 ---
 
-**Oculus Mundi** ("el ojo del mundo") reúne en un solo mapa lo que está pasando hoy en las guerras del planeta. Desde lejos se ve la Tierra con cada conflicto marcado. Al pulsar uno, el globo vuela hasta allí, se convierte en un mapa detallado y responde a tres preguntas:
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🗺️ Quién controla qué</h4>
-      El territorio de cada facción, con las zonas disputadas rayadas, la fecha de la última revisión y las fuentes usadas.
-    </td>
-    <td width="33%" valign="top">
-      <h4>🔥 Qué ha pasado</h4>
-      Los ataques, combates y masacres de las últimas 48 horas, como puntos que se apagan con el tiempo. Cada uno enlaza a la noticia de origen.
-    </td>
-    <td width="33%" valign="top">
-      <h4>📰 Qué se cuenta</h4>
-      Las últimas noticias de cada conflicto, en español e inglés, recogidas de miles de medios de todo el mundo.
-    </td>
-  </tr>
-</table>
+**Oculus Mundi** ("el ojo del mundo") es un radar de lo que está pasando ahora mismo en el planeta: guerras, ataques, bombardeos, masacres, detenciones, protestas y la violencia de las bandas y mafias de Europa. Sobre un globo satelital, cada alerta aparece con la **bandera del país** y un **icono de lo que ha pasado**, y las más recientes laten en rojo. Al pulsar un conflicto, el mapa vuela hasta allí y muestra quién controla cada zona y las últimas noticias.
 
 <p align="center">
-  <img src="docs/img/sudan.png" alt="Sudán en Oculus Mundi: territorio del Ejército, de las RSF y del SPLM-N, con eventos y noticias recientes" width="100%">
+  <img src="docs/img/radar.png" alt="Vista general del radar: globo satelital con alertas de todo el mundo, campana de alertas, botones de conflictos y cinta en directo" width="100%">
 </p>
 
 <table>
   <tr>
-    <td width="68%"><img src="docs/img/ucrania.png" alt="Ucrania: territorio ocupado por Rusia, eventos y noticias"></td>
-    <td width="32%"><img src="docs/img/movil.png" alt="Yemen en el móvil: mapa arriba y panel deslizante abajo"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Ucrania: territorio ocupado por Rusia y eventos de los últimos dos días</sub></td>
-    <td align="center"><sub>En el móvil, el panel se desliza desde abajo</sub></td>
+    <td width="33%" valign="top">
+      <h4>🚨 Alertas en directo</h4>
+      Miles de eventos de las últimas 72 horas, con bandera e icono. La campana reúne la violencia grave de las últimas 24 horas y la cinta de abajo pasa los últimos titulares.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🗺️ Quién controla qué</h4>
+      Las zonas de cada facción, siempre a la vista y coloreadas, con las disputadas rayadas, la fecha de revisión y las fuentes usadas.
+    </td>
+    <td width="33%" valign="top">
+      <h4>📰 Noticias de confianza</h4>
+      Solo de una lista de medios fiables. En Palestina, medios palestinos, árabes y de derechos humanos, sin la propaganda de los medios afines a la ocupación.
+    </td>
   </tr>
 </table>
 
-## Conflictos que vigila
+<table>
+  <tr>
+    <td width="68%"><img src="docs/img/palestina.png" alt="Palestina: Gaza y Cisjordania con la ocupación israelí, la Zona A y los nombres palestinos de las ciudades"></td>
+    <td width="32%"><img src="docs/img/movil.png" alt="El radar en el móvil"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Palestina: ocupación israelí, Zona A y nombres palestinos de las ciudades</sub></td>
+    <td align="center"><sub>En el móvil</sub></td>
+  </tr>
+  <tr>
+    <td width="68%"><img src="docs/img/alertas.png" alt="Campana de alertas abierta y ficha de un evento"></td>
+    <td width="32%"><img src="docs/img/nocturna.png" alt="Modo de visión nocturna"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Campana de alertas y ficha de un evento</sub></td>
+    <td align="center"><sub>Modo de visión nocturna</sub></td>
+  </tr>
+</table>
+
+## Qué se puede hacer
+
+| | |
+|---|---|
+| **Botones de conflictos** | Palestina, Líbano, Libia, Yemen, Irak… arriba, con el resto en el desplegable, ordenados por región: el Mediterráneo y Europa primero. |
+| **Ventana de tiempo** | Últimas 24 h, 48 h o 3 días. |
+| **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión y protesta. Cada uno se puede ocultar. |
+| **Buscador** | Por país, conflicto o ciudad con eventos. |
+| **Modos de vista** | Normal, visión nocturna y térmica. |
+| **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
+| **Nombres palestinos** | Las ciudades y pueblos de la Palestina histórica aparecen con su nombre palestino y el actual entre paréntesis: «Al-Majdal (Ashkelon)», «Isdud (Asdod)», «Bir al-Sab' (Beerseba)». |
+
+## Zonas que vigila
 
 🔴 intensidad alta &nbsp;&nbsp; 🟠 media &nbsp;&nbsp; 🟡 baja
 
+**Mediterráneo y Oriente Medio**
+
 | | Conflicto | Qué muestra el mapa |
 |:-:|---|---|
-| 🔴 | **Palestina** | La ocupación israelí de Gaza al este de la Línea Amarilla, más de la mitad de la franja, y el territorio que sigue bajo administración palestina |
-| 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida |
-| 🔴 | **Guerra de Irán** | Los ataques en Irán, Israel y el Golfo, una guerra sin frente terrestre |
-| 🔴 | **Sudán** | El Ejército (SAF), las Fuerzas de Apoyo Rápido (RSF) y el SPLM-N |
-| 🔴 | **Sahel central** | Las áreas de dominio del JNIM y del Estado Islámico en Malí, Burkina Faso y Níger |
-| 🔴 | **Myanmar** | El Ejército de Arakán y las zonas de la resistencia contra la junta |
-| 🔴 | **Norte de Nigeria** | ISWAP, Boko Haram y las bandas armadas del noroeste |
+| 🔴 | **Palestina** | La ocupación israelí de Gaza al este de la Línea Amarilla y de Cisjordania, con la Zona A bajo administración palestina |
+| 🔴 | **Líbano** | La franja del sur ocupada por Israel y la zona de bombardeos diarios hasta el Litani |
+| 🔴 | **Guerra de Irán** | Los ataques en Irán, Israel y el Golfo |
+| 🟠 | **Libia** | El Gobierno de Unidad Nacional, el Ejército de Haftar y la insurgencia del Fezzan |
 | 🟠 | **Yemen** | Los hutíes y las fuerzas progubernamentales |
-| 🟠 | **Este de RD Congo** | El territorio de la alianza AFC/M23 en los Kivus |
+| 🟡 | **Siria** | El Gobierno de Ahmed al-Sharaa, los choques en Suwayda y la ocupación israelí del sur |
+| 🟡 | **Irak** | Las bases turcas del norte y la actividad residual del Estado Islámico |
+
+**Europa**
+
+| | Foco | Qué muestra el mapa |
+|:-:|---|---|
+| 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida |
+| 🟠 | **Bandas en Suecia** | Estocolmo, Uppsala y Gotemburgo |
+| 🟠 | **Narcotráfico en Bélgica** | Bruselas y Amberes |
+| 🟠 | **Mocro Maffia en Países Bajos** | Ámsterdam y Róterdam |
+| 🟠 | **Narcotráfico en Marsella** | Los barrios del norte |
+| 🟠 | **Camorra en Nápoles** | El área metropolitana |
+| 🟠 | **Narcotráfico en el sur de España** | Costa del Sol y Campo de Gibraltar |
+| 🟡 | **Clanes de los Balcanes** | Montenegro y Belgrado |
+| 🟡 | **Clanes en Berlín** | Neukölln, Kreuzberg y Wedding |
+| 🟡 | **Cártel Kinahan en Dublín** | Dublín |
+
+**África, Asia y América**
+
+| | Conflicto | Qué muestra el mapa |
+|:-:|---|---|
+| 🔴 | **Sudán** | El Ejército (SAF), las Fuerzas de Apoyo Rápido (RSF) y el SPLM-N |
+| 🔴 | **Sahel central** | El JNIM y el Estado Islámico en Malí, Burkina Faso y Níger |
+| 🔴 | **Norte de Nigeria** | ISWAP, Boko Haram y las bandas del noroeste |
+| 🔴 | **Myanmar** | El Ejército de Arakán y la resistencia contra la junta |
+| 🟠 | **Este de RD Congo** | El territorio de la alianza AFC/M23 |
 | 🟠 | **Somalia** | El área rural dominada por Al Shabab |
 | 🟠 | **Haití** | Los barrios y carreteras bajo control de las bandas |
-| 🟡 | **Siria** | El Gobierno de Ahmed al-Sharaa, los choques en Suwayda y la ocupación israelí del sur |
+| 🟡 | **Sáhara Occidental** | La ocupación marroquí y la zona liberada por el Frente Polisario |
+
+Fuera de estas zonas, el radar muestra igualmente los eventos de cualquier lugar del mundo.
 
 ## Cómo se mantiene al día
 
@@ -85,63 +132,61 @@
 flowchart LR
     G1["GDELT<br/>eventos cada 15 min"] --> A
     G2["GDELT<br/>noticias"] --> A
-    P["Web ya publicada<br/>ventana de 48 h"] --> A
+    M["Lista de medios<br/>de confianza"] --> A
+    P["Web ya publicada<br/>ventana de 72 h"] --> A
     Z["Zonas de control<br/>revisadas a mano"] --> A
-    A{{"GitHub Actions<br/>cada hora"}} --> W(["GitHub Pages<br/>la web"])
+    A{{"GitHub Actions<br/>cada hora"}} --> W(["GitHub Pages<br/>el radar"])
 ```
 
 Cada hora, un workflow de GitHub Actions:
 
-1. **Descarga** los ficheros de eventos de [GDELT](https://www.gdeltproject.org/) publicados desde la última actualización. Si GitHub se salta alguna ejecución, recupera el hueco.
-2. **Filtra** la violencia armada (códigos CAMEO 18, 19 y 20), asigna cada evento a su conflicto y lo combina con la ventana de 48 horas ya publicada.
-3. **Pide las noticias** de cada conflicto, respetando el límite de ritmo de GDELT.
-4. **Publica** la web compilada en GitHub Pages.
+1. **Descarga** los ficheros de eventos de [GDELT](https://www.gdeltproject.org/) publicados desde la última actualización, y recupera los huecos si GitHub se salta alguna ejecución.
+2. **Filtra** lo que importa: violencia armada, detenciones y represión, protestas y disturbios. Se queda solo con el hecho principal de cada noticia, descarta las de deportes y las de medios bloqueados.
+3. **Clasifica** cada evento, le pone la bandera de su país y un titular sacado de la noticia, y agrupa los del mismo lugar y día para que el mapa no se sature.
+4. **Pide las noticias** de Palestina en cada ejecución y de otros tres conflictos por turnos, para respetar el límite de GDELT. Solo se publican las de medios de la lista de confianza.
+5. **Publica** la web en GitHub Pages.
 
 Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. Los datos automáticos no se guardan en el repositorio, así que no crece con cada actualización.
 
 > [!NOTE]
-> **Sin servidor y sin claves.** Todo usa servicios abiertos y gratuitos, y cada cambio pasa por [gitleaks](https://github.com/gitleaks/gitleaks) para que nunca se cuele un secreto en el repositorio.
+> **Sin servidor y sin claves.** Todo usa servicios abiertos y gratuitos, las banderas se sirven desde la propia web y cada cambio pasa por [gitleaks](https://github.com/gitleaks/gitleaks) para que nunca se cuele un secreto.
 
 ## Fuentes de datos
 
 | Dato | Fuente | Frecuencia |
 |---|---|---|
-| Eventos violentos | [GDELT 2.0 Events](https://www.gdeltproject.org/) | Cada hora, automático |
-| Noticias | [GDELT DOC 2.0 API](https://www.gdeltproject.org/) | Cada hora, automático |
+| Eventos | [GDELT 2.0 Events](https://www.gdeltproject.org/) | Cada hora, automático |
+| Noticias | [GDELT DOC 2.0 API](https://www.gdeltproject.org/), filtradas por [`medios.json`](public/data/medios.json) | Cada hora, por turnos |
 | Zonas de control | Revisión manual de las fuentes citadas en cada conflicto | Periódica, con la fecha visible |
-| Mapa base | [OpenFreeMap](https://openfreemap.org/) con datos de © [OpenStreetMap](https://www.openstreetmap.org/copyright) | — |
+| Nombres palestinos | [Palestine Remembered](https://www.palestineremembered.com/), [Zochrot](https://www.zochrot.org/) y la lista de pueblos despoblados en 1948 | Tabla revisada a mano |
+| Imagen satelital | [Sentinel-2 cloudless](https://s2maps.eu) de EOX (datos de Copernicus Sentinel 2023) | — |
+| Fronteras y nombres | [OpenFreeMap](https://openfreemap.org/) con datos de © [OpenStreetMap](https://www.openstreetmap.org/copyright) | — |
+| Banderas | [flag-icons](https://github.com/lipis/flag-icons) | — |
 
 > [!IMPORTANT]
-> Las zonas de control son **aproximadas** y se dibujan a escala regional. Los eventos y las noticias se recogen de forma automática y **no están verificados**: GDELT extrae lugares y actores de la prensa, con errores de ubicación y duplicados.
-
-## Próximamente
-
-- [ ] Europa y el Mediterráneo primero: Libia, Irak, Líbano y Cisjordania.
-- [ ] Focos de crimen organizado en Europa: bandas en Suecia, Mocro Maffia en Países Bajos y Bélgica, narcotráfico en Marsella y Camorra en Nápoles.
-- [ ] Más tipos de eventos, cada uno con su icono: protestas, detenciones y redadas, y amenazas.
-- [ ] Países coloreados según la actividad de las últimas 48 horas.
-- [ ] Cinta de últimos eventos en directo, con la bandera de cada país.
-- [ ] Nombres palestinos de ciudades y pueblos en toda la Palestina histórica.
+> Las zonas de control son **aproximadas** y se dibujan a escala regional. Los eventos se recogen de forma automática: GDELT extrae lugares y actores de la prensa y comete errores de ubicación y de clasificación. Los filtros quitan buena parte del ruido, pero **cada evento no está verificado uno a uno**. Los titulares de los eventos salen de la dirección de la noticia, en su idioma original.
 
 ## Tecnología
 
 ```
 oculus-mundi/
-├── src/                     la web: mapa, lista, panel y estilos
-├── scripts/                 descarga y procesado de GDELT
+├── src/                        la web: mapa, marcadores, alertas, filtros y estilos
+├── scripts/                    descarga y procesado de GDELT
 ├── public/data/
-│   ├── conflicts.json       conflictos: resumen, facciones y fuentes
-│   └── zones/*.geojson      zonas de control de cada conflicto
-├── tests/                   pruebas, incluida la validación de los datos
-└── .github/workflows/       actualización horaria y comprobación de secretos
+│   ├── conflicts.json          conflictos: resumen, facciones, región y fuentes
+│   ├── zones/*.geojson         zonas de control de cada conflicto
+│   ├── medios.json             medios de confianza y medios bloqueados
+│   └── nombres-palestinos.json nombres palestinos de ciudades y pueblos
+├── tests/                      pruebas, incluida la validación de los datos
+└── .github/workflows/          actualización horaria y comprobación de secretos
 ```
 
 | Pieza | Para qué |
 |---|---|
-| [MapLibre GL](https://maplibre.org/) | El globo 3D que se convierte en mapa detallado al acercarse |
+| [MapLibre GL](https://maplibre.org/) | El globo 3D, las capas de zonas y eventos y los nombres palestinos |
 | [Vite](https://vite.dev/) y TypeScript | La web, sin frameworks |
 | Node y [fflate](https://github.com/101arrowz/fflate) | Descargar y descomprimir los ficheros de GDELT |
-| [Vitest](https://vitest.dev/) | Las pruebas del procesado de datos y de la interfaz |
+| [Vitest](https://vitest.dev/) | Las pruebas del procesado de datos, los filtros y los nombres |
 | GitHub Actions y Pages | La actualización horaria y la publicación |
 
 ## Ejecutar en local
@@ -162,9 +207,17 @@ npm run dev
 <summary><b>Añadir o actualizar un conflicto</b></summary>
 <br>
 
-1. Edite su registro en `public/data/conflicts.json`: resumen, facciones con su color, `zonas_actualizadas` y `fuentes_zonas`.
+1. Edite su registro en `public/data/conflicts.json`: resumen, región (`mediterraneo`, `europa`, `africa`, `asia` o `america`), tipo (`guerra` o `crimen`), facciones con su color, `zonas_actualizadas` y `fuentes_zonas`.
 2. Edite `public/data/zones/<id>.geojson`. Cada polígono lleva `faccion` y, si procede, `"estado": "disputada"`.
 3. Ejecute `npm test` para validarlo.
+
+</details>
+
+<details>
+<summary><b>Cambiar los medios de confianza</b></summary>
+<br>
+
+`public/data/medios.json` tiene tres listas de dominios: `confianza` (general), `por_conflicto` (listas propias, que sustituyen a la general) y `bloqueados` (ni noticias ni eventos). Un dominio incluye sus subdominios. Las pruebas comprueban que ningún medio esté a la vez permitido y bloqueado.
 
 </details>
 
@@ -185,5 +238,5 @@ Cambie también `PAGES_URL` en `.github/workflows/deploy.yml`.
 ---
 
 <p align="center">
-  <sub>Hecho por <a href="https://github.com/Youssef-Da">Youssef-Da</a>. Eventos y noticias: <a href="https://www.gdeltproject.org/">GDELT Project</a>. Mapa: <a href="https://openfreemap.org/">OpenFreeMap</a> y © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</sub>
+  <sub>Hecho por <a href="https://github.com/Youssef-Da">Youssef-Da</a>. Eventos y noticias: <a href="https://www.gdeltproject.org/">GDELT Project</a>. Imagen satelital: Sentinel-2 cloudless de EOX. Mapa: <a href="https://openfreemap.org/">OpenFreeMap</a> y © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</sub>
 </p>

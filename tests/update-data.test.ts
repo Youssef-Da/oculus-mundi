@@ -82,6 +82,24 @@ describe("runUpdate", () => {
     expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(9);
   });
 
+  it("si los eventos publicados son del formato antiguo, recupera 24 h enteras", async () => {
+    const pedidas: string[] = [];
+    const viejos = [{ id: "1", fecha: "2026-12-16T12:00:00.000Z", lat: 1, lon: 1, codigo: "190", lugar: "", actores: "", url: "", conflicto: "sudan" }];
+    const base = falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": bin(zip("")),
+      "api.gdeltproject.org": txt(NOTICIAS),
+      "prev.test/data/live/events.json": txt(JSON.stringify(viejos)),
+      "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z", eventos_hasta: "2026-12-16T12:00:00Z" })),
+    });
+    const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
+      pedidas.push(String(u));
+      return base(u, i);
+    }) as typeof fetch;
+    await runUpdate(opts(espia));
+    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(96);
+  });
+
   it("primer despliegue: sin eventos previos (404) empieza vacío", async () => {
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),

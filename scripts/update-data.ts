@@ -86,7 +86,9 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const eventosPrevios = (await previo<Evento[]>("events.json")) ?? [];
   const metaPrevia = await previoTolerante<Partial<Meta>>("meta.json");
   let eventosHasta: string | null = metaPrevia?.eventos_hasta ?? null;
-  const pendientes = ficherosPendientes(eventosHasta ?? metaPrevia?.actualizado ?? null, o.now);
+  // Si la ventana publicada solo tiene eventos de un formato antiguo, se reconstruye desde cero.
+  const ventanaVacia = eventosPrevios.length > 0 && !eventosPrevios.some((e) => typeof e?.cat === "string");
+  const pendientes = ficherosPendientes(ventanaVacia ? null : (eventosHasta ?? metaPrevia?.actualizado ?? null), o.now);
   let nuevos: Evento[] = [];
   const crudos: EventoCrudo[] = [];
   try {
