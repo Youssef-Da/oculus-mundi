@@ -113,7 +113,12 @@ async function iniciar() {
       const z = await cargar<Zonas>(`zones/${c.id}.geojson`);
       if (z) zonas.set(c.id, z);
     }),
-  ).then(pintarZonas);
+  ).then(() => {
+    pintarZonas();
+    // Si el panel se abrió antes de que llegaran las zonas, se repinta con su leyenda.
+    const c = conflictos.find((x) => x.id === actual);
+    if (c) void pintarPanel(c);
+  });
 
   const abrirEvento = (e: Evento, volar: boolean) => {
     conMapa((map) => {
@@ -154,7 +159,7 @@ async function iniciar() {
         .reduce((t, e) => t + e.n, 0),
       ventana: HORAS.find((h) => h.horas === filtro.horas)!.etiqueta,
       now,
-      onClose: () => cerrarConflicto(true),
+      onClose: () => cerrarConflicto(false),
     });
   };
 
@@ -208,13 +213,6 @@ async function iniciar() {
       conMapa((map) => flyToPoint(map, lon, lat, 8));
     },
   );
-  for (const b of $("modos").querySelectorAll<HTMLButtonElement>("button")) {
-    b.addEventListener("click", () => {
-      document.body.classList.remove("modo-normal", "modo-nocturna", "modo-termica");
-      document.body.classList.add(`modo-${b.dataset.modo}`);
-      for (const x of $("modos").querySelectorAll("button")) x.setAttribute("aria-pressed", String(x === b));
-    });
-  }
   $("marca").addEventListener("click", (e) => {
     e.preventDefault();
     popup.remove();
@@ -223,7 +221,7 @@ async function iniciar() {
   });
   addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
-    if (actual) cerrarConflicto(true);
+    if (actual) cerrarConflicto(false);
     for (const h of HOJAS) cerrarHoja(h);
   });
 
