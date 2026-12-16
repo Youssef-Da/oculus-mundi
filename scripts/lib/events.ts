@@ -60,6 +60,8 @@ export function parseEventsCsv(text: string, bloqueados: readonly string[] = [])
     if (c.length < COLUMNAS) continue;
     // Solo el evento principal de cada artículo: los secundarios suelen ser metáforas o contexto.
     if (c[25] !== "1") continue;
+    // ActionGeo_Type 1 = solo se sabe el país: GDELT lo pone en su centro, donde no ha pasado nada.
+    if (c[51] === "1") continue;
     const cat = categoriaDe(c[26]);
     if (!cat) continue;
     if (c[56] === "" || c[57] === "") continue;

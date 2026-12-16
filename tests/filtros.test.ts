@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { alertas, buscar, filtrarEventos, ordenarConflictos, paraCinta, textoEvento } from "../src/lib/filtros";
+import { agruparPorPunto, alertas, buscar, filtrarEventos, ordenarConflictos, paraCinta, textoEvento } from "../src/lib/filtros";
 import type { Conflicto, Evento } from "../src/types";
 
 const now = new Date("2026-12-16T14:00:00Z");
@@ -94,5 +94,23 @@ describe("paraCinta", () => {
   it("como mucho `max`", () => {
     const evs = Array.from({ length: 50 }, (_, i) => ev({ id: String(i), url: `https://a.org/${i}`, titulo: `t${i}` }));
     expect(paraCinta(evs, 30)).toHaveLength(30);
+  });
+});
+
+describe("agruparPorPunto", () => {
+  it("junta en un marcador los grupos del mismo lugar, con el más grave delante", () => {
+    const r = agruparPorPunto([
+      ev({ id: "a", lat: 31.42, lon: 34.33, cat: "combate", n: 2, fecha: "2026-12-16T10:00:00.000Z" }),
+      ev({ id: "b", lat: 31.42, lon: 34.33, cat: "masacre", n: 1, fecha: "2026-12-15T10:00:00.000Z" }),
+      ev({ id: "c", lat: 31.42, lon: 34.33, cat: "protesta", n: 5, fecha: "2026-12-16T12:00:00.000Z" }),
+      ev({ id: "d", lat: 15.5, lon: 32.5, cat: "aereo", n: 1 }),
+    ]);
+    expect(r).toHaveLength(2);
+    const gaza = r.find((p) => p.lat === 31.42)!;
+    expect(gaza.ids).toEqual(["b", "a", "c"]);
+    expect(gaza.cat).toBe("masacre");
+    expect(gaza.n).toBe(8);
+    expect(gaza.fecha).toBe("2026-12-16T12:00:00.000Z");
+    expect(r.find((p) => p.lat === 15.5)!.ids).toEqual(["d"]);
   });
 });

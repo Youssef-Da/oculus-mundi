@@ -1,5 +1,5 @@
 import type { Categoria, Conflicto, Evento } from "../types";
-import { etiquetaDe } from "./categorias";
+import { CATEGORIAS, etiquetaDe } from "./categorias";
 
 export interface Filtro {
   horas: number;
@@ -82,4 +82,42 @@ export function paraCinta(evs: Evento[], max = 30): Evento[] {
     if (out.length >= max) break;
   }
   return out;
+}
+
+export interface Punto {
+  lat: number;
+  lon: number;
+  /** Grupos de este lugar, del más grave al menos (y, a igual gravedad, el más numeroso). */
+  ids: string[];
+  cat: Categoria;
+  pais: string | null;
+  /** Total de eventos del lugar. */
+  n: number;
+  /** Fecha del más reciente. */
+  fecha: string;
+}
+
+const GRAVEDAD = new Map(CATEGORIAS.map((c, i) => [c.id, i]));
+
+/** Un marcador por lugar: los grupos con las mismas coordenadas se apilarían y no se podrían pulsar. */
+export function agruparPorPunto(evs: Evento[]): Punto[] {
+  const puntos = new Map<string, Evento[]>();
+  for (const e of evs) {
+    const k = `${e.lat},${e.lon}`;
+    const l = puntos.get(k);
+    if (l) l.push(e);
+    else puntos.set(k, [e]);
+  }
+  return [...puntos.values()].map((l) => {
+    l.sort((a, b) => (GRAVEDAD.get(a.cat) ?? 9) - (GRAVEDAD.get(b.cat) ?? 9) || b.n - a.n);
+    return {
+      lat: l[0].lat,
+      lon: l[0].lon,
+      ids: l.map((e) => e.id),
+      cat: l[0].cat,
+      pais: l[0].pais,
+      n: l.reduce((t, e) => t + e.n, 0),
+      fecha: l.reduce((m, e) => (e.fecha > m ? e.fecha : m), l[0].fecha),
+    };
+  });
 }

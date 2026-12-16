@@ -10,7 +10,7 @@ import { createMap, flyHome, flyToConflict, flyToPoint, pausarRotacion, showEven
 import type { Categoria, Conflicto, Evento, Meta, Noticia, Zonas } from "./types";
 import { HORAS, marcarChip, renderChips, renderTiempo } from "./ui/barra";
 import { renderHeader } from "./ui/header";
-import { activarBuscador, fichaEvento, renderAlertas, renderCinta, renderFiltros } from "./ui/hojas";
+import { activarBuscador, fichaEvento, fichaPunto, renderAlertas, renderCinta, renderFiltros } from "./ui/hojas";
 import { svgUI } from "./ui/iconos";
 import { renderPanel } from "./ui/panel";
 
@@ -85,9 +85,10 @@ async function iniciar() {
   $("btn-alertas").prepend(svgUI("campana"));
 
   const mapaListo = createMap($("mapa"), nombres?.lugares ?? [], {
-    evento: (id) => {
-      const e = porId.get(id);
-      if (e) abrirEvento(e, false);
+    evento: (ids) => {
+      const evs = ids.flatMap((id) => porId.get(id) ?? []);
+      if (evs.length === 1) abrirEvento(evs[0], false);
+      else if (evs.length > 1) abrirPunto(evs);
     },
     conflicto: (id) => void seleccionar(id),
   });
@@ -118,6 +119,12 @@ async function iniciar() {
       if (volar) flyToPoint(map, e.lon, e.lat, 7);
       const c = conflictos.find((x) => x.id === e.conflicto) ?? null;
       popup.setLngLat([e.lon, e.lat]).setDOMContent(fichaEvento(e, now, c, (id) => void seleccionar(id))).addTo(map);
+    });
+  };
+
+  const abrirPunto = (evs: Evento[]) => {
+    conMapa((map) => {
+      popup.setLngLat([evs[0].lon, evs[0].lat]).setDOMContent(fichaPunto(evs, now, (e) => abrirEvento(e, false))).addTo(map);
     });
   };
 

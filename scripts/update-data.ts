@@ -85,14 +85,21 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   // Si la ventana publicada no se puede leer, se aborta: Pages conserva el último despliegue bueno.
   const eventosPrevios = (await previo<Evento[]>("events.json")) ?? [];
   const metaPrevia = await previoTolerante<Partial<Meta>>("meta.json");
-  let eventosHasta: string | null = metaPrevia?.eventos_hasta ?? null;
   // Si la ventana publicada solo tiene eventos de un formato antiguo, se reconstruye desde cero.
-  const ventanaVacia = eventosPrevios.length > 0 && !eventosPrevios.some((e) => typeof e?.cat === "string");
-  const pendientes = ficherosPendientes(ventanaVacia ? null : (eventosHasta ?? metaPrevia?.actualizado ?? null), o.now);
+  const actuales = eventosPrevios.filter((e) => typeof e?.cat === "string");
+  const ventanaVacia = eventosPrevios.length > 0 && actuales.length === 0;
+  // Sin meta.json, el evento más reciente marca el último fichero contado (su fecha es la del fichero).
+  const masReciente = actuales.reduce<string | null>((m, e) => (m && m >= e.fecha ? m : e.fecha), null);
+  let eventosHasta: string | null = ventanaVacia ? null : (metaPrevia?.eventos_hasta ?? masReciente);
+  const cursor = ventanaVacia ? null : (eventosHasta ?? metaPrevia?.actualizado ?? null);
+  const pendientes = ficherosPendientes(cursor, o.now);
   let nuevos: Evento[] = [];
   const crudos: EventoCrudo[] = [];
   try {
-    const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes);
+    // Solo los ficheros posteriores al cursor: los anteriores ya están sumados en la ventana publicada.
+    const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes).filter(
+      (u) => !cursor || Date.parse(marcaDeUrl(u)) > Date.parse(cursor),
+    );
     log(`eventos: descargando ${urls.length} ficheros de GDELT`);
     const procesar = async (url: string) => {
       try {
@@ -109,7 +116,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
       await Promise.all(urls.slice(i, i + EN_PARALELO).map(procesar));
     }
     nuevos = agrupar(crudos, conflictos);
-    eventosHasta = marcaDeUrl(urls[0]);
+    if (urls.length) eventosHasta = marcaDeUrl(urls[0]);
   } catch (e) {
     errores.push(`eventos: ${mensaje(e)}`);
     nuevos = [];
@@ -144,7 +151,9 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
         errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
       }
     }
-    noticias ??= (await previoTolerante<Noticia[]>(`news/${c.id}.json`)) ?? [];
+    // Un fallo al leer las noticias publicadas aborta la ejecución (Pages conserva el último despliegue)
+    // en vez de publicar una lista vacía; solo un 404 (aún no existen) da [].
+    noticias ??= (await previo<Noticia[]>(`news/${c.id}.json`)) ?? [];
     writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
     log(`noticias de ${c.id}: ${noticias.length}${deTurno.has(c.id) ? "" : " (copiadas, fuera de turno)"}${ultimoError ? " (fallo)" : ""}`);
   }

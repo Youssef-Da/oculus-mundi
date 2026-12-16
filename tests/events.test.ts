@@ -3,7 +3,7 @@ import { agrupar, categoriaDe, exportUrls, ficherosPendientes, mergeWindow, pars
 import type { Conflicto, Evento } from "../src/types";
 
 function fila(
-  o: { id?: string; codigo?: string; lat?: string; lon?: string; added?: string; url?: string; fips?: string; raiz?: string } = {},
+  o: { id?: string; codigo?: string; lat?: string; lon?: string; added?: string; url?: string; fips?: string; raiz?: string; tipo?: string } = {},
 ): string {
   const c = new Array(61).fill("");
   const codigo = o.codigo ?? "193";
@@ -13,6 +13,7 @@ function fila(
   c[25] = o.raiz ?? "1";
   c[26] = codigo;
   c[28] = codigo.slice(0, 2);
+  c[51] = o.tipo ?? "4";
   c[52] = "Khartoum, Sudan";
   c[53] = o.fips ?? "SU";
   c[56] = o.lat ?? "15.5";
@@ -117,6 +118,10 @@ describe("parseEventsCsv", () => {
   it("solo se queda con el evento principal de cada artículo", () => {
     const texto = [fila({ id: "1", raiz: "1" }), fila({ id: "2", raiz: "0" })].join("\n");
     expect(parseEventsCsv(texto).map((e) => e.id)).toEqual(["1"]);
+  });
+  it("descarta los eventos que GDELT solo ubica a nivel de país (caen en su centro)", () => {
+    const texto = [fila({ id: "1", tipo: "1" }), fila({ id: "2", tipo: "4" }), fila({ id: "3", tipo: "3" })].join("\n");
+    expect(parseEventsCsv(texto).map((e) => e.id)).toEqual(["2", "3"]);
   });
   it("descarta las noticias de deportes", () => {
     const texto = [

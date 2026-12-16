@@ -128,6 +128,30 @@ export function fichaEvento(e: Evento, now: Date, conflicto: Conflicto | null, o
   return f;
 }
 
+/** Ficha de un lugar con varios grupos de eventos: una lista para elegir cuál abrir. */
+export function fichaPunto(evs: Evento[], now: Date, onSelect: (e: Evento) => void): HTMLElement {
+  const total = evs.reduce((t, e) => t + e.n, 0);
+  const f = el("div", "ficha ficha-punto");
+  f.append(el("p", "ficha-texto", `${total} eventos en este lugar`), el("p", "ficha-lugar", evs[0]?.lugar || "Lugar sin nombre"));
+  const lista = el("ul", "ficha-lista");
+  for (const e of evs) {
+    const b = el("button", `ficha-item cat-${e.cat}`);
+    b.type = "button";
+    b.append(
+      svgIcono(e.cat, "icono"),
+      el("span", "ficha-item-cat", etiquetaDe(e.cat) + (e.n > 1 ? ` (${e.n})` : "")),
+      el("span", "ficha-item-texto", textoEvento(e)),
+      el("time", "ficha-item-hora", timeAgo(e.fecha, now)),
+    );
+    b.addEventListener("click", () => onSelect(e));
+    const li = el("li");
+    li.append(b);
+    lista.append(li);
+  }
+  f.append(lista);
+  return f;
+}
+
 /** Cinta "en directo" con los últimos eventos. */
 export function renderCinta(nodo: HTMLElement, evs: Evento[], onSelect: (e: Evento) => void): void {
   const items = evs.slice(0, 30).map((e) => {

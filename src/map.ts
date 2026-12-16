@@ -2,6 +2,7 @@ import * as maplibregl from "maplibre-gl";
 import type { GeoJSONSource, Map as MapaML } from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { CATEGORIAS } from "./lib/categorias";
+import { agruparPorPunto } from "./lib/filtros";
 import { expresionNombres, type LugarPalestino } from "./lib/nombres";
 import { activarMarcadores } from "./marcadores";
 import type { Conflicto, Evento, Zonas } from "./types";
@@ -100,7 +101,8 @@ function trama(): ImageData {
 }
 
 export interface Manejadores {
-  evento: (id: string) => void;
+  /** Ids de los grupos del lugar pulsado, del más grave al menos. */
+  evento: (ids: string[]) => void;
   conflicto: (id: string) => void;
 }
 
@@ -226,19 +228,36 @@ function prepararCapas(map: MapaML, on: Manejadores) {
       "icon-allow-overlap": ["step", ["zoom"], false, 10, true],
       "symbol-sort-key": ["get", "prio"],
       "symbol-z-order": "source",
+      // Número de eventos del lugar, al lado de la bandera, cuando hay más de uno.
+      "text-field": ["case", [">", ["get", "n"], 1], ["to-string", ["get", "n"]], ""],
+      "text-font": ["Noto Sans Regular"],
+      "text-size": ["interpolate", ["linear"], ["zoom"], 1, 9, 6, 11],
+      "text-anchor": "bottom-left",
+      "text-offset": ["literal", [0.7, -2.2]],
+      "text-allow-overlap": true,
+      "text-optional": true,
     },
-    paint: { "icon-opacity": ["interpolate", ["linear"], ["get", "edad_h"], 0, 1, 72, 0.55] },
+    paint: {
+      "icon-opacity": ["interpolate", ["linear"], ["get", "edad_h"], 0, 1, 72, 0.55],
+      "text-color": "#ffffff",
+      "text-halo-color": ROJO,
+      "text-halo-width": 2.2,
+    },
   });
 
   if (!reducirMovimiento()) {
+    // Unos 20 fotogramas por segundo, y solo si hay eventos recientes: cada cambio repinta el globo entero.
+    let ultimo = 0;
     const pulso = (t: number) => {
+      requestAnimationFrame(pulso);
+      if (!(map as MapaConOndas).hayRecientes || t - ultimo < 50) return;
+      ultimo = t;
       for (const fase of [0, 1]) {
         const f = ((t + fase * 1200) % 2400) / 2400;
         const id = `eventos-onda-${fase}`;
         map.setPaintProperty(id, "circle-radius", ["interpolate", ["linear"], ["zoom"], 1, 3 + f * 14, 8, 6 + f * 26]);
         map.setPaintProperty(id, "circle-stroke-opacity", 0.85 * (1 - f));
       }
-      requestAnimationFrame(pulso);
     };
     requestAnimationFrame(pulso);
   }
@@ -250,7 +269,7 @@ function prepararCapas(map: MapaML, on: Manejadores) {
       [e.point.x + 6, e.point.y + 6],
     ];
     const ev = map.queryRenderedFeatures(caja, { layers: ["eventos-marcas"] })[0];
-    if (ev?.properties?.id) return on.evento(String(ev.properties.id));
+    if (ev?.properties?.ids) return on.evento(String(ev.properties.ids).split("|"));
     const zona = map.queryRenderedFeatures(e.point, { layers: ["zonas-relleno"] })[0];
     if (zona?.properties?.conflicto) on.conflicto(String(zona.properties.conflicto));
   });
@@ -276,26 +295,32 @@ export function showZones(map: MapaML, todas: { conflicto: Conflicto; zonas: Zon
 
 const RANGO = new Map(CATEGORIAS.map((c, i) => [c.id, i]));
 
-/** Pinta los eventos. Los más graves, numerosos y recientes ganan sitio al alejarse. */
+type MapaConOndas = MapaML & { hayRecientes?: boolean };
+
+/** Pinta los eventos, un marcador por lugar. Los más graves, numerosos y recientes ganan sitio al alejarse. */
 export function showEvents(map: MapaML, events: Evento[], now: Date): void {
+  const puntos = agruparPorPunto(events);
+  let recientes = false;
   (map.getSource("eventos") as GeoJSONSource).setData({
     type: "FeatureCollection",
-    features: events.map((e) => {
-      const edad = Math.max(0, (now.getTime() - Date.parse(e.fecha)) / 3600_000);
+    features: puntos.map((p) => {
+      const edad = Math.max(0, (now.getTime() - Date.parse(p.fecha)) / 3600_000);
+      if (edad < 6) recientes = true;
       return {
         type: "Feature",
         properties: {
-          id: e.id,
-          pais: e.pais,
-          cat: e.cat,
-          n: e.n,
+          ids: p.ids.join("|"),
+          pais: p.pais,
+          cat: p.cat,
+          n: p.n,
           edad_h: edad,
-          prio: (RANGO.get(e.cat) ?? 9) * 4 - Math.log2(e.n + 1) + edad / 24,
+          prio: (RANGO.get(p.cat) ?? 9) * 4 - Math.log2(p.n + 1) + edad / 24,
         },
-        geometry: { type: "Point", coordinates: [e.lon, e.lat] },
+        geometry: { type: "Point", coordinates: [p.lon, p.lat] },
       };
     }),
   });
+  (map as MapaConOndas).hayRecientes = recientes;
 }
 
 export function flyToConflict(map: MapaML, c: Conflicto, padding: maplibregl.PaddingOptions): void {
