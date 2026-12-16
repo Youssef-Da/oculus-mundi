@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="iris" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#2a0f0d"/>
+      <stop offset="0.7" stop-color="#120607"/>
+      <stop offset="1" stop-color="#050608"/>
+    </radialGradient>
+    <linearGradient id="barrido" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b2f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff3b2f" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="brillo" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="ojo"><circle cx="100" cy="100" r="46"/></clipPath>
+  </defs>
+  <!-- párpados -->
+  <path d="M8 100 Q100 12 192 100 Q100 188 8 100 Z" fill="none" stroke="#ff3b2f" stroke-width="7" stroke-linejoin="round" filter="url(#brillo)"/>
+  <!-- iris: el mundo -->
+  <circle cx="100" cy="100" r="46" fill="url(#iris)"/>
+  <g clip-path="url(#ojo)" fill="none" stroke="#ff3b2f" stroke-opacity="0.55" stroke-width="1.6">
+    <ellipse cx="100" cy="100" rx="46" ry="16"/>
+    <ellipse cx="100" cy="100" rx="46" ry="34"/>
+    <line x1="54" y1="100" x2="146" y2="100"/>
+    <ellipse cx="100" cy="100" rx="16" ry="46"/>
+    <ellipse cx="100" cy="100" rx="33" ry="46"/>
+    <line x1="100" y1="54" x2="100" y2="146"/>
+    <path d="M100 100 L146 100 A46 46 0 0 0 132.5 67.5 Z" fill="url(#barrido)" stroke="none"/>
+  </g>
+  <circle cx="100" cy="100" r="46" fill="none" stroke="#ff3b2f" stroke-width="5" filter="url(#brillo)"/>
+  <!-- pupila -->
+  <circle cx="100" cy="100" r="11" fill="#fff" filter="url(#brillo)"/>
+  <circle cx="121" cy="84" r="4" fill="#ff3b2f"/>
+</svg>

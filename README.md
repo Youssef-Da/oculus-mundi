@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/img/globo.gif" alt="Oculus Mundi: el globo satelital gira con las alertas de todo el mundo, cada una con su bandera y su icono, rodeado de un resplandor rojo" width="100%">
+  <img src="docs/img/banner.png" alt="Oculus Mundi: el radar de las guerras y los crímenes del planeta, en directo" width="100%">
 </p>
 
-<h3 align="center">Radar mundial de guerras y crimen organizado, actualizado cada hora.</h3>
+<h3 align="center">Radar mundial de guerras y crímenes, actualizado cada hora.</h3>
 
 <p align="center">
   <a href="https://youssef-da.github.io/oculus-mundi/"><img src="https://img.shields.io/badge/Abrir_el_radar-ff3b2f?style=for-the-badge&logo=googleearth&logoColor=white" alt="Abrir el radar"></a>
@@ -24,13 +24,13 @@
   <img src="https://img.shields.io/badge/GitHub_Pages-0b0f14?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
 </p>
 
+<p align="center">
+  <img src="docs/img/globo.gif" alt="El globo satelital gira con las alertas de todo el mundo, cada una con su bandera y su icono, rodeado de un resplandor rojo" width="100%">
+</p>
+
 ---
 
-**Oculus Mundi** ("el ojo del mundo") es un radar de lo que está pasando ahora mismo en el planeta: guerras, ataques, bombardeos, masacres, detenciones, protestas y la violencia de las bandas y mafias de Europa. Sobre un globo satelital, cada alerta aparece con la **bandera del país** y un **icono de lo que ha pasado**, y las más recientes laten en rojo. Al pulsar un conflicto, el mapa vuela hasta allí y muestra quién controla cada zona y las últimas noticias.
-
-<p align="center">
-  <img src="docs/img/radar.png" alt="Vista general del radar: globo satelital con alertas de todo el mundo, campana de alertas, botones de conflictos y cinta en directo" width="100%">
-</p>
+**Oculus Mundi** ("el ojo del mundo") es un radar de lo que está pasando ahora mismo en el planeta: guerras, ataques, bombardeos, masacres, detenciones, protestas y los crímenes que golpean a varias ciudades de Europa. Sobre un globo satelital, cada alerta aparece con la **bandera del país** y un **icono de lo que ha pasado**, y las más recientes laten en rojo. Al pulsar un conflicto, el mapa vuela hasta allí y muestra quién controla cada zona, dibujada con **límites reales**, y las últimas noticias de **medios de confianza**.
 
 <table>
   <tr>
@@ -40,7 +40,7 @@
     </td>
     <td width="33%" valign="top">
       <h4>🗺️ Quién controla qué</h4>
-      Las zonas de cada facción, siempre a la vista y coloreadas, con las disputadas rayadas, la fecha de revisión y las fuentes usadas.
+      Las zonas de cada facción con límites reales: las zonas A, B y C de Palestina, el muro del Sáhara, el frente de Ucrania, distritos y barrios. Las disputadas, rayadas; siempre con fecha y fuentes.
     </td>
     <td width="33%" valign="top">
       <h4>📰 Noticias de confianza</h4>
@@ -51,20 +51,20 @@
 
 <table>
   <tr>
-    <td width="68%"><img src="docs/img/palestina.png" alt="Palestina: Gaza y Cisjordania con la ocupación israelí, la Zona A y los nombres palestinos de las ciudades"></td>
-    <td width="32%"><img src="docs/img/movil.png" alt="El radar en el móvil"></td>
+    <td width="68%"><img src="docs/img/palestina.png" alt="Estado de Palestina: Cisjordania partida en las zonas A, B y C y Gaza con la Línea Amarilla de la ocupación israelí"></td>
+    <td width="32%"><img src="docs/img/sahara.png" alt="Sáhara Occidental en el móvil: la ocupación marroquí y la zona liberada por el Frente Polisario, separadas por el muro"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Palestina: ocupación israelí, Zona A y nombres palestinos de las ciudades</sub></td>
-    <td align="center"><sub>En el móvil</sub></td>
+    <td align="center"><sub>Estado de Palestina: zonas A, B y C de Cisjordania y la Línea Amarilla de Gaza</sub></td>
+    <td align="center"><sub>Sáhara Occidental: el muro marroquí</sub></td>
   </tr>
   <tr>
     <td width="68%"><img src="docs/img/alertas.png" alt="Campana de alertas abierta y ficha de un evento"></td>
-    <td width="32%"><img src="docs/img/nocturna.png" alt="Modo de visión nocturna"></td>
+    <td width="32%"><img src="docs/img/movil.png" alt="El radar en el móvil"></td>
   </tr>
   <tr>
     <td align="center"><sub>Campana de alertas y ficha de un evento</sub></td>
-    <td align="center"><sub>Modo de visión nocturna</sub></td>
+    <td align="center"><sub>En el móvil</sub></td>
   </tr>
 </table>
 
@@ -76,7 +76,6 @@
 | **Ventana de tiempo** | Últimas 24 h, 48 h o 3 días. |
 | **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión y protesta. Cada uno se puede ocultar. |
 | **Buscador** | Por país, conflicto o ciudad con eventos. |
-| **Modos de vista** | Normal, visión nocturna y térmica. |
 | **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
 | **Nombres palestinos** | Las ciudades y pueblos de la Palestina histórica aparecen con su nombre palestino y el actual entre paréntesis: «Al-Majdal (Ashkelon)», «Isdud (Asdod)», «Bir al-Sab' (Beerseba)». |
 
@@ -88,7 +87,7 @@
 
 | | Conflicto | Qué muestra el mapa |
 |:-:|---|---|
-| 🔴 | **Palestina** | La ocupación israelí de Gaza al este de la Línea Amarilla y de Cisjordania, con las zonas A, B y C de Oslo |
+| 🔴 | **Palestina** | El Estado de Palestina: las zonas A, B y C de Cisjordania y la ocupación israelí de Gaza al este de la Línea Amarilla |
 | 🔴 | **Líbano** | La franja del sur ocupada por Israel y la zona de bombardeos diarios hasta el Litani |
 | 🔴 | **Guerra de Irán** | Los ataques en Irán, Israel y el Golfo |
 | 🟠 | **Libia** | El Gobierno de Unidad Nacional, el Ejército de Haftar y la insurgencia del Fezzan |
@@ -100,16 +99,16 @@
 
 | | Foco | Qué muestra el mapa |
 |:-:|---|---|
-| 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida |
-| 🟠 | **Bandas en Suecia** | Estocolmo, Uppsala y Gotemburgo |
-| 🟠 | **Narcotráfico en Bélgica** | Bruselas y Amberes |
-| 🟠 | **Mocro Maffia en Países Bajos** | Ámsterdam y Róterdam |
-| 🟠 | **Narcotráfico en Marsella** | Los barrios del norte |
-| 🟠 | **Camorra en Nápoles** | El área metropolitana |
-| 🟠 | **Narcotráfico en el sur de España** | Costa del Sol y Campo de Gibraltar |
-| 🟡 | **Clanes de los Balcanes** | Montenegro y Belgrado |
-| 🟡 | **Clanes en Berlín** | Neukölln, Kreuzberg y Wedding |
-| 🟡 | **Cártel Kinahan en Dublín** | Dublín |
+| 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida, y la zona gris del frente |
+| 🟠 | **Suecia** (crímenes) | Barrios de Estocolmo, Gotemburgo y Malmö |
+| 🟠 | **Bélgica** (crímenes) | Barrios de Bruselas y Amberes |
+| 🟠 | **Países Bajos** (crímenes) | Barrios de Ámsterdam y Róterdam |
+| 🟠 | **Marsella** (crímenes) | Los distritos del norte |
+| 🟠 | **Nápoles** (crímenes) | Los barrios del norte y del este |
+| 🟠 | **Sur de España** (crímenes) | Costa del Sol y Campo de Gibraltar |
+| 🟡 | **Balcanes** (crímenes) | La costa de Montenegro y Belgrado |
+| 🟡 | **Berlín** (crímenes) | Neukölln, Kreuzberg y Wedding |
+| 🟡 | **Dublín** (crímenes) | El centro y el suroeste |
 
 **África, Asia y América**
 
