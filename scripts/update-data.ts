@@ -101,22 +101,28 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
       (u) => !cursor || Date.parse(marcaDeUrl(u)) > Date.parse(cursor),
     );
     log(`eventos: descargando ${urls.length} ficheros de GDELT`);
+    const leidos = new Set<string>();
+    let primerError: unknown;
     const procesar = async (url: string) => {
       try {
         const ficheros = unzipSync(new Uint8Array(await (await pedir(url)).arrayBuffer()));
         for (const contenido of Object.values(ficheros)) {
           crudos.push(...parseEventsCsv(strFromU8(contenido), bloqueados));
         }
+        leidos.add(url);
       } catch (e) {
-        // GDELT a veces no publica algún fichero de 15 min: se sigue con el resto.
-        if (url === urls[0]) throw e;
+        // GDELT a veces no publica algún fichero de 15 min, o anuncia el último antes de subirlo: se sigue con el resto.
+        primerError ??= e;
       }
     };
     for (let i = 0; i < urls.length; i += EN_PARALELO) {
       await Promise.all(urls.slice(i, i + EN_PARALELO).map(procesar));
     }
+    // El cursor llega al fichero más reciente leído: los más nuevos que fallaron se piden en la próxima ejecución.
+    const masNuevoLeido = urls.find((u) => leidos.has(u));
+    if (urls.length && !masNuevoLeido) throw primerError;
     nuevos = agrupar(crudos, conflictos);
-    if (urls.length) eventosHasta = marcaDeUrl(urls[0]);
+    if (masNuevoLeido) eventosHasta = marcaDeUrl(masNuevoLeido);
   } catch (e) {
     errores.push(`eventos: ${mensaje(e)}`);
     nuevos = [];

@@ -246,6 +246,34 @@ describe("runUpdate", () => {
     await expect(runUpdate(opts(falso({})))).rejects.toThrow(/conflicts.json/);
   });
 
+  it("si el fichero más reciente aún no está subido (404), usa los anteriores y lo deja para la próxima vez", async () => {
+    const meta = await runUpdate(opts(falso({
+      "lastupdate.txt": txt(LAST),
+      "130000.export": txt("no", 404),
+      "124500.export": bin(zip(filaCsv("2"))),
+      "123000.export": bin(zip("")),
+      "121500.export": bin(zip("")),
+      "api.gdeltproject.org": txt(NOTICIAS),
+      "prev.test/data/live/events.json": txt("[]"),
+      "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z", eventos_hasta: "2026-12-16T12:00:00.000Z" })),
+    })));
+    expect(leer("events.json")).toHaveLength(1);
+    expect(meta.eventos_hasta).toBe("2026-12-16T12:45:00.000Z");
+    expect(meta.ok).toBe(true);
+  });
+
+  it("si no se puede bajar ningún fichero de eventos, es un error y conserva el cursor", async () => {
+    const meta = await runUpdate(opts(falso({
+      "lastupdate.txt": txt(LAST),
+      ".export.CSV.zip": txt("no", 404),
+      "api.gdeltproject.org": txt(NOTICIAS),
+      "prev.test/data/live/events.json": txt("[]"),
+      "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z", eventos_hasta: "2026-12-16T12:00:00.000Z" })),
+    })));
+    expect(meta.ok).toBe(false);
+    expect(meta.eventos_hasta).toBe("2026-12-16T12:00:00.000Z");
+  });
+
   it("registra hasta qué fichero de GDELT llegan los eventos", async () => {
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt(LAST),
