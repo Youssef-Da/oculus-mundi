@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { agruparPorPunto, alertas, buscar, filtrarEventos, ordenarConflictos, paraCinta, textoEvento } from "../src/lib/filtros";
+import { agruparPorPunto, alertas, lugarDe, buscar, filtrarEventos, ordenarConflictos, paraCinta, textoEvento } from "../src/lib/filtros";
 import type { Conflicto, Evento } from "../src/types";
 
 const now = new Date("2026-12-16T14:00:00Z");
@@ -112,5 +112,23 @@ describe("agruparPorPunto", () => {
     expect(gaza.n).toBe(8);
     expect(gaza.fecha).toBe("2026-12-16T12:00:00.000Z");
     expect(r.find((p) => p.lat === 15.5)!.ids).toEqual(["d"]);
+  });
+});
+
+describe("lugarDe", () => {
+  it("en Palestina no muestra la etiqueta «Israel» de GDELT", () => {
+    expect(lugarDe(ev({ pais: "ps", lugar: "Gaza City, Israel (general), Israel" }))).toBe("Gaza City, Palestina");
+    expect(lugarDe(ev({ pais: "ps", lugar: "Jenin, West Bank, Israel" }))).toBe("Jenin, Cisjordania, Palestina");
+    expect(lugarDe(ev({ pais: "ps", lugar: "Israel" }))).toBe("Palestina");
+  });
+  it("fuera de Palestina deja el lugar tal cual", () => {
+    expect(lugarDe(ev({ pais: "sd", lugar: "Khartoum, Khartoum, Sudan" }))).toBe("Khartoum, Khartoum, Sudan");
+  });
+});
+
+describe("buscar con lugares de Palestina", () => {
+  it("muestra y encuentra el lugar corregido", () => {
+    const r = buscar("palestina", [], [ev({ pais: "ps", lugar: "Gaza City, Israel (general), Israel" })]);
+    expect(r).toEqual([{ tipo: "lugar", etiqueta: "Gaza City, Palestina", lon: 1, lat: 1 }]);
   });
 });

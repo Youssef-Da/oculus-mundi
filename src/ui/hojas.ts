@@ -1,5 +1,5 @@
 import { CATEGORIAS, etiquetaDe } from "../lib/categorias";
-import { buscar, textoEvento } from "../lib/filtros";
+import { buscar, lugarDe, textoEvento } from "../lib/filtros";
 import { timeAgo } from "../lib/time";
 import { urlBandera } from "../marcadores";
 import type { Categoria, Conflicto, Evento } from "../types";
@@ -32,7 +32,7 @@ export function renderAlertas(nodo: HTMLElement, alertas: Evento[], now: Date, o
     b.type = "button";
     const cab = el("span", "alerta-cab");
     cab.append(bandera(e.pais), svgIcono(e.cat, "icono alerta-icono"), el("span", "alerta-cat", etiquetaDe(e.cat)), el("time", "alerta-hora", timeAgo(e.fecha, now)));
-    b.append(cab, el("span", "alerta-texto", textoEvento(e)), el("span", "alerta-lugar", e.lugar + (e.n > 1 ? `, ${e.n} eventos` : "")));
+    b.append(cab, el("span", "alerta-texto", textoEvento(e)), el("span", "alerta-lugar", lugarDe(e) + (e.n > 1 ? `, ${e.n} eventos` : "")));
     b.addEventListener("click", () => onSelect(e));
     const li = el("li");
     li.append(b);
@@ -111,7 +111,7 @@ export function fichaEvento(e: Evento, now: Date, conflicto: Conflicto | null, o
   const cab = el("div", "ficha-cab");
   cab.append(bandera(e.pais, "bandera ficha-bandera"), svgIcono(e.cat, "icono ficha-icono"), el("span", "ficha-cat", etiquetaDe(e.cat)));
   const meta = el("p", "ficha-meta", `${timeAgo(e.fecha, now)}, ${hora(e.fecha)}` + (e.n > 1 ? `. ${e.n} eventos aquí ese día` : ""));
-  f.append(cab, el("p", "ficha-texto", textoEvento(e)), el("p", "ficha-lugar", e.lugar || "Lugar sin nombre"), meta);
+  f.append(cab, el("p", "ficha-texto", textoEvento(e)), el("p", "ficha-lugar", lugarDe(e) || "Lugar sin nombre"), meta);
   let medio = "";
   try {
     medio = new URL(e.url).hostname.replace(/^www\./, "");
@@ -132,7 +132,7 @@ export function fichaEvento(e: Evento, now: Date, conflicto: Conflicto | null, o
 export function fichaPunto(evs: Evento[], now: Date, onSelect: (e: Evento) => void): HTMLElement {
   const total = evs.reduce((t, e) => t + e.n, 0);
   const f = el("div", "ficha ficha-punto");
-  f.append(el("p", "ficha-texto", `${total} eventos en este lugar`), el("p", "ficha-lugar", evs[0]?.lugar || "Lugar sin nombre"));
+  f.append(el("p", "ficha-texto", `${total} eventos en este lugar`), el("p", "ficha-lugar", (evs[0] && lugarDe(evs[0])) || "Lugar sin nombre"));
   const lista = el("ul", "ficha-lista");
   for (const e of evs) {
     const b = el("button", `ficha-item cat-${e.cat}`);

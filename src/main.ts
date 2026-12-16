@@ -5,6 +5,7 @@ import * as maplibregl from "maplibre-gl";
 import { CATEGORIAS } from "./lib/categorias";
 import { alertas, filtrarEventos, ordenarConflictos, paraCinta } from "./lib/filtros";
 import type { LugarPalestino } from "./lib/nombres";
+import { destino } from "./lib/geo";
 import { idDesdeHash } from "./lib/time";
 import { createMap, flyHome, flyToConflict, flyToPoint, pausarRotacion, showEvents, showZones } from "./map";
 import type { Categoria, Conflicto, Evento, Meta, Noticia, Zonas } from "./types";
@@ -232,14 +233,23 @@ async function iniciar() {
 
   const map = await mapaListo;
   if (import.meta.env.DEV) (window as unknown as { __mapa: unknown }).__mapa = map;
-  // El resplandor rojo abraza el globo: su diámetro sigue al del planeta (≈ 512·2^zoom/π px).
+  // El resplandor rojo abraza el globo: su diámetro es el del disco del planeta en pantalla,
+  // medido proyectando puntos cada vez más lejanos del centro hasta el horizonte.
   const resplandor = () => {
     const z = map.getZoom();
     document.body.classList.toggle("acercado", z >= 3.2);
-    // 0,977: medido sobre capturas, el globo de MapLibre es algo menor que 512·2^z/π.
-    document.documentElement.style.setProperty("--globo", `${Math.round((0.977 * 512 * 2 ** z) / Math.PI)}px`);
+    if (z >= 3.2) return;
+    const c = map.getCenter();
+    const centro = map.project(c);
+    let radio = 0;
+    for (let d = 40; d <= 100; d += 0.5) {
+      const p = map.project(destino(c.lng, c.lat, 90, d));
+      radio = Math.max(radio, Math.hypot(p.x - centro.x, p.y - centro.y));
+    }
+    document.documentElement.style.setProperty("--globo", `${Math.round(2 * radio)}px`);
   };
   map.on("zoom", resplandor);
+  map.on("resize", resplandor);
   resplandor();
 }
 

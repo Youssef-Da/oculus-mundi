@@ -63,9 +63,10 @@ export function buscar(q: string, cs: Conflicto[], evs: Evento[], max = 8): Resu
   const vistos = new Set<string>();
   for (const e of evs) {
     if (out.length >= max) break;
-    if (!e.lugar || vistos.has(e.lugar) || !normal(e.lugar).includes(t)) continue;
-    vistos.add(e.lugar);
-    out.push({ tipo: "lugar", etiqueta: e.lugar, lon: e.lon, lat: e.lat });
+    const lugar = lugarDe(e);
+    if (!lugar || vistos.has(lugar) || !normal(lugar).includes(t)) continue;
+    vistos.add(lugar);
+    out.push({ tipo: "lugar", etiqueta: lugar, lon: e.lon, lat: e.lat });
   }
   return out.slice(0, max);
 }
@@ -120,4 +121,15 @@ export function agruparPorPunto(evs: Evento[]): Punto[] {
       fecha: l.reduce((m, e) => (e.fecha > m ? e.fecha : m), l[0].fecha),
     };
   });
+}
+
+/** Lugar para mostrar. En Palestina, GDELT etiqueta Gaza y Cisjordania como «Israel»: se corrige. */
+export function lugarDe(e: Evento): string {
+  if (e.pais !== "ps" || !e.lugar) return e.lugar;
+  const partes = e.lugar
+    .split(",")
+    .map((p) => p.trim())
+    .filter((p) => p && p !== "Israel (general)")
+    .map((p) => (p === "Israel" ? "Palestina" : p === "West Bank" ? "Cisjordania" : p));
+  return partes.filter((p, i) => partes.indexOf(p) === i).join(", ");
 }
