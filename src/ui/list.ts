@@ -15,7 +15,7 @@ export function renderList(
   onSelect: (id: string) => void,
 ): void {
   const recuento = new Map<string, number>();
-  for (const e of eventos) recuento.set(e.conflicto, (recuento.get(e.conflicto) ?? 0) + 1);
+  for (const e of eventos) if (e.conflicto) recuento.set(e.conflicto, (recuento.get(e.conflicto) ?? 0) + e.n);
   ol.replaceChildren(
     ...conflictos.map((c) => {
       const li = el("li");

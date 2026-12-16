@@ -128,7 +128,7 @@ async function iniciar() {
     const c = el("div");
     c.append(
       el("strong", "", e.lugar || "Lugar sin nombre"),
-      el("p", "", e.actores || "Actores no identificados"),
+      el("p", "", e.titulo ?? ""),
       el("p", "popup-meta", `${formatDate(e.fecha)}, ${timeAgo(e.fecha, now)}`),
       enlace(e.url, "Noticia de origen"),
     );

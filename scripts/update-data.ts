@@ -3,7 +3,8 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { strFromU8, unzipSync } from "fflate";
 import type { Conflicto, Evento, Meta, Noticia } from "../src/types";
-import { assignConflicts, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
+import type { EventoCrudo } from "./lib/events";
+import { agrupar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
 import { httpFetch } from "./lib/http";
 import { docUrl, parseArticles } from "./lib/news";
 import { validateConflicts } from "./lib/validate";
@@ -29,6 +30,8 @@ const mensaje = (e: unknown) => (e instanceof Error ? e.message : String(e));
 const REINTENTOS = 2;
 
 class NoExiste extends Error {}
+
+const suma = (evs: Evento[]) => evs.reduce((t, e) => t + e.n, 0);
 
 /** Marca "YYYYMMDDHHMMSS" del nombre de un fichero de GDELT → ISO. */
 function marcaDeUrl(url: string): string {
@@ -71,6 +74,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   };
 
   const errores: string[] = [];
+  const bloqueados: string[] = [];
   const log = o.log ?? (() => {});
   mkdirSync(join(o.outDir, "news"), { recursive: true });
 
@@ -81,6 +85,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   let eventosHasta: string | null = metaPrevia?.eventos_hasta ?? null;
   const pendientes = ficherosPendientes(eventosHasta ?? metaPrevia?.actualizado ?? null, o.now);
   let nuevos: Evento[] = [];
+  const crudos: EventoCrudo[] = [];
   try {
     const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes);
     log(`eventos: descargando ${urls.length} ficheros de GDELT`);
@@ -88,7 +93,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
       try {
         const ficheros = unzipSync(new Uint8Array(await (await pedir(url)).arrayBuffer()));
         for (const contenido of Object.values(ficheros)) {
-          nuevos.push(...assignConflicts(parseEventsCsv(strFromU8(contenido)), conflictos));
+          crudos.push(...parseEventsCsv(strFromU8(contenido), bloqueados));
         }
       } catch (e) {
         // GDELT a veces no publica algún fichero de 15 min: se sigue con el resto.
@@ -98,6 +103,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     for (let i = 0; i < urls.length; i += EN_PARALELO) {
       await Promise.all(urls.slice(i, i + EN_PARALELO).map(procesar));
     }
+    nuevos = agrupar(crudos, conflictos);
     eventosHasta = marcaDeUrl(urls[0]);
   } catch (e) {
     errores.push(`eventos: ${mensaje(e)}`);
@@ -106,7 +112,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const eventos = mergeWindow(eventosPrevios, nuevos, o.now);
   writeFileSync(join(o.outDir, "events.json"), JSON.stringify(eventos));
 
-  log(`eventos: ${nuevos.length} nuevos, ${eventos.length} en la ventana de 48 h`);
+  log(`eventos: ${crudos.length} nuevos en ${nuevos.length} grupos, ${eventos.length} en la ventana de 72 h`);
 
   // Noticias
   let limitado = false;
@@ -139,8 +145,8 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     actualizado: o.now.toISOString(),
     ok: errores.length === 0,
     errores,
-    eventos_24h: eventos.filter((e) => Date.parse(e.fecha) >= hace24h).length,
-    eventos_48h: eventos.length,
+    eventos_24h: suma(eventos.filter((e) => Date.parse(e.fecha) >= hace24h)),
+    eventos_72h: suma(eventos),
     eventos_hasta: eventosHasta,
   };
   writeFileSync(join(o.outDir, "meta.json"), JSON.stringify(meta, null, 2));

@@ -15,7 +15,7 @@ const conflicto: Conflicto = {
 
 function filaCsv(id: string): string {
   const c = new Array(61).fill("");
-  Object.assign(c, { 0: id, 6: "A", 26: "190", 28: "19", 52: "Jartum", 56: "15.5", 57: "32.5", 59: "20261216130000", 60: "https://e.org/x" });
+  Object.assign(c, { 0: id, 6: "A", 26: "190", 28: "19", 52: "Jartum", 53: "SU", 56: "15.5", 57: "32.5", 59: "20261216130000", 60: `https://e.org/${id}` });
   return c.join("\t");
 }
 const zip = (txt: string) => zipSync({ "x.export.CSV": strToU8(txt) });
@@ -56,8 +56,10 @@ describe("runUpdate", () => {
     })));
     expect(meta.ok).toBe(true);
     expect(meta.actualizado).toBe(now.toISOString());
-    expect(leer("events.json").map((e: Evento) => e.id).sort()).toEqual(["1", "2"]);
-    expect(meta.eventos_48h).toBe(2);
+    const evs: Evento[] = leer("events.json");
+    expect(evs).toHaveLength(1);
+    expect(evs[0]).toMatchObject({ id: "15.50,32.50,combate,20261216", n: 2, pais: "sd", conflicto: "sudan" });
+    expect(meta.eventos_72h).toBe(2);
     expect(meta.eventos_24h).toBe(2);
     expect(leer("news/sudan.json")[0].titulo).toBe("Titular");
     expect(leer("meta.json")).toEqual(meta);
@@ -86,7 +88,7 @@ describe("runUpdate", () => {
       "api.gdeltproject.org": txt(NOTICIAS),
     })));
     expect(meta.ok).toBe(true);
-    expect(leer("events.json").map((e: Evento) => e.id)).toEqual(["9"]);
+    expect(leer("events.json").map((e: Evento) => e.n)).toEqual([1]);
   });
 
   it("sin prevBase también funciona", async () => {
@@ -111,8 +113,10 @@ describe("runUpdate", () => {
     expect(leer("news/sudan.json")).toEqual(previas);
   });
 
-  it("si lastupdate.txt falla, conserva los eventos previos dentro de 48 h", async () => {
-    const ev = (id: string, fecha: string): Evento => ({ id, fecha, lat: 15, lon: 30, codigo: "190", lugar: "", actores: "", url: "", conflicto: "sudan" });
+  it("si lastupdate.txt falla, conserva los eventos previos dentro de 72 h", async () => {
+    const ev = (id: string, fecha: string): Evento => ({
+      id, fecha, lat: 15, lon: 30, cat: "combate", codigo: "190", pais: "sd", lugar: "", titulo: null, url: "", n: 3, conflicto: "sudan",
+    });
     const previos = [ev("reciente", "2026-12-16T10:00:00.000Z"), ev("viejo", "2026-12-13T10:00:00.000Z")];
     const meta = await runUpdate(opts(falso({
       "lastupdate.txt": txt("caído", 500),
@@ -122,7 +126,7 @@ describe("runUpdate", () => {
     expect(meta.ok).toBe(false);
     expect(meta.errores.join()).toMatch(/eventos/);
     expect(leer("events.json").map((e: Evento) => e.id)).toEqual(["reciente"]);
-    expect(meta.eventos_24h).toBe(1);
+    expect(meta.eventos_24h).toBe(3);
   });
 
   it("un conflicts.json inválido aborta", async () => {

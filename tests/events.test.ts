@@ -1,19 +1,23 @@
 import { describe, expect, it } from "vitest";
-import { assignConflicts, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "../scripts/lib/events";
+import { agrupar, categoriaDe, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "../scripts/lib/events";
 import type { Conflicto, Evento } from "../src/types";
 
-function fila(o: { id?: string; root?: string; lat?: string; lon?: string; added?: string } = {}): string {
+function fila(
+  o: { id?: string; codigo?: string; lat?: string; lon?: string; added?: string; url?: string; fips?: string } = {},
+): string {
   const c = new Array(61).fill("");
+  const codigo = o.codigo ?? "193";
   c[0] = o.id ?? "1";
   c[6] = "SUDAN";
   c[16] = "REBEL";
-  c[26] = (o.root ?? "19") + "0";
-  c[28] = o.root ?? "19";
+  c[26] = codigo;
+  c[28] = codigo.slice(0, 2);
   c[52] = "Khartoum, Sudan";
+  c[53] = o.fips ?? "SU";
   c[56] = o.lat ?? "15.5";
   c[57] = o.lon ?? "32.5";
   c[59] = o.added ?? "20261216130000";
-  c[60] = "https://example.org/a";
+  c[60] = o.url ?? "https://example.org/news/rsf-shells-market-in-khartoum-2291.html";
   return c.join("\t");
 }
 
@@ -52,14 +56,38 @@ describe("ficherosPendientes", () => {
   });
 });
 
+describe("categoriaDe", () => {
+  it.each([
+    ["1951", "aereo"],
+    ["195", "aereo"],
+    ["193", "combate"],
+    ["190", "combate"],
+    ["1832", "explosion"],
+    ["186", "ataque"],
+    ["181", "ataque"],
+    ["202", "masacre"],
+    ["173", "detencion"],
+    ["1751", "detencion"],
+    ["145", "disturbios"],
+    ["1451", "disturbios"],
+    ["141", "protesta"],
+    ["172", null],
+    ["010", null],
+    ["150", null],
+  ])("%s → %s", (codigo, cat) => {
+    expect(categoriaDe(codigo)).toBe(cat);
+  });
+});
+
 describe("parseEventsCsv", () => {
-  it("conserva la violencia (raíces 18-20) y descarta el resto", () => {
+  it("conserva las categorías del radar y descarta el resto", () => {
     const texto = [
-      fila({ id: "1", root: "19" }),
-      fila({ id: "2", root: "03" }),
+      fila({ id: "1" }),
+      fila({ id: "2", codigo: "036" }),
       fila({ id: "3", lat: "" }),
       fila({ id: "4" }).split("\t").slice(0, 40).join("\t"),
-      fila({ id: "5", root: "20" }),
+      fila({ id: "5", codigo: "173" }),
+      fila({ id: "6", codigo: "172" }),
       "",
     ].join("\n");
     const evs = parseEventsCsv(texto);
@@ -69,41 +97,82 @@ describe("parseEventsCsv", () => {
       fecha: "2026-12-16T13:00:00.000Z",
       lat: 15.5,
       lon: 32.5,
-      codigo: "190",
+      cat: "combate",
+      codigo: "193",
+      pais: "sd",
       lugar: "Khartoum, Sudan",
-      actores: "SUDAN — REBEL",
-      url: "https://example.org/a",
+      titulo: "Rsf shells market in khartoum",
+      url: "https://example.org/news/rsf-shells-market-in-khartoum-2291.html",
     });
   });
-  it("omite los actores vacíos", () => {
-    const c = fila().split("\t");
-    c[16] = "";
-    expect(parseEventsCsv(c.join("\t"))[0].actores).toBe("SUDAN");
+  it("descarta las fuentes bloqueadas, también con subdominio", () => {
+    const texto = [
+      fila({ id: "1", url: "https://www.timesofisrael.com/liveblog/x-y-z" }),
+      fila({ id: "2", url: "https://timesofisrael.com/a-b-c" }),
+      fila({ id: "3", url: "https://notimesofisrael.com/a-b-c" }),
+    ].join("\n");
+    expect(parseEventsCsv(texto, ["timesofisrael.com"]).map((e) => e.id)).toEqual(["3"]);
+  });
+  it("pone la bandera de Palestina en Gaza, Cisjordania e Israel", () => {
+    const texto = ["GZ", "WE", "IS", "XX"].map((f, i) => fila({ id: String(i), fips: f })).join("\n");
+    expect(parseEventsCsv(texto).map((e) => e.pais)).toEqual(["ps", "ps", "ps", null]);
   });
 });
 
-describe("assignConflicts", () => {
-  const base = { paises: ["x"], intensidad: "alta", resumen: "r", facciones: [], terminos_gdelt: "t", zonas_actualizadas: "2026-01-01", fuentes_zonas: [], centro: [0, 0] } as const;
-  const grande = { ...base, id: "grande", nombre: "G", encuadre: [0, 0, 50, 50] } as unknown as Conflicto;
-  const pequeño = { ...base, id: "pequeño", nombre: "P", encuadre: [30, 10, 35, 20] } as unknown as Conflicto;
-  const ev = (lat: number, lon: number) => ({ id: `${lat},${lon}`, fecha: "", lat, lon, codigo: "", lugar: "", actores: "", url: "" });
+const crudo = (o: Partial<ReturnType<typeof parseEventsCsv>[number]> = {}) => ({
+  id: "1",
+  fecha: "2026-12-16T13:00:00.000Z",
+  lat: 15.5012,
+  lon: 32.4988,
+  cat: "combate" as const,
+  codigo: "193",
+  pais: "sd",
+  lugar: "Khartoum, Sudan",
+  titulo: "Titular",
+  url: "https://example.org/a",
+  ...o,
+});
 
-  it("asigna al encuadre de menor área cuando se solapan", () => {
-    expect(assignConflicts([ev(15, 32)], [grande, pequeño])[0].conflicto).toBe("pequeño");
+const sudan = {
+  id: "sudan",
+  encuadre: [21.8, 8.6, 38.6, 22.2],
+} as unknown as Conflicto;
+
+describe("agrupar", () => {
+  it("une los eventos del mismo lugar, categoría y día", () => {
+    const evs = agrupar(
+      [
+        crudo({ id: "1", url: "https://a.org/1" }),
+        crudo({ id: "2", fecha: "2026-12-16T15:00:00.000Z", url: "https://a.org/2", titulo: "Nuevo" }),
+        crudo({ id: "3", url: "https://a.org/2" }),
+        crudo({ id: "4", cat: "protesta", url: "https://a.org/3" }),
+        crudo({ id: "5", fecha: "2026-12-17T01:00:00.000Z", url: "https://a.org/4" }),
+      ],
+      [sudan],
+    );
+    expect(evs).toHaveLength(3);
+    const g = evs.find((e) => e.id === "15.50,32.50,combate,20261216")!;
+    expect(g).toMatchObject({ n: 2, fecha: "2026-12-16T15:00:00.000Z", url: "https://a.org/2", titulo: "Nuevo", conflicto: "sudan" });
   });
-  it("descarta los eventos fuera de todo encuadre", () => {
-    expect(assignConflicts([ev(-10, -10)], [grande, pequeño])).toEqual([]);
+  it("los eventos fuera de todo conflicto se conservan sin conflicto", () => {
+    const [e] = agrupar([crudo({ lat: 59.33, lon: 18.06 })], [sudan]);
+    expect(e.conflicto).toBeNull();
   });
 });
 
 describe("mergeWindow", () => {
-  const now = new Date("2026-12-16T13:00:00Z");
-  const e = (id: string, horas: number): Evento => ({
-    id, fecha: new Date(now.getTime() - horas * 3600_000).toISOString(),
-    lat: 0, lon: 0, codigo: "", lugar: "", actores: "", url: "", conflicto: "c",
+  const ahora = new Date("2026-12-16T14:00:00Z");
+  const g = (id: string, fecha: string, n = 1): Evento => ({ ...agrupar([crudo({ fecha })], [])[0], id, n });
+  it("suma los grupos repetidos y descarta lo que pasa de 72 h", () => {
+    const fuera = g("viejo", "2026-12-13T13:00:00.000Z");
+    const r = mergeWindow([g("a", "2026-12-16T10:00:00.000Z", 2), fuera], [g("a", "2026-12-16T12:00:00.000Z", 3), g("b", "2026-12-14T15:00:00.000Z")], ahora);
+    expect(r.map((e) => [e.id, e.n, e.fecha])).toEqual([
+      ["a", 5, "2026-12-16T12:00:00.000Z"],
+      ["b", 1, "2026-12-14T15:00:00.000Z"],
+    ]);
   });
-  it("deduplica, quita lo de más de 48 h y ordena del más reciente al más antiguo", () => {
-    const r = mergeWindow([e("a", 10), e("b", 50)], [e("a", 10), e("c", 1)], now);
-    expect(r.map((x) => x.id)).toEqual(["c", "a"]);
+  it("descarta los eventos del formato antiguo, sin categoría", () => {
+    const viejo = { id: "x", fecha: "2026-12-16T12:00:00.000Z", lat: 1, lon: 1, codigo: "190" } as unknown as Evento;
+    expect(mergeWindow([viejo], [], ahora)).toEqual([]);
   });
 });

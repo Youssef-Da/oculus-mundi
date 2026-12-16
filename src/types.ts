@@ -1,4 +1,7 @@
 import type { FeatureCollection, MultiPolygon, Polygon } from "geojson";
+import type { Categoria } from "./lib/categorias";
+
+export type { Categoria };
 
 export type Intensidad = "alta" | "media" | "baja";
 
@@ -39,16 +42,25 @@ export interface PropiedadesZona {
 
 export type Zonas = FeatureCollection<Polygon | MultiPolygon, PropiedadesZona>;
 
+/** Grupo de eventos del mismo lugar, categoría y día (UTC). */
 export interface Evento {
+  /** "<lat 2 dec>,<lon 2 dec>,<cat>,<YYYYMMDD>" */
   id: string;
+  /** El más reciente del grupo. */
   fecha: string;
   lat: number;
   lon: number;
+  cat: Categoria;
   codigo: string;
+  /** ISO alfa-2 en minúsculas, o null si GDELT no lo da. */
+  pais: string | null;
   lugar: string;
-  actores: string;
+  /** Titular sacado de la URL, o null si no es legible. */
+  titulo: string | null;
   url: string;
-  conflicto: string;
+  /** Número de eventos del grupo. */
+  n: number;
+  conflicto: string | null;
 }
 
 export interface Noticia {
@@ -64,7 +76,7 @@ export interface Meta {
   ok: boolean;
   errores: string[];
   eventos_24h: number;
-  eventos_48h: number;
+  eventos_72h: number;
   /** Hora del fichero de GDELT más reciente incorporado con éxito. */
   eventos_hasta: string | null;
 }
