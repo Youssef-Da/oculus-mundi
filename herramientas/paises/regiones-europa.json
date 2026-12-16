@@ -1,0 +1,425 @@
+[
+ {
+  "iso": "pt",
+  "regiones": [
+   {
+    "id": "azores",
+    "nombre": "Azores",
+    "tipo": "autonoma",
+    "controla": "Gobierno Regional de las Azores, presidido por José Manuel Bolieiro (PSD)",
+    "reclama": "",
+    "desde": "1976",
+    "resumen": "Región autónoma de Portugal con parlamento y gobierno propios desde la Constitución de 1976. En 2026 se cumplen 50 años de la autonomía y Azores y Madeira negocian con Lisboa una nueva Ley de Finanzas Regionales, cuyo modelo han criticado los parlamentos insulares. No hay un independentismo con peso electoral.",
+    "geometria": "ADM1: RegiÃ£o AutÃ³noma dos AÃ§ores",
+    "fuentes": [
+     {
+      "titulo": "Observador: Parlamentos insulares criticam modelo do Governo para revisão da Lei das Finanças Regionais (17/07/2026)",
+      "url": "https://observador.pt/2026/07/17/parlamentos-insulares-criticam-modelo-do-governo-para-revisao-da-lei-das-financas-regionais/"
+     },
+     {
+      "titulo": "RTP: 50 anos das autonomias",
+      "url": "https://www.rtp.pt/noticias/politica/50-anos-das-autonomias-madeira-e-acores-querem-ambicao-e-reflexao-sem-paternalismos-e-declaracoes-de-amor_n1749599"
+     },
+     {
+      "titulo": "Wikipedia: Azores",
+      "url": "https://es.wikipedia.org/wiki/Azores"
+     }
+    ]
+   },
+   {
+    "id": "madeira",
+    "nombre": "Madeira",
+    "tipo": "autonoma",
+    "controla": "Gobierno Regional de Madeira, presidido por Miguel Albuquerque (PSD)",
+    "reclama": "",
+    "desde": "1976",
+    "resumen": "Región autónoma de Portugal (Madeira y Porto Santo) con parlamento y gobierno propios desde 1976. En 2026, 50 aniversario de la autonomía, Albuquerque ha advertido que el contencioso con Lisboa por las competencias y la financiación \"no ha acabado\" mientras se revisa la Ley de Finanzas Regionales.",
+    "geometria": "ADM1: RegiÃ£o AutÃ³noma da Madeira",
+    "fuentes": [
+     {
+      "titulo": "ECO: Miguel Albuquerque avisa que o contencioso das autonomias não acabou (28/05/2026)",
+      "url": "https://eco.sapo.pt/2026/05/28/miguel-albuquerque-avisa-que-o-contencioso-das-autonomias-nao-acabou-nem-vai-acabar/"
+     },
+     {
+      "titulo": "Wikipedia: Madeira",
+      "url": "https://es.wikipedia.org/wiki/Madeira"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "gb",
+  "regiones": [
+   {
+    "id": "escocia",
+    "nombre": "Escocia",
+    "tipo": "independentista",
+    "controla": "Gobierno escocés (autonomía dentro del Reino Unido), presidido por John Swinney (SNP)",
+    "reclama": "",
+    "desde": "2014",
+    "resumen": "En las elecciones del 7 de mayo de 2026 el SNP ganó por quinta vez (58 de 129 escaños) sin mayoría absoluta, pero SNP y Verdes suman una mayoría independentista de 73 escaños. Swinney pide a Londres un segundo referéndum, que según el Tribunal Supremo (2022) solo puede autorizar Westminster; las encuestas oscilan alrededor del 50 % para el sí.",
+    "geometria": "ADM1: Scotland",
+    "fuentes": [
+     {
+      "titulo": "Parlamento escocés (SPICe): resultado de las elecciones de 2026",
+      "url": "https://www.parliament.scot/chamber-and-committees/research-prepared-for-parliament/research-briefings/2026/5/12/sb-2626/the-result"
+     },
+     {
+      "titulo": "ITV: Independence push has 'turned corner', claims Swinney (11/10/2026)",
+      "url": "https://www.itv.com/news/2026-10-11/independence-push-has-turned-corner-claims-swinney"
+     },
+     {
+      "titulo": "Wikipedia: Independencia de Escocia",
+      "url": "https://es.wikipedia.org/wiki/Independencia_de_Escocia"
+     }
+    ]
+   },
+   {
+    "id": "irlanda-del-norte",
+    "nombre": "Irlanda del Norte",
+    "tipo": "independentista",
+    "controla": "Ejecutivo de Irlanda del Norte (autonomía compartida), con Michelle O'Neill (Sinn Féin) como ministra principal",
+    "reclama": "",
+    "desde": "1998",
+    "resumen": "El movimiento republicano busca la reunificación con Irlanda, prevista mediante referéndum en el Acuerdo de Viernes Santo. Sinn Féin pide la consulta antes de 2030, pero el primer ministro británico Andy Burnham dijo en agosto de 2026 que estaba \"fuera de la mesa\", y luego matizó. Las encuestas de 2026 dan entre un 36 % y un 42 % a la unificación frente a un 46-50 % por seguir en el Reino Unido.",
+    "geometria": "ADM1: Northern Ireland",
+    "fuentes": [
+     {
+      "titulo": "Irish Times: Border poll 'off the table', says Burnham on first visit as UK PM to North (27/08/2026)",
+      "url": "https://www.irishtimes.com/ireland/2026/08/27/andy-burnham-urges-stormont-politicians-to-engage-in-problem-solving-not-points-scoring/"
+     },
+     {
+      "titulo": "Wikipedia: Opinion polling on a United Ireland",
+      "url": "https://en.wikipedia.org/wiki/Opinion_polling_on_a_United_Ireland"
+     },
+     {
+      "titulo": "Wikipedia: Reunificación irlandesa",
+      "url": "https://es.wikipedia.org/wiki/Reunificación_irlandesa"
+     }
+    ]
+   },
+   {
+    "id": "gales",
+    "nombre": "Gales",
+    "tipo": "independentista",
+    "controla": "Gobierno galés (autonomía dentro del Reino Unido), presidido por Rhun ap Iorwerth (Plaid Cymru)",
+    "reclama": "",
+    "desde": "2026",
+    "resumen": "Plaid Cymru, partido independentista, ganó las elecciones al Senedd de mayo de 2026 (43 de 96 escaños) y Rhun ap Iorwerth es el primer jefe de gobierno no laborista desde 1999, en minoría. Plaid ha descartado un referéndum de independencia en esta legislatura; el apoyo a la independencia ronda el 20-30 % según la encuesta.",
+    "geometria": "ADM1: Wales",
+    "fuentes": [
+     {
+      "titulo": "Nation.Cymru: Rhun ap Iorwerth sworn in as First Minister",
+      "url": "https://nation.cymru/news/rhun-ap-iorwerth-sworn-in-as-first-minister/"
+     },
+     {
+      "titulo": "Wikipedia: Opinion polling on Welsh independence",
+      "url": "https://en.wikipedia.org/wiki/Opinion_polling_on_Welsh_independence"
+     },
+     {
+      "titulo": "Wikipedia: Independencia de Gales",
+      "url": "https://es.wikipedia.org/wiki/Independencia_de_Gales"
+     }
+    ]
+   },
+   {
+    "id": "gibraltar-britanico",
+    "nombre": "Gibraltar",
+    "tipo": "disputada",
+    "controla": "Territorio británico de ultramar con gobierno propio (ministro principal Fabian Picardo)",
+    "reclama": "España",
+    "desde": "1713",
+    "resumen": "Cedido a Gran Bretaña en el Tratado de Utrecht y reclamado por España. El tratado UE-Reino Unido firmado el 14 de julio de 2026 eliminó la verja y los controles en la frontera terrestre desde el 15 de julio, con controles Schengen españoles en puerto y aeropuerto. Ambas partes dicen que no cambia nada sobre la soberanía.",
+    "geometria": "NE: país GIB",
+    "fuentes": [
+     {
+      "titulo": "Euronews: Spain ratifies Gibraltar deal but stresses no change in sovereignty claims (14/07/2026)",
+      "url": "https://www.euronews.com/2026/07/14/spain-ratifies-gibraltar-deal-but-stresses-no-change-in-sovereignty-claims-over-the-territ"
+     },
+     {
+      "titulo": "Al Jazeera: Gibraltar border controls lifted (15/07/2026)",
+      "url": "https://www.aljazeera.com/news/2026/7/15/gibraltar-border-controls-lifted-is-it-part-of-schengen-the-uk-or-both"
+     },
+     {
+      "titulo": "Wikipedia: Gibraltar",
+      "url": "https://es.wikipedia.org/wiki/Gibraltar"
+     }
+    ]
+   },
+   {
+    "id": "malvinas",
+    "nombre": "Islas Malvinas (Falkland)",
+    "tipo": "disputada",
+    "controla": "Territorio británico de ultramar con gobierno propio",
+    "reclama": "Argentina",
+    "desde": "1833",
+    "resumen": "Administradas por el Reino Unido desde 1833 y reclamadas por Argentina, que perdió la guerra de 1982. En septiembre de 2026 Milei endureció la reclamación con sanciones a petroleras que operan en la zona y un proyecto de ley de defensa de la soberanía; Londres responde que su posición es \"inquebrantable\". En el referéndum de 2013 los isleños votaron casi por unanimidad seguir siendo británicos.",
+    "geometria": "NE: país FLK",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: 'Winds of change': How Milei is stirring Falklands claim (04/09/2026)",
+      "url": "https://www.aljazeera.com/news/2026/9/4/winds-of-change-how-milei-is-stirring-falklands-claim-amid-trump-uk-spat"
+     },
+     {
+      "titulo": "NPR: Milei escalates Falklands dispute (04/09/2026)",
+      "url": "https://www.npr.org/2026/09/04/g-s1-141945/milei-escalates-falklands-dispute"
+     },
+     {
+      "titulo": "Wikipedia: Cuestión de las islas Malvinas",
+      "url": "https://es.wikipedia.org/wiki/Cuestión_de_las_islas_Malvinas"
+     }
+    ]
+   },
+   {
+    "id": "chagos",
+    "nombre": "Archipiélago de Chagos",
+    "tipo": "disputada",
+    "controla": "Reino Unido (Territorio Británico del Océano Índico), con la base militar EE. UU.-británica de Diego García",
+    "reclama": "Mauricio",
+    "desde": "1965",
+    "resumen": "El Reino Unido separó Chagos de Mauricio en 1965 y expulsó a su población. El tratado de mayo de 2025 que devuelve la soberanía a Mauricio (con la base de Diego García arrendada 99 años) no ha entrado en vigor: Londres congeló la ratificación en 2026 por la oposición de Trump y en octubre de 2026 seguía bloqueado.",
+    "geometria": "punto: -7.32,72.42",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: UK-Mauritius Chagos sovereignty deal stalls amid fears of further delays (02/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays"
+     },
+     {
+      "titulo": "Bloomberg: UK says it won't proceed with Chagos deal without Trump blessing (26/02/2026)",
+      "url": "https://www.bloomberg.com/news/articles/2026-02-26/uk-says-it-won-t-proceed-with-chagos-deal-without-trump-blessing"
+     },
+     {
+      "titulo": "Wikipedia: Archipiélago de Chagos",
+      "url": "https://es.wikipedia.org/wiki/Archipiélago_de_Chagos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "be",
+  "regiones": [
+   {
+    "id": "flandes",
+    "nombre": "Flandes",
+    "tipo": "independentista",
+    "controla": "Gobierno flamenco (región dentro de la Bélgica federal), liderado por la N-VA",
+    "reclama": "",
+    "desde": "1970",
+    "resumen": "El nacionalismo flamenco es la primera fuerza de la región: la N-VA, que defiende el confederalismo y una independencia gradual, gobierna Flandes y su líder Bart De Wever es primer ministro federal desde 2025. Vlaams Belang, que propone la independencia unilateral, es la segunda fuerza; De Wever rechaza pactar con él.",
+    "geometria": "ADM1: Vlaams Gewest",
+    "fuentes": [
+     {
+      "titulo": "Brussels Times: VB's independence strategy makes partnership with N-VA impossible, says Bart De Wever",
+      "url": "https://www.brusselstimes.com/1079918/vbs-independence-strategy-makes-partnership-with-n-va-impossible-says-bart-de-wever"
+     },
+     {
+      "titulo": "Brussels Times: Why Belgian unity still matters in the golden age of Flemish nationalism",
+      "url": "https://brusselstimes.com/belgium/2033877/why-belgian-unity-still-matters-in-the-golden-age-of-flemish-nationalism/"
+     },
+     {
+      "titulo": "Wikipedia: Nacionalismo flamenco",
+      "url": "https://es.wikipedia.org/wiki/Nacionalismo_flamenco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "fi",
+  "regiones": [
+   {
+    "id": "aland",
+    "nombre": "Islas Åland",
+    "tipo": "autonoma",
+    "controla": "Gobierno autónomo de Åland (región sueco-parlante, desmilitarizada y neutral)",
+    "reclama": "",
+    "desde": "1921",
+    "resumen": "Archipiélago finlandés de habla sueca con autonomía, parlamento propio y estatuto desmilitarizado garantizado por tratados desde 1921. La amenaza rusa ha abierto en Finlandia el debate sobre poner fin a la desmilitarización y cerrar el consulado ruso de Mariehamn, que vigila ese estatuto; una encuesta de 2026 muestra que la mayoría de isleños quiere mantener la desmilitarización.",
+    "geometria": "NE: país ALD",
+    "fuentes": [
+     {
+      "titulo": "Verkkouutiset: Now is the right time to rethink Åland's security arrangements",
+      "url": "https://www.verkkouutiset.fi/a/en/expert-now-is-the-right-time-to-rethink-alands-security-arrangements/"
+     },
+     {
+      "titulo": "Wikipedia: Consulate of Russia, Åland",
+      "url": "https://en.wikipedia.org/wiki/Consulate_of_Russia,_%C3%85land"
+     },
+     {
+      "titulo": "Wikipedia: Åland",
+      "url": "https://es.wikipedia.org/wiki/Åland"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "dk",
+  "regiones": [
+   {
+    "id": "groenlandia",
+    "nombre": "Groenlandia",
+    "tipo": "independentista",
+    "controla": "Gobierno autónomo de Groenlandia (Naalakkersuisut), presidido por Jens-Frederik Nielsen (Demokraatit)",
+    "reclama": "",
+    "desde": "2009",
+    "resumen": "Territorio autónomo danés con derecho reconocido a la independencia por la ley de autogobierno de 2009; todos los partidos la quieren a largo plazo, pero discrepan en el ritmo. Tras las amenazas de Trump de anexionarla, EE. UU., Dinamarca y Groenlandia firmaron en septiembre de 2026 un acuerdo de seguridad (más bases estadounidenses y el escudo antimisiles) que reconoce su derecho de autodeterminación; el Parlamento danés lo ratificó el 19 de noviembre. Naleraq (cerca del 25 % de votos) pide negociar ya la independencia.",
+    "geometria": "NE: país GRL",
+    "fuentes": [
+     {
+      "titulo": "Reuters vía The Star: Greenland prefers Denmark ties over US (10/12/2026)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/10/greenland-prefers-denmark-ties-over-us-but-pm-says-he-cannot-rule-out-us-influence-efforts"
+     },
+     {
+      "titulo": "Hawaii Tribune-Herald (AP): Denmark ratifies Trump deal over Greenland (20/11/2026)",
+      "url": "https://www.hawaiitribune-herald.com/2026/11/20/nation-world-news/denmark-ratifies-trump-deal-over-greenland-hoping-to-end-conflict/"
+     },
+     {
+      "titulo": "Wikipedia: Groenlandia",
+      "url": "https://es.wikipedia.org/wiki/Groenlandia"
+     }
+    ]
+   },
+   {
+    "id": "islas-feroe",
+    "nombre": "Islas Feroe",
+    "tipo": "independentista",
+    "controla": "Gobierno autónomo feroés, presidido por Beinir Johannesen (Partido del Pueblo)",
+    "reclama": "",
+    "desde": "1948",
+    "resumen": "Territorio autónomo del Reino de Dinamarca desde 1948. En las elecciones anticipadas del 26 de marzo de 2026 los partidos soberanistas sumaron cerca del 60 % de los votos; gobierna una coalición del Partido del Pueblo (soberanista) con los unionistas del Partido de la Unión y los socialdemócratas, por lo que la independencia no está en la agenda inmediata.",
+    "geometria": "NE: país FRO",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: 2026 Faroese general election",
+      "url": "https://en.wikipedia.org/wiki/2026_Faroese_general_election"
+     },
+     {
+      "titulo": "Gobierno de las Feroe: Beinir Johannesen elected Prime Minister (13/04/2026)",
+      "url": "https://www.government.fo/en/news/news/beinir-johannesen-elected-prime-minister-of-the-faroe-islands"
+     },
+     {
+      "titulo": "Wikipedia: Islas Feroe",
+      "url": "https://es.wikipedia.org/wiki/Islas_Feroe"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ua",
+  "regiones": [
+   {
+    "id": "crimea",
+    "nombre": "Crimea y Sebastopol",
+    "tipo": "ocupada",
+    "controla": "Rusia (anexión ilegal de 2014)",
+    "reclama": "",
+    "desde": "2014",
+    "resumen": "Rusia ocupó y se anexionó la península en 2014 tras un referéndum no reconocido; la ONU y casi todos los Estados la siguen considerando Ucrania. Es base de la Flota del Mar Negro y objetivo frecuente de ataques ucranianos. Moscú exige su reconocimiento en las negociaciones, sin acuerdo a diciembre de 2026.",
+    "geometria": "zona: ucrania/crimea",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Anexión de Crimea por Rusia",
+      "url": "https://es.wikipedia.org/wiki/Anexión_de_Crimea_por_Rusia"
+     },
+     {
+      "titulo": "Al Jazeera: Putin claims Ukraine conquests as CIA chief says 'Russia's not doing well' (11/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+     }
+    ]
+   },
+   {
+    "id": "donbas-ocupado-2014",
+    "nombre": "Donbás ocupado desde 2014",
+    "tipo": "ocupada",
+    "controla": "Rusia (antes «repúblicas populares» de Donetsk y Lugansk, anexionadas en 2022)",
+    "reclama": "",
+    "desde": "2014",
+    "resumen": "Partes de Donetsk y Lugansk controladas por fuerzas prorrusas desde 2014 y anexionadas formalmente por Rusia en 2022. Putin ha dicho en diciembre de 2026 que tomar todo el Donbás es su prioridad; Kiev rechaza ceder el territorio que aún controla.",
+    "geometria": "zona: ucrania/donbas",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Guerra del Donbás",
+      "url": "https://es.wikipedia.org/wiki/Guerra_del_Donbás"
+     },
+     {
+      "titulo": "Al Jazeera: Putin claims Ukraine conquests (11/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+     }
+    ]
+   },
+   {
+    "id": "ucrania-ocupada-2022",
+    "nombre": "Territorio ocupado desde 2022",
+    "tipo": "ocupada",
+    "controla": "Rusia",
+    "reclama": "",
+    "desde": "2022",
+    "resumen": "Zonas de Donetsk, Lugansk, Zaporiyia y Jersón (que Rusia dice haberse anexionado en 2022) y franjas de Járkov, Sumy y Dnipropetrovsk ocupadas desde la invasión. En total Rusia controla en torno a una quinta parte de Ucrania. Las conversaciones mediadas por EE. UU. siguen sin acuerdo a diciembre de 2026 y el frente avanza poco.",
+    "geometria": "zona: ucrania/rusia",
+    "fuentes": [
+     {
+      "titulo": "ISW: Russian Offensive Campaign Assessment, December 8, 2026",
+      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-8-2026"
+     },
+     {
+      "titulo": "Al Jazeera: Putin claims Ukraine conquests (11/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+     },
+     {
+      "titulo": "Wikipedia: Invasión rusa de Ucrania",
+      "url": "https://es.wikipedia.org/wiki/Invasión_rusa_de_Ucrania"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ru",
+  "regiones": [
+   {
+    "id": "rusia-ocupa-ucrania",
+    "nombre": "Territorios ucranianos ocupados",
+    "tipo": "ocupa",
+    "controla": "Rusia",
+    "reclama": "Ucrania",
+    "desde": "2014",
+    "resumen": "Rusia ocupa Crimea desde 2014 y, desde la invasión de 2022, partes de Donetsk, Lugansk, Zaporiyia, Jersón, Járkov, Sumy y Dnipropetrovsk, en torno a una quinta parte de Ucrania. Su anexión no está reconocida internacionalmente. En diciembre de 2026 Putin reivindica avances y exige el Donbás entero para un acuerdo de paz.",
+    "geometria": "zona: ucrania/crimea; zona: ucrania/donbas; zona: ucrania/rusia",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Putin claims Ukraine conquests (11/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well"
+     },
+     {
+      "titulo": "Wikipedia: Invasión rusa de Ucrania",
+      "url": "https://es.wikipedia.org/wiki/Invasión_rusa_de_Ucrania"
+     }
+    ]
+   },
+   {
+    "id": "kuriles-del-sur",
+    "nombre": "Kuriles del Sur (Territorios del Norte)",
+    "tipo": "disputada",
+    "controla": "Rusia (óblast de Sajalín)",
+    "reclama": "Japón",
+    "desde": "1945",
+    "resumen": "La URSS ocupó Iturup, Kunashir, Shikotan y las Habomai al final de la Segunda Guerra Mundial y Japón las reclama, por lo que ambos países nunca han firmado la paz. En agosto de 2026 Putin las visitó por primera vez y Rusia hizo maniobras militares cerca; Tokio protestó y la primera ministra Takaichi calificó la visita de inaceptable.",
+    "geometria": "punto: 45.03,147.70; punto: 44.03,145.86; punto: 43.80,146.75; punto: 43.50,146.15",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Japan protests as Russia's Putin visits disputed Kuril Islands (13/08/2026)",
+      "url": "https://www.aljazeera.com/news/2026/8/13/japan-protests-as-russias-putin-visits-disputed-kuril-islands"
+     },
+     {
+      "titulo": "Wikipedia: Conflicto de las islas Kuriles",
+      "url": "https://es.wikipedia.org/wiki/Conflicto_de_las_islas_Kuriles"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -186,5 +186,164 @@
   "iso": "kw",
   "iso3": "KWT",
   "nombre": "Kuwait"
+ },
+ {
+  "iso": "pt",
+  "iso3": "PRT",
+  "nombre": "Portugal"
+ },
+ {
+  "iso": "ad",
+  "iso3": "AND",
+  "nombre": "Andorra"
+ },
+ {
+  "iso": "sm",
+  "iso3": "SMR",
+  "nombre": "San Marino"
+ },
+ {
+  "iso": "va",
+  "iso3": "VAT",
+  "nombre": "Ciudad del Vaticano"
+ },
+ {
+  "iso": "ch",
+  "iso3": "CHE",
+  "nombre": "Suiza"
+ },
+ {
+  "iso": "li",
+  "iso3": "LIE",
+  "nombre": "Liechtenstein"
+ },
+ {
+  "iso": "at",
+  "iso3": "AUT",
+  "nombre": "Austria"
+ },
+ {
+  "iso": "de",
+  "iso3": "DEU",
+  "nombre": "Alemania"
+ },
+ {
+  "iso": "be",
+  "iso3": "BEL",
+  "nombre": "Bélgica"
+ },
+ {
+  "iso": "nl",
+  "iso3": "NLD",
+  "nombre": "Países Bajos"
+ },
+ {
+  "iso": "lu",
+  "iso3": "LUX",
+  "nombre": "Luxemburgo"
+ },
+ {
+  "iso": "gb",
+  "iso3": "GBR",
+  "nombre": "Reino Unido"
+ },
+ {
+  "iso": "ie",
+  "iso3": "IRL",
+  "nombre": "Irlanda"
+ },
+ {
+  "iso": "is",
+  "iso3": "ISL",
+  "nombre": "Islandia"
+ },
+ {
+  "iso": "no",
+  "iso3": "NOR",
+  "nombre": "Noruega"
+ },
+ {
+  "iso": "se",
+  "iso3": "SWE",
+  "nombre": "Suecia"
+ },
+ {
+  "iso": "fi",
+  "iso3": "FIN",
+  "nombre": "Finlandia",
+  "ne": [
+   "FIN",
+   "ALD"
+  ]
+ },
+ {
+  "iso": "dk",
+  "iso3": "DNK",
+  "nombre": "Dinamarca"
+ },
+ {
+  "iso": "ee",
+  "iso3": "EST",
+  "nombre": "Estonia"
+ },
+ {
+  "iso": "lv",
+  "iso3": "LVA",
+  "nombre": "Letonia"
+ },
+ {
+  "iso": "lt",
+  "iso3": "LTU",
+  "nombre": "Lituania"
+ },
+ {
+  "iso": "pl",
+  "iso3": "POL",
+  "nombre": "Polonia"
+ },
+ {
+  "iso": "cz",
+  "iso3": "CZE",
+  "nombre": "Chequia"
+ },
+ {
+  "iso": "sk",
+  "iso3": "SVK",
+  "nombre": "Eslovaquia"
+ },
+ {
+  "iso": "hu",
+  "iso3": "HUN",
+  "nombre": "Hungría"
+ },
+ {
+  "iso": "ro",
+  "iso3": "ROU",
+  "nombre": "Rumanía"
+ },
+ {
+  "iso": "bg",
+  "iso3": "BGR",
+  "nombre": "Bulgaria"
+ },
+ {
+  "iso": "mk",
+  "iso3": "MKD",
+  "nombre": "Macedonia del Norte"
+ },
+ {
+  "iso": "ua",
+  "iso3": "UKR",
+  "nombre": "Ucrania"
+ },
+ {
+  "iso": "by",
+  "iso3": "BLR",
+  "nombre": "Bielorrusia"
+ },
+ {
+  "iso": "ru",
+  "iso3": "RUS",
+  "nombre": "Rusia"
  }
 ]

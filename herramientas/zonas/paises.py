@@ -23,16 +23,17 @@ AQUI = Path(__file__).resolve().parent
 DATOS = AQUI.parents[1] / 'public' / 'data'
 LISTA = AQUI.parent / 'paises' / 'lista.json'
 REGIONES = AQUI.parent / 'paises' / 'regiones.json'
-# Solo la parte de cada país en esta caja: deja fuera ultramar (Guayana Francesa, Reunión...).
-CAJA = box(-20, 10, 65, 50)
+# Solo la parte de cada país en esta caja: deja fuera ultramar (Guayana Francesa, Reunión, Caribe...).
+CAJA = box(-32, 10, 180, 82)
 UA = {'User-Agent': 'oculus-mundi'}
 
 ne10 = json.load(open('z/ne10.geojson'))['features']
 ne_disp = json.load(open('z/ne_disp.geojson'))['features']
 
 
-def ne_pais(a3):
-    return unary_union([shape(f['geometry']).buffer(0) for f in ne10 if f['properties']['ADM0_A3'] == a3]).intersection(CAJA)
+def ne_pais(a3, recortar=True):
+    g = unary_union([shape(f['geometry']).buffer(0) for f in ne10 if f['properties']['ADM0_A3'] == a3])
+    return g.intersection(CAJA) if recortar else g
 
 
 def ne(nombre):
@@ -69,7 +70,8 @@ def geometria(texto, iso3):
             if not sel: raise SystemExit(f'zona {valor!r} vacía')
             lista.append(unary_union(sel))
         elif clave == 'NE':
-            lista.append(ne_pais(valor[5:].strip()) if valor.startswith('país ') else ne(valor))
+            # Una región puede quedar fuera de la caja (Groenlandia).
+            lista.append(ne_pais(valor[5:].strip(), recortar=False) if valor.startswith('país ') else ne(valor))
         elif clave == 'punto':
             lat, lon = (float(x) for x in valor.split(','))
             lista.append(Point(lon, lat).buffer(0.07))
@@ -88,21 +90,25 @@ def encuadre(g):
     return [round(o, 3), round(s, 3), round(e, 3), round(n, 3)]
 
 
-def feature(g, props, tolerancia):
-    g2 = limpiar(g, tolerancia, minimo_km2=0.05)
+def feature(g, props, tolerancia, minimo=0.05):
+    g2 = limpiar(g, tolerancia, minimo_km2=minimo)
     if g2 is None: return None
     m = mapping(g2)
     return {'type': 'Feature', 'properties': props, 'geometry': {'type': m['type'], 'coordinates': redondear(json.loads(json.dumps(m['coordinates'])))}}
 
 
 lista = json.load(open(LISTA))
-regiones = {p['iso']: p['regiones'] for p in json.load(open(REGIONES))}
+regiones = {}
+for f in sorted(REGIONES.parent.glob('regiones*.json')):
+    for p in json.load(open(f)):
+        regiones.setdefault(p['iso'], []).extend(p['regiones'])
 os.makedirs(DATOS / 'paises', exist_ok=True)
 geo, contornos = {}, []
 for p in lista:
     iso, iso3 = p['iso'], p['iso3']
     base = unary_union([ne_pais(a3) for a3 in p.get('ne', [iso3])]).buffer(0)
-    tol = 0.0003 if km2(base) < 1000 else 0.004 if km2(base) < 60000 else 0.01
+    sup = km2(base)
+    tol = 0.0003 if sup < 1000 else 0.004 if sup < 60000 else 0.01 if sup < 1e6 else 0.03
     regs, feats = [], []
     for r in regiones.get(iso, []):
         g = geometria(r['geometria'], iso3)
@@ -113,18 +119,21 @@ for p in lista:
     # Lo que el Gobierno no controla se resta del «estado».
     fuera = unary_union([g for r, g in regs if r['tipo'] in ('de-facto', 'ocupada', 'ocupa', 'grupos-armados')] or [Point(0, 0).buffer(0)])
     estado = base.difference(fuera)
-    f = feature(estado, {'region': 'estado', 'tipo': 'estado'}, tol)
+    # En los países grandes se quitan los islotes (los fiordos de Noruega pesarían cientos de KB).
+    minimo = 0.05 if sup < 60000 else 20
+    f = feature(estado, {'region': 'estado', 'tipo': 'estado'}, tol, minimo)
     if f: feats.append(f)
     info = {'encuadre': encuadre(base.union(fuera) if regs else base), 'regiones': {}}
     for r, g in regs:
-        f = feature(g, {'region': r['id'], 'tipo': r['tipo']}, min(tol, 0.004))
+        grande = km2(g) > 60000
+        f = feature(g, {'region': r['id'], 'tipo': r['tipo']}, 0.02 if grande else min(tol, 0.004), 20 if grande else 0.05)
         if not f: print('  (vacía)', iso, r['id']); continue
         feats.append(f)
         pt = g.representative_point()
         info['regiones'][r['id']] = {'encuadre': encuadre(g), 'centro': [round(pt.x, 3), round(pt.y, 3)]}
     with open(DATOS / 'paises' / f'{iso}.geojson', 'w') as fh:
         json.dump({'type': 'FeatureCollection', 'features': feats}, fh, ensure_ascii=False, separators=(',', ':'))
-    c = feature(base.union(fuera).buffer(0), {'iso': iso}, min(tol, 0.03) if km2(base) < 1000 else 0.03)
+    c = feature(base.union(fuera).buffer(0), {'iso': iso}, min(tol, 0.03) if sup < 1000 else 0.15 if sup > 3e6 else 0.05, minimo)
     if c: contornos.append(c)
     geo[iso] = info
     print(f"{iso}: {len(regs)} regiones, {os.path.getsize(DATOS / 'paises' / f'{iso}.geojson') // 1024} KB")

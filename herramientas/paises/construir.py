@@ -12,7 +12,10 @@ SALIDA = AQUI.parents[1] / 'public' / 'data' / 'paises.json'
 UA = {'User-Agent': 'oculus-mundi/1.0 (https://github.com/Youssef-Da/oculus-mundi)'}
 
 lista = json.load(open(AQUI / 'lista.json'))
-regiones = {p['iso']: p['regiones'] for p in json.load(open(AQUI / 'regiones.json'))}
+regiones = {}
+for f in sorted(AQUI.glob('regiones*.json')):
+    for p in json.load(open(f)):
+        regiones.setdefault(p['iso'], []).extend(p['regiones'])
 geo = json.load(open(AQUI / 'geo.json'))
 gobiernos = {}
 for f in sorted(AQUI.glob('gobiernos-*.json')):
