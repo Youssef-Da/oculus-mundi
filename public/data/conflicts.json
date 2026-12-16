@@ -1,0 +1,540 @@
+[
+  {
+    "id": "ucrania",
+    "nombre": "Ucrania y Rusia",
+    "paises": [
+      "Ucrania",
+      "Rusia"
+    ],
+    "centro": [
+      37.0,
+      48.3
+    ],
+    "encuadre": [
+      30.5,
+      44.2,
+      40.4,
+      50.6
+    ],
+    "intensidad": "alta",
+    "resumen": "Guerra a gran escala desde la invasión rusa de febrero de 2022. Rusia ocupa en torno al 19 % de Ucrania, incluida Crimea. En 2026 el frente apenas se ha movido y las negociaciones con mediación de EE. UU. siguen sin alto el fuego.",
+    "facciones": [
+      {
+        "id": "rusia",
+        "nombre": "Ocupado por Rusia",
+        "color": "#b8574d"
+      }
+    ],
+    "terminos_gdelt": "(Ukraine OR Ucrania) (Russia OR Rusia) (front OR attack OR frente OR ataque)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Wikipedia: control territorial en la guerra ruso-ucraniana",
+        "url": "https://en.wikipedia.org/wiki/Territorial_control_during_the_Russo-Ukrainian_war"
+      },
+      {
+        "titulo": "CFR Global Conflict Tracker",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
+      }
+    ],
+    "nota_zonas": "El resto del país está bajo control ucraniano. La línea del frente es aproximada; para el detalle diario conviene consultar DeepState o ISW."
+  },
+  {
+    "id": "iran",
+    "nombre": "Guerra de Irán",
+    "paises": [
+      "Irán",
+      "Estados Unidos",
+      "Israel",
+      "Estados del Golfo"
+    ],
+    "centro": [
+      53.0,
+      30.0
+    ],
+    "encuadre": [
+      34.0,
+      22.0,
+      63.5,
+      40.0
+    ],
+    "intensidad": "alta",
+    "resumen": "Guerra abierta en 2026 entre Irán y Estados Unidos e Israel, con ataques iraníes contra países del Golfo y el estrecho de Ormuz. El alto el fuego de abril se rompió en julio; en diciembre hay un nuevo borrador de tregua sin respuesta.",
+    "facciones": [
+      {
+        "id": "iran",
+        "nombre": "Irán",
+        "color": "#6f9a7a"
+      }
+    ],
+    "terminos_gdelt": "(Iran OR Irán) (strike OR missile OR war OR ataque OR misil OR guerra)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Wikipedia: 2026 Iran war",
+        "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+        "titulo": "JINSA: Iran War Update, 7 dic 2026",
+        "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.7.26.pdf"
+      }
+    ],
+    "nota_zonas": "Es una guerra aérea, naval y de misiles, sin frente terrestre: no hay zonas de control que dibujar. Los puntos del mapa muestran dónde se han registrado ataques."
+  },
+  {
+    "id": "gaza",
+    "nombre": "Gaza",
+    "paises": [
+      "Palestina",
+      "Israel"
+    ],
+    "centro": [
+      34.39,
+      31.42
+    ],
+    "encuadre": [
+      34.15,
+      31.18,
+      34.65,
+      31.65
+    ],
+    "intensidad": "media",
+    "resumen": "Desde el alto el fuego de octubre de 2025, las fuerzas israelíes controlan la franja al este de la llamada Línea Amarilla, que ha avanzado hacia el oeste. Siguen los ataques y las muertes, y la fuerza internacional de estabilización solo está desplegada en parte.",
+    "facciones": [
+      {
+        "id": "israel",
+        "nombre": "Fuerzas israelíes (este de la Línea Amarilla)",
+        "color": "#6f8fb0"
+      },
+      {
+        "id": "hamas",
+        "nombre": "Hamás y administración local",
+        "color": "#5a9a72"
+      }
+    ],
+    "terminos_gdelt": "Gaza (Israel OR Hamas OR Hamás)",
+    "zonas_actualizadas": "2026-12-15",
+    "fuentes_zonas": [
+      {
+        "titulo": "Xinhua: barrera de la Línea Amarilla, 1 dic 2026",
+        "url": "https://english.news.cn/20261201/c519f6b01e3f42b58e7b673ff6b76bb2/c.html"
+      },
+      {
+        "titulo": "Ynet: la nueva línea en Gaza",
+        "url": "https://www.ynetnews.com/article/syyjkm31xg"
+      }
+    ],
+    "nota_zonas": "La ONU estima que las restricciones israelíes cubren ya en torno al 65 % de la franja."
+  },
+  {
+    "id": "sudan",
+    "nombre": "Sudán",
+    "paises": [
+      "Sudán"
+    ],
+    "centro": [
+      29.5,
+      14.5
+    ],
+    "encuadre": [
+      21.5,
+      8.5,
+      38.8,
+      22.5
+    ],
+    "intensidad": "alta",
+    "resumen": "Guerra desde abril de 2023 entre el Ejército (SAF) y las Fuerzas de Apoyo Rápido (RSF). El Ejército recuperó Jartum; las RSF dominan casi todo Darfur y partes de Kordofán, donde se concentran los combates. Es la mayor crisis humanitaria del mundo.",
+    "facciones": [
+      {
+        "id": "saf",
+        "nombre": "Ejército de Sudán (SAF)",
+        "color": "#5f86a8"
+      },
+      {
+        "id": "rsf",
+        "nombre": "Fuerzas de Apoyo Rápido (RSF)",
+        "color": "#c08a45"
+      },
+      {
+        "id": "splmn",
+        "nombre": "SPLM-N (al-Hilu), aliado de las RSF",
+        "color": "#9a7bb0"
+      }
+    ],
+    "terminos_gdelt": "(Sudan OR Sudán) (RSF OR \"Rapid Support Forces\" OR \"Fuerzas de Apoyo Rápido\" OR Darfur OR Kordofan)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "CFR: Civil War in Sudan",
+        "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      },
+      {
+        "titulo": "Wikipedia: 2026 Blue Nile campaign",
+        "url": "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+      },
+      {
+        "titulo": "Al Jazeera, 16 dic 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+      }
+    ]
+  },
+  {
+    "id": "myanmar",
+    "nombre": "Myanmar",
+    "paises": [
+      "Myanmar"
+    ],
+    "centro": [
+      96.0,
+      21.0
+    ],
+    "encuadre": [
+      92.0,
+      15.5,
+      99.5,
+      28.0
+    ],
+    "intensidad": "alta",
+    "resumen": "Guerra civil desde el golpe militar de 2021. La junta conserva las grandes ciudades y la aviación; la resistencia y las organizaciones étnicas armadas dominan buena parte de la periferia. ACLED lo sitúa como el conflicto más grave de 2026.",
+    "facciones": [
+      {
+        "id": "aa",
+        "nombre": "Ejército de Arakán",
+        "color": "#c08a45"
+      },
+      {
+        "id": "resistencia",
+        "nombre": "Resistencia y organizaciones étnicas armadas",
+        "color": "#5a9a72"
+      }
+    ],
+    "terminos_gdelt": "(Myanmar OR Birmania OR Burma) (junta OR military OR resistance OR \"Arakan Army\")",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "UPI: ACLED Conflict Index 2026",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/14/acled-conflict-index-report-myanmar-nigeria-yemen-palestine/3641797280922"
+      },
+      {
+        "titulo": "Armed Conflicts: Myanmar briefing 2026",
+        "url": "https://armedconflicts.org/briefings/myanmar-civil-war-2026.html"
+      }
+    ],
+    "nota_zonas": "Zonas muy aproximadas: el control cambia con rapidez y hay más de 50 grupos armados. La junta mantiene Sittwe, Kyaukphyu y el valle central."
+  },
+  {
+    "id": "sahel",
+    "nombre": "Sahel central",
+    "paises": [
+      "Malí",
+      "Burkina Faso",
+      "Níger"
+    ],
+    "centro": [
+      -1.5,
+      15.0
+    ],
+    "encuadre": [
+      -12.5,
+      9.5,
+      4.5,
+      21.5
+    ],
+    "intensidad": "alta",
+    "resumen": "Insurgencia yihadista del JNIM (Al Qaeda) y del Estado Islámico contra las juntas militares de Malí, Burkina Faso y Níger. El JNIM bloquea el combustible en Malí y en Uagadugú. El Ejército maliense recuperó Kidal en octubre de 2026.",
+    "facciones": [
+      {
+        "id": "jnim",
+        "nombre": "JNIM y aliados del FLA",
+        "color": "#c08a45"
+      },
+      {
+        "id": "ei",
+        "nombre": "Estado Islámico en el Sahel",
+        "color": "#8a6f9e"
+      }
+    ],
+    "terminos_gdelt": "(Mali OR Malí OR \"Burkina Faso\" OR Niger) (JNIM OR jihadist OR yihadista OR \"Islamic State\")",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "ACLED: guerra económica en el Sahel",
+        "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+      },
+      {
+        "titulo": "Al Jazeera: el Ejército retoma Kidal, 6 oct 2026",
+        "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+      },
+      {
+        "titulo": "ADF: Burkina Faso, dic 2026",
+        "url": "https://adf-magazine.com/2026/12/terror-deaths-drop-in-burkina-faso-but-threat-remains-high/"
+      }
+    ],
+    "nota_zonas": "No hay frentes fijos: las zonas marcan dónde los grupos armados controlan el campo o asedian ciudades, no un control exclusivo."
+  },
+  {
+    "id": "rdcongo",
+    "nombre": "Este de RD Congo",
+    "paises": [
+      "RD Congo",
+      "Ruanda"
+    ],
+    "centro": [
+      28.9,
+      -1.8
+    ],
+    "encuadre": [
+      27.0,
+      -4.3,
+      30.5,
+      0.8
+    ],
+    "intensidad": "media",
+    "resumen": "La alianza AFC/M23, respaldada por Ruanda, controla Goma desde enero de 2025 y Bukavu desde febrero de 2025. Los combates se han extendido por Kivu del Sur pese a los acuerdos de paz; Uvira cayó en diciembre de 2025 y volvió al Gobierno en enero de 2026.",
+    "facciones": [
+      {
+        "id": "m23",
+        "nombre": "AFC/M23 y aliados",
+        "color": "#c08a45"
+      }
+    ],
+    "terminos_gdelt": "(Congo OR RDC OR DRC) (M23 OR Goma OR Bukavu OR Kivu)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "HRW: la ocupación de Uvira, abr 2026",
+        "url": "https://www.hrw.org/news/2026/04/01/investigating-the-m23s-occupation-of-uvira-in-eastern-dr-congo"
+      },
+      {
+        "titulo": "Daily News Egypt: el conflicto del M23",
+        "url": "https://africa.dailynewsegypt.com/m23-conflict-explained/"
+      }
+    ],
+    "nota_zonas": "El resto de la región sigue bajo el Gobierno y milicias aliadas (wazalendo). Algunas fuentes hablan de una reorganización política de la alianza en Goma en octubre de 2026 que no se ha podido confirmar."
+  },
+  {
+    "id": "yemen",
+    "nombre": "Yemen",
+    "paises": [
+      "Yemen",
+      "Arabia Saudí"
+    ],
+    "centro": [
+      46.5,
+      15.5
+    ],
+    "encuadre": [
+      42.0,
+      12.0,
+      53.5,
+      19.5
+    ],
+    "intensidad": "media",
+    "resumen": "Guerra desde 2014. Los hutíes controlan Saná y el noroeste, con la mayor parte de la población; el resto se reparte entre fuerzas progubernamentales respaldadas por Arabia Saudí. En 2026 el Gobierno retomó Hadramaut y Mahra al STC, y los hutíes atacan Arabia Saudí e Israel.",
+    "facciones": [
+      {
+        "id": "hutis",
+        "nombre": "Hutíes (Ansar Allah)",
+        "color": "#5a9a72"
+      },
+      {
+        "id": "gobierno",
+        "nombre": "Gobierno y fuerzas aliadas",
+        "color": "#5f86a8"
+      }
+    ],
+    "terminos_gdelt": "Yemen (Houthi OR Houthis OR hutíes OR Saná OR Sanaa OR Aden)",
+    "zonas_actualizadas": "2026-10-20",
+    "fuentes_zonas": [
+      {
+        "titulo": "Al Jazeera: 10 años de mapas de Yemen, 20 oct 2026",
+        "url": "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control"
+      },
+      {
+        "titulo": "Political Geography Now",
+        "url": "https://www.polgeonow.com/search/label/yemen"
+      }
+    ],
+    "nota_zonas": "El bando progubernamental agrupa fuerzas distintas (Escudo Nacional, Brigadas de los Gigantes, fuerzas de Tareq Saleh). Los avances hutíes en la costa oeste de los últimos meses no están confirmados."
+  },
+  {
+    "id": "siria",
+    "nombre": "Siria",
+    "paises": [
+      "Siria",
+      "Israel"
+    ],
+    "centro": [
+      38.5,
+      35.0
+    ],
+    "encuadre": [
+      35.5,
+      32.2,
+      42.5,
+      37.4
+    ],
+    "intensidad": "baja",
+    "resumen": "Dos años después de la caída de Assad, el Gobierno de transición controla casi todo el país tras integrar a las fuerzas kurdas (SDF). Suwayda sigue fuera de su control, con choques recientes, e Israel mantiene tropas en el sur.",
+    "facciones": [
+      {
+        "id": "suwayda",
+        "nombre": "Guardia Nacional drusa (Suwayda)",
+        "color": "#9a7bb0"
+      },
+      {
+        "id": "israel",
+        "nombre": "Fuerzas israelíes",
+        "color": "#6f8fb0"
+      }
+    ],
+    "terminos_gdelt": "(Syria OR Siria) (Suwayda OR Sweida OR SDF OR clashes OR enfrentamientos)",
+    "zonas_actualizadas": "2026-12-15",
+    "fuentes_zonas": [
+      {
+        "titulo": "Enab Baladi: choques en Suwayda, dic 2026",
+        "url": "https://english.enabbaladi.net/archives/2026/12/suwayda-clashes-resume-as-security-forces-and-national-guard-trade-blame/"
+      },
+      {
+        "titulo": "Enab Baladi: el norte se estabiliza, dic 2026",
+        "url": "https://english.enabbaladi.net/archives/2026/12/northern-syria-stability-israel-south/"
+      },
+      {
+        "titulo": "Al Jazeera, 9 dic 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain"
+      }
+    ],
+    "nota_zonas": "El resto del país está bajo el Gobierno de transición. Las antiguas SDF aún conservan algunos barrios de Hasaka y Qamishli. No se incluyen los Altos del Golán, ocupados desde 1967."
+  },
+  {
+    "id": "haiti",
+    "nombre": "Haití",
+    "paises": [
+      "Haití"
+    ],
+    "centro": [
+      -72.4,
+      18.8
+    ],
+    "encuadre": [
+      -74.5,
+      18.0,
+      -71.6,
+      20.1
+    ],
+    "intensidad": "media",
+    "resumen": "Las bandas armadas, agrupadas en la coalición Viv Ansanm, controlan gran parte de Puerto Príncipe y del valle del Artibonito. En diciembre de 2026 la Fuerza de Supresión de Bandas, con tropas salvadoreñas, lanzó una ofensiva en el suroeste de la capital con cientos de muertos.",
+    "facciones": [
+      {
+        "id": "bandas",
+        "nombre": "Bandas armadas (Viv Ansanm y otras)",
+        "color": "#c08a45"
+      }
+    ],
+    "terminos_gdelt": "(Haiti OR Haití) (gang OR gangs OR bandas OR \"Port-au-Prince\" OR \"Puerto Príncipe\")",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Al Jazeera: asedio en Carrefour, 11 dic 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
+      },
+      {
+        "titulo": "Jamaica Observer: casi 300 muertos en nueve días",
+        "url": "https://www.jamaicaobserver.com/2026/12/15/nearly-300-killed-nine-days-haiti-gangs-crackdown-un/"
+      }
+    ],
+    "nota_zonas": "El control de las bandas no tiene fronteras nítidas: las zonas marcan dónde dominan barrios y carreteras."
+  },
+  {
+    "id": "somalia",
+    "nombre": "Somalia",
+    "paises": [
+      "Somalia"
+    ],
+    "centro": [
+      44.5,
+      3.0
+    ],
+    "encuadre": [
+      40.8,
+      -1.8,
+      48.5,
+      7.5
+    ],
+    "intensidad": "media",
+    "resumen": "Al Shabab controla o disputa cerca de un tercio del país, sobre todo el sur rural. En diciembre de 2026 avanza en el Bajo Shabelle, cerca de Mogadiscio, mientras el Gobierno federal choca con fuerzas regionales en Baidoa y la misión africana (AUSSOM) expira el 31 de diciembre.",
+    "facciones": [
+      {
+        "id": "shabab",
+        "nombre": "Al Shabab",
+        "color": "#5a9a72"
+      }
+    ],
+    "terminos_gdelt": "Somalia (\"al-Shabaab\" OR \"al Shabaab\" OR Shabab OR Mogadishu OR Mogadiscio)",
+    "zonas_actualizadas": "2026-12-16",
+    "fuentes_zonas": [
+      {
+        "titulo": "Garowe Online: tres localidades en 18 horas",
+        "url": "https://www.garoweonline.com/en/news/somalia/security/al-shabaab-seizes-third-town-in-lower-shabelle-in-less-than-18-hours"
+      },
+      {
+        "titulo": "ICT: Al Shabab, visión general",
+        "url": "https://ict.org.il/al-shabaab-in-somalia-a-situational-overview/"
+      }
+    ],
+    "nota_zonas": "No hay un mapa acordado del control de Al Shabab; la zona marca su área de dominio rural aproximada."
+  },
+  {
+    "id": "nigeria",
+    "nombre": "Norte de Nigeria",
+    "paises": [
+      "Nigeria"
+    ],
+    "centro": [
+      9.5,
+      11.8
+    ],
+    "encuadre": [
+      3.0,
+      9.0,
+      15.0,
+      14.2
+    ],
+    "intensidad": "alta",
+    "resumen": "Insurgencia yihadista en el noreste (ISWAP y Boko Haram, enfrentados entre sí) y bandas armadas en el noroeste con decenas de miles de miembros. ACLED sitúa a Nigeria como el segundo conflicto más grave de 2026.",
+    "facciones": [
+      {
+        "id": "iswap",
+        "nombre": "Estado Islámico en África Occidental (ISWAP)",
+        "color": "#8a6f9e"
+      },
+      {
+        "id": "jas",
+        "nombre": "Boko Haram (JAS)",
+        "color": "#5a9a72"
+      },
+      {
+        "id": "bandidos",
+        "nombre": "Bandas armadas del noroeste",
+        "color": "#c08a45"
+      }
+    ],
+    "terminos_gdelt": "Nigeria (ISWAP OR \"Boko Haram\" OR bandits OR bandidos OR Borno OR Zamfara)",
+    "zonas_actualizadas": "2026-12-14",
+    "fuentes_zonas": [
+      {
+        "titulo": "CTC Sentinel, ene 2026",
+        "url": "https://ctc.westpoint.edu/wp-content/uploads/2025/12/CTC-SENTINEL-012026_Barnett-Musa.pdf"
+      },
+      {
+        "titulo": "ADF: la crisis del bandidaje, jul 2026",
+        "url": "https://adf-magazine.com/2026/07/nigerias-banditry-crisis-worsens/"
+      },
+      {
+        "titulo": "UPI: ACLED Conflict Index 2026",
+        "url": "https://www.upi.com/Top_News/World-News/2026/12/14/acled-conflict-index-report-myanmar-nigeria-yemen-palestine/3641797280922"
+      }
+    ],
+    "nota_zonas": "Zonas de presencia armada sostenida, no de control exclusivo."
+  }
+]

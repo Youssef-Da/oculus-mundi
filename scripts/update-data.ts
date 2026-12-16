@@ -1,0 +1,152 @@
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+import { strFromU8, unzipSync } from "fflate";
+import type { Conflicto, Evento, Meta, Noticia } from "../src/types";
+import { assignConflicts, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
+import { httpFetch } from "./lib/http";
+import { docUrl, parseArticles } from "./lib/news";
+import { validateConflicts } from "./lib/validate";
+
+export interface UpdateOptions {
+  fetch: typeof fetch;
+  now: Date;
+  /** URL base de la web ya publicada (p. ej. https://usuario.github.io/oculus-mundi), o null. */
+  prevBase: string | null;
+  outDir: string;
+  dataDir: string;
+  delayMs: number;
+  /** Espera antes de reintentar una petición de noticias que falla (p. ej. HTTP 429). */
+  reintentoMs: number;
+}
+
+const TIEMPO_MAX = 60_000;
+const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
+const mensaje = (e: unknown) => (e instanceof Error ? e.message : String(e));
+const REINTENTOS = 2;
+
+class NoExiste extends Error {}
+
+/** Marca "YYYYMMDDHHMMSS" del nombre de un fichero de GDELT → ISO. */
+function marcaDeUrl(url: string): string {
+  const m = url.match(/(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\.export/)!;
+  return new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6])).toISOString();
+}
+
+export async function runUpdate(o: UpdateOptions): Promise<Meta> {
+  const conflictos: Conflicto[] = JSON.parse(readFileSync(join(o.dataDir, "conflicts.json"), "utf8"));
+  const invalidos = validateConflicts(conflictos);
+  if (invalidos.length) throw new Error(`conflicts.json inválido: ${invalidos.join("; ")}`);
+
+  const pedir = async (url: string): Promise<Response> => {
+    const r = await o.fetch(url, { signal: AbortSignal.timeout(TIEMPO_MAX) });
+    if (r.status === 404) throw new NoExiste(`${url} → HTTP 404`);
+    if (!r.ok) throw new Error(`${new URL(url).pathname} → HTTP ${r.status}`);
+    return r;
+  };
+  /**
+   * JSON ya publicado en la web anterior. null solo si no existe (primer despliegue);
+   * cualquier otro fallo se lanza para no confundir un error de red con "no hay datos".
+   */
+  const previo = async <T>(ruta: string): Promise<T | null> => {
+    if (!o.prevBase) return null;
+    try {
+      return (await (await pedir(`${o.prevBase.replace(/\/$/, "")}/data/live/${ruta}`)).json()) as T;
+    } catch (e) {
+      if (e instanceof NoExiste) return null;
+      throw new Error(`no se pudo leer ${ruta} publicado: ${mensaje(e)}`);
+    }
+  };
+  /** Como previo(), pero un fallo solo se registra (para datos que no se pueden perder del todo). */
+  const previoTolerante = async <T>(ruta: string): Promise<T | null> => {
+    try {
+      return await previo<T>(ruta);
+    } catch (e) {
+      errores.push(mensaje(e));
+      return null;
+    }
+  };
+
+  const errores: string[] = [];
+  mkdirSync(join(o.outDir, "news"), { recursive: true });
+
+  // Eventos
+  // Si la ventana publicada no se puede leer, se aborta: Pages conserva el último despliegue bueno.
+  const eventosPrevios = (await previo<Evento[]>("events.json")) ?? [];
+  const metaPrevia = await previoTolerante<Partial<Meta>>("meta.json");
+  let eventosHasta: string | null = metaPrevia?.eventos_hasta ?? null;
+  const pendientes = ficherosPendientes(eventosHasta ?? metaPrevia?.actualizado ?? null, o.now);
+  let nuevos: Evento[] = [];
+  try {
+    const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes);
+    for (const url of urls) {
+      try {
+        const ficheros = unzipSync(new Uint8Array(await (await pedir(url)).arrayBuffer()));
+        for (const contenido of Object.values(ficheros)) {
+          nuevos.push(...assignConflicts(parseEventsCsv(strFromU8(contenido)), conflictos));
+        }
+      } catch (e) {
+        // GDELT a veces no publica algún fichero de 15 min: se sigue con el resto.
+        if (url === urls[0]) throw e;
+      }
+    }
+    eventosHasta = marcaDeUrl(urls[0]);
+  } catch (e) {
+    errores.push(`eventos: ${mensaje(e)}`);
+    nuevos = [];
+  }
+  const eventos = mergeWindow(eventosPrevios, nuevos, o.now);
+  writeFileSync(join(o.outDir, "events.json"), JSON.stringify(eventos));
+
+  // Noticias
+  for (const [i, c] of conflictos.entries()) {
+    if (i > 0) await espera(o.delayMs);
+    let noticias: Noticia[] | null = null;
+    let ultimoError: unknown;
+    for (let intento = 0; intento <= REINTENTOS && !noticias; intento++) {
+      if (intento > 0) await espera(o.reintentoMs * intento);
+      try {
+        noticias = parseArticles(await (await pedir(docUrl(c.terminos_gdelt))).text());
+      } catch (e) {
+        ultimoError = e;
+      }
+    }
+    if (!noticias) {
+      errores.push(`noticias de ${c.id}: ${mensaje(ultimoError)}`);
+      noticias = (await previoTolerante<Noticia[]>(`news/${c.id}.json`)) ?? [];
+    }
+    writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
+  }
+
+  const hace24h = o.now.getTime() - 24 * 3600_000;
+  const meta: Meta = {
+    actualizado: o.now.toISOString(),
+    ok: errores.length === 0,
+    errores,
+    eventos_24h: eventos.filter((e) => Date.parse(e.fecha) >= hace24h).length,
+    eventos_48h: eventos.length,
+    eventos_hasta: eventosHasta,
+  };
+  writeFileSync(join(o.outDir, "meta.json"), JSON.stringify(meta, null, 2));
+  return meta;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  runUpdate({
+    fetch: httpFetch as typeof fetch,
+    now: new Date(),
+    prevBase: process.env.PAGES_URL ?? null,
+    outDir: "public/data/live",
+    dataDir: "public/data",
+    delayMs: 10_000,
+    reintentoMs: 20_000,
+  }).then(
+    (meta) => {
+      console.log(JSON.stringify(meta, null, 2));
+    },
+    (e) => {
+      console.error(e);
+      process.exit(1);
+    },
+  );
+}

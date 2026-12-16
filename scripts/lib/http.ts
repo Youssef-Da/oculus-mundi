@@ -1,0 +1,27 @@
+import { request as httpRequest } from "node:http";
+import { request as httpsRequest } from "node:https";
+
+/**
+ * `fetch` mínimo sobre node:http(s). El `fetch` integrado (undici) agota el tiempo de
+ * conexión con api.gdeltproject.org en algunas redes, mientras que node:https conecta bien.
+ */
+export function httpFetch(input: RequestInfo | URL, init?: RequestInit, saltos = 5): Promise<Response> {
+  const url = new URL(String(input));
+  const request = url.protocol === "https:" ? httpsRequest : httpRequest;
+  return new Promise((resolve, reject) => {
+    const req = request(url, { headers: { "user-agent": "oculus-mundi" }, signal: init?.signal ?? undefined }, (res) => {
+      const estado = res.statusCode ?? 0;
+      if (estado >= 300 && estado < 400 && res.headers.location && saltos > 0) {
+        res.resume();
+        resolve(httpFetch(new URL(res.headers.location, url), init, saltos - 1));
+        return;
+      }
+      const trozos: Buffer[] = [];
+      res.on("data", (t: Buffer) => trozos.push(t));
+      res.on("end", () => resolve(new Response(Buffer.concat(trozos), { status: estado })));
+      res.on("error", reject);
+    });
+    req.on("error", reject);
+    req.end();
+  });
+}
