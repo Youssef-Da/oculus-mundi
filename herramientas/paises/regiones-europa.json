@@ -359,7 +359,7 @@
     "reclama": "",
     "desde": "2022",
     "resumen": "Zonas de Donetsk, Lugansk, Zaporiyia y Jersón (que Rusia dice haberse anexionado en 2022) y franjas de Járkov, Sumy y Dnipropetrovsk ocupadas desde la invasión. En total Rusia controla en torno a una quinta parte de Ucrania. Las conversaciones mediadas por EE. UU. siguen sin acuerdo a diciembre de 2026 y el frente avanza poco.",
-    "geometria": "zona: ucrania/rusia",
+    "geometria": "zona: ucrania/rusia+avance",
     "fuentes": [
      {
       "titulo": "ISW: Russian Offensive Campaign Assessment, December 8, 2026",
@@ -388,7 +388,7 @@
     "reclama": "Ucrania",
     "desde": "2014",
     "resumen": "Rusia ocupa Crimea desde 2014 y, desde la invasión de 2022, partes de Donetsk, Lugansk, Zaporiyia, Jersón, Járkov, Sumy y Dnipropetrovsk, en torno a una quinta parte de Ucrania. Su anexión no está reconocida internacionalmente. En diciembre de 2026 Putin reivindica avances y exige el Donbás entero para un acuerdo de paz.",
-    "geometria": "zona: ucrania/crimea; zona: ucrania/donbas; zona: ucrania/rusia",
+    "geometria": "zona: ucrania/crimea; zona: ucrania/donbas; zona: ucrania/rusia+avance",
     "fuentes": [
      {
       "titulo": "Al Jazeera: Putin claims Ukraine conquests (11/12/2026)",

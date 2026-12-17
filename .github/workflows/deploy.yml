@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 30
     environment:
       name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
+      url: ${{ steps.despliegue.outputs.page_url || steps.despliegue2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -59,5 +59,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      # A veces GitHub aún no ve el artefacto recién subido («No artifacts named github-pages»):
+      # se espera y se reintenta una vez.
       - id: despliegue
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.despliegue.outcome == 'failure'
+        run: sleep 45
+      - id: despliegue2
+        if: steps.despliegue.outcome == 'failure'
         uses: actions/deploy-pages@v4

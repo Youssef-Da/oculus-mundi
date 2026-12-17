@@ -7,7 +7,7 @@ Lee ../paises/regiones.json (qué regiones tiene cada país y cómo dibujarlas e
 
 «geometria» admite, separadas por «;»:
   ADM1: <nombre>   unidad ADM1 de geoBoundaries (también ADM2 y ADM3)
-  zona: <c>/<f>    zonas de la facción <f> del conflicto <c> (public/data/zones)
+  zona: <c>/<f>    zonas de la facción <f> del conflicto <c> (public/data/zones); varias con «+», p. ej. ucrania/rusia+avance
   NE: <nombre>     zona de Natural Earth (disputadas y escindidas, por BRK_NAME, o un país por ADM0_A3 con «NE: país ABC»)
   punto: lat,lon   círculo de unos 8 km («punto: lat,lon,km» para otro radio en km)
   menos ...        resta lo que sigue (p. ej. «ADM1: X; menos NE: Y»)
@@ -70,9 +70,9 @@ def geometria(texto, iso3, base):
             if not sel: raise SystemExit(f'{iso3} {clave}: no existe {valor!r}; hay: {sorted(n for n, _ in capa(iso3, clave))[:80]}')
             lista.append(unary_union(sel))
         elif clave == 'zona':
-            conflicto, _, faccion = valor.partition('/')
+            conflicto, _, facciones = valor.partition('/')
             fc = json.load(open(AQUI.parents[1] / 'public' / 'data' / 'zones' / f'{conflicto}.geojson'))['features']
-            sel = [shape(f['geometry']).buffer(0) for f in fc if f['properties']['faccion'] == faccion]
+            sel = [shape(f['geometry']).buffer(0) for f in fc if f['properties']['faccion'] in facciones.split('+')]
             if not sel: raise SystemExit(f'zona {valor!r} vacía')
             lista.append(unary_union(sel))
         elif clave == 'NE':
