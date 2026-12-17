@@ -104,8 +104,36 @@ function seccionDetalle(detalle: Detalle[], onZona?: (d: Detalle) => void): HTML
       });
       li.append(f);
     }
+    if (z.cambios?.length) li.append(listaCambios(z, onZona));
     ul.append(li);
   }
   s.append(ul);
   return s;
+}
+
+const FECHA_CORTA = new Intl.DateTimeFormat("es-ES", { day: "numeric", month: "short", timeZone: "UTC" });
+
+/** Partes del frente: los que tienen lugar llevan al mapa; todos enlazan a la fuente. */
+function listaCambios(z: Detalle, onZona?: (d: Detalle) => void): HTMLElement {
+  const ol = el("ol", "cambios");
+  for (const c of z.cambios ?? []) {
+    const li = el("li", "cambio");
+    const fecha = el("time", "cambio-fecha", FECHA_CORTA.format(new Date(`${c.fecha}T12:00:00Z`)));
+    fecha.dateTime = c.fecha;
+    const tono = c.texto.startsWith("Ucrania") ? "cambio-ucrania" : c.texto.startsWith("Rusia") ? "cambio-rusia" : "";
+    let texto: HTMLElement;
+    if (c.encuadre) {
+      const b = el("button", `cambio-texto ${tono}`, c.texto);
+      b.type = "button";
+      b.title = "Ver en el mapa";
+      const encuadre = c.encuadre;
+      b.addEventListener("click", () => onZona?.({ ...z, encuadre }));
+      texto = b;
+    } else {
+      texto = el("span", `cambio-texto ${tono}`, c.texto);
+    }
+    li.append(fecha, texto, enlace(c.url, "DeepState", "cambio-fuente"));
+    ol.append(li);
+  }
+  return ol;
 }

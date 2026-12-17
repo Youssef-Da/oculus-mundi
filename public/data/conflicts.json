@@ -35,10 +35,20 @@
         "id": "rusia",
         "nombre": "Ocupado desde la invasión de 2022",
         "color": "#b8574d"
+      },
+      {
+        "id": "avance",
+        "nombre": "Ocupado por Rusia en los últimos 30 días",
+        "color": "#ff3b30"
+      },
+      {
+        "id": "recuperado",
+        "nombre": "Recuperado por Ucrania en los últimos 30 días",
+        "color": "#3d8bfd"
       }
     ],
     "terminos": "(Ukraine OR Ucrania) (Russia OR Rusia) (front OR attack OR frente OR ataque)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-15",
     "fuentes_zonas": [
       {
         "titulo": "Wikipedia: control territorial en la guerra ruso-ucraniana",
@@ -53,7 +63,7 @@
         "url": "https://deepstatemap.live/"
       }
     ],
-    "nota_zonas": "El resto del país está bajo control ucraniano. Territorio ocupado y zona gris según el mapa de DeepState del 15 de diciembre de 2026: unos 117.000 km², el 18 % del país."
+    "nota_zonas": "El resto del país está bajo control ucraniano. Territorio ocupado y zona gris según el mapa de DeepState del 15 de diciembre de 2026: unos 119.000 km², el 19 % del país. En los últimos 30 días Rusia ocupó unos 113 km² y Ucrania recuperó unos 139 km²."
   },
   {
     "id": "iran",

@@ -45,4 +45,16 @@ describe.runIf(existsSync(ruta))("datos reales de public/data", () => {
       expect(z.encuadre[0]).toBeLessThan(z.encuadre[2]);
     }
   });
+
+  it("los partes del frente de Ucrania están en español, fechados y con fuente", () => {
+    const d = JSON.parse(readFileSync("public/data/detalle/ucrania.json", "utf8"));
+    const cambios = d.flatMap((z: { cambios?: unknown[] }) => z.cambios ?? []);
+    expect(cambios.length).toBeGreaterThan(0);
+    for (const c of cambios) {
+      expect(c.fecha).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(c.url).toMatch(/^https:\/\//);
+      expect(c.texto).not.toMatch(/\b(the|enemy|has|have|near|advanced)\b/i);
+      if (c.encuadre) expect(c.encuadre[0]).toBeLessThan(c.encuadre[2]);
+    }
+  });
 });

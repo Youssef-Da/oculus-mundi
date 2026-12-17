@@ -95,6 +95,17 @@ export interface Detalle {
   encuadre: [number, number, number, number];
   texto: string;
   fuentes: Fuente[];
+  /** Últimos cambios del frente, del más reciente al más antiguo. */
+  cambios?: CambioFrente[];
+}
+
+export interface CambioFrente {
+  /** AAAA-MM-DD */
+  fecha: string;
+  texto: string;
+  url: string;
+  /** Si se conoce el lugar: [oeste, sur, este, norte] */
+  encuadre?: [number, number, number, number];
 }
 
 export type TipoRegion = "de-facto" | "ocupada" | "ocupa" | "disputada" | "independentista" | "autonoma" | "grupos-armados" | "crimen-organizado";

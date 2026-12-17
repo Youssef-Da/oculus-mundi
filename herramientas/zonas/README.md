@@ -7,7 +7,7 @@ Estos scripts construyen `public/data/zones/*.geojson` con geometría real en lu
 | `sahara.py` | Sáhara Occidental | El muro marroquí de OpenStreetMap parte el territorio (Natural Earth, al sur del paralelo 27º40' N) |
 | `palestina.py` | Palestina | Zonas A, B y C de Oslo del Ministerio de Planificación palestino y la Línea Amarilla de Gaza de OpenStreetMap; y lo ocupado en cada gobernación (`detalle/palestina.json`, textos en `textos/palestina.json`) |
 | `paises.py` | Fichas de país | Regiones de `../paises/regiones.json` con geoBoundaries, Natural Earth y las zonas de los conflictos; después, `python3 ../paises/construir.py` |
-| `ucrania.py` | Ucrania | Último mapa de DeepState: Crimea, Donbás de 2014, lo ocupado desde 2022 y zona gris; y el porcentaje ocupado de cada óblast (`public/data/detalle/ucrania.json`, con los textos de `textos/ucrania.json`) |
+| `ucrania.py` | Ucrania | Último mapa de DeepState: Crimea, Donbás de 2014, lo ocupado desde 2022, zona gris y lo que ha cambiado en 30 días (avance ruso y territorio recuperado, comparando con el mapa de entonces). Escribe también el porcentaje ocupado de cada óblast y los últimos partes del frente traducidos (`public/data/detalle/ucrania.json`, con los textos fijos de `textos/ucrania.json`) y la nota y fecha de las zonas en `conflicts.json`. Solo necesita `fijos/ucrania-base.geojson` (de `ucrania_base.py`); con `--descargar` baja los mapas. La publicación lo ejecuta en cada actualización |
 | `mediterraneo.py` | Líbano, Siria, Libia, Irak | geoBoundaries, el Golán y la zona de la UNDOF de Natural Earth, y franjas a distancia de la frontera |
 | `yemen.py` | Yemen | Distritos de geoBoundaries |
 | `resto.py` | Sudán, RD Congo, Somalia, Nigeria, Haití, Sahel, Myanmar | Provincias, distritos y municipios de geoBoundaries |
@@ -24,7 +24,7 @@ uv venv && uv pip install -r requirements.txt   # o: python -m venv .venv && pip
 cd ../.. && npm test                             # valida las zonas
 ```
 
-Para actualizar una fuente que cambia (la Línea Amarilla, el frente de Ucrania), borre su fichero en `z/` (`z/yl.json`, `z/ds.json`) y vuelva a ejecutar `descargar.py`. `ajustar.py <conflicto> <ISO> <ADM1|ADM2>` dice qué unidades administrativas cubre cada zona de un fichero, útil para pasar una zona dibujada a mano a límites reales.
+Para actualizar una fuente que cambia (la Línea Amarilla), borre su fichero en `z/` (`z/yl.json`) y vuelva a ejecutar `descargar.py`. El frente de Ucrania se actualiza solo en cada publicación; en local, `.venv/bin/python ucrania.py --descargar`. `ajustar.py <conflicto> <ISO> <ADM1|ADM2>` dice qué unidades administrativas cubre cada zona de un fichero, útil para pasar una zona dibujada a mano a límites reales.
 
 Recuerde actualizar `zonas_actualizadas`, `nota_zonas` y `fuentes_zonas` del conflicto en `conflicts.json`.
 

@@ -84,7 +84,7 @@
 | **Ventana de tiempo** | Últimas 24 h, 48 h o 3 días. |
 | **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión y protesta. Cada uno se puede ocultar. |
 | **Buscador** | Por país, región, conflicto o ciudad con eventos. |
-| **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. |
+| **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. En Ucrania, además, lo que ha ganado cada bando en los últimos 30 días y los últimos partes del frente, que llevan al lugar del mapa. |
 | **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia (Sudán, el Sahel, Nigeria, RD Congo, Somalia, Myanmar), Haití o México: el territorio que controla su Gobierno, las zonas ocupadas, disputadas, en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Cabilia, Biafra…). |
 | **Gobiernos** | Desde la ficha de país, «Ver gobierno»: jefes de Estado y de Gobierno y ministros importantes, con foto, partido, ideología y tiempo en el cargo. |
 | **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
@@ -110,7 +110,7 @@
 
 | | Foco | Qué muestra el mapa |
 |:-:|---|---|
-| 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida, y la zona gris del frente |
+| 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida, la zona gris del frente y lo ocupado o recuperado en los últimos 30 días, recalculado en cada actualización con el último mapa de DeepState |
 | 🟠 | **Suecia** (crímenes) | Barrios de Estocolmo, Gotemburgo y Malmö |
 | 🟠 | **Bélgica** (crímenes) | Barrios de Bruselas y Amberes |
 | 🟠 | **Países Bajos** (crímenes) | Barrios de Ámsterdam y Róterdam |

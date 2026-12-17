@@ -1219,6 +1219,65 @@ body.acercado .borde-globo {
   color: var(--tenue);
 }
 
+/* Partes del frente (Ucrania) */
+.cambios {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.cambio {
+  display: grid;
+  grid-template-columns: 46px 1fr auto;
+  gap: 8px;
+  align-items: baseline;
+  padding: 4px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.cambio-fecha {
+  color: var(--tenue);
+  font-variant-numeric: tabular-nums;
+}
+
+.cambio-texto {
+  border-left: 3px solid transparent;
+  padding-left: 7px;
+}
+
+button.cambio-texto {
+  all: unset;
+  border-left: 3px solid transparent;
+  padding-left: 7px;
+  cursor: pointer;
+}
+
+button.cambio-texto:hover {
+  text-decoration: underline;
+}
+
+button.cambio-texto:focus-visible {
+  outline: 2px solid var(--enlace);
+  outline-offset: 2px;
+}
+
+.cambio-texto.cambio-rusia {
+  border-left-color: #ff3b30;
+}
+
+.cambio-texto.cambio-ucrania {
+  border-left-color: #3d8bfd;
+}
+
+.cambio-fuente {
+  font-size: 11px;
+  color: var(--tenue);
+}
+
 /* Ficha de país */
 .pestanas {
   display: flex;
