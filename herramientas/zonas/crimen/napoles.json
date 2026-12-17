@@ -1,0 +1,262 @@
+{
+ "id": "napoles",
+ "nombre": "Camorra en Nápoles",
+ "nuevo": false,
+ "paises": [
+  "Italia"
+ ],
+ "centro": [
+  14.27,
+  40.87
+ ],
+ "encuadre": [
+  13.79,
+  40.58,
+  14.75,
+  41.16
+ ],
+ "intensidad": "media",
+ "resumen": "La Camorra sigue dividida en dos grandes bloques, la Alianza de Secondigliano (Licciardi, Contini, Mallardo) y el clan Mazzarella, con clanes autónomos en la periferia este, el norte y la provincia. En 2026 hubo detenciones de peso, como la del jefe Roberto Mazzarella en abril, y violencia en Scampia, Secondigliano y Ponticelli. En los montes Lattari, el asesinato del jefe Raffaele Afeltra en agosto y otro homicidio en octubre en Pimonte hacen temer una guerra interna.",
+ "facciones": [
+  {
+   "id": "alleanza",
+   "nombre": "Alianza de Secondigliano (Licciardi, Contini, Mallardo)",
+   "color": "#d4a017"
+  },
+  {
+   "id": "mazzarella",
+   "nombre": "Clan Mazzarella y aliados",
+   "color": "#c0392b"
+  },
+  {
+   "id": "de-micco",
+   "nombre": "Clan De Micco-De Martino",
+   "color": "#16a085"
+  },
+  {
+   "id": "amato-pagano",
+   "nombre": "Clan Amato-Pagano («escisionistas»)",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "provincia",
+   "nombre": "Otros clanes de la provincia (Moccia, Afeltra-Di Martino)",
+   "color": "#e67e22"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "ponticelli",
+   "nombre": "Ponticelli (Nápoles este)",
+   "faccion": "de-micco",
+   "estado": "disputada",
+   "geometria": "punto: 40.8540,14.3325,1.2",
+   "cifra": "3 cadenas perpetuas pedidas por la guerra (feb 2026)",
+   "texto": "El clan De Micco, aliado con los De Martino, domina el tráfico en Ponticelli frente al bloque De Luca Bossa-Minichini, con el que libra desde 2021 una guerra de bombas y emboscadas. En enero y febrero de 2026 la justicia pidió y dictó penas que suman cientos de años contra ambos bandos. La DIA sitúa en la zona intereses compartidos entre Aprea, De Martino-De Micco y Mazzarella.",
+   "fuentes": [
+    {
+     "titulo": "Cronache della Campania: Faida de Ponticelli, piden 3 cadenas perpetuas y 100 años de cárcel (feb 2026)",
+     "url": "https://en.cronachedellacampania.it/2026/02/camorra-faida-ponticelli-3-ergastoli-e-100-anni-di-carcere/"
+    },
+    {
+     "titulo": "Cronache della Campania: Clan De Luca Bossa-Minichini, casi 300 años de cárcel (ene 2026)",
+     "url": "https://en.cronachedellacampania.it/2026/01/clan-de-luca-bossa-minichini-quasi-300-anni-di-carcere/"
+    },
+    {
+     "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+     "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+    }
+   ]
+  },
+  {
+   "id": "san-giovanni-a-teduccio",
+   "nombre": "San Giovanni a Teduccio",
+   "faccion": "mazzarella",
+   "estado": "disputada",
+   "geometria": "punto: 40.8380,14.3069,0.9",
+   "cifra": "zona de choque Mazzarella / Rinaldi-Reale",
+   "texto": "Barrio de origen de la rivalidad entre el clan Mazzarella, que actúa a través de grupos aliados, y el bloque Rinaldi-Reale, cercano a la Alianza de Secondigliano. Según la DIA, en noviembre de 2025 resultó herido un miembro del grupo Rinaldi-Reale en el marco de este enfrentamiento.",
+   "fuentes": [
+    {
+     "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+     "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+    },
+    {
+     "titulo": "Fanpage: El nuevo mapa de la Camorra de Nápoles en 2024",
+     "url": "https://www.fanpage.it/napoli/nuova-mappa-camorra-napoli-2024/"
+    }
+   ]
+  },
+  {
+   "id": "forcella-mercato",
+   "nombre": "Forcella, Mercato y Pendino (centro histórico)",
+   "faccion": "mazzarella",
+   "estado": "control",
+   "geometria": "punto: 40.8492,14.2670,0.6",
+   "cifra": "jefe del clan detenido (abr 2026)",
+   "texto": "Feudo histórico del clan Mazzarella, que controla extorsiones y venta de droga en Forcella, Mercato y Pendino. Su jefe, Roberto Mazzarella, prófugo, fue detenido el 4 de abril de 2026 en un hotel de Vietri sul Mare; en marzo otra operación imputó a 16 personas por estafas informáticas ligadas al clan.",
+   "fuentes": [
+    {
+     "titulo": "Il Post: Detenido Roberto Mazzarella, jefe de la Camorra (4 abr 2026)",
+     "url": "https://www.ilpost.it/2026/04/04/roberto-mazzarella-camorra-napoli-arresto/"
+    },
+    {
+     "titulo": "AGI: Arresto de Roberto Mazzarella (4 abr 2026)",
+     "url": "https://www.agi.it/cronaca/news/2026-04-04/roberto-mazzarella-arresto-36436508/"
+    },
+    {
+     "titulo": "Italpress: Golpe al clan Mazzarella, 16 medidas cautelares por estafas informáticas (mar 2026)",
+     "url": "https://www.italpress.com/colpo-al-clan-di-camorra-mazzarella-16-misure-cautelari-per-truffe-informatiche/"
+    }
+   ]
+  },
+  {
+   "id": "poggioreale",
+   "nombre": "Poggioreale",
+   "faccion": "alleanza",
+   "estado": "disputada",
+   "geometria": "punto: 40.8660,14.2880,0.8",
+   "cifra": "tiroteo intimidatorio («stesa») el 12 oct 2025",
+   "texto": "Zona limítrofe con el feudo del clan Contini (Vasto-Arenaccia), uno de los pilares de la Alianza de Secondigliano. La DIA registra el 12 de octubre de 2025 una «stesa», ráfaga de disparos al aire para marcar territorio, atribuida al choque entre Contini y Mazzarella.",
+   "fuentes": [
+    {
+     "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+     "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+    }
+   ]
+  },
+  {
+   "id": "secondigliano",
+   "nombre": "Secondigliano",
+   "faccion": "alleanza",
+   "estado": "control",
+   "geometria": "punto: 40.8895,14.2656,1.0",
+   "cifra": "1 herido en una emboscada (sep 2026)",
+   "texto": "Cuna de la Alianza de Secondigliano: el clan Licciardi mantiene su base en la zona, donde la DIA sitúa también a grupos como Di Lauro y Vanella Grassi. En septiembre de 2026 un hombre fue herido a tiros ante un bar de la via Roma; los investigadores no descartan un ajuste de cuentas.",
+   "fuentes": [
+    {
+     "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+     "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+    },
+    {
+     "titulo": "Il Gazzettino Vesuviano: Emboscada en Secondigliano, herido un hombre de 36 años (10 sep 2026)",
+     "url": "https://www.ilgazzettinovesuviano.com/2026/09/10/napoli-agguato-a-secondigliano-36enne-ferito-a-una-gamba-davanti-a-un-bar-caccia-ai-due-sicari/"
+    }
+   ]
+  },
+  {
+   "id": "scampia",
+   "nombre": "Scampia",
+   "faccion": "amato-pagano",
+   "estado": "disputada",
+   "geometria": "punto: 40.9000,14.2411,0.9",
+   "cifra": "28 detenidos en el punto de venta de la «Trentatre» (ene 2026); 1 asesinato (oct 2026)",
+   "texto": "El clan Amato-Pagano gestionaba el punto de venta de cocaína y crack de la «Trentatre», desmantelado en enero de 2026 con 28 detenciones. La prensa describe un choque entre grupos emergentes por Scampia, Secondigliano y Miano: en septiembre un joven escapó de una emboscada y el 20 de octubre un hombre de 57 años fue asesinado a tiros.",
+   "fuentes": [
+    {
+     "titulo": "Fanpage: El clan Amato-Pagano gestionaba el punto de venta de la Trentatre de Scampia, 28 detenidos (ene 2026)",
+     "url": "https://www.fanpage.it/napoli/il-clan-amato-pagano-gestiva-la-piazza-di-spaccio-nella-trentatre-di-scampia-28-arresti/"
+    },
+    {
+     "titulo": "Napolitan: Emboscada en Scampia, asesinado Alessandro Uccello (21 oct 2026)",
+     "url": "https://napolitan.it/2026/10/21/166553/scampia-agguato-ucciso-alessandro-uccello/"
+    },
+    {
+     "titulo": "Napolive: Emboscada en Scampia contra un joven de 19 años (sep 2026)",
+     "url": "https://napolive.it/2026/09/napoli-agguato-a-scampia-il-19enne-musto-sfugge-per-un-soffio-a-un-attacco-mirato-indagini-in-corso-per-identificare-i-sicari/"
+    }
+   ]
+  },
+  {
+   "id": "melito-mugnano",
+   "nombre": "Melito di Napoli y Mugnano",
+   "faccion": "amato-pagano",
+   "estado": "control",
+   "geometria": "osm: Melito di Napoli; osm: Mugnano di Napoli",
+   "cifra": "11 medidas cautelares (dic 2025)",
+   "texto": "Desde la guerra de Scampia (2004-2005) los Amato-Pagano trasladaron su centro de poder a Melito y Mugnano, donde la DIA los sigue situando. En diciembre de 2025 una operación contra la nueva cúpula del clan imputó a 11 personas por asociación mafiosa, blanqueo y extorsión.",
+   "fuentes": [
+    {
+     "titulo": "Cronache della Campania: Nuevo golpe al clan Amato-Pagano, 11 detenidos (dic 2025)",
+     "url": "https://en.cronachedellacampania.it/2025/12/napoli-nuovo-colpo-al-clan-amato-pagano-11-arresti/"
+    },
+    {
+     "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+     "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+    }
+   ]
+  },
+  {
+   "id": "giugliano",
+   "nombre": "Giugliano in Campania",
+   "faccion": "alleanza",
+   "estado": "control",
+   "geometria": "osm: Giugliano in Campania",
+   "cifra": "25 órdenes de prisión (feb 2025)",
+   "texto": "Feudo del clan Mallardo, pilar de la Alianza de Secondigliano, con extorsiones a obras y comercios hasta la costa de Varcaturo y Lago Patria. En febrero de 2025 los Carabinieri ejecutaron 25 órdenes de prisión e investigaron su influencia en el ayuntamiento; en noviembre otra operación golpeó su red costera.",
+   "fuentes": [
+    {
+     "titulo": "LaPresse: Golpe al clan Mallardo, 25 detenidos (3 feb 2025)",
+     "url": "https://ae.lapresse.it/news-ae/2025/02/03/camorra-blow-to-the-mallardo-clan-in-naples-25-arrests"
+    },
+    {
+     "titulo": "Cronache della Campania: La red del clan Mallardo en Varcaturo, 5 detenidos (nov 2025)",
+     "url": "https://en.cronachedellacampania.it/2025/11/camorra-a-varcaturo-la-rete-del-clan-mallardo-5-arresti/"
+    },
+    {
+     "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+     "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+    }
+   ]
+  },
+  {
+   "id": "afragola",
+   "nombre": "Afragola",
+   "faccion": "provincia",
+   "estado": "disputada",
+   "geometria": "osm: Afragola",
+   "cifra": "26 medidas cautelares (may 2026)",
+   "texto": "Territorio histórico del clan Moccia. Tras la salida de sus jefes históricos, el grupo de los «Panzarottari», considerado una escisión de los Moccia, intentó hacerse con las extorsiones y la droga, con tiroteos y emboscadas en 2025. En mayo de 2026 los Carabinieri dictaron 26 medidas cautelares contra este grupo.",
+   "fuentes": [
+    {
+     "titulo": "Avvenire: Operación de los Carabinieri, 26 detenidos en el clan Moccia (may 2026)",
+     "url": "https://www.avvenire.it/bliz-anticamorra-dei-carabinieri-26-arresti-nel-clan-moccia-a-napoli_108566"
+    },
+    {
+     "titulo": "Cronache della Campania: Afragola, el nuevo clan de los Panzarottari detrás de tiroteos y emboscadas (nov 2025)",
+     "url": "https://en.cronachedellacampania.it/2025/11/afragola-nuovo-clan-panzarottari-dietro-stese-e-agguati/"
+    }
+   ]
+  },
+  {
+   "id": "pimonte",
+   "nombre": "Pimonte (montes Lattari)",
+   "faccion": "provincia",
+   "estado": "disputada",
+   "geometria": "osm: Pimonte",
+   "cifra": "1 asesinato (ago 2026)",
+   "texto": "Base del clan Afeltra-Di Martino, que controla el cultivo de marihuana y los negocios ilícitos de los montes Lattari. El 30 de agosto de 2026 fue asesinado a tiros en Pimonte el jefe histórico Raffaele Afeltra.",
+   "fuentes": [
+    {
+     "titulo": "LaPresse: Asesinado en la provincia de Nápoles el jefe Raffaele Afeltra (30 ago 2026)",
+     "url": "https://www.lapresse.it/cronaca/2026/08/30/camorra-ucciso-nel-napoletano-il-boss-raffaele-afeltra-indagini-in-corso/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Los barrios de la ciudad de Nápoles no tienen límites en OpenStreetMap, por lo que se dibujan como círculos aproximados alrededor de su centro; los municipios de la provincia usan su término municipal entero. El color indica el clan dominante según la prensa y la DIA, no un control total del territorio.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+   "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+  },
+  {
+   "titulo": "Fanpage: El nuevo mapa de la Camorra de Nápoles en 2024",
+   "url": "https://www.fanpage.it/napoli/nuova-mappa-camorra-napoli-2024/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

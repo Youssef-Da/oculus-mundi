@@ -1,0 +1,242 @@
+{
+ "id": "costadelsol",
+ "nombre": "Narcotráfico en el sur de España",
+ "nuevo": false,
+ "paises": [
+  "España"
+ ],
+ "centro": [
+  -5.16,
+  36.34
+ ],
+ "encuadre": [
+  -7.5,
+  35.82,
+  -4.1,
+  37.3
+ ],
+ "intensidad": "media",
+ "resumen": "En la Costa del Sol conviven redes de medio mundo y en 2026 los tiroteos se han trasladado a Marbella, Estepona y Málaga capital, con la guerra entre las bandas turcas Daltons y Casper, choques entre redes neerlandesas y sicarios con granadas. La Policía suma 1.619 detenidos en dos años y medio de Plan Costa del Sol. En el Campo de Gibraltar, el Guadalquivir y Huelva, las narcolanchas de hachís y cocaína llegan a disparar contra la Guardia Civil, como en agosto de 2026.",
+ "facciones": [
+  {
+   "id": "norte-europa",
+   "nombre": "Redes del norte de Europa (neerlandesas, escandinavas, británicas)",
+   "color": "#e07b39"
+  },
+  {
+   "id": "turcas",
+   "nombre": "Bandas turcas (Daltons y Casper)",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "bandas-locales",
+   "nombre": "Bandas españolas de la Costa del Sol",
+   "color": "#c0485a"
+  },
+  {
+   "id": "clanes-estrecho",
+   "nombre": "Clanes del Campo de Gibraltar (Risitas y otros)",
+   "color": "#d4a017"
+  },
+  {
+   "id": "narcolanchas",
+   "nombre": "Redes de narcolanchas (Guadalquivir, Cádiz y Huelva)",
+   "color": "#2e8b57"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "marbella-milla-de-oro",
+   "nombre": "Marbella: Milla de Oro y centro",
+   "faccion": "norte-europa",
+   "estado": "disputada",
+   "geometria": "punto: 36.5100,-4.9050,1.3",
+   "cifra": "1 herido y 3 detenidos (8 sept. 2026)",
+   "texto": "La subdelegación del Gobierno destaca la presencia de organizaciones internacionales, sobre todo neerlandesas, en Marbella. En septiembre de 2026 un tiroteo a plena luz del día en la Milla de Oro hirió a un neerlandés y acabó con dos neerlandeses y un danés detenidos; dos semanas antes hubo un homicidio a tiros en la calle Pintor Pacheco.",
+   "fuentes": [
+    {
+     "titulo": "Andalucía Información: Salas apunta a una guerra entre bandas tras el último tiroteo de Marbella (9 sep 2026)",
+     "url": "https://www.andaluciainformacion.es/articulo/malaga-sucesos/salas-apunta-guerra-entre-bandas-narcotraficantes-ultimo-tiroteo-marbella/202609091909403472676.html"
+    },
+    {
+     "titulo": "The Olive Press: El tiroteo de Marbella fue un choque entre bandas (10 sep 2026)",
+     "url": "https://www.theolivepress.es/spain-news/2026/09/10/marbella-broad-daylight-shooting-was-clash-between-narco-gangs/"
+    }
+   ]
+  },
+  {
+   "id": "san-pedro-alcantara",
+   "nombre": "Marbella: San Pedro Alcántara",
+   "faccion": "bandas-locales",
+   "estado": "disputada",
+   "geometria": "punto: 36.4866,-4.9905,1.2",
+   "cifra": "2 granadas incautadas (nov. 2026)",
+   "texto": "En noviembre de 2026 la Policía detuvo en San Pedro Alcántara a un sicario de una banda española de la Costa del Sol con dos granadas de mano yugoslavas; planeaba atacar la casa de un rival o un local de su banda por una deuda de droga.",
+   "fuentes": [
+    {
+     "titulo": "El Español: Detenido un sicario que iba a lanzar granadas en una guerra de bandas (4 nov 2026)",
+     "url": "https://www.elespanol.com/espana/20261104/policia-detiene-sicario-dirigia-lanzar-granadas-mano-guerra-bandas-malaga/1003744446411_0.html"
+    }
+   ]
+  },
+  {
+   "id": "estepona",
+   "nombre": "Estepona: Atalaya-Isdabe y la AP-7",
+   "faccion": "turcas",
+   "estado": "disputada",
+   "geometria": "punto: 36.4650,-5.0166,1.2",
+   "cifra": "tiroteos en 2025 y en jul. y oct. de 2026",
+   "texto": "Los Daltons y los Casper ya se tirotearon en 2025 en el aparcamiento de un supermercado de Isdabe. En 2026 hubo un herido de bala junto a un chiringuito en julio y disparos desde un coche en marcha en la AP-7 en octubre; la subdelegación apunta como primera hipótesis a la guerra entre bandas turcas.",
+   "fuentes": [
+    {
+     "titulo": "El Español: La sombra del crimen turco en Málaga (25 sep 2026)",
+     "url": "https://www.elespanol.com/malaga/20260925/sombra-crimen-turco-malaga-tragico-destino-nacho-caceria-capo-umit-yalcn-ciudad/1003744395670_0.amp.html"
+    },
+    {
+     "titulo": "The Olive Press: Otro tiroteo en la AP-7 cerca de Estepona (4 oct 2026)",
+     "url": "https://www.theolivepress.es/spain-news/2026/10/04/costa-del-sol-shooting-ap7-estepona/"
+    }
+   ]
+  },
+  {
+   "id": "malaga-capital",
+   "nombre": "Málaga capital: Barcenillas y Muelle Uno",
+   "faccion": "turcas",
+   "estado": "disputada",
+   "geometria": "osm: Barcenillas, Málaga; punto: 36.7190,-4.4160,0.4",
+   "cifra": "1 muerto y 1 herido grave (sept. 2026)",
+   "texto": "En septiembre de 2026 un joven sin antecedentes murió tiroteado en Barcenillas, al parecer confundido con un contravigilante, y cinco días después un capo turco ligado a los Casper recibió un disparo en la cara en el Muelle Uno. La Policía reforzó el Plan Costa del Sol en la capital.",
+   "fuentes": [
+    {
+     "titulo": "El Español: La sombra del crimen turco en Málaga (25 sep 2026)",
+     "url": "https://www.elespanol.com/malaga/20260925/sombra-crimen-turco-malaga-tragico-destino-nacho-caceria-capo-umit-yalcn-ciudad/1003744395670_0.amp.html"
+    },
+    {
+     "titulo": "El Español: El refuerzo del Plan Costa del Sol arranca en Málaga capital (25 sep 2026)",
+     "url": "https://www.elespanol.com/malaga/20260925/refuerzo-plan-costa-sol-arranca-malaga-capital-graves-tiroteos/1003744397076_0.html"
+    }
+   ]
+  },
+  {
+   "id": "fuengirola",
+   "nombre": "Fuengirola",
+   "faccion": "norte-europa",
+   "estado": "disputada",
+   "geometria": "osm: Fuengirola",
+   "cifra": "2 muertos (31 may. 2025)",
+   "texto": "En mayo de 2025 un encapuchado mató a dos escoceses vinculados al clan Lyons de Glasgow en un pub irlandés del paseo marítimo. En octubre de 2026 la Policía Local de la vecina Mijas detuvo a un danés con una granada.",
+   "fuentes": [
+    {
+     "titulo": "El Debate: Los tiroteos no frenan en la Costa del Sol (3 jun 2025)",
+     "url": "https://www.eldebate.com/espana/andalucia/malaga/20250603/tiroteos-freno-costa-sol-marlaska-vuelve-tropezar-crimen-organizado_303130.html"
+    },
+    {
+     "titulo": "El Español: Detenido un sicario que iba a lanzar granadas en una guerra de bandas (4 nov 2026)",
+     "url": "https://www.elespanol.com/espana/20261104/policia-detiene-sicario-dirigia-lanzar-granadas-mano-guerra-bandas-malaga/1003744446411_0.html"
+    }
+   ]
+  },
+  {
+   "id": "la-linea",
+   "nombre": "La Línea de la Concepción",
+   "faccion": "clanes-estrecho",
+   "estado": "control",
+   "geometria": "osm: La Línea de la Concepción",
+   "cifra": "20 detenidos del clan del Risitas (mar. 2026)",
+   "texto": "Base histórica de los grandes clanes del hachís del Estrecho, como los Castañas, desarticulados en 2020. En marzo de 2026 la Guardia Civil desmontó el clan del Risitas, que metía cocaína en dobles fondos de camiones por el puerto de Algeciras, con registros en La Línea, Algeciras, San Roque, Los Barrios y Marbella.",
+   "fuentes": [
+    {
+     "titulo": "El Debate: Cae el clan del Risitas, veinte detenidos (29 mar 2026)",
+     "url": "https://www.eldebate.com/espana/andalucia/20260329/cae-clan-risitas-veinte-detenidos-trafico-internacional-cocaina-desde-andalucia_401369.html"
+    }
+   ]
+  },
+  {
+   "id": "algeciras-saladillo",
+   "nombre": "Algeciras: El Saladillo y el puerto",
+   "faccion": "clanes-estrecho",
+   "estado": "control",
+   "geometria": "punto: 36.1162,-5.4501,0.7",
+   "cifra": "445 kg de cocaína (Los Guijos, oct. 2025)",
+   "texto": "Barrio de origen del clan de los Pantoja y punto de entrada de cocaína por el puerto. En octubre de 2025 se intervinieron 445 kg en el polígono Los Guijos; en septiembre de 2025 una narcolancha desembarcó 852 kg de hachís en la playa de Cala Arena con menores como vigías.",
+   "fuentes": [
+    {
+     "titulo": "El Debate: Cae el clan del Risitas, veinte detenidos (29 mar 2026)",
+     "url": "https://www.eldebate.com/espana/andalucia/20260329/cae-clan-risitas-veinte-detenidos-trafico-internacional-cocaina-desde-andalucia_401369.html"
+    },
+    {
+     "titulo": "Agencia Tributaria: Intervenidos 852 kilos de hachís desembarcados en Cala Arena (24 sep 2025)",
+     "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/informacion-institucional/sobre-agencia-tributaria/2025/septiembre/24/intervenidos-852-kilos-hachis-desembarcados-arena.html"
+    }
+   ]
+  },
+  {
+   "id": "guadalquivir",
+   "nombre": "Guadalquivir: Sanlúcar (Bonanza) e Isla Mayor",
+   "faccion": "narcolanchas",
+   "estado": "control",
+   "geometria": "punto: 36.8032,-6.3350,1.5; osm: Isla Mayor",
+   "cifra": "2 detenidos en Bonanza (feb. 2026)",
+   "texto": "El río se ha convertido en una autopista de narcolanchas que suben desde Sanlúcar hasta las marismas de Isla Mayor para alijar hachís y cada vez más cocaína, con clanes del Campo de Gibraltar desplazados hasta aquí. En febrero de 2026 dos narcolanchas huyeron río abajo desde Isla Mayor y acabaron en el puerto de Bonanza.",
+   "fuentes": [
+    {
+     "titulo": "Infobae (EFE): Dos detenidos tras perseguir una narcolancha en el Guadalquivir (3 feb 2026)",
+     "url": "https://www.infobae.com/america/agencias/2026/02/03/dos-detenidos-tras-una-persecucion-a-una-narcolancha-refugiada-del-temporal-en-el-rio-guadalquivir/"
+    },
+    {
+     "titulo": "El Español: La guerra de los narcos invade el Guadalquivir (16 nov 2024)",
+     "url": "https://elespanol.com/reportajes/20241116/va-guerra-narcos-castana-pantoja-invaden-guadalquivir-llevan-lanchas-dia-sevilla/901410109_0.html"
+    }
+   ]
+  },
+  {
+   "id": "barbate",
+   "nombre": "Barbate",
+   "faccion": "narcolanchas",
+   "estado": "disputada",
+   "geometria": "punto: 36.1838,-5.9260,1.2",
+   "cifra": "3 narcolanchas y 7 detenidos (ene. 2026)",
+   "texto": "Aquí una narcolancha embistió en febrero de 2024 a una embarcación de la Guardia Civil y mató a dos agentes. En enero de 2026 la Guardia Civil incautó tres narcolanchas que se refugiaban en el puerto durante un temporal y detuvo a sus siete ocupantes.",
+   "fuentes": [
+    {
+     "titulo": "The Objective: Siete detenidos con tres narcolanchas en Barbate (13 ene 2026)",
+     "url": "https://theobjective.com/sociedad/suceso/2026-01-13/siete-detenidos-narcolanchas-oleaje-barbate/"
+    }
+   ]
+  },
+  {
+   "id": "huelva-costa",
+   "nombre": "Huelva: Isla Cristina y Punta Umbría",
+   "faccion": "narcolanchas",
+   "estado": "control",
+   "geometria": "osm: Isla Cristina; osm: Punta Umbría",
+   "cifra": "44 detenidos (feb. 2026); disparos a una patrullera (ago. 2026)",
+   "texto": "La ría Carreras de Isla Cristina servía para repostar narcolanchas: la operación de febrero de 2026 acabó con 44 detenidos y 16.000 litros de combustible. En agosto de 2026 una narcolancha disparó contra una patrullera de la Guardia Civil frente a Huelva, y cerca de Punta Umbría se arrojaron al mar más de 800 kg de cocaína en una persecución.",
+   "fuentes": [
+    {
+     "titulo": "Euronews: Armas y nuevas rutas, la transformación del narco en Andalucía (23 ago 2026)",
+     "url": "https://es.euronews.com/my-europe/2026/08/23/armas-y-nuevas-rutas-la-transformacion-del-narco-en-andalucia"
+    },
+    {
+     "titulo": "Agencia Tributaria: Detenidos los asaltantes de la patrullera en Huelva (22 ago 2026)",
+     "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Actualidad/Notas_prensa/2026/22-08-2026_NP_AEAT_DETENCION_ASALTANTES_PATRULLERA_HUELVA.pdf"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Municipios, barrios y tramos de costa o de río donde la Policía, la Guardia Civil y la prensa sitúan tiroteos u operaciones contra cada tipo de grupo; son zonas de influencia y de actividad, no territorios controlados. Los círculos marcan barrios o puertos que OpenStreetMap solo tiene como punto.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Euronews: Armas y nuevas rutas, la transformación del narco en Andalucía (23 ago 2026)",
+   "url": "https://es.euronews.com/my-europe/2026/08/23/armas-y-nuevas-rutas-la-transformacion-del-narco-en-andalucia"
+  },
+  {
+   "titulo": "El Español: La Policía hace balance del Plan Costa del Sol (5 oct 2026)",
+   "url": "https://www.elespanol.com/malaga/20261005/policia-saca-pecho-plan-costa-sol-detenidos-anos-medio-millones-euros-incautados/1003744409548_0.html"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

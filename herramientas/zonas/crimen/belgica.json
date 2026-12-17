@@ -1,0 +1,231 @@
+{
+ "id": "belgica",
+ "nombre": "Narcotráfico en Bélgica",
+ "nuevo": false,
+ "paises": [
+  "Bélgica"
+ ],
+ "centro": [
+  4.38,
+  51.03
+ ],
+ "encuadre": [
+  3.95,
+  50.59,
+  4.82,
+  51.5
+ ],
+ "intensidad": "media",
+ "resumen": "Bruselas va camino de un año récord de tiroteos ligados al narcotráfico (57 entre enero y julio de 2026, frente a 101 en todo 2025), con focos en Anderlecht, Saint-Gilles y Molenbeek; según la fiscalía, varios cabecillas dirigen sus redes desde Marruecos o desde prisión. En noviembre comenzó el juicio contra 46 presuntos miembros de la red del Peterbos, la mayor de la capital. Amberes, principal puerta de la cocaína en Europa (55 toneladas incautadas en 2025), sigue sufriendo explosiones y secuestros entre redes rivales, aunque las incautaciones cayeron con fuerza en el primer semestre de 2026.",
+ "facciones": [
+  {
+   "id": "peterbos",
+   "nombre": "Red del Peterbos",
+   "color": "#c0485a"
+  },
+  {
+   "id": "clemenceau-aumale",
+   "nombre": "Redes rivales de Clemenceau y Aumale",
+   "color": "#e07b39"
+  },
+  {
+   "id": "saint-gilles",
+   "nombre": "Familias del narcotráfico de Saint-Gilles",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "otras-bruselas",
+   "nombre": "Otras redes de barrio de Bruselas (Marolles, Molenbeek)",
+   "color": "#2a9d8f"
+  },
+  {
+   "id": "mocro-maffia",
+   "nombre": "Bandas rivales de la cocaína de Amberes",
+   "color": "#d4a017"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "peterbos",
+   "nombre": "Peterbos (Anderlecht)",
+   "faccion": "peterbos",
+   "estado": "control",
+   "geometria": "punto: 50.8400,4.2968,0.4",
+   "cifra": "46 procesados en el juicio de noviembre de 2026",
+   "texto": "Base de la mayor red de venta de drogas de Bruselas, que creció con apoyo de la red marsellesa de La Castellane y generó más de 11 millones de euros en dos años, según fuentes policiales. Su cabecilla presunto, ya condenado en 2022, es juzgado desde noviembre de 2026 junto a otros 45 acusados, entre otros cargos por seis intentos de asesinato.",
+   "fuentes": [
+    {
+     "titulo": "VRT: Trial of Brussels' biggest drug gang has begun (9 nov 2026)",
+     "url": "https://www.vrt.be/vrtnws/en/2026/11/09/trial-of-brussels-biggest-drug-gang-has-begun/"
+    },
+    {
+     "titulo": "Brussels Times: Infamous Anderlecht drug gang to go to court on Monday (nov 2026)",
+     "url": "https://www.brusselstimes.com/belgium/2398500/infamous-anderlecht-drug-gang-to-go-to-court-on-monday/"
+    }
+   ]
+  },
+  {
+   "id": "clemenceau",
+   "nombre": "Clemenceau (Cureghem, Anderlecht)",
+   "faccion": "clemenceau-aumale",
+   "estado": "disputada",
+   "geometria": "punto: 50.8409,4.3313,0.4",
+   "cifra": "63 expedientes de tiroteos en la zona policial Sur en 2025",
+   "texto": "Uno de los mayores puntos de venta de la región, escenario en febrero de 2025 de una serie de tiroteos con fusil de asalto entre redes rivales, con un muerto en la estación de metro. Los autores fueron condenados en julio de 2026 a 13 y 11 años; la plaza estuvo diez meses vallada y, según vecinos y policía, el tráfico se ha estabilizado pero no ha desaparecido.",
+   "fuentes": [
+    {
+     "titulo": "VRT: Clemenceau, anderhalf jaar na de schietpartijen (2 jul 2026)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/07/02/clemenceau-1-5-jaar-na-schietpartijen/"
+    },
+    {
+     "titulo": "Brussels Times: 15-year prison sentences sought over deadly Anderlecht drug turf war (27 oct 2026)",
+     "url": "https://www.brusselstimes.com/2380550/15-year-prison-sentences-sought-over-deadly-anderlecht-drug-turf-war"
+    }
+   ]
+  },
+  {
+   "id": "aumale",
+   "nombre": "Aumale (Anderlecht)",
+   "faccion": "clemenceau-aumale",
+   "estado": "disputada",
+   "geometria": "punto: 50.8397,4.3125,0.35",
+   "cifra": "varios tiroteos en 2023 por el control de la venta",
+   "texto": "En la segunda mitad de 2023 la red del Peterbos intentó hacerse con la venta de droga en Aumale, controlada por una red rival que operaba desde locales de la chaussée de Mons. La disputa dejó varios tiroteos y un muerto por error, hechos que se juzgan en 2026.",
+   "fuentes": [
+    {
+     "titulo": "VRT: Trial of Brussels' biggest drug gang has begun (9 nov 2026)",
+     "url": "https://www.vrt.be/vrtnws/en/2026/11/09/trial-of-brussels-biggest-drug-gang-has-begun/"
+    }
+   ]
+  },
+  {
+   "id": "saint-gilles-bajo",
+   "nombre": "Bajo Saint-Gilles: plaza de Bethléem y Porte de Hal",
+   "faccion": "saint-gilles",
+   "estado": "disputada",
+   "geometria": "punto: 50.8312,4.3400,0.5",
+   "cifra": "15.000-50.000 € diarios de venta en la plaza de Bethléem",
+   "texto": "Punto de venta histórico donde, según el alcalde, «familias rivales del narcotráfico» se atacan desde abril de 2026 con explosiones contra viviendas de familiares, al estilo de Amberes. En agosto de 2026 estalló una nueva ola de tiroteos en torno a la Porte de Hal, con detenidos jóvenes y menores y armas de tipo militar incautadas.",
+   "fuentes": [
+    {
+     "titulo": "Brussels Times: Turf wars in Brussels, rival gangs feud again in violent week of explosions and shootings (17 abr 2026)",
+     "url": "https://www.brusselstimes.com/2081296/turf-wars-in-brussels-rival-gangs-feud-in-violent-week-of-explosions-and-shootings"
+    },
+    {
+     "titulo": "Brussels Times: Gun violence escalates in Brussels again: What's happening? (25 ago 2026)",
+     "url": "https://www.brusselstimes.com/2285408/gun-violence-escalates-in-brussels-again-whats-happening"
+    },
+    {
+     "titulo": "EUobserver: Brussels drug war in Saint-Gilles (8 sep 2026)",
+     "url": "https://euobserver.com/235701/brussels-drug-war-in-saint-gilles-residents-caught-between-bombs-shootings-and-an-absent-state/"
+    }
+   ]
+  },
+  {
+   "id": "marolles",
+   "nombre": "Marolles (Bruselas-ciudad)",
+   "faccion": "otras-bruselas",
+   "estado": "disputada",
+   "geometria": "osm: Marolles, Bruxelles",
+   "cifra": "rivalidad con las redes de Saint-Gilles (2026)",
+   "texto": "El alcalde de Saint-Gilles describió en abril de 2026 un enfrentamiento violento entre las redes de Saint-Gilles y las de las Marolles, con jóvenes de este barrio implicados en algunos de los ataques.",
+   "fuentes": [
+    {
+     "titulo": "Brussels Times: Turf wars in Brussels, rival gangs feud again in violent week of explosions and shootings (17 abr 2026)",
+     "url": "https://www.brusselstimes.com/2081296/turf-wars-in-brussels-rival-gangs-feud-in-violent-week-of-explosions-and-shootings"
+    }
+   ]
+  },
+  {
+   "id": "molenbeek-osseghem",
+   "nombre": "Molenbeek: Osseghem (av. De Roovere) y canal",
+   "faccion": "otras-bruselas",
+   "estado": "disputada",
+   "geometria": "punto: 50.8500,4.3203,0.5",
+   "cifra": "dos tiroteos en 48 horas en la misma calle (jul 2026)",
+   "texto": "En julio de 2026 se encadenaron tiroteos en la avenida De Roovere y el quai de l'Industrie; el municipio los atribuyó a guerras de territorio entre redes y reforzó sus medidas. En noviembre la alcaldesa anunció que se había identificado a un presunto instigador.",
+   "fuentes": [
+    {
+     "titulo": "La Libre: Fusillade à Molenbeek, la ville renforce les mesures contre les violences liées au trafic de drogue (28 jul 2026)",
+     "url": "https://www.lalibre.be/regions/bruxelles/2026/07/28/fusillade-a-molenbeek-la-ville-renforce-les-mesures-contre-les-violences-liees-au-trafic-de-drogue-7BWUIEDJS5AVNIZ3FJPHPERO64/"
+    },
+    {
+     "titulo": "DH: Fusillades à Molenbeek, un commanditaire présumé identifié (11 nov 2026)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/11/violences-liees-a-la-drogue-fusillades-a-molenbeek-un-commanditaire-presume-identifie-selon-la-bourgmestre-JFMKSBYSUFBCHJMUIPLOIFNZUE/"
+    }
+   ]
+  },
+  {
+   "id": "puerto-amberes",
+   "nombre": "Puerto de Amberes (margen derecha)",
+   "faccion": "mocro-maffia",
+   "estado": "disputada",
+   "geometria": "osm: Berendrecht-Zandvliet-Lillo",
+   "cifra": "55 t de cocaína incautadas en 2025; 5,4 t en el 1.er semestre de 2026",
+   "texto": "Principal entrada de cocaína en Europa, disputada por redes de la llamada Mocro Maffia y otras organizaciones que reclutan a jóvenes, a menudo menores llegados de Países Bajos, para sacar la droga de los contenedores. Las incautaciones repuntaron en 2025 pero cayeron dos tercios en el primer semestre de 2026, en parte porque las redes fraccionan los envíos y trasbordan en alta mar.",
+   "fuentes": [
+    {
+     "titulo": "VRT: Drugs Antwerpen, FGP waarschuwt voor intenser geweld (8 ene 2026)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/01/08/drugs-antwerpen-fgp-politie-ai-cocaine-haven-yve-driesen/"
+    },
+    {
+     "titulo": "VRT: Douanecijfers drugs in de havens (14 jul 2026)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/07/14/douane-cijfers-drugs-havens/"
+    }
+   ]
+  },
+  {
+   "id": "amberes-norte",
+   "nombre": "Amberes-Norte (Seefhoek y Amandus-Atheneum)",
+   "faccion": "mocro-maffia",
+   "estado": "disputada",
+   "geometria": "osm: Antwerpen-Noord",
+   "cifra": "dos explosiones en una noche (sep 2026)",
+   "texto": "En septiembre de 2026 dos explosiones alcanzaron viviendas de la Hollandstraat y la Osystraat; la investigación las vincula al robo de 800 kg de cocaína a una red rival. Es uno de los barrios más afectados por la violencia del narcotráfico en la ciudad.",
+   "fuentes": [
+    {
+     "titulo": "Brussels Times: Explosions in Antwerp tied to hijacked drug deal (23 sep 2026)",
+     "url": "https://www.brusselstimes.com/2329706/explosions-in-antwerp-tied-to-hijacked-drug-deal"
+    }
+   ]
+  },
+  {
+   "id": "borgerhout-deurne",
+   "nombre": "Borgerhout y Deurne (Amberes)",
+   "faccion": "mocro-maffia",
+   "estado": "disputada",
+   "geometria": "osm: Borgerhout, Antwerpen; osm: Deurne, Antwerpen",
+   "cifra": "45 nuevas investigaciones por violencia del narcotráfico en Amberes en 2025",
+   "texto": "Distritos golpeados de forma recurrente por explosiones y ataques contra viviendas ligados a deudas y venganzas entre redes, como los dos atentados contra la misma casa de Deurne en abril de 2025. La policía judicial advierte de que la violencia se intensifica y se encarga cada vez más a menores.",
+   "fuentes": [
+    {
+     "titulo": "Brussels Times: Explosion damages home in Deurne, two suspects arrested (27 abr 2025)",
+     "url": "https://www.brusselstimes.com/belgium/1553006/explosion-damages-home-in-deurne-two-suspects-arrested/"
+    },
+    {
+     "titulo": "VRT: Drugs Antwerpen, FGP waarschuwt voor intenser geweld (8 ene 2026)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/01/08/drugs-antwerpen-fgp-politie-ai-cocaine-haven-yve-driesen/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Las zonas marcan barrios y puntos de venta donde la prensa sitúa a redes concretas o sus enfrentamientos de 2023-2026; son zonas de influencia, no territorios cerrados, y la mayoría de los vecinos son ajenos al tráfico. Los puntos (círculos) se usan donde OpenStreetMap no tiene el contorno del barrio; en Amberes la violencia es sobre todo de ajustes de cuentas, no de control de calles.",
+ "fuentes_zonas": [
+  {
+   "titulo": "VRT: 150 fusillades et 22 explosions à Bruxelles en un an (28 ago 2026)",
+   "url": "https://www.vrt.be/vrtnws/fr/2026/08/28/150-fusillades-et-22-explosions-a-bruxelles-en-un-an-le-resul/"
+  },
+  {
+   "titulo": "Brussels Times: Gun violence escalates in Brussels again: What's happening? (25 ago 2026)",
+   "url": "https://www.brusselstimes.com/2285408/gun-violence-escalates-in-brussels-again-whats-happening"
+  },
+  {
+   "titulo": "VRT: Douane onderschepte vorig jaar 55 ton cocaïne in Antwerpse haven (21 ene 2026)",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/01/21/douane-onderschepte-vorig-jaar-55-ton-cocaine-in-antwerpse-haven/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

@@ -898,26 +898,44 @@
     ],
     "encuadre": [
       11.5,
-      57.42,
+      55.4,
       18.67,
       60.11
     ],
     "intensidad": "media",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "Guerra de bandas por el narcotráfico, con tiroteos y explosiones. Ha bajado desde el pico de 2022 pero sigue siendo de las peores de Europa: en tres años han muerto 23 transeúntes. Las redes Foxtrot y Rumba, dirigidas desde el extranjero, reclutan a menores como sicarios.",
+    "resumen": "La violencia de bandas cae con fuerza: en el primer semestre de 2026 Suecia registró 39 tiroteos y 8 muertos, frente a 86 y 27 en el mismo periodo de 2025, y Gotemburgo cumplió en septiembre un año sin asesinatos por arma de fuego en el entorno criminal. La policía advierte de que el nivel de conflicto sigue alto: Foxtrot, debilitada y con su líder Rawa Majid en Irán, sigue encargando ataques, y Dalen y decenas de redes de barrio reclutan a menores como sicarios.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Foxtrot, Rumba, Dalen y redes de Gotemburgo",
+        "id": "foxtrot",
+        "nombre": "Foxtrot (y su escisión Rumba)",
         "color": "#c0485a"
+      },
+      {
+        "id": "dalen",
+        "nombre": "Red Dalen",
+        "color": "#e07b39"
+      },
+      {
+        "id": "redes-locales",
+        "nombre": "Redes locales (Shottaz, Dödspatrullen, Södertälje, Biskopsgården...)",
+        "color": "#8e44ad"
       }
     ],
     "terminos": "(Sweden OR Suecia) (shooting OR explosion OR gang OR tiroteo OR bandas)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "Euronews, 4 may 2026",
+        "titulo": "Polisen: Los tiroteos, en niveles históricamente bajos (jul 2026)",
+        "url": "https://polisen.se/aktuellt/nyheter/nationell/2026/juli/skjutningarna-pa-historiskt-laga-nivaer/"
+      },
+      {
+        "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
+        "url": "https://www.svt.se/special/gangen-i-stockholm/"
+      },
+      {
+        "titulo": "Euronews: Más de 20 transeúntes muertos en tiroteos de bandas en tres años (4 may 2026)",
         "url": "https://www.euronews.com/2026/05/04/more-than-20-bystanders-killed-in-sweden-gangland-shootings-in-three-years-police-say"
       },
       {
@@ -925,7 +943,7 @@
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Barrios donde SVT, TV4 y la policía sitúan la base o los ataques de cada red; las redes suecas no controlan territorios cerrados y son zonas de influencia. Los círculos marcan barrios que OpenStreetMap solo tiene como punto."
   },
   {
     "id": "belgica",
@@ -946,31 +964,55 @@
     "intensidad": "media",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "Bruselas vive en 2026 una guerra territorial entre bandas de la droga: más de 150 tiroteos y 22 explosiones en un año. Amberes, puerta de entrada de la cocaína en Europa, sufre ataques con granadas ligados a la Mocro Maffia y a redes albanesas.",
+    "resumen": "Bruselas va camino de un año récord de tiroteos ligados al narcotráfico (57 entre enero y julio de 2026, frente a 101 en todo 2025), con focos en Anderlecht, Saint-Gilles y Molenbeek; según la fiscalía, varios cabecillas dirigen sus redes desde Marruecos o desde prisión. En noviembre comenzó el juicio contra 46 presuntos miembros de la red del Peterbos, la mayor de la capital. Amberes, principal puerta de la cocaína en Europa (55 toneladas incautadas en 2025), sigue sufriendo explosiones y secuestros entre redes rivales, aunque las incautaciones cayeron con fuerza en el primer semestre de 2026.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Mocro Maffia, clanes albaneses y bandas de barrio",
+        "id": "peterbos",
+        "nombre": "Red del Peterbos",
         "color": "#c0485a"
+      },
+      {
+        "id": "clemenceau-aumale",
+        "nombre": "Redes rivales de Clemenceau y Aumale",
+        "color": "#e07b39"
+      },
+      {
+        "id": "saint-gilles",
+        "nombre": "Familias del narcotráfico de Saint-Gilles",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "otras-bruselas",
+        "nombre": "Otras redes de barrio de Bruselas (Marolles, Molenbeek)",
+        "color": "#2a9d8f"
+      },
+      {
+        "id": "mocro-maffia",
+        "nombre": "Bandas rivales de la cocaína de Amberes",
+        "color": "#d4a017"
       }
     ],
     "terminos": "(Brussels OR Bruselas OR Antwerp OR Amberes) (shooting OR tiroteo OR drugs OR narcotráfico)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "Euronews, 28 ago 2026",
-        "url": "https://www.euronews.com/my-europe/2026/08/28/brussels-chief-prosecutor-calls-for-drugs-gangs-crackdown-after-spate-of-shootings"
+        "titulo": "VRT: 150 fusillades et 22 explosions à Bruxelles en un an (28 ago 2026)",
+        "url": "https://www.vrt.be/vrtnws/fr/2026/08/28/150-fusillades-et-22-explosions-a-bruxelles-en-un-an-le-resul/"
       },
       {
-        "titulo": "VRT, 28 ago 2026",
-        "url": "https://www.vrt.be/vrtnws/fr/2026/08/28/150-fusillades-et-22-explosions-a-bruxelles-en-un-an-le-resul/"
+        "titulo": "Brussels Times: Gun violence escalates in Brussels again: What's happening? (25 ago 2026)",
+        "url": "https://www.brusselstimes.com/2285408/gun-violence-escalates-in-brussels-again-whats-happening"
+      },
+      {
+        "titulo": "VRT: Douane onderschepte vorig jaar 55 ton cocaïne in Antwerpse haven (21 ene 2026)",
+        "url": "https://www.vrt.be/vrtnws/nl/2026/01/21/douane-onderschepte-vorig-jaar-55-ton-cocaine-in-antwerpse-haven/"
       },
       {
         "titulo": "Límites: OpenStreetMap",
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Las zonas marcan barrios y puntos de venta donde la prensa sitúa a redes concretas o sus enfrentamientos de 2023-2026; son zonas de influencia, no territorios cerrados, y la mayoría de los vecinos son ajenos al tráfico. Los puntos (círculos) se usan donde OpenStreetMap no tiene el contorno del barrio; en Amberes la violencia es sobre todo de ajustes de cuentas, no de control de calles."
   },
   {
     "id": "paisesbajos",
@@ -983,7 +1025,7 @@
       52.14
     ],
     "encuadre": [
-      4.05,
+      3.95,
       51.65,
       5.35,
       52.64
@@ -991,17 +1033,45 @@
     "intensidad": "media",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "1.525 ataques con explosivos en 2025, muchos por deudas y venganzas del narcotráfico que entra por el puerto de Róterdam. En 2026 bajan por primera vez en años, pero la violencia por encargo se extiende por todo el país.",
+    "resumen": "Los ataques con explosivos bajan por segundo año (581 en el primer semestre de 2026, 124 menos que un año antes), pero siguen siendo el principal instrumento de deudas y venganzas del narcotráfico, ejecutados sobre todo por jóvenes contratados. Róterdam registró 168 explosiones en 2025 y mantiene zonas de registro preventivo en el sur; en Ámsterdam preocupan los grupos juveniles armados de Nieuw-West y Zuidoost. Las incautaciones de cocaína en el puerto de Róterdam se redujeron a la mitad en 2025, en parte porque las redes desvían los envíos a otros puertos.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Mocro Maffia y redes de violencia por encargo",
+        "id": "redes-puerto",
+        "nombre": "Redes de la cocaína del puerto (Mocro Maffia y aliados)",
         "color": "#c0485a"
+      },
+      {
+        "id": "violencia-encargo",
+        "nombre": "Violencia por encargo ligada al narcotráfico",
+        "color": "#e07b39"
+      },
+      {
+        "id": "bvl",
+        "nombre": "Grupo juvenil BVL (Slotermeer)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "osd",
+        "nombre": "Grupo juvenil OSD (Osdorp)",
+        "color": "#2a9d8f"
+      },
+      {
+        "id": "grupos-zuidoost",
+        "nombre": "Grupos juveniles armados de Zuidoost",
+        "color": "#d4a017"
       }
     ],
     "terminos": "(Netherlands OR Holanda OR Amsterdam OR Rotterdam) (explosion OR shooting OR gang OR explosión)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
+      {
+        "titulo": "OM: Landelijk aantal aanslagen met explosieven blijft afnemen (22 jul 2026)",
+        "url": "https://www.om.nl/actueel/nieuws/2026/07/22/landelijk-aantal-aanslagen-met-explosieven-blijft-afnemen"
+      },
+      {
+        "titulo": "NL Times: Explosions rise in Rotterdam, shootings drop 20%, mayor says (13 abr 2026)",
+        "url": "https://nltimes.nl/2026/04/13/explosions-rise-rotterdam-shootings-drop-20-mayor-says"
+      },
       {
         "titulo": "NL Times, 22 jul 2026",
         "url": "https://nltimes.nl/2026/07/22/fewer-explosive-attacks-first-half-2026-years-increase"
@@ -1011,7 +1081,7 @@
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "En Países Bajos la violencia ligada al narcotráfico rara vez se traduce en control de calles: las zonas marcan dónde se concentran explosiones, tiroteos y grupos señalados por la policía en 2025-2026, no territorios de una banda. Osdorp, Slotermeer y Zuidoost se dibujan como círculos porque OpenStreetMap no tiene su contorno."
   },
   {
     "id": "marsella",
@@ -1032,27 +1102,40 @@
     "intensidad": "media",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "La DZ Mafia domina el narcotráfico de los barrios del norte tras imponerse al clan Yoda. En 2026 siguen los «narcomicidios»; el asesinato de Mehdi Kessaci en abril, hermano de un activista antinarco, conmocionó a Francia.",
+    "resumen": "La DZ Mafia, nacida en las cités de los distritos 14.º y 15.º, se ha impuesto en el narcotráfico de los barrios del norte tras derrotar al clan Yoda en la guerra de 2023. Los «narcomicidios» han caído de 49 en 2023 a 16 en 2025 y 5 hasta octubre de 2026, que la fiscalía atribuye a esa hegemonía y a la presión judicial (operación Octopus en marzo, detención de Mehdi Laribi en Argelia en julio). El 3.er distrito sigue siendo un foco de resistencia de la red de los «Blacks»; el asesinato de Mehdi Kessaci en noviembre de 2025, hermano de un activista antinarco, conmocionó a Francia.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: DZ Mafia y restos del clan Yoda",
-        "color": "#c0485a"
+        "id": "dz-mafia",
+        "nombre": "DZ Mafia",
+        "color": "#d1495b"
+      },
+      {
+        "id": "blacks",
+        "nombre": "Red de los «Blacks» (Félix-Pyat)",
+        "color": "#e09f3e"
       }
     ],
     "terminos": "(Marseille OR Marsella) (shooting OR narcotrafic OR drug OR tiroteo)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "Made in Marseille",
-        "url": "https://madeinmarseille.net/politique/191603-marseille-etat-defend-bilan-narcotrafic-meurtre-mehdi-kessaci/"
+        "titulo": "AFP/La Gazette France: Narcoviolences à Marseille, accalmie avec une DZ Mafia quasi hégémonique (16 oct 2026)",
+        "url": "https://www.lagazettefrance.fr/article/narcoviolences-a-marseille-accalmie-avec-une-dz-mafia-quasi-hegemonique"
+      },
+      {
+        "titulo": "Gendarmerie nationale: Opération Octopus, nouveau coup de filet contre la DZ Mafia (2026)",
+        "url": "https://www.gendarmerie.interieur.gouv.fr/gendinfo/criminalite-organisee-et-enquetes/2026/operation-octopus-nouveau-coup-de-filet-contre-la-dz-mafia"
+      },
+      {
+        "titulo": "Europe 1: Mort de Mehdi Kessaci, six personnes mises en examen et écrouées",
+        "url": "https://www.europe1.fr/police-justice/mort-de-mehdi-kessaci-six-personnes-mises-en-examen-et-ecrouees-918403"
       },
       {
         "titulo": "Límites: OpenStreetMap",
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Cada zona es una cité o barrio donde la prensa sitúa puntos de venta de una red concreta; marcan zonas de influencia del tráfico, no territorios cerrados, y la mayoría de sus vecinos son ajenos a él. La DZ Mafia opera además en otras cités del norte (Castellas, Kalliste, La Busserine) que no se dibujan por falta de fuentes recientes precisas."
   },
   {
     "id": "napoles",
@@ -1073,27 +1156,51 @@
     "intensidad": "media",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "Guerras de barrio entre clanes de la Camorra en Ponticelli, Miano, Piscinola y el norte de la ciudad, y auge de bandas armadas de menores. En 2026 hubo varios asesinatos, entre ellos el del jefe Raffaele Afeltra en agosto.",
+    "resumen": "La Camorra sigue dividida en dos grandes bloques, la Alianza de Secondigliano (Licciardi, Contini, Mallardo) y el clan Mazzarella, con clanes autónomos en la periferia este, el norte y la provincia. En 2026 hubo detenciones de peso, como la del jefe Roberto Mazzarella en abril, y violencia en Scampia, Secondigliano y Ponticelli. En los montes Lattari, el asesinato del jefe Raffaele Afeltra en agosto y otro homicidio en octubre en Pimonte hacen temer una guerra interna.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Clanes Aprea, De Micco, Mazzarella, Contini, Moccia y Licciardi",
-        "color": "#c0485a"
+        "id": "alleanza",
+        "nombre": "Alianza de Secondigliano (Licciardi, Contini, Mallardo)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "mazzarella",
+        "nombre": "Clan Mazzarella y aliados",
+        "color": "#c0392b"
+      },
+      {
+        "id": "de-micco",
+        "nombre": "Clan De Micco-De Martino",
+        "color": "#16a085"
+      },
+      {
+        "id": "amato-pagano",
+        "nombre": "Clan Amato-Pagano («escisionistas»)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "provincia",
+        "nombre": "Otros clanes de la provincia (Moccia, Afeltra-Di Martino)",
+        "color": "#e67e22"
       }
     ],
     "terminos": "(Naples OR Nápoles OR Napoli) (Camorra OR shooting OR clan OR agguato)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "LaPresse, 30 ago 2026",
-        "url": "https://www.lapresse.it/cronaca/2026/08/30/camorra-ucciso-nel-napoletano-il-boss-raffaele-afeltra-indagini-in-corso/"
+        "titulo": "Antimafia Duemila: La DIA, camorra cada vez más empresarial (informe del 2.º semestre de 2025) (8 dic 2026)",
+        "url": "https://antimafiaduemila.com/home/mafie-news/camorra/dia-camorra-sempre-piu-imprenditoriale-affari-politica-alleanze-mafiose.html"
+      },
+      {
+        "titulo": "Fanpage: El nuevo mapa de la Camorra de Nápoles en 2024",
+        "url": "https://www.fanpage.it/napoli/nuova-mappa-camorra-napoli-2024/"
       },
       {
         "titulo": "Límites: OpenStreetMap",
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Los barrios de la ciudad de Nápoles no tienen límites en OpenStreetMap, por lo que se dibujan como círculos aproximados alrededor de su centro; los municipios de la provincia usan su término municipal entero. El color indica el clan dominante según la prensa y la DIA, no un control total del territorio."
   },
   {
     "id": "balcanes",
@@ -1115,19 +1222,32 @@
     "intensidad": "baja",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "Guerra entre los clanes Škaljari y Kavač, de Kotor, con al menos 70 muertos en una década y ataques por toda Europa. Ligados a la cocaína y a ultras del fútbol serbios; en julio de 2026 el jefe del Kavač fue condenado a 40 años en rebeldía.",
+    "resumen": "Los clanes Škaljari y Kavač, nacidos en dos aldeas de Kotor, se disputan desde 2014 el tráfico de cocaína en una guerra con al menos 70 muertos en Montenegro, Serbia y el resto de Europa. Entre agosto y octubre de 2025 una nueva ola de ataques en Kotor, Budva y Cetinje mató a varios miembros del Škaljari, hoy fragmentado en células. En julio de 2026 el jefe del Kavač, Radoje Zvicer, fue condenado en rebeldía a 40 años y en septiembre la fiscalía acusó a ocho miembros del Škaljari de seis asesinatos.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Clanes Škaljari y Kavač, «Balkan Cartel»",
-        "color": "#c0485a"
+        "id": "skaljari",
+        "nombre": "Clan Škaljari",
+        "color": "#e07b39"
+      },
+      {
+        "id": "kavac",
+        "nombre": "Clan Kavač y grupo de Belivuk",
+        "color": "#9b3fb5"
       }
     ],
     "terminos": "(Montenegro OR Serbia OR Belgrade) (clan OR Kavac OR Skaljari OR mafia)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "OCCRP",
+        "titulo": "BBC News en serbio (Danas): Brutal conflicto entre los clanes Škaljari y Kavač, Zvicer condenado a 40 años (24 jul 2026)",
+        "url": "https://www.danas.rs/bbc-news-serbian/brutalni-sukob-skaljarskog-i-kavackog-klana-zvicer-u-bekstvu-osudjen-na-40-godina/"
+      },
+      {
+        "titulo": "Vreme: Tras 70 asesinatos, ¿dónde están hoy los clanes Škaljari y Kavač? (2 sep 2026)",
+        "url": "https://vreme.com/en/vreme/crna-gora-skaljarski-i-kavacki-klan-mafija/"
+      },
+      {
+        "titulo": "OCCRP: Montenegro condena a 40 años al jefe prófugo del clan Kavač",
         "url": "https://www.occrp.org/en/news/montenegrin-court-sentences-fugitive-kavac-clan-boss-to-40-years-in-prison"
       },
       {
@@ -1135,7 +1255,7 @@
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Las zonas marcan las localidades donde la prensa y la fiscalía sitúan las bases o los ataques de cada clan; en Montenegro se usa el casco urbano, no todo el municipio. Los clanes actúan también en Serbia y en el resto de Europa, sin un territorio que se pueda dibujar."
   },
   {
     "id": "costadelsol",
@@ -1148,39 +1268,59 @@
       36.34
     ],
     "encuadre": [
-      -5.9,
+      -7.5,
       35.82,
       -4.1,
-      36.9
+      37.3
     ],
     "intensidad": "media",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "En 2026 se dispara la violencia armada entre bandas en la Costa del Sol: tiroteos en Marbella, Estepona y Málaga, granadas y sicarios menores de edad. En el Campo de Gibraltar y Huelva, las narcolanchas de hachís llegan a disparar contra la Guardia Civil.",
+    "resumen": "En la Costa del Sol conviven redes de medio mundo y en 2026 los tiroteos se han trasladado a Marbella, Estepona y Málaga capital, con la guerra entre las bandas turcas Daltons y Casper, choques entre redes neerlandesas y sicarios con granadas. La Policía suma 1.619 detenidos en dos años y medio de Plan Costa del Sol. En el Campo de Gibraltar, el Guadalquivir y Huelva, las narcolanchas de hachís y cocaína llegan a disparar contra la Guardia Civil, como en agosto de 2026.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Mocro Maffia, Balkan Cartel, Kinahan y clanes de narcolanchas",
+        "id": "norte-europa",
+        "nombre": "Redes del norte de Europa (neerlandesas, escandinavas, británicas)",
+        "color": "#e07b39"
+      },
+      {
+        "id": "turcas",
+        "nombre": "Bandas turcas (Daltons y Casper)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "bandas-locales",
+        "nombre": "Bandas españolas de la Costa del Sol",
         "color": "#c0485a"
+      },
+      {
+        "id": "clanes-estrecho",
+        "nombre": "Clanes del Campo de Gibraltar (Risitas y otros)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "narcolanchas",
+        "nombre": "Redes de narcolanchas (Guadalquivir, Cádiz y Huelva)",
+        "color": "#2e8b57"
       }
     ],
     "terminos": "(\"Costa del Sol\" OR Marbella OR \"Campo de Gibraltar\" OR narcolancha) (tiroteo OR shooting OR narco)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "The Olive Press, 10 sep 2026",
-        "url": "https://www.theolivepress.es/spain-news/2026/09/10/marbella-broad-daylight-shooting-was-clash-between-narco-gangs/"
+        "titulo": "Euronews: Armas y nuevas rutas, la transformación del narco en Andalucía (23 ago 2026)",
+        "url": "https://es.euronews.com/my-europe/2026/08/23/armas-y-nuevas-rutas-la-transformacion-del-narco-en-andalucia"
       },
       {
-        "titulo": "Euronews, 23 ago 2026",
-        "url": "https://es.euronews.com/my-europe/2026/08/23/armas-y-nuevas-rutas-la-transformacion-del-narco-en-andalucia"
+        "titulo": "El Español: La Policía hace balance del Plan Costa del Sol (5 oct 2026)",
+        "url": "https://www.elespanol.com/malaga/20261005/policia-saca-pecho-plan-costa-sol-detenidos-anos-medio-millones-euros-incautados/1003744409548_0.html"
       },
       {
         "titulo": "Límites: OpenStreetMap",
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Municipios, barrios y tramos de costa o de río donde la Policía, la Guardia Civil y la prensa sitúan tiroteos u operaciones contra cada tipo de grupo; son zonas de influencia y de actividad, no territorios controlados. Los círculos marcan barrios o puertos que OpenStreetMap solo tiene como punto."
   },
   {
     "id": "berlin",
@@ -1201,19 +1341,33 @@
     "intensidad": "baja",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "Aumentan los tiroteos en Neukölln, Kreuzberg y Wedding, atribuidos a clanes y bandas rivales. La policía ha creado unidades especiales y ha hecho grandes redadas en 2026.",
+    "resumen": "Berlín vive una ola de disparos sin precedentes: 1.119 casos de disparos y amenazas con armas de fuego en 2025 y 585 en el primer semestre de 2026. La mayoría se atribuye a extorsiones contra negocios ordenadas desde Turquía por bandas como los Daltons; en paralelo siguen las disputas entre clanes en Neukölln y Kreuzberg. La unidad policial Ferrum, creada en noviembre de 2025, suma 288 detenidos y 73 armas incautadas en su primer año.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Clanes árabe-libaneses, bandas turcas y redes euroasiáticas",
+        "id": "clanes",
+        "nombre": "Clanes de origen árabe-libanés (Remmo, Abou-Chaker, Al-Zein)",
         "color": "#c0485a"
+      },
+      {
+        "id": "extorsion",
+        "nombre": "Daltons y redes turcas de extorsión",
+        "color": "#e07b39"
+      },
+      {
+        "id": "venta-callejera",
+        "nombre": "Redes de venta callejera de droga",
+        "color": "#8e44ad"
       }
     ],
     "terminos": "(Berlin OR Berlín) (shooting OR clan OR Schüsse OR tiroteo)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "Global Initiative",
+        "titulo": "Volksstimme (dpa): Un año de Ferrum, miles de controles y 73 armas (13 nov 2026)",
+        "url": "https://www.volksstimme.de/panorama/ein-jahr-ferrum-tausende-kontrollen-und-73-waffen-4355757"
+      },
+      {
+        "titulo": "Global Initiative: Berlín y el aumento de la violencia criminal (2 abr 2026)",
         "url": "https://globalinitiative.net/analysis/berlin-europe-trend-rising-criminal-violence/"
       },
       {
@@ -1221,7 +1375,7 @@
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Calles y barrios donde la prensa y la policía sitúan disparos o mercados de droga de cada tipo de grupo; ningún grupo controla un barrio entero, son zonas de influencia. Los círculos marcan tramos de calle."
   },
   {
     "id": "dublin",
@@ -1237,31 +1391,45 @@
       -6.7,
       53.09,
       -5.84,
-      53.61
+      53.75
     ],
     "intensidad": "baja",
     "region": "europa",
     "tipo": "crimen",
-    "resumen": "La enemistad entre los Kinahan y los Hutch suma al menos 18 asesinatos desde 2015. En agosto de 2026 Daniel Kinahan fue extraditado a Irlanda desde los Emiratos; la violencia en la calle es baja pero hay riesgo de represalias.",
+    "resumen": "Daniel Kinahan fue detenido en Dubái en abril de 2026 y extraditado a Irlanda en agosto, acusado de dirigir una organización criminal; su lugarteniente Seán McGovern fue condenado a 24 años en junio. La enemistad entre los Kinahan y los Hutch suma 18 muertos desde 2015, pero hoy la violencia en la calle la protagonizan feudos locales entre bandas jóvenes de droga en el suroeste de Dublín, Finglas o Drogheda.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Zona de actividad: Cártel Kinahan y banda Hutch",
+        "id": "kinahan",
+        "nombre": "Cártel Kinahan",
         "color": "#c0485a"
+      },
+      {
+        "id": "hutch",
+        "nombre": "Banda Hutch",
+        "color": "#2e8b57"
+      },
+      {
+        "id": "bandas-locales",
+        "nombre": "Bandas locales de droga",
+        "color": "#e07b39"
       }
     ],
     "terminos": "(Dublin OR Dublín) (Kinahan OR Hutch OR gangland OR shooting)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
-        "titulo": "Al Jazeera, 9 ago 2026",
-        "url": "https://www.aljazeera.com/news/2026/8/9/uae-extradites-alleged-international-crime-boss-daniel-kinahan-to-ireland"
+        "titulo": "Irish Times: Las nuevas guerras de bandas de Dublín (11 may 2024)",
+        "url": "https://www.irishtimes.com/crime-law/2024/05/11/dublins-new-gangland-feuds-why-drimnagh-killing-has-led-to-heightened-garda-concerns"
+      },
+      {
+        "titulo": "Irish Times: El caso contra Daniel Kinahan incluirá asesinatos del feudo (23 abr 2026)",
+        "url": "https://www.irishtimes.com/crime-law/2026/04/23/case-against-daniel-kinahan-to-include-attempted-gerry-hutch-killing-and-feud-murders/"
       },
       {
         "titulo": "Límites: OpenStreetMap",
         "url": "https://www.openstreetmap.org/copyright"
       }
     ],
-    "nota_zonas": "Crimen organizado, no guerra: la zona marca los barrios y municipios donde se concentran los tiroteos y ataques, no un territorio controlado."
+    "nota_zonas": "Barrios de origen de los Kinahan y los Hutch y zonas de los feudos locales activos según la Garda y la prensa irlandesa; son zonas de influencia, no territorios controlados. Drogheda queda a 45 km al norte de Dublín."
   }
 ]

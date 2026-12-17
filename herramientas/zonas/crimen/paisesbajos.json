@@ -1,0 +1,151 @@
+{
+ "id": "paisesbajos",
+ "nombre": "Mocro Maffia en Países Bajos",
+ "nuevo": false,
+ "paises": [
+  "Países Bajos"
+ ],
+ "centro": [
+  4.69,
+  52.14
+ ],
+ "encuadre": [
+  3.95,
+  51.65,
+  5.35,
+  52.64
+ ],
+ "intensidad": "media",
+ "resumen": "Los ataques con explosivos bajan por segundo año (581 en el primer semestre de 2026, 124 menos que un año antes), pero siguen siendo el principal instrumento de deudas y venganzas del narcotráfico, ejecutados sobre todo por jóvenes contratados. Róterdam registró 168 explosiones en 2025 y mantiene zonas de registro preventivo en el sur; en Ámsterdam preocupan los grupos juveniles armados de Nieuw-West y Zuidoost. Las incautaciones de cocaína en el puerto de Róterdam se redujeron a la mitad en 2025, en parte porque las redes desvían los envíos a otros puertos.",
+ "facciones": [
+  {
+   "id": "redes-puerto",
+   "nombre": "Redes de la cocaína del puerto (Mocro Maffia y aliados)",
+   "color": "#c0485a"
+  },
+  {
+   "id": "violencia-encargo",
+   "nombre": "Violencia por encargo ligada al narcotráfico",
+   "color": "#e07b39"
+  },
+  {
+   "id": "bvl",
+   "nombre": "Grupo juvenil BVL (Slotermeer)",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "osd",
+   "nombre": "Grupo juvenil OSD (Osdorp)",
+   "color": "#2a9d8f"
+  },
+  {
+   "id": "grupos-zuidoost",
+   "nombre": "Grupos juveniles armados de Zuidoost",
+   "color": "#d4a017"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "puerto-rotterdam",
+   "nombre": "Puerto de Róterdam (Maasvlakte)",
+   "faccion": "redes-puerto",
+   "estado": "disputada",
+   "geometria": "osm: Maasvlakte, Rotterdam",
+   "cifra": "11.466 kg de cocaína incautados en 2025 (25.900 en 2024)",
+   "texto": "Principal puerto de entrada de la cocaína sudamericana en Países Bajos y base de las redes de la llamada Mocro Maffia y sus aliados, que recurren a trabajadores corruptos y a «extractores» para sacar la droga de los contenedores. Las incautaciones cayeron a menos de la mitad en 2025 mientras se disparaban las de cannabis.",
+   "fuentes": [
+    {
+     "titulo": "OM: 2025 minder kilo's cocaïne onderschept in Rotterdam en Vlissingen (13 feb 2026)",
+     "url": "https://www.om.nl/actueel/nieuws/2026/02/13/2025-minder-kilos-cocaine-onderschept-in-rotterdam-en-vlissingen"
+    }
+   ]
+  },
+  {
+   "id": "rotterdam-sur",
+   "nombre": "Róterdam-Sur: Charlois y Feijenoord",
+   "faccion": "violencia-encargo",
+   "estado": "disputada",
+   "geometria": "osm: Charlois, Rotterdam; osm: Feijenoord, Rotterdam",
+   "cifra": "168 explosiones en Róterdam en 2025 (151 en 2024)",
+   "texto": "Distritos declarados zona de riesgo para registros preventivos por la acumulación de explosiones contra viviendas y tiroteos (12 explosiones en Charlois entre diciembre de 2024 y abril de 2025). Casi dos tercios de los detenidos por estos ataques en 2025 eran menores, contratados para saldar deudas y conflictos del narcotráfico.",
+   "fuentes": [
+    {
+     "titulo": "NL Times: Explosions rise in Rotterdam, shootings drop 20%, mayor says (13 abr 2026)",
+     "url": "https://nltimes.nl/2026/04/13/explosions-rise-rotterdam-shootings-drop-20-mayor-says"
+    },
+    {
+     "titulo": "Gemeente Rotterdam: Aanwijzingsbesluit veiligheidsrisicogebieden Charlois, Feijenoord en IJsselmonde (jun 2025)",
+     "url": "https://zoek.officielebekendmakingen.nl/gmb-2025-245179.html"
+    }
+   ]
+  },
+  {
+   "id": "osdorp",
+   "nombre": "Osdorp (Ámsterdam Nieuw-West)",
+   "faccion": "osd",
+   "estado": "disputada",
+   "geometria": "punto: 52.3566,4.7992,0.8",
+   "cifra": "unas seis explosiones entre el 20 sep y el 7 oct de 2026",
+   "texto": "Serie de explosiones contra viviendas en otoño de 2026, una de ellas con la pintada «BVL». La policía investiga un posible conflicto entre el grupo juvenil OSD, de Osdorp, y el BVL, de Slotermeer, y ha reforzado las patrullas nocturnas.",
+   "fuentes": [
+    {
+     "titulo": "NH Nieuws: Zorgen na vele explosies in Nieuw-West, mogelijk conflict tussen groepen jongeren (oct 2026)",
+     "url": "https://www.nhnieuws.nl/nieuws/364304/zorgen-na-vele-explosies-in-nieuw-west-mogelijk-conflict-tussen-groepen-jongeren"
+    }
+   ]
+  },
+  {
+   "id": "slotermeer",
+   "nombre": "Slotermeer (Ámsterdam Nieuw-West)",
+   "faccion": "bvl",
+   "estado": "disputada",
+   "geometria": "punto: 52.3780,4.8220,0.7",
+   "cifra": "unos 30 jóvenes vigilados por el municipio (2026)",
+   "texto": "Barrio del grupo juvenil BVL, que toma su nombre de la Burgemeester Van Leeuwenlaan y aparece en las pintadas de los ataques de Osdorp. El municipio ha instalado cámaras en cinco puntos y tiene en el radar a una treintena de jóvenes posiblemente implicados.",
+   "fuentes": [
+    {
+     "titulo": "NH Nieuws: Zorgen na vele explosies in Nieuw-West, mogelijk conflict tussen groepen jongeren (oct 2026)",
+     "url": "https://www.nhnieuws.nl/nieuws/364304/zorgen-na-vele-explosies-in-nieuw-west-mogelijk-conflict-tussen-groepen-jongeren"
+    }
+   ]
+  },
+  {
+   "id": "zuidoost",
+   "nombre": "Ámsterdam Zuidoost: H-buurt y K-buurt",
+   "faccion": "grupos-zuidoost",
+   "estado": "disputada",
+   "geometria": "punto: 52.3112,4.9566,0.6; punto: 52.3169,4.9800,0.6",
+   "cifra": "18 incidentes con armas de fuego entre junio y agosto de 2026",
+   "texto": "Tras una racha de tiroteos y amenazas con armas, a menudo con menores implicados, el ayuntamiento declaró la H-buurt, la K-buurt y el parque Nelson Mandela zona de registro preventivo en agosto de 2026. En 2025 un chico de 17 años murió tiroteado en Meernhof.",
+   "fuentes": [
+    {
+     "titulo": "DutchNews: Police get stop-and-search powers after shootings in Zuidoost (18 ago 2026)",
+     "url": "https://www.dutchnews.nl/2026/08/police-get-stop-and-search-powers-after-shootings-in-zuidoost/"
+    },
+    {
+     "titulo": "OM: Jeugddetentie en PIJ-maatregel geëist voor doodschieten 17-jarige jongen (19 may 2026)",
+     "url": "https://www.om.nl/actueel/nieuws/2026/05/19/jeugddetentie-en-pij-maatregel-geeist-voor-doodschieten-17-jarige-jongen"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "En Países Bajos la violencia ligada al narcotráfico rara vez se traduce en control de calles: las zonas marcan dónde se concentran explosiones, tiroteos y grupos señalados por la policía en 2025-2026, no territorios de una banda. Osdorp, Slotermeer y Zuidoost se dibujan como círculos porque OpenStreetMap no tiene su contorno.",
+ "fuentes_zonas": [
+  {
+   "titulo": "OM: Landelijk aantal aanslagen met explosieven blijft afnemen (22 jul 2026)",
+   "url": "https://www.om.nl/actueel/nieuws/2026/07/22/landelijk-aantal-aanslagen-met-explosieven-blijft-afnemen"
+  },
+  {
+   "titulo": "NL Times: Explosions rise in Rotterdam, shootings drop 20%, mayor says (13 abr 2026)",
+   "url": "https://nltimes.nl/2026/04/13/explosions-rise-rotterdam-shootings-drop-20-mayor-says"
+  },
+  {
+   "titulo": "NL Times, 22 jul 2026",
+   "url": "https://nltimes.nl/2026/07/22/fewer-explosive-attacks-first-half-2026-years-increase"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

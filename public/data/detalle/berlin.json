@@ -1,0 +1,86 @@
+[
+ {
+  "id": "neukolln-sonnenallee",
+  "nombre": "Neukölln norte: Sonnenallee",
+  "cifra": "1 muerto por disparo (7 sept. 2026)",
+  "encuadre": [
+   13.416,
+   52.473,
+   13.45,
+   52.497
+  ],
+  "texto": "Neukölln norte es la principal zona de influencia de los clanes de origen árabe-libanés y mhallami-kurdo en Berlín, y uno de los barrios donde más se dispara. El 7 de septiembre de 2026 un hombre de 27 años murió de un tiro en la cabeza en la Sonnenallee; los dos autores siguen huidos.",
+  "fuentes": [
+   {
+    "titulo": "Berliner Kurier: Serie sangrienta de violencia con armas de fuego (13 sep 2026)",
+    "url": "https://www.berliner-kurier.de/article/schusswaffengewalt-berlin-clan-experte-10376798"
+   },
+   {
+    "titulo": "Global Initiative: Berlín y el aumento de la violencia criminal (2 abr 2026)",
+    "url": "https://globalinitiative.net/analysis/berlin-europe-trend-rising-criminal-violence/"
+   }
+  ]
+ },
+ {
+  "id": "neukolln-hermannstrasse",
+  "nombre": "Neukölln: Hermannstraße",
+  "cifra": "tiroteo contra un café (2 abr. 2026)",
+  "encuadre": [
+   13.41,
+   52.467,
+   13.439,
+   52.487
+  ],
+  "texto": "Eje comercial donde se repiten los disparos contra cafés y locales de dueños de origen turco por negarse a pagar \"protección\". Un joven de 21 años fue detenido en agosto de 2026 por disparar contra la cristalera de un café de la Hermannstraße; la fiscalía lo vincula a una exigencia de dinero por extorsión.",
+  "fuentes": [
+   {
+    "titulo": "Policía de Berlín y fiscalía: Detención tras disparos contra un café (ago 2026)",
+    "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1705410.php"
+   },
+   {
+    "titulo": "ZDFheute: Guerra de bandas en Berlín, asesinato sin fronteras (24 nov 2026)",
+    "url": "https://www.zdfheute.de/panorama/kriminalitaet/frontal-berlin-bandenkrieg-mord-ohne-grenzen-100.html"
+   }
+  ]
+ },
+ {
+  "id": "kreuzberg-urbanstrasse",
+  "nombre": "Kreuzberg: Urbanstraße y Graefekiez",
+  "cifra": "ataque a miembros del clan Remmo (21 may. 2026)",
+  "encuadre": [
+   13.403,
+   52.483,
+   13.429,
+   52.501
+  ],
+  "texto": "En mayo de 2026 un tirador en moto disparó en la Urbanstraße contra un coche en el que, según el Tagesspiegel, viajaban miembros del clan Remmo. Los investigadores no saben si el ataque se debe a disputas entre clanes o a la guerra de extorsiones que sacude la ciudad.",
+  "fuentes": [
+   {
+    "titulo": "Tagesspiegel: Disparos desde una moto contra miembros del clan Remmo en Kreuzberg (21 may 2026)",
+    "url": "https://www.tagesspiegel.de/schusse-vom-motorroller-auf-auto-in-berlin-schutze-feuert-in-kreuzberg-auf-angehorige-des-remmo-clans-15627290.html"
+   }
+  ]
+ },
+ {
+  "id": "gorlitzer-park",
+  "nombre": "Kreuzberg: Görlitzer Park y Wrangelkiez",
+  "cifra": "260 delitos en el parque (mar.-may. 2026)",
+  "encuadre": [
+   13.428,
+   52.49,
+   13.455,
+   52.507
+  ],
+  "texto": "Uno de los principales puntos de venta de droga al aire libre de Berlín, en manos de redes de venta callejera. El Senado cerró el parque de noche desde el 1 de marzo de 2026, pero un tribunal obligó a reabrirlo; en el conjunto del parque y el Wrangelkiez los delitos apenas cambiaron (1.237 entre marzo y mayo, frente a 1.245 un año antes).",
+  "fuentes": [
+   {
+    "titulo": "Entwicklungsstadt: El Görlitzer Park, otra vez abierto de noche: así ha evolucionado la criminalidad",
+    "url": "https://www.entwicklungsstadt.de/goerlitzer-park-wieder-nachts-offen-so-hat-sich-die-kriminalitaet-entwickelt/"
+   },
+   {
+    "titulo": "Senado de Berlín: Görlitzer Park cerrado de noche desde el 1 de marzo (2026)",
+    "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1648032.php"
+   }
+  ]
+ }
+]

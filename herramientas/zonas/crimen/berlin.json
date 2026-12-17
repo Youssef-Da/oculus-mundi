@@ -1,0 +1,126 @@
+{
+ "id": "berlin",
+ "nombre": "Clanes en Berlín",
+ "nuevo": false,
+ "paises": [
+  "Alemania"
+ ],
+ "centro": [
+  13.42,
+  52.5
+ ],
+ "encuadre": [
+  13.02,
+  52.24,
+  13.82,
+  52.76
+ ],
+ "intensidad": "baja",
+ "resumen": "Berlín vive una ola de disparos sin precedentes: 1.119 casos de disparos y amenazas con armas de fuego en 2025 y 585 en el primer semestre de 2026. La mayoría se atribuye a extorsiones contra negocios ordenadas desde Turquía por bandas como los Daltons; en paralelo siguen las disputas entre clanes en Neukölln y Kreuzberg. La unidad policial Ferrum, creada en noviembre de 2025, suma 288 detenidos y 73 armas incautadas en su primer año.",
+ "facciones": [
+  {
+   "id": "clanes",
+   "nombre": "Clanes de origen árabe-libanés (Remmo, Abou-Chaker, Al-Zein)",
+   "color": "#c0485a"
+  },
+  {
+   "id": "extorsion",
+   "nombre": "Daltons y redes turcas de extorsión",
+   "color": "#e07b39"
+  },
+  {
+   "id": "venta-callejera",
+   "nombre": "Redes de venta callejera de droga",
+   "color": "#8e44ad"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "neukolln-sonnenallee",
+   "nombre": "Neukölln norte: Sonnenallee",
+   "faccion": "clanes",
+   "estado": "disputada",
+   "geometria": "punto: 52.4850,13.4330,0.9",
+   "cifra": "1 muerto por disparo (7 sept. 2026)",
+   "texto": "Neukölln norte es la principal zona de influencia de los clanes de origen árabe-libanés y mhallami-kurdo en Berlín, y uno de los barrios donde más se dispara. El 7 de septiembre de 2026 un hombre de 27 años murió de un tiro en la cabeza en la Sonnenallee; los dos autores siguen huidos.",
+   "fuentes": [
+    {
+     "titulo": "Berliner Kurier: Serie sangrienta de violencia con armas de fuego (13 sep 2026)",
+     "url": "https://www.berliner-kurier.de/article/schusswaffengewalt-berlin-clan-experte-10376798"
+    },
+    {
+     "titulo": "Global Initiative: Berlín y el aumento de la violencia criminal (2 abr 2026)",
+     "url": "https://globalinitiative.net/analysis/berlin-europe-trend-rising-criminal-violence/"
+    }
+   ]
+  },
+  {
+   "id": "neukolln-hermannstrasse",
+   "nombre": "Neukölln: Hermannstraße",
+   "faccion": "extorsion",
+   "estado": "disputada",
+   "geometria": "punto: 52.4770,13.4245,0.7",
+   "cifra": "tiroteo contra un café (2 abr. 2026)",
+   "texto": "Eje comercial donde se repiten los disparos contra cafés y locales de dueños de origen turco por negarse a pagar \"protección\". Un joven de 21 años fue detenido en agosto de 2026 por disparar contra la cristalera de un café de la Hermannstraße; la fiscalía lo vincula a una exigencia de dinero por extorsión.",
+   "fuentes": [
+    {
+     "titulo": "Policía de Berlín y fiscalía: Detención tras disparos contra un café (ago 2026)",
+     "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1705410.php"
+    },
+    {
+     "titulo": "ZDFheute: Guerra de bandas en Berlín, asesinato sin fronteras (24 nov 2026)",
+     "url": "https://www.zdfheute.de/panorama/kriminalitaet/frontal-berlin-bandenkrieg-mord-ohne-grenzen-100.html"
+    }
+   ]
+  },
+  {
+   "id": "kreuzberg-urbanstrasse",
+   "nombre": "Kreuzberg: Urbanstraße y Graefekiez",
+   "faccion": "clanes",
+   "estado": "disputada",
+   "geometria": "punto: 52.4920,13.4160,0.6",
+   "cifra": "ataque a miembros del clan Remmo (21 may. 2026)",
+   "texto": "En mayo de 2026 un tirador en moto disparó en la Urbanstraße contra un coche en el que, según el Tagesspiegel, viajaban miembros del clan Remmo. Los investigadores no saben si el ataque se debe a disputas entre clanes o a la guerra de extorsiones que sacude la ciudad.",
+   "fuentes": [
+    {
+     "titulo": "Tagesspiegel: Disparos desde una moto contra miembros del clan Remmo en Kreuzberg (21 may 2026)",
+     "url": "https://www.tagesspiegel.de/schusse-vom-motorroller-auf-auto-in-berlin-schutze-feuert-in-kreuzberg-auf-angehorige-des-remmo-clans-15627290.html"
+    }
+   ]
+  },
+  {
+   "id": "gorlitzer-park",
+   "nombre": "Kreuzberg: Görlitzer Park y Wrangelkiez",
+   "faccion": "venta-callejera",
+   "estado": "control",
+   "geometria": "osm: Görlitzer Park, Berlin; punto: 52.4987,13.4436,0.5",
+   "cifra": "260 delitos en el parque (mar.-may. 2026)",
+   "texto": "Uno de los principales puntos de venta de droga al aire libre de Berlín, en manos de redes de venta callejera. El Senado cerró el parque de noche desde el 1 de marzo de 2026, pero un tribunal obligó a reabrirlo; en el conjunto del parque y el Wrangelkiez los delitos apenas cambiaron (1.237 entre marzo y mayo, frente a 1.245 un año antes).",
+   "fuentes": [
+    {
+     "titulo": "Entwicklungsstadt: El Görlitzer Park, otra vez abierto de noche: así ha evolucionado la criminalidad",
+     "url": "https://www.entwicklungsstadt.de/goerlitzer-park-wieder-nachts-offen-so-hat-sich-die-kriminalitaet-entwickelt/"
+    },
+    {
+     "titulo": "Senado de Berlín: Görlitzer Park cerrado de noche desde el 1 de marzo (2026)",
+     "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1648032.php"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Calles y barrios donde la prensa y la policía sitúan disparos o mercados de droga de cada tipo de grupo; ningún grupo controla un barrio entero, son zonas de influencia. Los círculos marcan tramos de calle.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Volksstimme (dpa): Un año de Ferrum, miles de controles y 73 armas (13 nov 2026)",
+   "url": "https://www.volksstimme.de/panorama/ein-jahr-ferrum-tausende-kontrollen-und-73-waffen-4355757"
+  },
+  {
+   "titulo": "Global Initiative: Berlín y el aumento de la violencia criminal (2 abr 2026)",
+   "url": "https://globalinitiative.net/analysis/berlin-europe-trend-rising-criminal-violence/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "balcanes",
+ "nombre": "Clanes de los Balcanes",
+ "nuevo": false,
+ "paises": [
+  "Montenegro",
+  "Serbia"
+ ],
+ "centro": [
+  19.7,
+  43.61
+ ],
+ "encuadre": [
+  18.2,
+  41.9,
+  20.91,
+  45.11
+ ],
+ "intensidad": "baja",
+ "resumen": "Los clanes Škaljari y Kavač, nacidos en dos aldeas de Kotor, se disputan desde 2014 el tráfico de cocaína en una guerra con al menos 70 muertos en Montenegro, Serbia y el resto de Europa. Entre agosto y octubre de 2025 una nueva ola de ataques en Kotor, Budva y Cetinje mató a varios miembros del Škaljari, hoy fragmentado en células. En julio de 2026 el jefe del Kavač, Radoje Zvicer, fue condenado en rebeldía a 40 años y en septiembre la fiscalía acusó a ocho miembros del Škaljari de seis asesinatos.",
+ "facciones": [
+  {
+   "id": "skaljari",
+   "nombre": "Clan Škaljari",
+   "color": "#e07b39"
+  },
+  {
+   "id": "kavac",
+   "nombre": "Clan Kavač y grupo de Belivuk",
+   "color": "#9b3fb5"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "skaljari",
+   "nombre": "Škaljari (Kotor)",
+   "faccion": "skaljari",
+   "estado": "disputada",
+   "geometria": "osm: Škaljari",
+   "cifra": "1 asesinato en Kotor (29 ago 2025)",
+   "texto": "Barrio de Kotor que da nombre al clan Škaljari. Tras perder casi toda su antigua cúpula, el clan sobrevive como red de células. El 29 de agosto de 2025 un hombre próximo al clan fue asesinado en Zlatne njive, en el mismo municipio.",
+   "fuentes": [
+    {
+     "titulo": "N1: En dos meses, cuatro miembros del clan Škaljari asesinados (6 oct 2025)",
+     "url": "https://n1info.rs/region/za-dva-meseca-ubijena-cetiri-pripadnika-skaljarskog-klana/"
+    },
+    {
+     "titulo": "Vreme: Tras 70 asesinatos, ¿dónde están hoy los clanes Škaljari y Kavač? (2 sep 2026)",
+     "url": "https://vreme.com/en/vreme/crna-gora-skaljarski-i-kavacki-klan-mafija/"
+    }
+   ]
+  },
+  {
+   "id": "kavac",
+   "nombre": "Kavač (Kotor)",
+   "faccion": "kavac",
+   "estado": "control",
+   "geometria": "punto: 42.4168,18.7407,0.8",
+   "cifra": "registro policial de la casa de Zvicer (10 feb 2026)",
+   "texto": "Aldea que da nombre al clan Kavač, hoy el más estructurado de los dos según Vreme. El 10 de febrero de 2026 la policía registró en Kavač una casa vinculada a su jefe prófugo, Radoje Zvicer, y se incautó de coches de lujo y dinero en efectivo. En julio Zvicer fue condenado en rebeldía a 40 años.",
+   "fuentes": [
+    {
+     "titulo": "BBC News en serbio (Danas): Brutal conflicto entre los clanes Škaljari y Kavač, Zvicer condenado a 40 años (24 jul 2026)",
+     "url": "https://www.danas.rs/bbc-news-serbian/brutalni-sukob-skaljarskog-i-kavackog-klana-zvicer-u-bekstvu-osudjen-na-40-godina/"
+    },
+    {
+     "titulo": "European Western Balkans: El Tribunal Superior de Podgorica condena a Zvicer a 40 años (24 jul 2026)",
+     "url": "https://europeanwesternbalkans.com/2026/07/24/the-higher-court-in-podgorica-sentenced-zvicer-to-a-maximum-of-40-years-in-prison-lazovic-to-20-and-milovic-to-19/"
+    },
+    {
+     "titulo": "Vreme: Tras 70 asesinatos, ¿dónde están hoy los clanes Škaljari y Kavač? (2 sep 2026)",
+     "url": "https://vreme.com/en/vreme/crna-gora-skaljarski-i-kavacki-klan-mafija/"
+    }
+   ]
+  },
+  {
+   "id": "budva",
+   "nombre": "Budva",
+   "faccion": "skaljari",
+   "estado": "disputada",
+   "geometria": "osm: Budva, Crna Gora",
+   "cifra": "1 asesinato y 1 intento (ago-oct 2025)",
+   "texto": "La costa de Budva es escenario recurrente de la guerra. En agosto de 2025 fue tiroteado en Budva un hombre de un grupo próximo al Škaljari y en octubre fue asesinado cerca de la playa de Trsteno Boban Sjekloća, señalado por la policía como uno de los líderes del clan. La acusación de septiembre de 2026 incluye asesinatos cometidos en Budva en 2017 y 2019.",
+   "fuentes": [
+    {
+     "titulo": "N1: En dos meses, cuatro miembros del clan Škaljari asesinados (6 oct 2025)",
+     "url": "https://n1info.rs/region/za-dva-meseca-ubijena-cetiri-pripadnika-skaljarskog-klana/"
+    },
+    {
+     "titulo": "N1: Tiroteo en Budva, herido un miembro de un grupo cercano a los Škaljari (ago 2025)",
+     "url": "https://n1info.rs/region/pucnjava-u-budvi-ranjen-marko-ljubisa-kan/"
+    },
+    {
+     "titulo": "Kurir: Miembros del clan Škaljari acusados de seis asesinatos (15 sep 2026)",
+     "url": "https://www.kurir.rs/crna-hronika/10104792/skaljarci-optuzeni-za-sest-likvidacija"
+    }
+   ]
+  },
+  {
+   "id": "cetinje",
+   "nombre": "Cetinje",
+   "faccion": "skaljari",
+   "estado": "disputada",
+   "geometria": "osm: Cetinje, Crna Gora",
+   "cifra": "2 asesinados en Ugnji (24 sep 2025)",
+   "texto": "Vreme vincula a Cetinje varias de las células supervivientes del Škaljari. El 24 de septiembre de 2025 aparecieron dos hombres asesinados en un coche en Ugnji, en la carretera Budva-Cetinje, crimen que la prensa encuadra en la guerra entre clanes.",
+   "fuentes": [
+    {
+     "titulo": "N1: En dos meses, cuatro miembros del clan Škaljari asesinados (6 oct 2025)",
+     "url": "https://n1info.rs/region/za-dva-meseca-ubijena-cetiri-pripadnika-skaljarskog-klana/"
+    },
+    {
+     "titulo": "Vreme: Tras 70 asesinatos, ¿dónde están hoy los clanes Škaljari y Kavač? (2 sep 2026)",
+     "url": "https://vreme.com/en/vreme/crna-gora-skaljarski-i-kavacki-klan-mafija/"
+    }
+   ]
+  },
+  {
+   "id": "podgorica",
+   "nombre": "Podgorica",
+   "faccion": "skaljari",
+   "estado": "disputada",
+   "geometria": "osm: Podgorica, Crna Gora",
+   "cifra": "2 asesinatos (jul 2025); 1 herido (mar 2026)",
+   "texto": "La capital concentra ataques de ambos bandos: en julio de 2025 fueron asesinados un hombre próximo al Škaljari, en la terraza de un bar, y otro ligado al Kavač, ante su casa. En marzo de 2026 resultó herido un presunto miembro del Kavač. Vreme vincula también a Podgorica células del Škaljari.",
+   "fuentes": [
+    {
+     "titulo": "Radio Europa Libre: Asesinatos en Podgorica y guerra de clanes (2025)",
+     "url": "https://www.slobodnaevropa.org/a/ubistva-podgorica-crna-gora-klanovi/33479930.html"
+    },
+    {
+     "titulo": "BBC News en serbio (Danas): Brutal conflicto entre los clanes Škaljari y Kavač, Zvicer condenado a 40 años (24 jul 2026)",
+     "url": "https://www.danas.rs/bbc-news-serbian/brutalni-sukob-skaljarskog-i-kavackog-klana-zvicer-u-bekstvu-osudjen-na-40-godina/"
+    },
+    {
+     "titulo": "Vreme: Tras 70 asesinatos, ¿dónde están hoy los clanes Škaljari y Kavač? (2 sep 2026)",
+     "url": "https://vreme.com/en/vreme/crna-gora-skaljarski-i-kavacki-klan-mafija/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Las zonas marcan las localidades donde la prensa y la fiscalía sitúan las bases o los ataques de cada clan; en Montenegro se usa el casco urbano, no todo el municipio. Los clanes actúan también en Serbia y en el resto de Europa, sin un territorio que se pueda dibujar.",
+ "fuentes_zonas": [
+  {
+   "titulo": "BBC News en serbio (Danas): Brutal conflicto entre los clanes Škaljari y Kavač, Zvicer condenado a 40 años (24 jul 2026)",
+   "url": "https://www.danas.rs/bbc-news-serbian/brutalni-sukob-skaljarskog-i-kavackog-klana-zvicer-u-bekstvu-osudjen-na-40-godina/"
+  },
+  {
+   "titulo": "Vreme: Tras 70 asesinatos, ¿dónde están hoy los clanes Škaljari y Kavač? (2 sep 2026)",
+   "url": "https://vreme.com/en/vreme/crna-gora-skaljarski-i-kavacki-klan-mafija/"
+  },
+  {
+   "titulo": "OCCRP: Montenegro condena a 40 años al jefe prófugo del clan Kavač",
+   "url": "https://www.occrp.org/en/news/montenegrin-court-sentences-fugitive-kavac-clan-boss-to-40-years-in-prison"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

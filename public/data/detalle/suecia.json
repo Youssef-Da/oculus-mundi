@@ -1,0 +1,182 @@
+[
+ {
+  "id": "uppsala-granby",
+  "nombre": "Uppsala: Gränby",
+  "cifra": "cuna de Foxtrot y de Rumba",
+  "encuadre": [
+   17.644,
+   59.864,
+   17.685,
+   59.888
+  ],
+  "texto": "Foxtrot nació en Uppsala alrededor de Rawa Majid. En 2023 la red se partió en dos (la facción de Ismail Abdo, luego llamada Rumba) y la ruptura desató una ola de tiroteos y ataques contra familiares en la ciudad, incluido un asesinato en Gränby. En 2026 la policía y SVT describen a Foxtrot como debilitada pero todavía violenta.",
+  "fuentes": [
+   {
+    "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
+    "url": "https://www.svt.se/special/gangen-i-stockholm/"
+   },
+   {
+    "titulo": "SVT: Así es Foxtrot hoy (24 abr 2026)",
+    "url": "https://www.svt.se/nyheter/inrikes/sa-ser-foxtrot-ut-idag-andremannen-och-livstecknet-fran-rawa-majid"
+   }
+  ]
+ },
+ {
+  "id": "enskededalen-bagarmossen",
+  "nombre": "Estocolmo sur: Enskededalen y Bagarmossen",
+  "cifra": "base de la red Dalen",
+  "encuadre": [
+   18.086,
+   59.266,
+   18.151,
+   59.294
+  ],
+  "texto": "Zona de influencia de la red Dalen, que toma su nombre de Enskededalen y cuyo jefe señalado, Mikael Tenezos, opera desde el extranjero. Desde diciembre de 2022 Dalen está enfrentada a Foxtrot. En octubre de 2026 un hombre murió tiroteado en Bagarmossen; la policía no ha vinculado públicamente el caso a ninguna red.",
+  "fuentes": [
+   {
+    "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
+    "url": "https://www.svt.se/special/gangen-i-stockholm/"
+   },
+   {
+    "titulo": "Polisen: El trabajo tras los dos asesinatos con arma de fuego en el sur de Estocolmo (23 nov 2026)",
+    "url": "https://polisen.se/aktuellt/nyheter/stockholm/2026/november/arbetet-efter-de-tva-skjutvapenmorden-i-sodra-stockholm/"
+   }
+  ]
+ },
+ {
+  "id": "rinkeby",
+  "nombre": "Järva: Rinkeby",
+  "cifra": "unos 10 muertos desde 2015",
+  "encuadre": [
+   17.91,
+   59.377,
+   17.947,
+   59.399
+  ],
+  "texto": "Zona de influencia de Shottaz, enfrentada desde 2015 a Dödspatrullen, de la vecina Tensta, en uno de los conflictos más largos de Suecia. Según SVT, Shottaz usa a chicos jóvenes como vigías para controlar los movimientos de sus rivales en el barrio.",
+  "fuentes": [
+   {
+    "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
+    "url": "https://www.svt.se/special/gangen-i-stockholm/"
+   },
+   {
+    "titulo": "SVT: Redes criminales colocan a chicos jóvenes para vigilar a sus rivales",
+    "url": "https://www.svt.se/nyheter/lokalt/stockholm/kriminella-natverk-placerar-ut-unga-killar-for-att-spana-pa-rivalerna"
+   },
+   {
+    "titulo": "SVT: Juicio por asesinato en Dinamarca vinculado al conflicto de bandas de Estocolmo",
+    "url": "https://www.svt.se/nyheter/inrikes/dansk-mordrattegang-kopplas-till-gangkonflikt-i-stockholm"
+   }
+  ]
+ },
+ {
+  "id": "tensta-hjulsta",
+  "nombre": "Järva: Tensta y Hjulsta",
+  "cifra": "feudo Dödspatrullen–Shottaz",
+  "encuadre": [
+   17.875,
+   59.385,
+   17.92,
+   59.406
+  ],
+  "texto": "Zona de influencia de Dödspatrullen y de su subgrupo de Hjulsta, aliados de la red de Tensta (Headshotligan), según el mapa de SVT. El feudo con Shottaz ha dejado alrededor de diez jóvenes muertos y se ha extendido a Dinamarca.",
+  "fuentes": [
+   {
+    "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
+    "url": "https://www.svt.se/special/gangen-i-stockholm/"
+   },
+   {
+    "titulo": "SVT: Juicio por asesinato en Dinamarca vinculado al conflicto de bandas de Estocolmo",
+    "url": "https://www.svt.se/nyheter/inrikes/dansk-mordrattegang-kopplas-till-gangkonflikt-i-stockholm"
+   }
+  ]
+ },
+ {
+  "id": "varby",
+  "nombre": "Huddinge: Vårby",
+  "cifra": "asesinato en marzo de 2026",
+  "encuadre": [
+   17.86,
+   59.255,
+   17.896,
+   59.277
+  ],
+  "texto": "Territorio histórico de la red de Vårby, fusionada con la de Botkyrka. Según SVT, el número dos de Foxtrot es sospechoso de haber impulsado los asesinatos de marzo de 2026 en Vårby y Malmö; una menor de 15 años está en prisión preventiva como presunta autora material.",
+  "fuentes": [
+   {
+    "titulo": "SVT: Así es Foxtrot hoy (24 abr 2026)",
+    "url": "https://www.svt.se/nyheter/inrikes/sa-ser-foxtrot-ut-idag-andremannen-och-livstecknet-fran-rawa-majid"
+   },
+   {
+    "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
+    "url": "https://www.svt.se/special/gangen-i-stockholm/"
+   }
+  ]
+ },
+ {
+  "id": "sodertalje",
+  "nombre": "Södertälje: Ronna, Saltskog y Hovsjö",
+  "cifra": "2 redes rivales",
+  "encuadre": [
+   17.572,
+   59.168,
+   17.647,
+   59.213
+  ],
+  "texto": "La antigua red de Södertälje se partió en dos bandos que la policía llama ahora Nätverk Södertälje y Nätverk Telge (antes facciones de Ronna y de Saltskog). En julio de 2024 un adolescente fue tiroteado en el centro de Hovsjö; en 2025 hubo condenas por ese ataque y por planear un tiroteo con armas automáticas en el centro.",
+  "fuentes": [
+   {
+    "titulo": "SVT: El mismo piso se usó para un intento de asesinato y un tiroteo planeado (26 feb 2025)",
+    "url": "https://www.svt.se/nyheter/lokalt/sodertalje/samma-tryckarlagenhet-anvandes-vid-mordforsok-och-planerad-skjutning-nu-doms-flera-personer"
+   },
+   {
+    "titulo": "Polisen: Condenas relevantes contra la criminalidad de bandas (17 sep 2026)",
+    "url": "https://polisen.se/aktuellt/nyheter/stockholm/2026/september/domar-av-betydelse-for-arbetet-mot-gangkriminaliteten/"
+   }
+  ]
+ },
+ {
+  "id": "biskopsgarden",
+  "nombre": "Gotemburgo: Biskopsgården (Hisingen)",
+  "cifra": "0 muertos por disparos sept. 2025-sept. 2026",
+  "encuadre": [
+   11.857,
+   57.7,
+   11.901,
+   57.735
+  ],
+  "texto": "Escenario del conflicto entre las redes del norte y del sur de Biskopsgården, y de la escisión de la red del sur en las facciones A y B, ligado a casi la mitad de los asesinatos de la guerra de bandas de Gotemburgo desde 2012. El último asesinato por arma de fuego de la ciudad fue en Hisingen el 9 de septiembre de 2025; desde entonces la policía no ha registrado ninguno.",
+  "fuentes": [
+   {
+    "titulo": "SVT: Este es el conflicto de Södra Biskopsgården",
+    "url": "https://www.svt.se/nyheter/lokalt/vast/det-har-ar-konflikten-i-sodra-biskopsgarden"
+   },
+   {
+    "titulo": "Sweden Herald: Un año sin tiroteos mortales en Gotemburgo (9 sep 2026)",
+    "url": "https://swedenherald.com/article/a-year-without-fatal-shootings-in-gothenburg-police-say"
+   }
+  ]
+ },
+ {
+  "id": "malmo-rosengard",
+  "nombre": "Malmö: Rosengård y Herrgården",
+  "cifra": "1 asesinato (mar. 2026)",
+  "encuadre": [
+   13.033,
+   55.574,
+   13.06,
+   55.597
+  ],
+  "texto": "Zona con varias redes locales de venta de droga. En marzo de 2026 un hombre fue asesinado a tiros en Rosengård; el móvil se vincula a un miembro de una banda con deudas con Foxtrot, cuyo número dos es sospechoso de haber ordenado el crimen.",
+  "fuentes": [
+   {
+    "titulo": "TV4: El asesinato de Malmö, vinculado a un pandillero con deudas con Foxtrot (26 mar 2026)",
+    "url": "https://www.tv4.se/artikel/66odQyt4yU7bDZ21e2j1iR/malmoemordet-kopplas-till-gaengman-med-foxtrotskulder"
+   },
+   {
+    "titulo": "SVT: Así es Foxtrot hoy (24 abr 2026)",
+    "url": "https://www.svt.se/nyheter/inrikes/sa-ser-foxtrot-ut-idag-andremannen-och-livstecknet-fran-rawa-majid"
+   }
+  ]
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "puerto-rotterdam",
+  "nombre": "Puerto de Róterdam (Maasvlakte)",
+  "cifra": "11.466 kg de cocaína incautados en 2025 (25.900 en 2024)",
+  "encuadre": [
+   3.937,
+   51.907,
+   4.117,
+   52.003
+  ],
+  "texto": "Principal puerto de entrada de la cocaína sudamericana en Países Bajos y base de las redes de la llamada Mocro Maffia y sus aliados, que recurren a trabajadores corruptos y a «extractores» para sacar la droga de los contenedores. Las incautaciones cayeron a menos de la mitad en 2025 mientras se disparaban las de cannabis.",
+  "fuentes": [
+   {
+    "titulo": "OM: 2025 minder kilo's cocaïne onderschept in Rotterdam en Vlissingen (13 feb 2026)",
+    "url": "https://www.om.nl/actueel/nieuws/2026/02/13/2025-minder-kilos-cocaine-onderschept-in-rotterdam-en-vlissingen"
+   }
+  ]
+ },
+ {
+  "id": "rotterdam-sur",
+  "nombre": "Róterdam-Sur: Charlois y Feijenoord",
+  "cifra": "168 explosiones en Róterdam en 2025 (151 en 2024)",
+  "encuadre": [
+   4.392,
+   51.858,
+   4.53,
+   51.923
+  ],
+  "texto": "Distritos declarados zona de riesgo para registros preventivos por la acumulación de explosiones contra viviendas y tiroteos (12 explosiones en Charlois entre diciembre de 2024 y abril de 2025). Casi dos tercios de los detenidos por estos ataques en 2025 eran menores, contratados para saldar deudas y conflictos del narcotráfico.",
+  "fuentes": [
+   {
+    "titulo": "NL Times: Explosions rise in Rotterdam, shootings drop 20%, mayor says (13 abr 2026)",
+    "url": "https://nltimes.nl/2026/04/13/explosions-rise-rotterdam-shootings-drop-20-mayor-says"
+   },
+   {
+    "titulo": "Gemeente Rotterdam: Aanwijzingsbesluit veiligheidsrisicogebieden Charlois, Feijenoord en IJsselmonde (jun 2025)",
+    "url": "https://zoek.officielebekendmakingen.nl/gmb-2025-245179.html"
+   }
+  ]
+ },
+ {
+  "id": "osdorp",
+  "nombre": "Osdorp (Ámsterdam Nieuw-West)",
+  "cifra": "unas seis explosiones entre el 20 sep y el 7 oct de 2026",
+  "encuadre": [
+   4.783,
+   52.345,
+   4.815,
+   52.368
+  ],
+  "texto": "Serie de explosiones contra viviendas en otoño de 2026, una de ellas con la pintada «BVL». La policía investiga un posible conflicto entre el grupo juvenil OSD, de Osdorp, y el BVL, de Slotermeer, y ha reforzado las patrullas nocturnas.",
+  "fuentes": [
+   {
+    "titulo": "NH Nieuws: Zorgen na vele explosies in Nieuw-West, mogelijk conflict tussen groepen jongeren (oct 2026)",
+    "url": "https://www.nhnieuws.nl/nieuws/364304/zorgen-na-vele-explosies-in-nieuw-west-mogelijk-conflict-tussen-groepen-jongeren"
+   }
+  ]
+ },
+ {
+  "id": "slotermeer",
+  "nombre": "Slotermeer (Ámsterdam Nieuw-West)",
+  "cifra": "unos 30 jóvenes vigilados por el municipio (2026)",
+  "encuadre": [
+   4.808,
+   52.368,
+   4.836,
+   52.388
+  ],
+  "texto": "Barrio del grupo juvenil BVL, que toma su nombre de la Burgemeester Van Leeuwenlaan y aparece en las pintadas de los ataques de Osdorp. El municipio ha instalado cámaras en cinco puntos y tiene en el radar a una treintena de jóvenes posiblemente implicados.",
+  "fuentes": [
+   {
+    "titulo": "NH Nieuws: Zorgen na vele explosies in Nieuw-West, mogelijk conflict tussen groepen jongeren (oct 2026)",
+    "url": "https://www.nhnieuws.nl/nieuws/364304/zorgen-na-vele-explosies-in-nieuw-west-mogelijk-conflict-tussen-groepen-jongeren"
+   }
+  ]
+ },
+ {
+  "id": "zuidoost",
+  "nombre": "Ámsterdam Zuidoost: H-buurt y K-buurt",
+  "cifra": "18 incidentes con armas de fuego entre junio y agosto de 2026",
+  "encuadre": [
+   4.944,
+   52.302,
+   4.993,
+   52.326
+  ],
+  "texto": "Tras una racha de tiroteos y amenazas con armas, a menudo con menores implicados, el ayuntamiento declaró la H-buurt, la K-buurt y el parque Nelson Mandela zona de registro preventivo en agosto de 2026. En 2025 un chico de 17 años murió tiroteado en Meernhof.",
+  "fuentes": [
+   {
+    "titulo": "DutchNews: Police get stop-and-search powers after shootings in Zuidoost (18 ago 2026)",
+    "url": "https://www.dutchnews.nl/2026/08/police-get-stop-and-search-powers-after-shootings-in-zuidoost/"
+   },
+   {
+    "titulo": "OM: Jeugddetentie en PIJ-maatregel geëist voor doodschieten 17-jarige jongen (19 may 2026)",
+    "url": "https://www.om.nl/actueel/nieuws/2026/05/19/jeugddetentie-en-pij-maatregel-geeist-voor-doodschieten-17-jarige-jongen"
+   }
+  ]
+ }
+]

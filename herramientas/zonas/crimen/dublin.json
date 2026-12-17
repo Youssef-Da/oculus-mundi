@@ -1,0 +1,175 @@
+{
+ "id": "dublin",
+ "nombre": "Cártel Kinahan en Dublín",
+ "nuevo": false,
+ "paises": [
+  "Irlanda"
+ ],
+ "centro": [
+  -6.27,
+  53.35
+ ],
+ "encuadre": [
+  -6.7,
+  53.09,
+  -5.84,
+  53.75
+ ],
+ "intensidad": "baja",
+ "resumen": "Daniel Kinahan fue detenido en Dubái en abril de 2026 y extraditado a Irlanda en agosto, acusado de dirigir una organización criminal; su lugarteniente Seán McGovern fue condenado a 24 años en junio. La enemistad entre los Kinahan y los Hutch suma 18 muertos desde 2015, pero hoy la violencia en la calle la protagonizan feudos locales entre bandas jóvenes de droga en el suroeste de Dublín, Finglas o Drogheda.",
+ "facciones": [
+  {
+   "id": "kinahan",
+   "nombre": "Cártel Kinahan",
+   "color": "#c0485a"
+  },
+  {
+   "id": "hutch",
+   "nombre": "Banda Hutch",
+   "color": "#2e8b57"
+  },
+  {
+   "id": "bandas-locales",
+   "nombre": "Bandas locales de droga",
+   "color": "#e07b39"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "north-inner-city",
+   "nombre": "Centro norte de Dublín (North Inner City)",
+   "faccion": "hutch",
+   "estado": "control",
+   "geometria": "osm: North Inner City, Dublin",
+   "cifra": "varios asesinatos del feudo (2016-2017)",
+   "texto": "Barrio de origen de la familia Hutch y escenario de varios de los asesinatos del feudo tras el ataque al hotel Regency en 2016, del que la Garda culpa a la banda Hutch. La banda quedó muy debilitada por las muertes y los encarcelamientos; aquí es zona de influencia, no de control pleno.",
+   "fuentes": [
+    {
+     "titulo": "Irish Times: Cronología del feudo Kinahan-Hutch",
+     "url": "https://www.irishtimes.com/news/crime-and-law/timeline-of-a-feud-the-seven-victims-of-the-kinahan-hutch-war-1.2658881"
+    },
+    {
+     "titulo": "Irish Examiner: El ataque al hotel Regency, diez años después (feb 2026)",
+     "url": "https://www.irishexaminer.com/news/spotlight/arid-41787812.html?type=app"
+    }
+   ]
+  },
+  {
+   "id": "crumlin",
+   "nombre": "Crumlin",
+   "faccion": "kinahan",
+   "estado": "control",
+   "geometria": "osm: Crumlin, Dublin",
+   "cifra": "antigua sede del grupo Byrne",
+   "texto": "Barrio de origen del cártel: el grupo Byrne, con sede en Crumlin, dirigía la operación irlandesa de los Kinahan hasta que la Garda lo desmanteló durante el feudo. Su red está deshecha, pero los Kinahan siguen abasteciendo de droga a Irlanda.",
+   "fuentes": [
+    {
+     "titulo": "Irish Times: Las nuevas guerras de bandas de Dublín (11 may 2024)",
+     "url": "https://www.irishtimes.com/crime-law/2024/05/11/dublins-new-gangland-feuds-why-drimnagh-killing-has-led-to-heightened-garda-concerns"
+    },
+    {
+     "titulo": "Al Jazeera: Emiratos extradita a Daniel Kinahan a Irlanda (9 ago 2026)",
+     "url": "https://www.aljazeera.com/news/2026/8/9/uae-extradites-alleged-international-crime-boss-daniel-kinahan-to-ireland"
+    }
+   ]
+  },
+  {
+   "id": "drimnagh",
+   "nombre": "Drimnagh",
+   "faccion": "bandas-locales",
+   "estado": "disputada",
+   "geometria": "osm: Drimnagh, Dublin",
+   "cifra": "1 asesinato (2024)",
+   "texto": "En 2024 un joven traficante fue asesinado a tiros en Knocknarea Road cuando, según la Garda, iba a atacar a una banda rival con una bomba casera. Fuentes locales vinculan la nueva ola de ataques de 2026 a ese feudo o a la venta de droga a lo largo de las vías del Luas.",
+   "fuentes": [
+    {
+     "titulo": "Irish Times: Las nuevas guerras de bandas de Dublín (11 may 2024)",
+     "url": "https://www.irishtimes.com/crime-law/2024/05/11/dublins-new-gangland-feuds-why-drimnagh-killing-has-led-to-heightened-garda-concerns"
+    },
+    {
+     "titulo": "Irish Examiner: Incendios provocados avivan el temor a un feudo en el suroeste de Dublín (28 sep 2026)",
+     "url": "https://www.irishexaminer.com/news/courtandcrime/arid-41916847.html"
+    }
+   ]
+  },
+  {
+   "id": "ballyfermot-inchicore",
+   "nombre": "Ballyfermot e Inchicore",
+   "faccion": "bandas-locales",
+   "estado": "disputada",
+   "geometria": "osm: Ballyfermot, Dublin; punto: 53.3395,-6.3209,0.8",
+   "cifra": "unos 6 ataques en una semana (sept. 2026)",
+   "texto": "A finales de septiembre de 2026 hubo dos tiroteos, un intento de embestida y varios ataques con cócteles molotov contra viviendas en Inchicore, Bluebell y Ballyfermot. La Garda estudia si están conectados con el feudo de Drimnagh.",
+   "fuentes": [
+    {
+     "titulo": "Irish Examiner: Incendios provocados avivan el temor a un feudo en el suroeste de Dublín (28 sep 2026)",
+     "url": "https://www.irishexaminer.com/news/courtandcrime/arid-41916847.html"
+    }
+   ]
+  },
+  {
+   "id": "finglas",
+   "nombre": "Finglas",
+   "faccion": "bandas-locales",
+   "estado": "disputada",
+   "geometria": "osm: Finglas East, Dublin; punto: 53.3892,-6.2969,1.0",
+   "cifra": "tensión entre facciones desde 2022",
+   "texto": "La Garda vigila la tensión entre el entorno de un hombre asesinado en 2022 y una facción rival. En febrero de 2026 desplegó en Finglas su unidad contra el crimen organizado de nivel medio, tras la muerte de una adolescente atropellada por una moto de cross.",
+   "fuentes": [
+    {
+     "titulo": "Irish Times: Las nuevas guerras de bandas de Dublín (11 may 2024)",
+     "url": "https://www.irishtimes.com/crime-law/2024/05/11/dublins-new-gangland-feuds-why-drimnagh-killing-has-led-to-heightened-garda-concerns"
+    },
+    {
+     "titulo": "Irish Times: El equipo antibandas de la Garda, desplegado en Finglas (6 feb 2026)",
+     "url": "https://www.irishtimes.com/crime-law/2026/02/06/gardas-gangland-team-being-drafted-in-to-catch-scrambler-users-in-finglas-dublin/"
+    }
+   ]
+  },
+  {
+   "id": "corduff-blanchardstown",
+   "nombre": "Blanchardstown: Corduff",
+   "faccion": "bandas-locales",
+   "estado": "disputada",
+   "geometria": "punto: 53.3980,-6.3830,0.9",
+   "cifra": "2 muertos (Nochebuena de 2023)",
+   "texto": "Una banda de Corduff está enfrentada a rivales de Finglas: en Nochebuena de 2023 un hombre de Corduff fue asesinado en un restaurante de Blanchardstown y su agresor murió en el lugar. La Garda desarticuló parte de la banda e incautó armas y droga.",
+   "fuentes": [
+    {
+     "titulo": "Irish Times: Las nuevas guerras de bandas de Dublín (11 may 2024)",
+     "url": "https://www.irishtimes.com/crime-law/2024/05/11/dublins-new-gangland-feuds-why-drimnagh-killing-has-led-to-heightened-garda-concerns"
+    }
+   ]
+  },
+  {
+   "id": "drogheda",
+   "nombre": "Drogheda (Louth)",
+   "faccion": "bandas-locales",
+   "estado": "disputada",
+   "geometria": "osm: Drogheda",
+   "cifra": "4 asesinatos en el feudo (2018-2020)",
+   "texto": "El feudo entre dos bandas de droga de Drogheda dejó cuatro muertos. En octubre de 2026 la Garda halló dos armas cargadas y una bomba casera de una banda local y abrió una gran investigación para evitar un nuevo feudo.",
+   "fuentes": [
+    {
+     "titulo": "Irish Times: Temor a nuevos feudos en Drogheda tras incautar armas y una bomba (19 oct 2026)",
+     "url": "https://www.irishtimes.com/crime-law/2026/10/19/fears-of-gang-feuds-in-drogheda-as-loaded-guns-and-pipe-bomb-seized/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Barrios de origen de los Kinahan y los Hutch y zonas de los feudos locales activos según la Garda y la prensa irlandesa; son zonas de influencia, no territorios controlados. Drogheda queda a 45 km al norte de Dublín.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Irish Times: Las nuevas guerras de bandas de Dublín (11 may 2024)",
+   "url": "https://www.irishtimes.com/crime-law/2024/05/11/dublins-new-gangland-feuds-why-drimnagh-killing-has-led-to-heightened-garda-concerns"
+  },
+  {
+   "titulo": "Irish Times: El caso contra Daniel Kinahan incluirá asesinatos del feudo (23 abr 2026)",
+   "url": "https://www.irishtimes.com/crime-law/2026/04/23/case-against-daniel-kinahan-to-include-attempted-gerry-hutch-killing-and-feud-murders/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

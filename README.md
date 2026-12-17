@@ -84,7 +84,7 @@
 | **Ventana de tiempo** | Últimas 24 h, 48 h o 3 días. |
 | **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión y protesta. Cada uno se puede ocultar. |
 | **Buscador** | Por país, región, conflicto o ciudad con eventos. |
-| **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. En Ucrania, además, lo que ha ganado cada bando en los últimos 30 días y los últimos partes del frente, que llevan al lugar del mapa. |
+| **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. En los focos de crimen organizado, cada barrio con el grupo que lo controla o se lo disputa, una cifra reciente y sus fuentes. En Ucrania, además, lo que ha ganado cada bando en los últimos 30 días y los últimos partes del frente, que llevan al lugar del mapa. |
 | **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia (Sudán, el Sahel, Nigeria, RD Congo, Somalia, Myanmar), Haití o México: el territorio que controla su Gobierno, las zonas ocupadas, disputadas, en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Cabilia, Biafra…). |
 | **Gobiernos** | Desde la ficha de país, «Ver gobierno»: jefes de Estado y de Gobierno y ministros importantes, con foto, partido, ideología y tiempo en el cargo. |
 | **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
@@ -111,15 +111,15 @@
 | | Foco | Qué muestra el mapa |
 |:-:|---|---|
 | 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida, la zona gris del frente y lo ocupado o recuperado en los últimos 30 días, recalculado en cada actualización con el último mapa de DeepState |
-| 🟠 | **Suecia** (crímenes) | Barrios de Estocolmo, Gotemburgo y Malmö |
-| 🟠 | **Bélgica** (crímenes) | Barrios de Bruselas y Amberes |
-| 🟠 | **Países Bajos** (crímenes) | Barrios de Ámsterdam y Róterdam |
-| 🟠 | **Marsella** (crímenes) | Los distritos del norte |
-| 🟠 | **Nápoles** (crímenes) | Los barrios del norte y del este |
-| 🟠 | **Sur de España** (crímenes) | Costa del Sol y Campo de Gibraltar |
-| 🟡 | **Balcanes** (crímenes) | La costa de Montenegro y Belgrado |
-| 🟡 | **Berlín** (crímenes) | Neukölln, Kreuzberg y Wedding |
-| 🟡 | **Dublín** (crímenes) | El centro y el suroeste |
+| 🟠 | **Suecia** (crímenes) | Barrios de Estocolmo, Södertälje, Uppsala, Gotemburgo y Malmö |
+| 🟠 | **Bélgica** (crímenes) | Barrios de Bruselas, el puerto y el norte de Amberes |
+| 🟠 | **Países Bajos** (crímenes) | El puerto y el sur de Róterdam, barrios de Ámsterdam |
+| 🟠 | **Marsella** (crímenes) | Las cités de los distritos del norte |
+| 🟠 | **Nápoles** (crímenes) | Barrios del norte, el este y el centro, y municipios de la provincia |
+| 🟠 | **Sur de España** (crímenes) | Costa del Sol, Campo de Gibraltar, Guadalquivir, Barbate y la costa de Huelva |
+| 🟡 | **Balcanes** (crímenes) | Kotor, Budva, Cetinje y Podgorica |
+| 🟡 | **Berlín** (crímenes) | Neukölln y Kreuzberg |
+| 🟡 | **Dublín** (crímenes) | El centro, el oeste y el norte de Dublín, y Drogheda |
 
 **África, Asia y América**
 
@@ -186,7 +186,7 @@ oculus-mundi/
 ├── public/data/
 │   ├── conflicts.json          conflictos: resumen, facciones, región y fuentes
 │   ├── zones/*.geojson         zonas de control de cada conflicto
-│   ├── detalle/*.json          zona por zona de Ucrania y Palestina
+│   ├── detalle/*.json          zona por zona (Ucrania, Palestina y crimen)
 │   ├── paises.json             fichas de país: regiones y gobiernos
 │   ├── paises/*.geojson        regiones de cada país
 │   ├── medios.json             medios de confianza y medios bloqueados

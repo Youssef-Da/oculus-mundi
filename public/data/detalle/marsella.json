@@ -1,0 +1,116 @@
+[
+ {
+  "id": "bassens",
+  "nombre": "Cité Bassens (15.º distrito)",
+  "cifra": "considerada cuna de la DZ Mafia",
+  "encuadre": [
+   5.364,
+   43.333,
+   5.381,
+   43.348
+  ],
+  "texto": "Cité donde crecieron los hermanos Laribi, señalados como fundadores de la DZ Mafia, que controlaban su punto de venta desde la década de 2010. Mehdi Laribi, uno de sus jefes presuntos, fue detenido en Argelia el 31 de julio de 2026; según el fiscal, la organización «sigue existiendo».",
+  "fuentes": [
+   {
+    "titulo": "AFP/Boursorama: Un chef présumé de la DZ Mafia, Mehdi Laribi, interpellé en Algérie (ago 2026)",
+    "url": "https://www.boursorama.com/actualite-economique/actualites-amp/un-chef-presume-de-la-dz-mafia-mehdi-laribi-interpelle-en-algerie-1220161e7410e86d1e54fe5139482e54"
+   },
+   {
+    "titulo": "OCCRP: French Prosecution Says Alleged 'DZ Mafia' Gang Leader Arrested in Algeria (ago 2026)",
+    "url": "https://www.occrp.org/en/news/french-prosecution-says-alleged-dz-mafia-gang-leader-arrested-in-algeria"
+   }
+  ]
+ },
+ {
+  "id": "la-paternelle",
+  "nombre": "La Paternelle (14.º distrito)",
+  "cifra": "origen de la guerra de 2023 (49 muertos ese año en Marsella)",
+  "encuadre": [
+   5.376,
+   43.335,
+   5.388,
+   43.345
+  ],
+  "texto": "Sus puntos de venta, entre ellos «La Fontaine», uno de los más rentables de la ciudad, desencadenaron en 2023 la guerra entre la DZ Mafia y el clan Yoda. La DZ Mafia se impuso; en junio de 2026 el jefe presunto de Yoda fue condenado a 12 años de prisión por gestionar ese punto de venta.",
+  "fuentes": [
+   {
+    "titulo": "AFP/blue News: Marseille, le chef présumé du clan Yoda condamné à 12 ans de prison (5 jun 2026)",
+    "url": "https://www.bluewin.ch/fr/infos/marseille-le-chef-presume-du-clan-yoda-condamne-a-12-ans-de-prison-li.3265885"
+   },
+   {
+    "titulo": "Ouest-France: « DZ Mafia vs Yoda », trois choses à savoir sur ces deux gangs (ago 2023)",
+    "url": "https://www.ouest-france.fr/provence-alpes-cote-dazur/marseille-13000/dz-mafia-vs-yoda-trois-choses-a-savoir-sur-ces-deux-gangs-de-trafiquants-en-guerre-a-marseille-1ccb662a-3ce2-11ee-96f7-905515ebb819"
+   }
+  ]
+ },
+ {
+  "id": "castellane-bricarde",
+  "nombre": "La Castellane y La Bricarde (15.º distrito)",
+  "cifra": "30-40 M€ al año (La Castellane, según la fiscalía)",
+  "encuadre": [
+   5.335,
+   43.361,
+   5.353,
+   43.376
+  ],
+  "texto": "La red de La Castellane, una de las mayores plazas de venta de Francia, se considera un centro financiero en la órbita de la DZ Mafia; su influencia llegó a Bruselas a través de la red del Peterbos. En diciembre de 2026 la policía municipal seguía describiendo la vecina La Bricarde como plaque tournante del tráfico, con precios pintados en las paredes y controles de acceso impuestos por la red.",
+  "fuentes": [
+   {
+    "titulo": "AFP/La Libre: A Marseille, la « Mumu » de retour dans les quartiers (12 dic 2026)",
+    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/a-marseille-la-mumu-de-retour-dans-les-quartiers-FZ7YT22FQFFKJJ7T6RVC4LZLTI/"
+   },
+   {
+    "titulo": "L'Essentiel de l'Éco: DZ Mafia, plongée dans l'empire criminel de Marseille",
+    "url": "https://lessentieldeleco.fr/4072-dz-mafia/"
+   },
+   {
+    "titulo": "VRT: Trial of Brussels' biggest drug gang has begun (9 nov 2026)",
+    "url": "https://www.vrt.be/vrtnws/en/2026/11/09/trial-of-brussels-biggest-drug-gang-has-begun/"
+   }
+  ]
+ },
+ {
+  "id": "felix-pyat",
+  "nombre": "Félix-Pyat / Parc Bellevue (Saint-Mauront, 3.er distrito)",
+  "cifra": "«bolsa de resistencia» a la DZ Mafia (fiscalía, oct 2026)",
+  "encuadre": [
+   5.365,
+   43.307,
+   5.388,
+   43.325
+  ],
+  "texto": "Bastión histórico de la red conocida como los «Blacks», que la DZ Mafia intenta desplazar desde 2024. En octubre de 2024 la disputa causó dos asesinatos en pocos días, uno de ellos de un conductor ajeno al tráfico. En octubre de 2026 la fiscalía seguía describiendo el 3.er distrito como el principal foco de resistencia a la DZ Mafia.",
+  "fuentes": [
+   {
+    "titulo": "AFP/La Gazette France: Narcoviolences à Marseille, accalmie avec une DZ Mafia quasi hégémonique (16 oct 2026)",
+    "url": "https://www.lagazettefrance.fr/article/narcoviolences-a-marseille-accalmie-avec-une-dz-mafia-quasi-hegemonique"
+   },
+   {
+    "titulo": "Observ'Algérie: Marseille, guerre entre la DZ Mafia et les « Blacks » (9 oct 2024)",
+    "url": "https://observalgerie.com/2024/10/09/faits-divers/marseille-guerre-dz-mafia-blacks/"
+   }
+  ]
+ },
+ {
+  "id": "belle-de-mai",
+  "nombre": "Le Moulin-de-Mai (La Belle de Mai, 3.er distrito)",
+  "cifra": "punto de venta disputado desde 2024",
+  "encuadre": [
+   5.374,
+   43.302,
+   5.397,
+   43.32
+  ],
+  "texto": "El punto de venta del Moulin-de-Mai es el principal objeto de la disputa entre la DZ Mafia y la red de Félix-Pyat; la fiscalía vinculó a este conflicto la mayoría de los narcomicidios de 2024. La DZ Mafia ganó terreno, pero el 3.er distrito no está consolidado.",
+  "fuentes": [
+   {
+    "titulo": "Observ'Algérie: Marseille, guerre entre la DZ Mafia et les « Blacks » (9 oct 2024)",
+    "url": "https://observalgerie.com/2024/10/09/faits-divers/marseille-guerre-dz-mafia-blacks/"
+   },
+   {
+    "titulo": "AFP/La Gazette France: Narcoviolences à Marseille, accalmie avec une DZ Mafia quasi hégémonique (16 oct 2026)",
+    "url": "https://www.lagazettefrance.fr/article/narcoviolences-a-marseille-accalmie-avec-une-dz-mafia-quasi-hegemonique"
+   }
+  ]
+ }
+]
