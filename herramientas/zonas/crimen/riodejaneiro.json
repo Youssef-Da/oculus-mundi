@@ -1,0 +1,208 @@
+{
+ "id": "riodejaneiro",
+ "nombre": "Facciones y milicias en Río de Janeiro",
+ "nuevo": true,
+ "paises": [
+  "Brasil"
+ ],
+ "centro": [
+  -43.297,
+  -22.896
+ ],
+ "encuadre": [
+  -43.377,
+  -23.013,
+  -43.217,
+  -22.78
+ ],
+ "region": "america",
+ "intensidad": "alta",
+ "terminos": "(\"Rio de Janeiro\" OR \"Complexo do Alemão\" OR \"Complexo da Penha\" OR \"Vila Cruzeiro\" OR \"Complexo da Maré\" OR \"Complexo de Israel\" OR \"Rio das Pedras\" OR \"Gardênia Azul\" OR Muzema OR \"Comando Vermelho\" OR \"Terceiro Comando Puro\") (tiroteio OR tiroteios OR facção OR facções OR milícia OR milícias OR tráfico OR traficantes OR cocaína OR baleado OR baleados OR operação OR megaoperação OR \"crime organizado\" OR shooting OR shootings OR gang OR gangs OR drugs OR drug OR cocaine OR trafficking OR cartel OR extortion OR \"organized crime\" OR \"police raid\" OR tiroteo OR balacera OR banda OR bandas OR narcotráfico OR cocaína OR extorsión OR sicariato OR sicario OR sicarios OR \"crimen organizado\" OR masacre OR operativo)",
+ "resumen": "El Comando Vermelho (CV) es la facción dominante en las favelas de Río y desde 2024 avanza sobre zonas que controlaban las milicias, sobre todo en la Zona Sudoeste. La «Operação Contenção» del 28 de octubre de 2025 en los complejos del Alemão y la Penha dejó 121 muertos según el balance oficial (132 según la Defensoría Pública), la operación policial más letal de la historia del estado. En 2026 la policía ocupa por tiempo indefinido la Gardênia Azul y el Complexo de Israel (TCP), mientras la Maré vive una frontera tensa entre CV y TCP.",
+ "facciones": [
+  {
+   "id": "cv",
+   "nombre": "Comando Vermelho (CV)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "tcp",
+   "nombre": "Terceiro Comando Puro (TCP)",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "milicias",
+   "nombre": "Milicias",
+   "color": "#7b2cbf"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "alemao",
+   "nombre": "Complexo do Alemão",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "osm: Complexo do Alemão, Rio de Janeiro",
+   "cifra": "objetivo de la operación más letal de la historia de Río (oct 2025)",
+   "texto": "Uno de los feudos históricos del Comando Vermelho en la Zona Norte. El 28 de octubre de 2025 unos 2.500 agentes entraron en el Alemão y la Penha con 100 órdenes de detención contra la cúpula del CV; el Gobierno del estado contabilizó 121 muertos, cuatro de ellos policías.",
+   "fuentes": [
+    {
+     "titulo": "SBT News: Megaoperação contra lideranças de facção criminosa tem 64 mortos e 81 presos no Rio (28 oct 2025)",
+     "url": "https://sbtnews.sbt.com.br/noticia/policia/megaoperacao-no-rio-de-janeiro-mobiliza-2-5-mil-policiais-e-mira-liderancas-do-comando-vermelho"
+    },
+    {
+     "titulo": "Yahoo/AFP: Rio police: Nine drug lords among 117 dead in operation (oct 2025)",
+     "url": "https://www.yahoo.com/news/articles/rio-police-nine-drug-lords-205435218.html"
+    }
+   ]
+  },
+  {
+   "id": "penha",
+   "nombre": "Complexo da Penha y Vila Cruzeiro",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "osm: Penha, Rio de Janeiro; osm: Vila Cruzeiro, Rio de Janeiro",
+   "cifra": "132 muertos en la operación según la Defensoría Pública",
+   "texto": "Base del Comando Vermelho junto al Alemão, con los que comparte la sierra boscosa por la que huyeron los hombres armados durante la operación de octubre de 2025. Vecinos retiraron de esa zona más de 60 cuerpos que no figuraban en el primer recuento oficial; la Defensoría Pública elevó el total a 132 (128 civiles y 4 policías).",
+   "fuentes": [
+    {
+     "titulo": "CNN Brasil: Número de mortes em megaoperação no Rio passa de 130, diz defensoria (29 oct 2025)",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/numero-de-mortes-em-megaoperacao-no-rio-passa-de-120-diz-defensoria/"
+    },
+    {
+     "titulo": "Agência Brasil: Rio faces deadliest police operation in recent years (oct 2025)",
+     "url": "https://agenciabrasil.ebc.com.br/en/geral/noticia/2025-10/rio-faces-deadliest-police-operation-recent-years"
+    }
+   ]
+  },
+  {
+   "id": "mare-cv",
+   "nombre": "Maré: Parque União y Nova Holanda",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "osm: Parque União, Rio de Janeiro; punto: -22.8555,-43.2455,0.35",
+   "cifra": "frontera con el TCP en la calle Nova Jerusalém",
+   "texto": "Las comunidades del norte del complejo de la Maré están en la zona de influencia del Comando Vermelho; el resto del complejo es del TCP. En septiembre de 2026 se levantaron nuevas barricadas en la calle Nova Jerusalém, en la frontera con la Baixa do Sapateiro, y en noviembre una operación de la PM contra el CV cortó la Avenida Brasil y la Linha Vermelha.",
+   "fuentes": [
+    {
+     "titulo": "Diário do Rio: Maré vive aumento da tensão entre facções com barricadas, restrições a moradores e roubos de veículos (29 sep 2026)",
+     "url": "https://diariodorio.com/seguranca/2026/09/29/mare-vive-aumento-da-tensao-entre-faccoes-com-barricadas-restricoes-a-moradores-e-roubos-de-veiculos.html"
+    },
+    {
+     "titulo": "O Globo/RJ em Foco: PM realiza operação contra o Comando Vermelho na Maré (11 nov 2026)",
+     "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/11/11/1019012-pm-realiza-operacao-contra-o-comando-vermelho-na-mare"
+    }
+   ]
+  },
+  {
+   "id": "mare-tcp",
+   "nombre": "Maré: Baixa do Sapateiro, Timbau y Vila do João",
+   "faccion": "tcp",
+   "estado": "disputada",
+   "geometria": "punto: -22.8615,-43.2424,0.35; punto: -22.8728,-43.2404,0.4",
+   "cifra": "25 detenidos en la operación de junio de 2026",
+   "texto": "Comunidades del sur de la Maré bajo influencia del Terceiro Comando Puro. La muerte de su jefe local «TH da Maré» en una operación del BOPE en mayo de 2025 abrió una reorganización interna; en junio de 2026 una operación contra el TCP en ocho comunidades acabó con 25 detenidos y en septiembre otra dejó un muerto y nueve heridos.",
+   "fuentes": [
+    {
+     "titulo": "Band: Operação tem tiroteio e barricadas em chamas no Complexo da Maré (10 jun 2026)",
+     "url": "https://www.band.com.br/noticias/operacao-tem-tiroteio-e-barricadas-em-chamas-no-complexo-da-mare-no-rj-202606100642"
+    },
+    {
+     "titulo": "Correio da Manhã: Operação na Maré deixa morto e baleados e fecha 41 escolas no Rio (sep 2026)",
+     "url": "https://www.correiodamanha.com.br/rio-de-janeiro/2026/09/amp/322538-operacao-na-mare-deixa-morto-e-baleados-e-fecha-41-escolas-no-rio.html"
+    },
+    {
+     "titulo": "Diário do Rio: Maré vive aumento da tensão entre facções (29 sep 2026)",
+     "url": "https://diariodorio.com/seguranca/2026/09/29/mare-vive-aumento-da-tensao-entre-faccoes-com-barricadas-restricoes-a-moradores-e-roubos-de-veiculos.html"
+    }
+   ]
+  },
+  {
+   "id": "complexo-israel",
+   "nombre": "Complexo de Israel (Parada de Lucas, Vigário Geral, Cidade Alta)",
+   "faccion": "tcp",
+   "estado": "control",
+   "geometria": "osm: Parada de Lucas, Rio de Janeiro; osm: Vigário Geral, Rio de Janeiro; osm: Cordovil, Rio de Janeiro",
+   "cifra": "ocupación policial indefinida desde agosto de 2026",
+   "texto": "Conjunto de favelas (Cidade Alta, Parada de Lucas, Vigário Geral, Cinco Bocas y Pica-Pau) controlado por el TCP bajo el mando de Álvaro Malaquias Santa Rosa, «Peixão», que sigue prófugo. Tras ataques y cortes de la Avenida Brasil, la PM anunció en agosto de 2026 una ocupación por tiempo indefinido.",
+   "fuentes": [
+    {
+     "titulo": "Diário do Rio: Operação mira TCP no Complexo de Israel após ataques e bloqueios na Avenida Brasil (25 ago 2026)",
+     "url": "https://diariodorio.com/seguranca/2026/08/25/operacao-mira-tcp-no-complexo-de-israel-apos-ataques-e-bloqueios-na-avenida-brasil.html"
+    },
+    {
+     "titulo": "Revista Oeste: PM ocupa o Complexo de Israel por tempo indeterminado (ago 2026)",
+     "url": "https://revistaoeste.com/brasil/pm-ocupa-o-complexo-de-israel-por-tempo-indeterminado/"
+    }
+   ]
+  },
+  {
+   "id": "rio-das-pedras",
+   "nombre": "Rio das Pedras (Jacarepaguá)",
+   "faccion": "milicias",
+   "estado": "disputada",
+   "geometria": "osm: Rio das Pedras, Rio de Janeiro",
+   "cifra": "R$ 2 millones al mes para la milicia (estimación policial)",
+   "texto": "Considerada la cuna de las milicias, que según los investigadores obtienen unos 2 millones de reales al mes de sus negocios ilegales en la comunidad. Desde junio de 2026 el Comando Vermelho intenta tomarla desde la Muzema y la Gardênia Azul, con ataques con drones, invasiones de condominios y autobuses usados como barricadas.",
+   "fuentes": [
+    {
+     "titulo": "Extra/TNH1: Granada, tiroteios, invasão de condomínio e ônibus sequestrados: a disputa entre CV e milícia no Rio (28 jul 2026)",
+     "url": "https://www.tnh1.com.br/noticia/nid/granada-tiroteios-invasao-de-condominio-e-onibus-sequestrados-a-disputa-entre-cv-e-milicia-no-rio/"
+    },
+    {
+     "titulo": "O Globo/RJ em Foco: Zona Sudoeste tem reforço de policiamento e barracas do Bope (4 sep 2026)",
+     "url": "https://tribunadosertao.com.br/rj-em-foco/2026/09/04/973197-zona-sudoeste-tem-reforco-de-policiamento-e-barracas-do-bope"
+    }
+   ]
+  },
+  {
+   "id": "gardenia-azul",
+   "nombre": "Gardênia Azul",
+   "faccion": "cv",
+   "estado": "disputada",
+   "geometria": "osm: Gardênia Azul, Rio de Janeiro",
+   "cifra": "ocupada por la PM desde mayo de 2026",
+   "texto": "Comunidad de la Zona Sudoeste desde la que el Comando Vermelho avanza sobre territorio miliciano. La PM la ocupa desde mayo de 2026 para frenar esa expansión; la detención en julio del gerente del tráfico de la zona provocó bloqueos con al menos cinco autobuses.",
+   "fuentes": [
+    {
+     "titulo": "Extra/TNH1: a disputa entre CV e milícia no Rio (28 jul 2026)",
+     "url": "https://www.tnh1.com.br/noticia/nid/granada-tiroteios-invasao-de-condominio-e-onibus-sequestrados-a-disputa-entre-cv-e-milicia-no-rio/"
+    }
+   ]
+  },
+  {
+   "id": "muzema",
+   "nombre": "Muzema (Itanhangá)",
+   "faccion": "cv",
+   "estado": "disputada",
+   "geometria": "punto: -22.9892,-43.3212,0.4",
+   "cifra": "110 tiroteos en la Zona Sudoeste entre junio y septiembre de 2026",
+   "texto": "Antigua zona miliciana que hoy sirve de apoyo al Comando Vermelho en su ofensiva sobre Rio das Pedras; los investigadores creen que la facción quiere formar un «cinturón» alrededor del bosque de Tijuca. En septiembre de 2026 el BOPE instaló una base avanzada entre la Muzema y Rio das Pedras.",
+   "fuentes": [
+    {
+     "titulo": "O Globo/RJ em Foco: Zona Sudoeste tem reforço de policiamento e barracas do Bope (4 sep 2026)",
+     "url": "https://tribunadosertao.com.br/rj-em-foco/2026/09/04/973197-zona-sudoeste-tem-reforco-de-policiamento-e-barracas-do-bope"
+    },
+    {
+     "titulo": "Extra/TNH1: a disputa entre CV e milícia no Rio (28 jul 2026)",
+     "url": "https://www.tnh1.com.br/noticia/nid/granada-tiroteios-invasao-de-condominio-e-onibus-sequestrados-a-disputa-entre-cv-e-milicia-no-rio/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Cada zona es una favela, complejo o barrio donde la prensa sitúa la base o la disputa de una facción; son zonas de influencia, no territorios cerrados, y la gran mayoría de sus vecinos son ajenos a ellas. Las milicias conservan buena parte de la Zona Oeste (Campo Grande, Santa Cruz), que no se dibuja por falta de fuentes recientes por barrio.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Jornal de Brasília: Comando Vermelho avança na briga por territórios no Rio, diz estudo (dic 2025)",
+   "url": "https://jornaldebrasilia.com.br/noticias/brasil/comando-vermelho-avanca-na-briga-por-territorios-no-rio-diz-estudo-2/"
+  },
+  {
+   "titulo": "Band: Mapa do crime no RJ mostra CV dominante, milícias recuando e TCP como 3.ª força (4 dic 2025)",
+   "url": "https://www.band.com.br/noticias/mapa-do-crime-no-rj-mostra-cv-dominante-milicias-recuando-e-tcp-3-forca-202512040950"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

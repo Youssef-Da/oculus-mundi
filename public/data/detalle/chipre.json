@@ -1,0 +1,90 @@
+[
+ {
+  "id": "limasol",
+  "nombre": "Limasol (municipio)",
+  "cifra": "al menos 14 ataques desde 2025",
+  "encuadre": [
+   32.964,
+   34.636,
+   33.075,
+   34.744
+  ],
+  "texto": "La fiscalía atribuye a una pareja que actuaba como correo financiero de un prófugo radicado en Dubái al menos 14 incidentes en Limasol desde principios de 2025: tiroteos contra oficinas de forex, bombas, extorsión a empresarios y protección de discotecas. En noviembre de 2026 la policía detalló un encargo de 800.000 €, financiado desde Emiratos, para matar con un coche bomba a un exconvicto en la ciudad. En mayo de 2025 una semana de tiroteos y bombas en Zakaki y Havouza se investigó como venganza entre traficantes de droga.",
+  "fuentes": [
+   {
+    "titulo": "Politis: Bombs, shootings at forex offices and extortion of businessmen – the first major cases of the «Cypriot FBI» (23 may 2026)",
+    "url": "https://en.politis.com.cy/news/1007268/bombs-shootings-at-forex-offices-and-extortion-of-businessmen-the-first-major-cases-of-the-cypriot-fbi"
+   },
+   {
+    "titulo": "Cyprus Mail: Dubai financier behind €800,000 car bomb assassination plot in Limassol (11 nov 2026)",
+    "url": "https://cyprus-mail.com/2026/11/11/dubai-financier-behind-e800000-car-bomb-assassination-plot-in-limassol"
+   },
+   {
+    "titulo": "Cyprus Mail: Overnight Limassol crime spree under investigation (30 may 2025)",
+    "url": "https://cyprus-mail.com/2025/05/30/shots-fired-in-limassol-overnight"
+   }
+  ]
+ },
+ {
+  "id": "larnaca",
+  "nombre": "Lárnaca (centro y ocio nocturno)",
+  "cifra": "7.000 € de entrada y 1.000 € al mes exigidos",
+  "encuadre": [
+   33.58,
+   34.841,
+   33.658,
+   34.961
+  ],
+  "texto": "El 17 de enero de 2026 unos veinte hombres con hachas, palancas y una pistola atacaron a un empresario a unos 100 metros de la jefatura de policía. Según la policía, el sindicato que controlaba el cobro de protección en las discotecas de Lárnaca, presuntamente dirigido por un empresario de 47 años, está acusado también de extorsión, blanqueo y tráfico de drogas; el caso se enlaza con tres intentos de asesinato y quemas de coches en el verano de 2025.",
+  "fuentes": [
+   {
+    "titulo": "SigmaLive: Larnaca protection racket clash – Suspects remanded (19 ene 2026)",
+    "url": "https://en.sigmalive.com/?p=45627"
+   },
+   {
+    "titulo": "Cyprus Mail: 48-year-old prisoner remanded again as organised crime probe widens (6 feb 2026)",
+    "url": "https://cyprus-mail.com/2026/02/06/48-year-old-prisoner-remanded-again-as-organised-crime-probe-widens"
+   }
+  ]
+ },
+ {
+  "id": "pyla",
+  "nombre": "Pyla",
+  "cifra": "paliza por negarse a pagar (enero de 2026)",
+  "encuadre": [
+   33.651,
+   34.968,
+   33.718,
+   35.038
+  ],
+  "texto": "Según la investigación del caso de Lárnaca, la misma red de extorsión dio una paliza en Pyla, días antes del ataque de enero de 2026, a un ciudadano europeo que se negó a pagar protección. Zona de influencia señalada por la policía, sin control territorial demostrado.",
+  "fuentes": [
+   {
+    "titulo": "SigmaLive: Larnaca protection racket clash – Suspects remanded (19 ene 2026)",
+    "url": "https://en.sigmalive.com/?p=45627"
+   }
+  ]
+ },
+ {
+  "id": "ayia-napa",
+  "nombre": "Ayia Napa",
+  "cifra": "8 detenidos; 60.000 $ en criptomonedas ofrecidos",
+  "encuadre": [
+   33.928,
+   34.952,
+   34.092,
+   35.019
+  ],
+  "texto": "En agosto de 2026 un agente encubierto danés se hizo pasar por sicario ante un encargo publicado en Signal para matar a dos gemelos británicos de vacaciones en Chipre; la entrega de dinero se escenificó en Ayia Napa. El 28 de agosto fueron detenidos cinco suecos, dos noruegos y un irlandés; en septiembre seis quedaron libres para ser deportados y las armas habían entrado, según la investigación, desde Turquía.",
+  "fuentes": [
+   {
+    "titulo": "OCCRP: Murder for hire, details emerge about alleged cross-border plot to kill twin brothers in Cyprus (8 sep 2026)",
+    "url": "https://occrp.org/en/news/murder-for-hire-details-emerge-about-cross-border-plot-to-kill-twin-brothers-in-cyprus"
+   },
+   {
+    "titulo": "Irish Times: Irish man linked to Cyprus assassination plot still in custody (15 sep 2026)",
+    "url": "https://www.irishtimes.com/crime-law/2026/09/15/irish-man-linked-to-cyprus-assassination-plot-still-in-custody-as-other-suspects-released/"
+   }
+  ]
+ }
+]

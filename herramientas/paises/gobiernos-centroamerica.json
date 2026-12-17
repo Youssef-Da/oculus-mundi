@@ -1,0 +1,555 @@
+[
+ {
+  "iso": "gt",
+  "nombre": "Guatemala",
+  "sistema": "República presidencialista",
+  "resumen": "Bernardo Arévalo (Movimiento Semilla) gobierna desde enero de 2024 en minoría parlamentaria y tras años de pulso con la fiscal general Consuelo Porras, sancionada por EE. UU. y la UE, cuyo mandato terminó en mayo de 2026; Arévalo nombró para 2026-2030 a Gabriel García Luna. La seguridad domina la agenda: en enero de 2026 decretó un estado de sitio nacional de 30 días tras motines y el asesinato de policías por el Barrio 18, y desde el 15 de noviembre rige otro en Zacapa e Izabal, ampliado en diciembre a Escuintla, después de que EE. UU. designara terroristas a Los Lorenzana, Los Huistas y Los Mendoza. Las próximas elecciones generales son en 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe de Estado y de Gobierno)",
+    "nombre": "Bernardo Arévalo",
+    "partido": "Movimiento Semilla",
+    "ideologia": "Socialdemocracia, anticorrupción",
+    "desde": "2024-01-15",
+    "wiki": "es:Bernardo Arévalo",
+    "info": "Tomó posesión pasada la medianoche del 15 de enero de 2024, tras meses de intentos del Ministerio Público de anular su victoria electoral."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Karin Herrera",
+    "partido": "Movimiento Semilla",
+    "ideologia": "Socialdemocracia",
+    "desde": "2024-01-15",
+    "wiki": "es:Karin Herrera"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Carlos Ramiro Martínez",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2024-01-15",
+    "wiki": "es:Carlos Ramiro Martínez",
+    "info": "Lleva ante la Corte Internacional de Justicia el diferendo territorial con Belice."
+   },
+   {
+    "cargo": "Ministro de la Defensa Nacional",
+    "nombre": "Henry Sáenz",
+    "partido": "Independiente",
+    "ideologia": "Militar (general)",
+    "desde": "2024-01",
+    "wiki": "es:Henry Sáenz"
+   },
+   {
+    "cargo": "Ministro de Gobernación",
+    "nombre": "Marco Antonio Villeda",
+    "partido": "Independiente",
+    "ideologia": "Juez",
+    "desde": "2025-10-24",
+    "wiki": "es:Marco Antonio Villeda",
+    "info": "Sustituyó a Francisco Jiménez, que dimitió en octubre de 2025 tras la fuga de 20 pandilleros del Barrio 18 de la cárcel Fraijanes II."
+   },
+   {
+    "cargo": "Ministro de Finanzas Públicas",
+    "nombre": "Jonathan Menkos",
+    "partido": "Movimiento Semilla",
+    "ideologia": "Socialdemocracia",
+    "desde": "2026-10",
+    "wiki": "es:Jonathan Menkos",
+    "info": "Ya fue ministro de enero de 2024 a septiembre de 2026; volvió al cargo en octubre de 2026 después de que la Corte de Constitucionalidad anulara su nombramiento como presidente del Banco de Guatemala."
+   },
+   {
+    "cargo": "Fiscal general y jefe del Ministerio Público (no es ministro)",
+    "nombre": "Gabriel García Luna",
+    "partido": "Independiente",
+    "ideologia": "Jurista",
+    "desde": "2026-05-17",
+    "info": "Nombrado por Arévalo para 2026-2030 en sustitución de Consuelo Porras."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Guatemala (14/07/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/guatemala"
+   },
+   {
+    "titulo": "InSight Crime: ¿Puede el nuevo fiscal general de Guatemala reactivar la lucha anticorrupción?",
+    "url": "https://insightcrime.org/es/noticias/puede-nuevo-fiscal-general-guatemala-reactivar-lucha-anticorrupcion/"
+   },
+   {
+    "titulo": "Emisoras Unidas: Arévalo juramenta a Marco Antonio Villeda como ministro de Gobernación (24/10/2025)",
+    "url": "https://emisorasunidas.com/nacional/2025/10/24/arevalo-juramenta-marco-antonio-villeda-ministro-gobernacion/"
+   },
+   {
+    "titulo": "Semanario Universidad (AFP): Extienden el estado de sitio en Guatemala (14/12/2026)",
+    "url": "https://semanariouniversidad.com/mundo/extienden-el-estado-de-sitio-en-regiones-azotadas-por-el-narcotrafico-en-guatemala/"
+   }
+  ]
+ },
+ {
+  "iso": "bz",
+  "nombre": "Belice",
+  "sistema": "Monarquía constitucional parlamentaria (reino de la Mancomunidad; el jefe de Estado es Carlos III)",
+  "resumen": "Johnny Briceño (Partido Unido del Pueblo, PUP) gobierna desde 2020 y revalidó una amplia mayoría en las elecciones de marzo de 2025. En 2026 dos ministros pidieron licencia por las auditorías sobre compras del Ministerio de Defensa: Oscar Mira (Interior) en junio y Florencio Marin Jr. (Defensa) en julio, y Briceño asumió Defensa de forma interina. La reclamación territorial de Guatemala está ante la Corte Internacional de Justicia, con audiencias del 22 al 26 de febrero de 2027, seguidas del 1 al 5 de marzo de las del litigio con Honduras por los cayos Zapotillos.",
+  "lideres": [
+   {
+    "cargo": "Gobernadora general (representa al rey Carlos III, jefe de Estado)",
+    "nombre": "Froyla Tzalam",
+    "partido": "Sin partido",
+    "ideologia": "Lideresa maya mopán",
+    "desde": "2021-05-27",
+    "wiki": "es:Froyla Tzalam",
+    "info": "Primera persona indígena en el cargo."
+   },
+   {
+    "cargo": "Primer ministro (jefe de Gobierno); también ministro de Finanzas y, de forma interina, de Defensa Nacional",
+    "nombre": "Johnny Briceño",
+    "partido": "Partido Unido del Pueblo (PUP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2020-11-12",
+    "wiki": "es:Johnny Briceño",
+    "info": "Asumió Defensa y Seguridad Fronteriza de forma interina el 2 de julio de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Recursos Naturales, Petróleo y Minería",
+    "nombre": "Cordel Hyde",
+    "partido": "Partido Unido del Pueblo (PUP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2020-11-16",
+    "wiki": "en:Cordel Hyde"
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Comercio Exterior (también de Educación)",
+    "nombre": "Francis Fonseca",
+    "partido": "Partido Unido del Pueblo (PUP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2024",
+    "wiki": "en:Francis Fonseca"
+   },
+   {
+    "cargo": "Ministro de Interior (interino)",
+    "nombre": "Julius Espat",
+    "partido": "Partido Unido del Pueblo (PUP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-06-22",
+    "wiki": "en:Julius Espat",
+    "info": "Sustituye de forma interina a Oscar Mira, en licencia mientras se revisan compras de su etapa en Defensa."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional y Seguridad Fronteriza (en licencia)",
+    "nombre": "Florencio Marin Jr.",
+    "partido": "Partido Unido del Pueblo (PUP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-11",
+    "wiki": "en:Florencio Marin Jr.",
+    "info": "En licencia desde el 2 de julio de 2026 mientras se audita el ministerio; el primer ministro ocupa la cartera de forma interina."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Belize (14/07/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/belize"
+   },
+   {
+    "titulo": "Oficina de Prensa del Gobierno de Belice: el primer ministro asume interinamente Defensa (02/07/2026)",
+    "url": "https://www.pressoffice.gov.bz/wp-content/uploads/2026/07/July-2-PR175-26-Prime-Minister-Assumes-Interim-Responsibility-for-Ministry-of-National-Defence-and-Border-Security-Hon.-Florencio-Marin-Jr.-Given-Leave-of-Absence-.pdf"
+   },
+   {
+    "titulo": "Oficina de Prensa del Gobierno de Belice: ministro interino de Interior (22/06/2026)",
+    "url": "https://www.pressoffice.gov.bz/prime-minister-appoints-interim-minister-of-home-affairs-hon-oscar-mira-given-leave-of-absence/"
+   },
+   {
+    "titulo": "AGN: El caso Guatemala-Belice entrará en etapa de audiencias en 2027",
+    "url": "https://agn.gt/caso-guatemala-belice-entrara-en-etapa-de-audiencias-en-2027/"
+   }
+  ]
+ },
+ {
+  "iso": "hn",
+  "nombre": "Honduras",
+  "sistema": "República presidencialista (sin vicepresidente; tres designados presidenciales)",
+  "resumen": "Nasry Asfura (Partido Nacional) asumió el 27 de enero de 2026 tras ganar las elecciones del 30 de noviembre de 2025 con el 40,3 % frente al 39,5 % de Salvador Nasralla (Partido Liberal); el CNE no lo declaró ganador hasta el 24 de diciembre, entre acusaciones cruzadas de fraude, y Donald Trump lo había respaldado públicamente. Su partido no tiene mayoría propia en el Congreso (49 de 128 escaños). Dejó expirar el estado de excepción contra las maras vigente desde 2022 y apostó por penas más duras, cárceles de máxima seguridad y la declaración de las pandillas como organizaciones terroristas (2026). Mantiene las relaciones con China establecidas en 2023 mientras estudia volver a reconocer a Taiwán.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe de Estado y de Gobierno)",
+    "nombre": "Nasry Asfura",
+    "partido": "Partido Nacional",
+    "ideologia": "Conservadurismo, derecha",
+    "desde": "2026-01-27",
+    "wiki": "es:Nasry Asfura",
+    "info": "Exalcalde de Tegucigalpa (2014-2022)."
+   },
+   {
+    "cargo": "Primera designada presidencial",
+    "nombre": "María Antonieta Mejía",
+    "partido": "Partido Nacional",
+    "ideologia": "Conservadurismo",
+    "desde": "2026-01-27",
+    "wiki": "es:María Antonieta Mejía"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Secretaria de Relaciones Exteriores y Cooperación Internacional",
+    "nombre": "Mireya Agüero",
+    "partido": "Partido Nacional",
+    "ideologia": "Conservadurismo",
+    "desde": "2026-01",
+    "wiki": "es:Mireya Agüero",
+    "info": "Ya fue canciller en 2013-2014."
+   },
+   {
+    "cargo": "Secretario de Defensa Nacional",
+    "nombre": "Enrique Rodríguez Burchard",
+    "partido": "Sin afiliación confirmada",
+    "ideologia": "Gobierno conservador del Partido Nacional",
+    "desde": "2026"
+   },
+   {
+    "cargo": "Secretario de Seguridad",
+    "nombre": "Gerson Velásquez",
+    "partido": "Sin afiliación confirmada",
+    "ideologia": "Gobierno conservador del Partido Nacional",
+    "desde": "2026"
+   },
+   {
+    "cargo": "Secretaria de Gobernación, Justicia y Descentralización",
+    "nombre": "Sulmy Ortez",
+    "partido": "Sin afiliación confirmada",
+    "ideologia": "Gobierno conservador del Partido Nacional",
+    "desde": "2026"
+   },
+   {
+    "cargo": "Secretario de Finanzas",
+    "nombre": "Emilio Hernández Hércules",
+    "partido": "Sin afiliación confirmada",
+    "ideologia": "Gobierno conservador del Partido Nacional",
+    "desde": "2026-01"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Honduras (17/09/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/honduras"
+   },
+   {
+    "titulo": "Wikipedia: Elecciones generales de Honduras de 2025",
+    "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Honduras_de_2025"
+   },
+   {
+    "titulo": "El Heraldo: Así es el gabinete de Nasry Asfura (2026)",
+    "url": "https://www.elheraldo.hn/elheraldoplus/interactivos/gabinete-gobierno-nasry-asfura-2026-2030-AD29086521"
+   },
+   {
+    "titulo": "Revista E&N: Honduras cambia de estrategia de seguridad y declara terroristas a tres estructuras criminales",
+    "url": "https://www.revistaeyn.com/centroamericaymundo/honduras-cambia-estrategia-de-seguridad-y-declara-terroristas-a-tres-estructuras-criminales-DJ32084362"
+   }
+  ]
+ },
+ {
+  "iso": "sv",
+  "nombre": "El Salvador",
+  "sistema": "República presidencialista, con concentración de poder en el Ejecutivo",
+  "resumen": "Nayib Bukele (Nuevas Ideas) gobierna desde 2019 y fue reelegido en 2024, pese a la prohibición constitucional, gracias a una interpretación de la Sala de lo Constitucional nombrada por su mayoría, que controla 54 de los 60 escaños de la Asamblea. El 31 de julio de 2025 la Asamblea aprobó la reelección presidencial indefinida, alargó el mandato a seis años, suprimió la segunda vuelta y adelantó las presidenciales a 2027. El régimen de excepción contra las pandillas, vigente desde marzo de 2022, iba en diciembre de 2026 por su 57.ª prórroga, con más de 93.000 detenidos y denuncias de detenciones arbitrarias y muertes bajo custodia; en 2025 el país encarceló en el CECOT a venezolanos deportados por EE. UU.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe de Estado y de Gobierno)",
+    "nombre": "Nayib Bukele",
+    "partido": "Nuevas Ideas",
+    "ideologia": "Populismo, derecha",
+    "desde": "2019-06-01",
+    "wiki": "es:Nayib Bukele",
+    "info": "Segundo mandato desde el 1 de junio de 2024."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Félix Ulloa",
+    "partido": "Nuevas Ideas",
+    "ideologia": "Populismo",
+    "desde": "2019-06-01",
+    "wiki": "es:Félix Ulloa"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Relaciones Exteriores",
+    "nombre": "Alexandra Hill Tinoco",
+    "partido": "Nuevas Ideas",
+    "ideologia": "Derecha",
+    "desde": "2019-06-01",
+    "wiki": "es:Alexandra Hill Tinoco"
+   },
+   {
+    "cargo": "Ministro de la Defensa Nacional",
+    "nombre": "René Merino Monroy",
+    "partido": "Independiente",
+    "ideologia": "Militar (vicealmirante)",
+    "desde": "2019-06-01",
+    "wiki": "es:René Merino Monroy"
+   },
+   {
+    "cargo": "Ministro de Justicia y Seguridad Pública",
+    "nombre": "Gustavo Villatoro",
+    "partido": "Nuevas Ideas",
+    "ideologia": "Derecha",
+    "desde": "2021",
+    "wiki": "es:Gustavo Villatoro",
+    "info": "Dirige la aplicación del régimen de excepción contra las pandillas."
+   },
+   {
+    "cargo": "Ministro de Hacienda",
+    "nombre": "Jerson Posada",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2023-07-18",
+    "wiki": "es:Jerson Posada"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: El Salvador (06/06/2025)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/el-salvador"
+   },
+   {
+    "titulo": "Wikipedia (en): Nayib Bukele",
+    "url": "https://en.wikipedia.org/wiki/Nayib_Bukele"
+   },
+   {
+    "titulo": "Diario El Mundo: la Asamblea prorroga por 57.ª vez el régimen de excepción (noviembre de 2026)",
+    "url": "https://diario.elmundo.sv/politica/asamblea-prorroga-por-57-vez-el-regimen-de-excepcion-que-suma-93694-capturados"
+   },
+   {
+    "titulo": "Wikipedia: Régimen de excepción en El Salvador (2022-presente)",
+    "url": "https://es.wikipedia.org/wiki/R%C3%A9gimen_de_excepci%C3%B3n_en_El_Salvador_(2022-presente)"
+   }
+  ]
+ },
+ {
+  "iso": "ni",
+  "nombre": "Nicaragua",
+  "sistema": "Copresidencia con partido hegemónico (FSLN); régimen autoritario",
+  "resumen": "La reforma constitucional en vigor desde febrero de 2025 creó una copresidencia para Daniel Ortega y Rosario Murillo, amplió el mandato a seis años, subordinó a la Presidencia los demás poderes y permite retirar la nacionalidad a opositores; ambos fueron reelegidos en 2021 en unos comicios sin oposición real que buena parte de la comunidad internacional no reconoció. La salud de Ortega, de 81 años, se trata como secreto de Estado: no aparece en público desde el 9 de noviembre de 2026 y medios en el exilio informan de una hospitalización, mientras Murillo ejerce el poder diario y prepara la sucesión. En julio de 2026 Ortega declaró que «aquí no volverá a haber elecciones» para que la oposición llegue al poder.",
+  "lideres": [
+   {
+    "cargo": "Copresidente de la República",
+    "nombre": "Daniel Ortega",
+    "partido": "Frente Sandinista de Liberación Nacional (FSLN)",
+    "ideologia": "Sandinismo, autoritarismo",
+    "desde": "2025-02",
+    "wiki": "es:Daniel Ortega",
+    "info": "Presidente desde el 10 de enero de 2007 (y antes en 1985-1990); copresidente desde la reforma constitucional de 2025."
+   },
+   {
+    "cargo": "Copresidenta de la República",
+    "nombre": "Rosario Murillo",
+    "partido": "Frente Sandinista de Liberación Nacional (FSLN)",
+    "ideologia": "Sandinismo, autoritarismo",
+    "desde": "2025-02",
+    "wiki": "es:Rosario Murillo",
+    "info": "Vicepresidenta de 2017 a 2025; si falta uno de los copresidentes, el otro completa el mandato sin elecciones."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Coministro de Relaciones Exteriores",
+    "nombre": "Valdrack Jaentschke",
+    "partido": "Frente Sandinista de Liberación Nacional (FSLN)",
+    "ideologia": "Sandinismo",
+    "desde": "2025-09-23",
+    "wiki": "es:Valdrack Jaentschke",
+    "info": "Canciller desde septiembre de 2024; comparte el cargo con Denis Moncada."
+   },
+   {
+    "cargo": "Coministro de Relaciones Exteriores",
+    "nombre": "Denis Moncada",
+    "partido": "Frente Sandinista de Liberación Nacional (FSLN)",
+    "ideologia": "Sandinismo",
+    "desde": "2025-09-23",
+    "wiki": "es:Denis Moncada",
+    "info": "Canciller de 2017 a 2024."
+   },
+   {
+    "cargo": "Ministra de Defensa",
+    "nombre": "Rosa Adelina Barahona",
+    "partido": "Frente Sandinista de Liberación Nacional (FSLN)",
+    "ideologia": "Sandinismo",
+    "desde": "2019-08",
+    "wiki": "en:Rosa Adelina Barahona Castro"
+   },
+   {
+    "cargo": "Ministra del Interior",
+    "nombre": "María Amelia Coronel Kinloch",
+    "partido": "Frente Sandinista de Liberación Nacional (FSLN)",
+    "ideologia": "Sandinismo",
+    "desde": "2017-01",
+    "info": "Ha dirigido la cancelación de miles de ONG; sancionada por EE. UU."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Nicaragua (18/09/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nicaragua"
+   },
+   {
+    "titulo": "Emol: Daniel Ortega, salud y sucesión en Nicaragua (12/12/2026)",
+    "url": "https://www.emol.com/noticias/Internacional/2026/12/12/1219790/daniel-ortega-salud-nicaragua.html"
+   },
+   {
+    "titulo": "La Prensa (Panamá): Ortega sentencia el fin de la alternancia: «Aquí no volverá a haber elecciones» (julio de 2026)",
+    "url": "https://www.prensa.com/mundo/ortega-sentencia-el-fin-de-la-alternancia-en-nicaragua-aqui-no-volvera-a-haber-elecciones/"
+   },
+   {
+    "titulo": "CRHoy: Nicaragua tendrá dos cancilleres, así como tiene dos presidentes",
+    "url": "https://www.crhoy.com/nicaragua-tendra-dos-cancilleres-asi-como-tiene-dos-presidentes/"
+   }
+  ]
+ },
+ {
+  "iso": "cr",
+  "nombre": "Costa Rica",
+  "sistema": "República presidencialista (sin ejército desde 1948)",
+  "resumen": "Laura Fernández (Pueblo Soberano), sucesora política de Rodrigo Chaves, ganó en primera vuelta las elecciones del 1 de febrero de 2026 con el 48,5 % y su partido logró mayoría absoluta (31 de 57 diputados). Asumió el 8 de mayo y nombró a Chaves ministro de la Presidencia y de Hacienda, una continuidad sin precedentes que la oposición critica. En septiembre destituyó al canciller Manuel Tovar y nombró a la diplomática de carrera Ana Elena Pinto. La inseguridad es el principal problema: el país superó en 2026 los 800 homicidios por cuarto año seguido, la mayoría ligados al narcotráfico.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República (jefa de Estado y de Gobierno)",
+    "nombre": "Laura Fernández",
+    "partido": "Pueblo Soberano",
+    "ideologia": "Populismo, derecha",
+    "desde": "2026-05-08",
+    "wiki": "es:Laura Fernández Delgado",
+    "info": "Fue ministra de la Presidencia y de Planificación con Rodrigo Chaves."
+   },
+   {
+    "cargo": "Primer vicepresidente (también ministro de Comercio Exterior)",
+    "nombre": "Francisco Gamboa",
+    "partido": "Pueblo Soberano",
+    "ideologia": "Derecha",
+    "desde": "2026-05-08"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de la Presidencia y de Hacienda",
+    "nombre": "Rodrigo Chaves",
+    "partido": "Pueblo Soberano",
+    "ideologia": "Populismo, derecha",
+    "desde": "2026-05-08",
+    "wiki": "es:Rodrigo Chaves",
+    "info": "Presidente de la República de 2022 a 2026; coordina el gabinete económico."
+   },
+   {
+    "cargo": "Ministra de Relaciones Exteriores y Culto",
+    "nombre": "Ana Elena Pinto Lizano",
+    "partido": "Independiente",
+    "ideologia": "Diplomática de carrera",
+    "desde": "2026-10-15",
+    "info": "Sustituyó a Manuel Tovar, destituido el 24 de septiembre de 2026."
+   },
+   {
+    "cargo": "Ministro de Gobernación, Policía y Seguridad Pública",
+    "nombre": "Gerald Campos",
+    "partido": "Pueblo Soberano",
+    "ideologia": "Derecha",
+    "desde": "2026-05-08",
+    "info": "Costa Rica no tiene ejército; la Fuerza Pública depende de este ministerio. Antes fue ministro de Justicia y Paz."
+   },
+   {
+    "cargo": "Ministro de Justicia y Paz",
+    "nombre": "Gabriel Aguilar",
+    "partido": "Pueblo Soberano",
+    "ideologia": "Derecha",
+    "desde": "2026-05-08",
+    "info": "Exjefe de despacho de Rodrigo Chaves."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Costa Rica (20/11/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/costa-rica"
+   },
+   {
+    "titulo": "Wikipedia: Elecciones generales de Costa Rica de 2026",
+    "url": "https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026"
+   },
+   {
+    "titulo": "CRHoy: Laura Fernández nombra a Chaves ministro de Presidencia y de Hacienda (05/05/2026)",
+    "url": "https://crhoy.com/nacionales/laura-fernandez-nombra-a-chaves-ministro-de-presidencia-y-de-hacienda/"
+   },
+   {
+    "titulo": "La Tribuna (EFE): Costa Rica nombra nueva canciller tras la salida de su antecesor (05/10/2026)",
+    "url": "https://www.latribuna.hn/2026/10/05/costa-rica-nombra-nueva-canciller-tras-salida-de-antecesor-por-no-avisar-cita-con-trump/"
+   }
+  ]
+ },
+ {
+  "iso": "pa",
+  "nombre": "Panamá",
+  "sistema": "República presidencialista",
+  "resumen": "José Raúl Mulino (Realizando Metas) gobierna desde julio de 2024, sin vicepresidente, tras sustituir como candidato al expresidente Ricardo Martinelli, inhabilitado por una condena. Su mandato está marcado por la presión de Donald Trump sobre el canal, que llevó a Panamá a abandonar la Franja y la Ruta china y a firmar en abril de 2025 un memorando que permite la presencia rotativa de tropas estadounidenses, aunque Mulino insiste en que la soberanía del canal no se negocia; y por protestas sociales contra la reforma de la seguridad social en 2025. El paso de migrantes por el Darién, que superó el medio millón en 2023, se ha desplomado desde 2025.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe de Estado y de Gobierno)",
+    "nombre": "José Raúl Mulino",
+    "partido": "Realizando Metas (RM)",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2024-07-01",
+    "wiki": "es:José Raúl Mulino",
+    "info": "No hay vicepresidente: fue elegido en una candidatura sin compañero de fórmula."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Javier Martínez-Acha",
+    "partido": "Realizando Metas (RM)",
+    "ideologia": "Derecha",
+    "desde": "2024-07-01",
+    "wiki": "es:Javier Martínez-Acha"
+   },
+   {
+    "cargo": "Ministro de Seguridad Pública",
+    "nombre": "Frank Ábrego",
+    "partido": "Independiente",
+    "ideologia": "Policía (exdirector del Senafront)",
+    "desde": "2024-07-01",
+    "wiki": "es:Frank Abrego",
+    "info": "Panamá no tiene ejército desde 1990; el ministerio dirige la Policía, el Senafront y el Senan."
+   },
+   {
+    "cargo": "Ministra de Gobierno",
+    "nombre": "Dinoska Montalvo",
+    "partido": "Realizando Metas (RM)",
+    "ideologia": "Derecha",
+    "desde": "2024-07-01"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Felipe Chapman",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2024-07-01"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Panama (14/09/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/panama"
+   },
+   {
+    "titulo": "Wikipedia: José Raúl Mulino",
+    "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ra%C3%BAl_Mulino"
+   },
+   {
+    "titulo": "Universidad de Navarra (Global Affairs): Panamá aparta a China del istmo ante las presiones de Estados Unidos",
+    "url": "https://www.unav.edu/web/global-affairs/panama-aparta-a-china-del-istmo-ante-las-presiones-de-estados-unidos"
+   },
+   {
+    "titulo": "Infobae: El ministro de Seguridad de Panamá niega que el Clan del Golfo opere en el Darién (27/07/2026)",
+    "url": "https://www.infobae.com/panama/2026/07/27/ministro-de-seguridad-de-panama-niega-que-el-clan-del-golfo-opere-en-el-darien/"
+   }
+  ]
+ }
+]

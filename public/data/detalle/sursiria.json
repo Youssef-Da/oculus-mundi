@@ -1,0 +1,90 @@
+[
+ {
+  "id": "sweida-ciudad",
+  "nombre": "Ciudad de Sweida",
+  "cifra": "12-15 instalaciones de producción en la provincia",
+  "encuadre": [
+   36.549,
+   32.692,
+   36.589,
+   32.727
+  ],
+  "texto": "Según el medio local Suwayda 24, citado por Middle East Eye, en la provincia funcionan entre 12 y 15 instalaciones de producción, incluida una fábrica nueva en una zona residencial de la ciudad. Evaluaciones de inteligencia jordanas, también citadas por MEE, sostienen que las autoridades locales que gobiernan Sweida desde julio de 2025 crearon un entorno permisivo para los traficantes; New Lines describe una producción ya en farmacias y talleres pequeños. Zona de influencia, no control acreditado de un grupo concreto.",
+  "fuentes": [
+   {
+    "titulo": "Middle East Eye: How Syria’s captagon trade shifted to Sweida after Assad’s fall (8 jun 2026)",
+    "url": "https://www.middleeasteye.net/news/how-syrias-captagon-trade-shifted-sweida-after-assads-fall"
+   },
+   {
+    "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+    "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "arman",
+  "nombre": "Arman (sur de Sweida)",
+  "cifra": "128 intentos de contrabando interceptados en nueve meses",
+  "encuadre": [
+   36.748,
+   32.497,
+   36.777,
+   32.523
+  ],
+  "texto": "El 3 de mayo de 2026 Jordania bombardeó en Arman depósitos de droga y armas, dentro de la operación «Disuasión Jordana», que alcanzó al menos seis puntos de Sweida. Jordania interceptó 21 intentos desde la zona entre enero y julio de 2025 y 128 en los nueve meses siguientes, según MEE.",
+  "fuentes": [
+   {
+    "titulo": "Middle East Eye: How Syria’s captagon trade shifted to Sweida after Assad’s fall (8 jun 2026)",
+    "url": "https://www.middleeasteye.net/news/how-syrias-captagon-trade-shifted-sweida-after-assads-fall"
+   },
+   {
+    "titulo": "Al Jazeera: Jordan strikes drug, arms smugglers in Syria border region (25 dic 2025)",
+    "url": "https://www.aljazeera.com/news/2025/12/25/jordan-strikes-drug-arms-smugglers-in-syria-border-region-reports"
+   }
+  ]
+ },
+ {
+  "id": "nasib",
+  "nombre": "Nasib y su paso fronterizo",
+  "cifra": "10 t de captagón atribuidas a los Abu Zureiq",
+  "encuadre": [
+   36.17,
+   32.539,
+   36.199,
+   32.565
+  ],
+  "texto": "Según New Lines, los hermanos Ghassan e Imad Abu Zureiq, traficantes ya conocidos antes de 2024, habrían obtenido 10 toneladas de captagón de la casa de un mando de la antigua Cuarta División y seguirían operando en torno a Nasib. En julio de 2026 la policía antinarcóticos detuvo en Nasib a un destacado traficante con pastillas y armas.",
+  "fuentes": [
+   {
+    "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+    "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+   },
+   {
+    "titulo": "Arab News: Syrian authorities arrest leading trafficker in latest anti-drug operation (4 jul 2026)",
+    "url": "https://www.arabnews.pk/node/2649612"
+   }
+  ]
+ },
+ {
+  "id": "daraa",
+  "nombre": "Daraa y su frontera con Jordania",
+  "cifra": "200.000 pastillas y 6 globos (jul 2026)",
+  "encuadre": [
+   36.082,
+   32.601,
+   36.122,
+   32.636
+  ],
+  "texto": "El 16 de julio de 2026 la policía antinarcóticos desarticuló una red en la provincia de Daraa con 200.000 pastillas y seis globos usados para pasar droga a Jordania. Según funcionarios citados por New Lines, el tráfico en Daraa ha caído por las patrullas, drones y controles, y muchas redes se han trasladado a Sweida.",
+  "fuentes": [
+   {
+    "titulo": "Arab News: Syrian authorities seize another 200,000 captagon pills (17 jul 2026)",
+    "url": "https://www.arabnews.pk/middle-east/syrian-authorities-seize-another-200000-captagon-pills-2651211"
+   },
+   {
+    "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+    "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+   }
+  ]
+ }
+]

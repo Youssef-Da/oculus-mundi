@@ -1,0 +1,148 @@
+[
+ {
+  "id": "zona-norte",
+  "nombre": "Zona Norte (bares de la calle Coahuila y «la 7»)",
+  "cifra": "zona de bares bajo control del CJNG (dic. 2025)",
+  "encuadre": [
+   -117.049,
+   32.531,
+   -117.031,
+   32.548
+  ],
+  "texto": "Según la inteligencia citada por Zeta, la zona de bares de la calle Hermenegildo Galeana («la 7») está controlada por el CJNG, aunque algunos locales cercanos los opera el «Cabo 100», rival de Los Mayos. La Zona Norte, junto a la frontera, concentra el narcomenudeo ligado al ocio nocturno.",
+  "fuentes": [
+   {
+    "titulo": "Zeta Tijuana: Tras la pista del 27 (22 dic 2025)",
+    "url": "https://zetatijuana.com/2025/12/tras-la-pista-del-27/"
+   }
+  ]
+ },
+ {
+  "id": "obrera",
+  "nombre": "Colonia Obrera (San Antonio de los Buenos)",
+  "cifra": "cuerpo con narcomensaje (dic. 2025)",
+  "encuadre": [
+   -117.05,
+   32.485,
+   -117.029,
+   32.504
+  ],
+  "texto": "En diciembre de 2025 apareció en la colonia un cuerpo decapitado con un mensaje contra la Unidad Táctica Especial; la mesa de seguridad lo atribuyó a operadores de Jalisco socios del «Cabo 27», porque «el control delictivo sigue en manos del CJNG con el Cabo 27».",
+  "fuentes": [
+   {
+    "titulo": "Zeta Tijuana: Tras la pista del 27 (22 dic 2025)",
+    "url": "https://zetatijuana.com/2025/12/tras-la-pista-del-27/"
+   }
+  ]
+ },
+ {
+  "id": "sanchez-taboada-camino-verde",
+  "nombre": "Sánchez Taboada y Camino Verde",
+  "cifra": "«cientos de muertes» en la guerra de 2022-2024",
+  "encuadre": [
+   -116.997,
+   32.459,
+   -116.955,
+   32.497
+  ],
+  "texto": "Escenario de la guerra territorial de 2022 a 2024 entre el «Cabo 27» y operadores del Cártel Arellano Félix y del CJNG, con una célula de menores de edad reclutados en Camino Verde. El 27, que según Zeta cambió cuatro veces de bando, rompió con los demás mandos de Los Mayos a finales de 2025 y se acercó al CJNG, lo que reabrió la disputa por sus puntos de venta.",
+  "fuentes": [
+   {
+    "titulo": "Zeta Tijuana: Cártel de Sinaloa mata a los suyos (12 jun 2025)",
+    "url": "https://zetatijuana.com/2025/06/cartel-de-sinaloa-mata-a-los-suyos/"
+   },
+   {
+    "titulo": "Zeta Tijuana: Tras la pista del 27 (22 dic 2025)",
+    "url": "https://zetatijuana.com/2025/12/tras-la-pista-del-27/"
+   }
+  ]
+ },
+ {
+  "id": "los-laureles",
+  "nombre": "Los Laureles",
+  "cifra": "narcomanta del CAF contra el Ranchero (feb. 2026)",
+  "encuadre": [
+   -117.108,
+   32.526,
+   -117.088,
+   32.545
+  ],
+  "texto": "En febrero de 2026 apareció junto a un jardín de niños una manta firmada por el Cártel Arellano Félix que amenazaba a «las ratas del Ranchero», operador de Los Mayos. Zeta lo presenta como prueba de que la alianza CAF-CJNG disputa la calle a Los Mayos en el oeste de la ciudad.",
+  "fuentes": [
+   {
+    "titulo": "Zeta Tijuana: 27 narcos en guerra; el Pedrito y el Ranchero, los principales (feb 2026)",
+    "url": "https://zetatijuana.com/2026/02/27-narcos-en-guerra-el-pedrito-y-el-ranchero-los-principales/"
+   }
+  ]
+ },
+ {
+  "id": "los-valles-natura",
+  "nombre": "Los Valles y El Florido (delegaciones Natura y Centenario)",
+  "cifra": "ataque de las «Fuerzas Especiales del Ranchero» (dic. 2025)",
+  "encuadre": [
+   -116.969,
+   32.38,
+   -116.944,
+   32.403
+  ],
+  "texto": "Zona de influencia de los operadores del «Ranchero» y el «Cabo 100», que en diciembre de 2025 atacaron una vivienda en Los Valles con chalecos de las «FER» y capturaron a un hombre del 27; en El Florido, una pareja que controlaba el dinero de las tienditas fue asesinada en el estacionamiento de una plaza.",
+  "fuentes": [
+   {
+    "titulo": "Zeta Tijuana: Tras la pista del 27 (22 dic 2025)",
+    "url": "https://zetatijuana.com/2025/12/tras-la-pista-del-27/"
+   }
+  ]
+ },
+ {
+  "id": "presa-rural",
+  "nombre": "La Presa Rural: Villa del Campo y Valle de San Pedro",
+  "cifra": "3 asesinados y quemados en Villa del Campo (ene. 2026)",
+  "encuadre": [
+   -116.756,
+   32.491,
+   -116.717,
+   32.526
+  ],
+  "texto": "Zeta sitúa la Presa y la Presa Rural, conurbadas con Tecate, bajo control del clan Uriarte del Cártel de Sinaloa. Desde diciembre de 2025 el CJNG busca una base fija en la Zona Este: en enero de 2026 dejó un colgado y un desmembrado con mensajes en Valle de San Pedro, y en Villa del Campo tres personas fueron asesinadas y quemadas en un coche.",
+  "fuentes": [
+   {
+    "titulo": "Zeta Tijuana: 27 narcos en guerra; el Pedrito y el Ranchero, los principales (feb 2026)",
+    "url": "https://zetatijuana.com/2026/02/27-narcos-en-guerra-el-pedrito-y-el-ranchero-los-principales/"
+   },
+   {
+    "titulo": "Zeta Tijuana: Frontera entre Tijuana-Tecate: terror del CJNG y el CDS (9 mar 2026)",
+    "url": "https://zetatijuana.com/2026/03/frontera-entre-tijuana-tecate-terror-del-cjng-y-el-cds/"
+   },
+   {
+    "titulo": "Zeta Tijuana: Caen líderes del CJNG… y llegan 25 más (27 may 2026)",
+    "url": "https://zetatijuana.com/2026/05/caen-lideres-del-cjng-y-llegan-25-mas/"
+   }
+  ]
+ },
+ {
+  "id": "valle-de-las-palmas",
+  "nombre": "Valle de las Palmas",
+  "cifra": "mensaje del CJNG: el valle «tiene dueño» (feb. 2026)",
+  "encuadre": [
+   -116.754,
+   32.387,
+   -116.715,
+   32.422
+  ],
+  "texto": "Corredor hacia Tecate que el CJNG reclama en sus mensajes («Tecate y Valle de las Palmas tienen dueño») y disputa al Cártel de Sinaloa; en marzo de 2026 Zeta registró tiroteos, heridos y robos de camionetas en la zona. En mayo de 2026 el CJNG envió unos 25 sicarios de refuerzo a Tijuana y la Zona Este.",
+  "fuentes": [
+   {
+    "titulo": "Zeta Tijuana: 27 narcos en guerra; el Pedrito y el Ranchero, los principales (feb 2026)",
+    "url": "https://zetatijuana.com/2026/02/27-narcos-en-guerra-el-pedrito-y-el-ranchero-los-principales/"
+   },
+   {
+    "titulo": "Zeta Tijuana: Frontera entre Tijuana-Tecate: terror del CJNG y el CDS (9 mar 2026)",
+    "url": "https://zetatijuana.com/2026/03/frontera-entre-tijuana-tecate-terror-del-cjng-y-el-cds/"
+   },
+   {
+    "titulo": "Zeta Tijuana: Caen líderes del CJNG… y llegan 25 más (27 may 2026)",
+    "url": "https://zetatijuana.com/2026/05/caen-lideres-del-cjng-y-llegan-25-mas/"
+   }
+  ]
+ }
+]

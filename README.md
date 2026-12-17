@@ -85,7 +85,7 @@
 | **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión, protesta y diplomacia (embajadas, treguas, negociaciones, sanciones, cumbres, intercambios de prisioneros). Cada uno se puede ocultar. |
 | **Buscador** | Por país, región, conflicto o ciudad con eventos. |
 | **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. En los focos de crimen organizado, cada barrio con el grupo que lo controla o se lo disputa, una cifra reciente y sus fuentes. En Ucrania, además, lo que ha ganado cada bando en los últimos 30 días y los últimos partes del frente, que llevan al lugar del mapa. |
-| **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia (Sudán, el Sahel, Nigeria, RD Congo, Somalia, Myanmar) o América del Norte y el Caribe (Estados Unidos, Canadá, México, Cuba, Haití, República Dominicana, Jamaica, Bahamas, Trinidad y Tobago): el territorio que controla su Gobierno, las zonas ocupadas, disputadas, en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…), los territorios y autonomías (Puerto Rico, la Nación Navajo, Nunavut, las zonas zapatistas…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Quebec, Cabilia, Biafra…). |
+| **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia (Sudán, el Sahel, Nigeria, RD Congo, Somalia, Myanmar) o América (Estados Unidos, Canadá, México, el Caribe, Centroamérica y Sudamérica): el territorio que controla su Gobierno, las zonas ocupadas, disputadas (el Esequibo, las Malvinas…), en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…), los territorios y autonomías (Puerto Rico, la Nación Navajo, Nunavut, las zonas zapatistas…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Quebec, Cabilia, Biafra…). |
 | **Gobiernos** | Desde la ficha de país, «Ver gobierno»: jefes de Estado y de Gobierno y ministros importantes, con foto, partido, ideología y tiempo en el cargo. |
 | **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
 | **Nombres palestinos** | Las ciudades y pueblos de la Palestina histórica aparecen con su nombre palestino y el actual entre paréntesis: «Al-Majdal (Ashkelon)», «Isdud (Asdod)», «Bir al-Sab' (Beerseba)». |
@@ -120,6 +120,7 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 |:-:|---|---|
 | 🔴 | **Lyon** (crímenes) | Les Minguettes, Vaulx-en-Velin, Décines, Villeurbanne y los barrios del 7.º, el 8.º y el 9.º |
 | 🔴 | **Grenoble** (crímenes) | Mistral, La Villeneuve, el Village Olympique y Échirolles |
+| 🔴 | **Libia** (crímenes) | La refinería y la ciudad de Zawiya, Sabratha, Zuwara, Tobruk, la bahía de Bomba, Bengasi y Kufra |
 | 🟠 | **Marsella** (crímenes) | Las cités de los distritos del norte |
 | 🟠 | **Nîmes, Alès y Aviñón** (crímenes) | Pissevin, Valdegour, Mas de Mingue, Chemin-Bas d'Avignon, Alès y Monclar |
 | 🟠 | **Barcelona** (crímenes) | El puerto, el aeropuerto, el Poblenou, La Marina, La Mina, Sant Roc y Ciutat Vella |
@@ -137,6 +138,12 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 | 🟠 | **Copenhague** (crímenes) | Nørrebro, Amager, Nordvest, Christiania, Tingbjerg y Østerbro |
 | 🟠 | **Estambul** (crímenes) | Yenibosna, Esenyurt, Bağcılar, Küçükçekmece y Kâğıthane |
 | 🟠 | **Rif** (crímenes) | Ketama, Issaguen, Bab Berred, Nador, Tánger Med y el Tarajal de Ceuta |
+| 🟠 | **París** (crímenes) | Les Beaudottes en Sevran, el Chemin Vert en Bobigny y Charles-Schmidt en Saint-Ouen |
+| 🟠 | **Toulouse** (crímenes) | La Reynerie y Bellefontaine en el Mirail, Les Izards y Empalot |
+| 🟠 | **Milán** (crímenes) | Buccinasco, Corsico, Quarto Oggiaro, Rho, Legnano, Lonate Pozzolo y San Siro |
+| 🟠 | **Belgrado** (crímenes) | Kumodraž, el monte Avala, Senjak y el estadio del Partizan |
+| 🟠 | **Bekaa** (crímenes) | Baalbek, Boudai, Yammouneh y la zona de Hermel |
+| 🟠 | **Sur de Siria** (crímenes) | Sweida, Arman, Nasib y Daraa, en la frontera con Jordania |
 | 🟡 | **Calabria** (crímenes) | San Luca, Platì, Africo, Siderno, Gioia Tauro, Rosarno, Reggio, Vibo y Crotone |
 | 🟡 | **Galicia** (crímenes) | A Guarda, Ribeira, A Pobra do Caramiñal, Muxía, Vilanova de Arousa y el puerto de Vigo |
 | 🟡 | **Balcanes** (crímenes) | Kotor, Budva, Cetinje y Podgorica |
@@ -147,6 +154,22 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 | 🟡 | **Dublín** (crímenes) | El centro, el oeste y el norte de Dublín, y Drogheda |
 | 🟡 | **Londres y Liverpool** (crímenes) | Hackney, Newham, Kirkdale, Kirkby y Litherland |
 | 🟡 | **Oslo** (crímenes) | Grønland, Tøyen, Mortensrud, Holmlia, Furuset, Vestli y Økern |
+| 🟡 | **Madrid** (crímenes) | Puente de Vallecas, Pueblo Nuevo, Villaverde Alto, Carabanchel, Usera y la Cañada Real |
+| 🟡 | **Lisboa** (crímenes) | Cova da Moura, la Damaia, Porto Salvo, la Baixa y el puerto de Sines |
+| 🟡 | **Mánchester y Birmingham** (crímenes) | Moss Side, Handsworth, Castle Vale y Falcon Lodge |
+| 🟡 | **Viena** (crímenes) | Reumannplatz, Arthaberpark, Anton-Kummerer-Park y la estación de Meidling |
+| 🟡 | **Chipre** (crímenes) | Limasol, Lárnaca, Pyla y Ayia Napa |
+
+**Crimen organizado en América**
+
+| | Foco | Qué muestra el mapa |
+|:-:|---|---|
+| 🔴 | **Culiacán** (crímenes) | Las sindicaturas de El Salado, Costa Rica, Jesús María y Tepuche, Villa Juárez y la costa de Navolato |
+| 🔴 | **Tijuana** (crímenes) | La Zona Norte, la Obrera, Sánchez Taboada, Los Laureles, Los Valles, la Presa Rural y Valle de las Palmas |
+| 🔴 | **Río de Janeiro** (crímenes) | Alemão, Penha, la Maré, el Complexo de Israel, Rio das Pedras, Gardênia Azul y Muzema |
+| 🔴 | **Guayaquil** (crímenes) | Pascuales, Bastión Popular, Flor de Bastión, Socio Vivienda, el Suburbio, la Isla Trinitaria, el Guasmo y Durán |
+| 🟠 | **Ciudad Juárez** (crímenes) | El centro, Riberas del Bravo, Urbivilla del Cedro y Bosques de Senecú |
+| 🟠 | **São Paulo** (crímenes) | La Cracolândia, la Favela do Moinho y el puerto de Santos |
 
 **África, Asia y América**
 

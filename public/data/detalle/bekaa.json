@@ -1,0 +1,122 @@
+[
+ {
+  "id": "sharawneh",
+  "nombre": "Barrio de Sharawneh (Baalbek)",
+  "cifra": "3 traficantes muertos (ago 2025); 2 soldados muertos (nov 2025)",
+  "encuadre": [
+   36.194,
+   34.005,
+   36.215,
+   34.024
+  ],
+  "texto": "El 6 de agosto de 2025 el Ejército mató en Sharawneh a tres traficantes, entre ellos «Abu Salleh», condenado a muerte en rebeldía junto a su socio Nouh Zaiter. El 18 de noviembre dos soldados murieron en una redada en el barrio, en la que también murió un buscado por asesinato de militares; dos días después Zaiter, sancionado por EE. UU. en 2023 por su papel en el captagón de la era Asad, fue detenido en una emboscada en la zona de Baalbek.",
+  "fuentes": [
+   {
+    "titulo": "The New Arab: Lebanese army kills three top drug lords in major Baalbek raid (6 ago 2025)",
+    "url": "https://www.newarab.com/news/lebanese-army-kills-three-top-drug-lords-major-baalbek-raid"
+   },
+   {
+    "titulo": "Al Jazeera: Lebanon arrests alleged drug kingpin sanctioned by US State Department (21 nov 2025)",
+    "url": "https://www.aljazeera.com/news/2025/11/21/lebanon-arrests-alleged-drug-kingpin-sanctioned-by-us-state-department"
+   }
+  ]
+ },
+ {
+  "id": "boudai",
+  "nombre": "Boudai",
+  "cifra": "64 millones de pastillas (sep 2025)",
+  "encuadre": [
+   35.989,
+   34.015,
+   36.119,
+   34.106
+  ],
+  "texto": "En septiembre de 2025 el Ejército incautó en Boudai 64 millones de pastillas de captagón, 79 barriles de precursores y maquinaria, una de las mayores operaciones antidroga del país. En diciembre volvió a hacer redadas en el pueblo dentro de una campaña que se saldó con 1,5 millones de pastillas listas para el contrabando.",
+  "fuentes": [
+   {
+    "titulo": "The National: Lebanon seizes 64 million Captagon pills in one of biggest drugs busts yet (17 sep 2025)",
+    "url": "https://www.thenationalnews.com/news/mena/2025/09/17/lebanon-takes-down-64-million-captagon-pills-in-one-of-biggest-drugs-busts-yet"
+   },
+   {
+    "titulo": "Ejército libanés: The Army pursues security offenders… arrests 3 and seizes 1.5 million Captagon pills (13 dic 2025)",
+    "url": "https://www.lebarmy.gov.lb/en/node/139017"
+   }
+  ]
+ },
+ {
+  "id": "yammouneh",
+  "nombre": "Yammouneh",
+  "cifra": "10 t de maquinaria; túnel de 300 m",
+  "encuadre": [
+   36.014,
+   34.117,
+   36.044,
+   34.143
+  ],
+  "texto": "El 13 de julio de 2025 el Ejército desmanteló en Yammouneh, a unos 25 km de Baalbek, uno de los mayores laboratorios descubiertos, abastecido por un túnel de 300 metros que después fue cegado. Los responsables no fueron detenidos.",
+  "fuentes": [
+   {
+    "titulo": "The National: Lebanon dismantles «major» Captagon factory (14 jul 2025)",
+    "url": "https://www.thenationalnews.com/news/mena/2025/07/14/lebanon-dismantles-major-captagon-factory"
+   }
+  ]
+ },
+ {
+  "id": "hosh-barda",
+  "nombre": "Hosh Barda (Baalbek)",
+  "cifra": "1,5 millones de pastillas (dic 2025)",
+  "encuadre": [
+   36.11,
+   34.002,
+   36.131,
+   34.02
+  ],
+  "texto": "El 12 de diciembre de 2025 el Ejército registró un local en Hosh Barda donde, según su comunicado, se guardaban unos 1,5 millones de pastillas de captagón preparadas para el contrabando, en una campaña que incluyó Boudai y Al Qasr.",
+  "fuentes": [
+   {
+    "titulo": "Ejército libanés: The Army pursues security offenders… arrests 3 and seizes 1.5 million Captagon pills (13 dic 2025)",
+    "url": "https://www.lebarmy.gov.lb/en/node/139017"
+   }
+  ]
+ },
+ {
+  "id": "al-qasr",
+  "nombre": "Al Qasr (Hermel)",
+  "cifra": "fábrica desmantelada (nov 2025)",
+  "encuadre": [
+   36.426,
+   34.466,
+   36.455,
+   34.492
+  ],
+  "texto": "Pueblo junto a la frontera siria. El 22 de noviembre de 2025 el Ejército desmanteló una fábrica de captagón durante la persecución de bandas de narcotraficantes, y el 13 de diciembre detuvo allí a un buscado por secuestro, robo y tráfico.",
+  "fuentes": [
+   {
+    "titulo": "Ejército libanés: The Army seizes a Captagon manufacturing factory in Al Qasr – Hermel (22 nov 2025)",
+    "url": "https://www.lebarmy.gov.lb/en/node/138843"
+   },
+   {
+    "titulo": "Ejército libanés: The Army pursues security offenders… arrests 3 and seizes 1.5 million Captagon pills (13 dic 2025)",
+    "url": "https://www.lebarmy.gov.lb/en/node/139017"
+   }
+  ]
+ },
+ {
+  "id": "jwar-al-hachich",
+  "nombre": "Jwar al-Hachich, Alfon y Al Hmaira (Hermel)",
+  "cifra": "2 laboratorios (ene 2026)",
+  "encuadre": [
+   36.311,
+   34.474,
+   36.341,
+   34.5
+  ],
+  "texto": "El 28 de enero de 2026 el Ejército y su servicio de inteligencia incautaron dos laboratorios de droga en estas aldeas del distrito de Hermel, con una gran cantidad de pastillas de captagón y materias primas.",
+  "fuentes": [
+   {
+    "titulo": "Ejército libanés: Raids and arrests in Jwar Al Hachich, Alfon and Al Hmaira – Hermel and Baalbek (28 ene 2026)",
+    "url": "https://www.lebarmy.gov.lb/en/node/139413"
+   }
+  ]
+ }
+]

@@ -1,0 +1,237 @@
+{
+ "id": "guayaquil",
+ "nombre": "Bandas en Guayaquil y Durán",
+ "nuevo": true,
+ "paises": [
+  "Ecuador"
+ ],
+ "centro": [
+  -79.897,
+  -2.175
+ ],
+ "encuadre": [
+  -79.993,
+  -2.308,
+  -79.802,
+  -2.043
+ ],
+ "region": "america",
+ "intensidad": "alta",
+ "terminos": "(Guayaquil OR Durán OR Pascuales OR \"Nueva Prosperina\" OR \"Socio Vivienda\" OR \"Bastión Popular\" OR \"Flor de Bastión\" OR Guasmo OR \"Isla Trinitaria\" OR \"Cristo del Consuelo\" OR Esteros OR Portete OR Guayas) (tiroteo OR balacera OR banda OR bandas OR narcotráfico OR cocaína OR extorsión OR sicariato OR sicario OR sicarios OR \"crimen organizado\" OR masacre OR operativo OR Choneros OR Lobos OR Tiguerones OR Lagartos OR \"Chone Killers\" OR \"Latin Kings\" OR vacuna OR vacunas OR shooting OR shootings OR gang OR gangs OR drugs OR drug OR cocaine OR trafficking OR cartel OR extortion OR \"organized crime\" OR \"police raid\")",
+ "resumen": "La Zona 8 (Guayaquil, Durán y Samborondón) concentra la mayor parte de los homicidios de Ecuador: 1.759 entre enero y agosto de 2026, un 21 % menos que en 2025. La caída de cabecillas ha fragmentado a las grandes bandas (Los Choneros, Los Lobos, Los Tiguerones, Los Lagartos, Chone Killers) en decenas de facciones que se disputan el microtráfico y las «vacunas» barrio a barrio. En 2026 la violencia se ha desplazado del noroeste (Nueva Prosperina) al extremo norte (Pascuales) y al sur cercano a los puertos (Esteros).",
+ "facciones": [
+  {
+   "id": "lobos",
+   "nombre": "Los Lobos",
+   "color": "#7b2cbf"
+  },
+  {
+   "id": "choneros",
+   "nombre": "Los Choneros (Los Águilas, Los Fatales)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "tiguerones",
+   "nombre": "Los Tiguerones",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "lagartos",
+   "nombre": "Los Lagartos",
+   "color": "#2a9d8f"
+  },
+  {
+   "id": "chone-killers",
+   "nombre": "Chone Killers",
+   "color": "#8c5a3c"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "pascuales",
+   "nombre": "Pascuales (cooperativa San Francisco)",
+   "faccion": "lobos",
+   "estado": "disputada",
+   "geometria": "osm: Pascuales, Guayaquil",
+   "cifra": "247 homicidios en el distrito (ene-ago 2026), el más violento",
+   "texto": "Al menos 12 organizaciones se disputan el distrito; Los Lobos dominan sectores como la cooperativa San Francisco, junto al complejo penitenciario.",
+   "fuentes": [
+    {
+     "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil por la disputa de una docena de bandas (27 sep 2026)",
+     "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+    }
+   ]
+  },
+  {
+   "id": "bastion-popular",
+   "nombre": "Bastión Popular",
+   "faccion": "choneros",
+   "estado": "disputada",
+   "geometria": "osm: Bastión Popular, Guayaquil",
+   "cifra": "entre 21 y 42 homicidios por km² en los focos colindantes",
+   "texto": "Los Águilas, brazo de Los Choneros, disputan el cobro de extorsiones en Bastión Popular y los barrios vecinos. El sector que linda con Pascuales es uno de los de mayor densidad de homicidios de la ciudad según el Ministerio del Interior.",
+   "fuentes": [
+    {
+     "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil (27 sep 2026)",
+     "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+    }
+   ]
+  },
+  {
+   "id": "flor-de-bastion",
+   "nombre": "Flor de Bastión y Mucho Lote",
+   "faccion": "tiguerones",
+   "estado": "control",
+   "geometria": "punto: -2.098,-79.962,1.2",
+   "cifra": "15 detenidos en el operativo «Fénix» (2 dic 2026)",
+   "texto": "Sectores del norte donde, según la Policía, operaba la facción Fénix de Los Tiguerones, dedicada a extorsión, secuestros, microtráfico y reclutamiento de menores. El 2 de diciembre de 2026 el operativo «Fénix» detuvo a su presunto cabecilla en Guayaquil, alias «Cangrejo».",
+   "fuentes": [
+    {
+     "titulo": "Primicias: Policía ejecuta operativo contra Los Lobos y Los Tiguerones en cinco provincias; hay 23 detenidos (2 dic 2026)",
+     "url": "https://www.primicias.ec/seguridad/capturan-23-integrantes-tiguerones-fenix-lobos-operativos-asesinatos-secuestros-ecuador-138465/"
+    }
+   ]
+  },
+  {
+   "id": "socio-vivienda",
+   "nombre": "Socio Vivienda (Nueva Prosperina)",
+   "faccion": "tiguerones",
+   "estado": "disputada",
+   "geometria": "osm: Socio Vivienda 2; osm: Socio Vivienda",
+   "cifra": "22 muertos en la masacre del 6 de marzo de 2025",
+   "texto": "Conjunto de vivienda social donde, según la Policía, Los Tiguerones extorsionan a los vecinos; en marzo de 2025 incursiones de grupos como Los Tiguerones en viviendas de Socio Vivienda 2 dejaron 22 muertos. Desde entonces el distrito de Nueva Prosperina ha recibido más de 200 policías residentes y sus homicidios cayeron un 54 % en 2026.",
+   "fuentes": [
+    {
+     "titulo": "Primicias: Nueva Prosperina, más de 200 policías serán los nuevos «vecis» en plan de vivienda Sueño Guayaquileño (11 jun 2025)",
+     "url": "https://www.primicias.ec/seguridad/esperanza-familias-plan-habitacional-sueno-guayaquileno-socio-vivienda-criminalidad-masacre-nueva-prosperina-98231/"
+    },
+    {
+     "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil (27 sep 2026)",
+     "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+    }
+   ]
+  },
+  {
+   "id": "cristo-del-consuelo",
+   "nombre": "Cristo del Consuelo (distrito 9 de Octubre)",
+   "faccion": "tiguerones",
+   "estado": "disputada",
+   "geometria": "punto: -2.2196,-79.9035,0.6",
+   "cifra": "disputa Tiguerones–Carniceros (Policía, ene 2026)",
+   "texto": "Sector del suroeste donde, según la Policía, Los Tiguerones se disputan el territorio con Los Carniceros y Los Lagartos. Tras su fragmentación en 2025, Los Tiguerones tienen facciones aliadas a bandos opuestos.",
+   "fuentes": [
+    {
+     "titulo": "Extra: Nuevo mapa del crimen en Guayaquil tras caída de cabecillas (15 ene 2026)",
+     "url": "https://www.extra.ec/noticia/guayaquil/nuevo-mapa-crimen-guayaquil-caida-cabecillas-reordena-pugna-145088.html"
+    },
+    {
+     "titulo": "Primicias: bandas criminales del sur de Guayaquil (24 oct 2025)",
+     "url": "https://www.primicias.ec/seguridad/bandas-cimiminales-sur-guayaquil-violencia-distritos-esteros-portete-puertos-maritimos-107873/"
+    }
+   ]
+  },
+  {
+   "id": "portete",
+   "nombre": "Suburbio (distrito Portete)",
+   "faccion": "choneros",
+   "estado": "disputada",
+   "geometria": "osm: Febres Cordero, Guayaquil",
+   "cifra": "188 homicidios en el distrito (ene-ago 2026)",
+   "texto": "En el Suburbio se enfrentan Los Fatales, brazo de Los Choneros, y Los Freddy Krueger, a su vez fragmentados. El distrito pasó de 169 a 252 homicidios entre 2023 y 2025 (enero-septiembre) y sumó 188 en los ocho primeros meses de 2026.",
+   "fuentes": [
+    {
+     "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil (27 sep 2026)",
+     "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+    },
+    {
+     "titulo": "Primicias: bandas criminales del sur de Guayaquil: Esteros, Portete y los puertos (24 oct 2025)",
+     "url": "https://www.primicias.ec/seguridad/bandas-cimiminales-sur-guayaquil-violencia-distritos-esteros-portete-puertos-maritimos-107873/"
+    }
+   ]
+  },
+  {
+   "id": "isla-trinitaria",
+   "nombre": "Isla Trinitaria y Las Malvinas (distrito Esteros)",
+   "faccion": "lagartos",
+   "estado": "disputada",
+   "geometria": "osm: Isla Trinitaria, Guayaquil; punto: -2.2353,-79.9071,0.4",
+   "cifra": "225 homicidios en Esteros (ene-ago 2026), récord",
+   "texto": "Los Lagartos dominan la Isla Trinitaria, cercana a dos terminales portuarias privadas por las que sale cocaína; hasta cinco grupos (Mafia 18, Carniceros, Los Águilas y Tiguerones) se disputan el distrito de Esteros, sobre todo en Las Malvinas. Es el único distrito donde los homicidios subieron en 2026 (+19 %).",
+   "fuentes": [
+    {
+     "titulo": "Primicias: bandas criminales del sur de Guayaquil: Esteros, Portete y los puertos (24 oct 2025)",
+     "url": "https://www.primicias.ec/seguridad/bandas-cimiminales-sur-guayaquil-violencia-distritos-esteros-portete-puertos-maritimos-107873/"
+    },
+    {
+     "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil (27 sep 2026)",
+     "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+    }
+   ]
+  },
+  {
+   "id": "guasmo",
+   "nombre": "Guasmo y Fertisa",
+   "faccion": "lagartos",
+   "estado": "disputada",
+   "geometria": "osm: Guasmo, Guayaquil; osm: Fertisa, Guayaquil; punto: -2.272,-79.893,0.8",
+   "cifra": "165 homicidios en el distrito Sur (ene-ago 2026, -16 %)",
+   "texto": "Feudo histórico de Los Lagartos, aliados según la Policía con Mafia 18 y en guerra con una facción escindida de la propia banda y con Los Águilas en Fertisa, junto a una terminal portuaria. Los homicidios del distrito Sur bajaron un 16 % en 2026.",
+   "fuentes": [
+    {
+     "titulo": "Extra: Nuevo mapa del crimen en Guayaquil tras caída de cabecillas (15 ene 2026)",
+     "url": "https://www.extra.ec/noticia/guayaquil/nuevo-mapa-crimen-guayaquil-caida-cabecillas-reordena-pugna-145088.html"
+    },
+    {
+     "titulo": "Primicias: bandas criminales del sur de Guayaquil (24 oct 2025)",
+     "url": "https://www.primicias.ec/seguridad/bandas-cimiminales-sur-guayaquil-violencia-distritos-esteros-portete-puertos-maritimos-107873/"
+    }
+   ]
+  },
+  {
+   "id": "duran",
+   "nombre": "Durán (casco urbano)",
+   "faccion": "chone-killers",
+   "estado": "disputada",
+   "geometria": "punto: -2.170,-79.835,1.5",
+   "cifra": "539 homicidios en 2025 (181 por 100.000 hab.)",
+   "texto": "Los Chone Killers dominaron Durán durante más de una década, pero tras la muerte de su jefe «Ben 10» (diciembre de 2024) se han partido en hasta diez subgrupos, y desde noviembre de 2025 los Latin Kings, aliados de Los Lobos, les disputan sectores como La Primavera. Estados Unidos los declaró organización terrorista en julio de 2026; los homicidios cayeron un 42 % en 2026 (227 hasta agosto).",
+   "fuentes": [
+    {
+     "titulo": "Primicias: Guerra territorial entre Latin Kings y Chone Killers por el control de Durán (28 dic 2025)",
+     "url": "https://www.primicias.ec/seguridad/guerra-territorial-bandas-criminales-latin-kings-chone-killers-disputa-control-municipio-duran-112561/"
+    },
+    {
+     "titulo": "Primicias: Chone Killers, segunda fragmentación en Durán (17 feb 2026)",
+     "url": "https://www.primicias.ec/seguridad/chone-killers-duran-segunda-fragmentacion-bandas-nuevos-nombres-116006/"
+    },
+    {
+     "titulo": "InSight Crime: Chone Killers (2026)",
+     "url": "https://insightcrime.org/es/noticias-crimen-organizado-ecuador/chone-killers/"
+    },
+    {
+     "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil (27 sep 2026)",
+     "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Cada zona es un barrio, cooperativa o distrito donde la Policía y la prensa sitúan a una banda concreta; la fragmentación es tan rápida que el control cambia en meses y casi todas las zonas están en disputa. Las cifras de homicidios son por distrito policial (Ministerio del Interior), no por barrio; la gran mayoría de los vecinos son víctimas de las extorsiones, no parte de las bandas.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil (27 sep 2026)",
+   "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+  },
+  {
+   "titulo": "Extra: Nuevo mapa del crimen en Guayaquil tras caída de cabecillas (15 ene 2026)",
+   "url": "https://www.extra.ec/noticia/guayaquil/nuevo-mapa-crimen-guayaquil-caida-cabecillas-reordena-pugna-145088.html"
+  },
+  {
+   "titulo": "InSight Crime: Chone Killers (2026)",
+   "url": "https://insightcrime.org/es/noticias-crimen-organizado-ecuador/chone-killers/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

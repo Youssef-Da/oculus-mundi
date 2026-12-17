@@ -1,0 +1,457 @@
+[
+ {
+  "iso": "gt",
+  "regiones": [
+   {
+    "id": "reclamacion-belice",
+    "nombre": "Reclamación sobre Belice",
+    "tipo": "disputada",
+    "controla": "Belice",
+    "reclama": "Guatemala",
+    "desde": "1859",
+    "resumen": "Guatemala reclama una gran parte del territorio de Belice, sus islas y cayos (entre ellos los Zapotillos) y espacios marítimos, al considerar incumplido y nulo el tratado anglo-guatemalteco de 1859; no reconoció la independencia beliceña hasta 1991. Tras sendos referendos (Guatemala en 2018 y Belice en 2019), ambos países llevaron el diferendo a la Corte Internacional de Justicia, que fijó las audiencias orales del 22 al 26 de febrero de 2027; el fallo será vinculante y el canciller Carlos Ramiro Martínez ha dicho que Guatemala lo acatará. Mientras tanto, Belice controla todo el territorio.",
+    "geometria": "NE: Belize; NE: Sapodilla Cayes",
+    "fuentes": [
+     {
+      "titulo": "AGN: El caso Guatemala-Belice entrará en etapa de audiencias en 2027",
+      "url": "https://agn.gt/caso-guatemala-belice-entrara-en-etapa-de-audiencias-en-2027/"
+     },
+     {
+      "titulo": "Emisoras Unidas: Diferendo Guatemala-Belice, audiencias ante la CIJ (10/12/2026)",
+      "url": "https://emisorasunidas.com/nacional/2026/12/10/guatemala-dialogo-belice-canciller-diferendo-territorial-cij/"
+     },
+     {
+      "titulo": "Wikipedia: Diferendo territorial entre Guatemala y Belice",
+      "url": "https://es.wikipedia.org/wiki/Diferendo_territorial_entre_Guatemala_y_Belice"
+     }
+    ]
+   },
+   {
+    "id": "area-metropolitana-pandillas",
+    "nombre": "Área metropolitana de Guatemala: zona 18, Villa Nueva, Mixco y Chinautla",
+    "tipo": "crimen-organizado",
+    "controla": "Barrio 18 y Mara Salvatrucha (MS-13), con fuerte presencia policial y militar",
+    "reclama": "Gobierno de Guatemala",
+    "desde": "1990",
+    "resumen": "Las pandillas Barrio 18 y MS-13 controlan barrios de la capital (sobre todo la zona 18) y de municipios del área metropolitana como Villa Nueva, Mixco y Chinautla, donde viven de la extorsión al transporte y al comercio y dirigen operaciones desde las cárceles. Tras motines y el asesinato de ocho policías atribuidos al Barrio 18, el Gobierno decretó el 18 de enero de 2026 un estado de sitio nacional de 30 días, con miles de detenidos; los homicidios bajaron, pero InSight Crime advierte que la estructura de las pandillas sigue intacta. En diciembre de 2026 el estado de sitio se volvió a ampliar por la violencia de pandillas y narcotráfico.",
+    "geometria": "ADM2: Guatemala; ADM2: Villa Nueva; ADM2: Mixco; ADM2: Chinautla",
+    "fuentes": [
+     {
+      "titulo": "InSight Crime: Cómo la crisis pandillera de Guatemala alcanzó su punto álgido (2026)",
+      "url": "https://insightcrime.org/es/noticias/como-crisis-pandillera-guatemala-alcanzo-punto-algido/"
+     },
+     {
+      "titulo": "Expansión: Guatemala en estado de sitio, qué significa (19/01/2026)",
+      "url": "https://expansion.mx/mundo/2026/01/19/guatemala-estado-de-sitio-que-significa"
+     },
+     {
+      "titulo": "El Imparcial: Guatemala finaliza el estado de sitio con una reducción del 50 % en homicidios (16/02/2026)",
+      "url": "https://www.elimparcial.com/mundo/2026/02/16/gobierno-de-guatemala-finaliza-estado-de-sitio-con-reduccion-del-50-en-homicidios-y-anuncia-nuevo-estado-de-prevencion-a-partir-del-17-de-febrero/"
+     }
+    ]
+   },
+   {
+    "id": "zacapa-izabal-narco",
+    "nombre": "Zacapa e Izabal: clanes del narcotráfico",
+    "tipo": "crimen-organizado",
+    "controla": "Clanes del narcotráfico: Los Lorenzana (Zacapa) y Los Mendoza (Izabal), bajo estado de sitio",
+    "reclama": "Gobierno de Guatemala",
+    "desde": "1990",
+    "resumen": "Los Lorenzana y Los Mendoza, clanes familiares que trasiegan cocaína hacia México desde los años noventa, dominan la economía ilícita y buena parte de la local en Zacapa e Izabal, en la frontera con Honduras y el Caribe. El 13 de noviembre de 2026 EE. UU. designó a Los Lorenzana organización terrorista extranjera y a Los Mendoza y Los Huistas terroristas globales; dos días después, el Gobierno decretó un estado de sitio de 30 días en ambos departamentos (Decreto 8-2026) y desplegó al Ejército. En diciembre lo prorrogó y lo extendió a Escuintla.",
+    "geometria": "ADM1: Zacapa; ADM1: Izabal",
+    "fuentes": [
+     {
+      "titulo": "Semanario Universidad (AFP): Extienden el estado de sitio en regiones azotadas por el narcotráfico en Guatemala (14/12/2026)",
+      "url": "https://semanariouniversidad.com/mundo/extienden-el-estado-de-sitio-en-regiones-azotadas-por-el-narcotrafico-en-guatemala/"
+     },
+     {
+      "titulo": "La Prensa (BBC Mundo): Qué se sabe de las tres bandas de Guatemala que EE. UU. designó como organizaciones terroristas (15/11/2026)",
+      "url": "https://www.laprensani.com/2026/11/15/internacionales/3812599-que-se-sabe-sobre-las-3-bandas-criminales-de-guatemala-que-ee-uu-designo-como-organizaciones-terroristas-extranjeras"
+     },
+     {
+      "titulo": "La Tribuna: EE. UU. designa a Lorenzanas, Huistas y Mendoza como grupos terroristas (13/11/2026)",
+      "url": "https://www.latribuna.hn/2026/11/13/eeuu-designa-a-bandas-guatemaltecas-lorenzanas-huistas-y-mendoza-como-grupos-terroristas/"
+     }
+    ]
+   },
+   {
+    "id": "frontera-huehuetenango-san-marcos",
+    "nombre": "Frontera de Huehuetenango y San Marcos con México",
+    "tipo": "crimen-organizado",
+    "controla": "Los Huistas y otros grupos aliados del Cártel de Sinaloa y del CJNG",
+    "reclama": "Gobierno de Guatemala",
+    "desde": "2000",
+    "resumen": "Los municipios fronterizos de Huehuetenango y San Marcos son corredor de cocaína, metanfetamina, armas y migrantes hacia Chiapas, y en sus montañas se cultiva amapola. Los Huistas, con base en la zona de los Huista, operan para el Cártel de Sinaloa y el CJNG con creciente autonomía; su líder Aler Samayoa, «Chicharra», fue extraditado a EE. UU. y en abril de 2026 fue detenido en California quien, según la acusación, dirigía el grupo. EE. UU. los designó terroristas globales en noviembre de 2026. Los ataques atribuidos al Cártel de Sinaloa en la zona obedecen a la pugna por el control de las rutas.",
+    "geometria": "ADM2: Cuilco; ADM2: Nentón; ADM2: Santa Ana Huista; ADM2: Jacaltenango; ADM2: San Antonio Huista; ADM2: Concepción Huista; ADM2: Tectitán; ADM2: Tacaná; ADM2: Sibinal; ADM2: Ixchiguán; ADM2: Tajumulco",
+    "fuentes": [
+     {
+      "titulo": "InSight Crime: Huistas (perfil)",
+      "url": "https://insightcrime.org/es/noticias-crimen-organizado-guatemala/huistas-perfil/"
+     },
+     {
+      "titulo": "FIU Gordon Institute: Guatemala's security challenges and government response (2026)",
+      "url": "https://gordoninstitute.fiu.edu/news-events/the-policy-spotlight/2026/guatemalas-security-challenges-government-response.html"
+     },
+     {
+      "titulo": "La Hora: Los Huistas, «Chicharra» y sus vínculos con organizaciones en México (18/03/2025)",
+      "url": "https://lahora.gt/nacionales/la-hora/2025/03/18/los-huistas-chicharra-y-los-vinculos-con-otras-organizaciones-en-mexico-segun-ee-uu-e-insigthcrime/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "bz",
+  "regiones": [
+   {
+    "id": "reclamacion-guatemalteca",
+    "nombre": "Territorio reclamado por Guatemala",
+    "tipo": "disputada",
+    "controla": "Belice",
+    "reclama": "Guatemala",
+    "desde": "1859",
+    "resumen": "Guatemala reclama gran parte del territorio beliceño, sus islas y cayos, al considerar nulo el tratado de límites de 1859 con el Reino Unido, y no reconoció la independencia de Belice hasta 1991. Ambos países sometieron el diferendo a la Corte Internacional de Justicia tras los referendos de 2018 y 2019; las audiencias orales están fijadas del 22 al 26 de febrero de 2027 y el fallo, vinculante, se espera hacia finales de 2027 o 2028. Belice controla todo el territorio, aunque hay incidentes recurrentes en el río Sarstún y la zona de adyacencia.",
+    "geometria": "NE: Belize",
+    "fuentes": [
+     {
+      "titulo": "AGN: El caso Guatemala-Belice entrará en etapa de audiencias en 2027",
+      "url": "https://agn.gt/caso-guatemala-belice-entrara-en-etapa-de-audiencias-en-2027/"
+     },
+     {
+      "titulo": "Emisoras Unidas: Diferendo Guatemala-Belice, audiencias ante la CIJ (10/12/2026)",
+      "url": "https://emisorasunidas.com/nacional/2026/12/10/guatemala-dialogo-belice-canciller-diferendo-territorial-cij/"
+     },
+     {
+      "titulo": "Wikipedia: Diferendo territorial entre Guatemala y Belice",
+      "url": "https://es.wikipedia.org/wiki/Diferendo_territorial_entre_Guatemala_y_Belice"
+     }
+    ]
+   },
+   {
+    "id": "cayos-zapotillos",
+    "nombre": "Cayos Zapotillos (Sapodilla Cayes)",
+    "tipo": "disputada",
+    "controla": "Belice",
+    "reclama": "Honduras y Guatemala",
+    "desde": "1982",
+    "resumen": "Pequeño grupo de cayos en el sur de la barrera de coral beliceña, administrados por Belice y reclamados por Honduras, que los incluye en su Constitución de 1982, y por Guatemala dentro de su reclamación general. Belice demandó a Honduras ante la Corte Internacional de Justicia en 2022; en marzo de 2026 la Corte autorizó a Guatemala a intervenir y fijó las audiencias del 1 al 5 de marzo de 2027.",
+    "geometria": "NE: Sapodilla Cayes",
+    "fuentes": [
+     {
+      "titulo": "La Tribuna: la CIJ fija para marzo de 2027 las audiencias por la disputa entre Honduras y Belice sobre los cayos Zapotillos (18/09/2026)",
+      "url": "https://www.latribuna.hn/2026/09/18/cij-fija-para-marzo-de-2027-audiencias-por-disputa-entre-honduras-y-belice-sobre-cayos-zapotillos/"
+     },
+     {
+      "titulo": "AGN: la CIJ autoriza a Guatemala a intervenir en el caso de soberanía de los cayos Zapotillos",
+      "url": "https://agn.gt/cij-autoriza-a-guatemala-intervenir-en-el-caso-de-soberania-de-los-cayos-zapotillos/"
+     },
+     {
+      "titulo": "Wikipedia: Cayos Zapotillos",
+      "url": "https://es.wikipedia.org/wiki/Cayos_Zapotillos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "hn",
+  "regiones": [
+   {
+    "id": "valle-de-sula-pandillas",
+    "nombre": "Valle de Sula: San Pedro Sula, Choloma y alrededores",
+    "tipo": "crimen-organizado",
+    "controla": "Mara Salvatrucha (MS-13), Barrio 18 y bandas locales de extorsión",
+    "reclama": "Gobierno de Honduras",
+    "desde": "1990",
+    "resumen": "La MS-13 y el Barrio 18 controlan colonias de San Pedro Sula (como Chamelecón y la Rivera Hernández), Choloma, Villanueva, La Lima y El Progreso, donde cobran extorsión al transporte público, a taxis y al comercio; en 2026 crecen además las extorsiones de bandas independientes. El estado de excepción decretado en diciembre de 2022 terminó el 26 de enero de 2026 sin frenar la extorsión; el Gobierno de Nasry Asfura optó por endurecer el Código Penal (mayo de 2026), crear un régimen de máxima seguridad para pandilleros (septiembre) y declarar terroristas a maras y pandillas (octubre).",
+    "geometria": "ADM2: San Pedro Sula; ADM2: Choloma; ADM2: Villanueva; ADM2: La Lima; ADM2: El Progreso",
+    "fuentes": [
+     {
+      "titulo": "SWI swissinfo (EFE): Honduras pone fin al estado de excepción con menos homicidios pero sin frenar la extorsión (2026)",
+      "url": "https://www.swissinfo.ch/spa/honduras-pone-fin-a-estado-de-excepci%C3%B3n-con-menos-homicidios-pero-sin-frenar-la-extorsi%C3%B3n/90839876"
+     },
+     {
+      "titulo": "El Heraldo: Ni la MS-13 ni la pandilla 18, las extorsiones crecen en manos de delincuentes independientes (2026)",
+      "url": "https://www.elheraldo.hn/elheraldoplus/data/extorsiones-honduras-delincuentes-independientes-ms-13-pandilla-18-GH29596202"
+     },
+     {
+      "titulo": "Revista E&N: Honduras cambia de estrategia de seguridad y declara terroristas a tres estructuras criminales (2026)",
+      "url": "https://www.revistaeyn.com/centroamericaymundo/honduras-cambia-estrategia-de-seguridad-y-declara-terroristas-a-tres-estructuras-criminales-DJ32084362"
+     }
+    ]
+   },
+   {
+    "id": "distrito-central-pandillas",
+    "nombre": "Distrito Central (Tegucigalpa y Comayagüela)",
+    "tipo": "crimen-organizado",
+    "controla": "Mara Salvatrucha (MS-13), Barrio 18 y bandas locales de extorsión",
+    "reclama": "Gobierno de Honduras",
+    "desde": "1990",
+    "resumen": "La capital concentra la mayor parte de las denuncias por extorsión del país (1641 entre 2022 y 2025, frente a 551 en San Pedro Sula, según El Heraldo). Las maras dominan colonias populares de Tegucigalpa y Comayagüela y atacan sobre todo al transporte urbano. La policía antiextorsión (DAET/FNAMP) realiza operativos constantes, pero las estructuras se recomponen; el Congreso aprobó en septiembre de 2026 un régimen especial de máxima seguridad para miembros de maras y pandillas.",
+    "geometria": "ADM2: Distrito Central",
+    "fuentes": [
+     {
+      "titulo": "El Heraldo: Ni la MS-13 ni la pandilla 18, las extorsiones crecen en manos de delincuentes independientes (2026)",
+      "url": "https://www.elheraldo.hn/elheraldoplus/data/extorsiones-honduras-delincuentes-independientes-ms-13-pandilla-18-GH29596202"
+     },
+     {
+      "titulo": "Tribunal Superior de Cuentas: Decreto 258-2026 (régimen especial de máxima seguridad)",
+      "url": "https://www.tsc.gob.hn/web/leyes/Decreto-258-2026.pdf"
+     },
+     {
+      "titulo": "La Tribuna: la DAET captura a más de 30 personas en operativos contra la extorsión (21/08/2026)",
+      "url": "https://www.latribuna.hn/2026/08/21/daet-captura-a-mas-de-30-personas-en-operativos-contra-extorsion-y-trafico-de-drogas-en-una-semana/"
+     }
+    ]
+   },
+   {
+    "id": "mosquitia-narcotrafico",
+    "nombre": "La Mosquitia (Gracias a Dios)",
+    "tipo": "crimen-organizado",
+    "controla": "Redes de narcotráfico que usan pistas clandestinas y rutas fluviales y costeras",
+    "reclama": "Gobierno de Honduras",
+    "desde": "2000",
+    "resumen": "La Mosquitia, selva remota y poco poblada de la costa caribe, habitada sobre todo por el pueblo miskitu, ha sido durante dos décadas el principal punto de aterrizaje de avionetas con cocaína de Sudamérica, con escasa presencia del Estado. Según las autoridades, la llegada de narcoavionetas cayó a cero en la primera mitad de 2026 gracias a la destrucción de pistas, pero el tráfico se ha desplazado a rutas marítimas y fluviales y siguen los decomisos en comunidades como Ahuas.",
+    "geometria": "ADM1: Gracias a Dios",
+    "fuentes": [
+     {
+      "titulo": "El Heraldo: Bloqueo de narcopistas, así combate Honduras el tráfico de drogas (2026)",
+      "url": "https://www.elheraldo.hn/elheraldoplus/investigaciones/narcopistas-droga-honduras-narcotrafico-OH30268170"
+     },
+     {
+      "titulo": "El Heraldo: Con 19 kilos de cocaína capturan a un misquito en un afluente del río Plátano (abril de 2026)",
+      "url": "https://www.elheraldo.hn/sucesos/19-kilos-cocaina-capturan-misquito-afluente-rio-platano-la-mosquitia-PA30123936"
+     }
+    ]
+   },
+   {
+    "id": "cayos-zapotillos",
+    "nombre": "Cayos Zapotillos (reclamación hondureña)",
+    "tipo": "disputada",
+    "controla": "Belice",
+    "reclama": "Honduras",
+    "desde": "1982",
+    "resumen": "Honduras reclama los cayos Zapotillos (Sapodilla Cayes), administrados por Belice, y los incluye en su Constitución de 1982; Guatemala también los reclama. Belice llevó el caso a la Corte Internacional de Justicia en 2022 y las audiencias orales están fijadas del 1 al 5 de marzo de 2027, con Guatemala como interviniente.",
+    "geometria": "NE: Sapodilla Cayes",
+    "fuentes": [
+     {
+      "titulo": "La Tribuna: la CIJ fija para marzo de 2027 las audiencias por la disputa entre Honduras y Belice sobre los cayos Zapotillos (18/09/2026)",
+      "url": "https://www.latribuna.hn/2026/09/18/cij-fija-para-marzo-de-2027-audiencias-por-disputa-entre-honduras-y-belice-sobre-cayos-zapotillos/"
+     },
+     {
+      "titulo": "AGN: la CIJ autoriza a Guatemala a intervenir en el caso de soberanía de los cayos Zapotillos",
+      "url": "https://agn.gt/cij-autoriza-a-guatemala-intervenir-en-el-caso-de-soberania-de-los-cayos-zapotillos/"
+     },
+     {
+      "titulo": "Wikipedia: Cayos Zapotillos",
+      "url": "https://es.wikipedia.org/wiki/Cayos_Zapotillos"
+     }
+    ]
+   },
+   {
+    "id": "isla-conejo",
+    "nombre": "Isla Conejo (golfo de Fonseca)",
+    "tipo": "disputada",
+    "controla": "Honduras",
+    "reclama": "El Salvador",
+    "desde": "1982",
+    "resumen": "Islote de unos 0,5 km² en el golfo de Fonseca, junto a la costa hondureña de Amapala. Honduras mantiene en él un pequeño destacamento militar desde 1982; El Salvador sostiene que la isla no fue adjudicada a Honduras en el fallo de la Corte Internacional de Justicia de 1992 sobre el golfo y reclama su soberanía. La disputa se reaviva periódicamente, sin que ninguno de los dos países la haya llevado de nuevo a la Corte.",
+    "geometria": "punto: 13.3478,-87.7428",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla Conejo (golfo de Fonseca)",
+      "url": "https://es.wikipedia.org/wiki/Isla_Conejo_(golfo_de_Fonseca)"
+     },
+     {
+      "titulo": "Wikipedia (en): Conejo Island",
+      "url": "https://en.wikipedia.org/wiki/Conejo_Island"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "sv",
+  "regiones": [
+   {
+    "id": "isla-conejo",
+    "nombre": "Isla Conejo (reclamación salvadoreña)",
+    "tipo": "disputada",
+    "controla": "Honduras",
+    "reclama": "El Salvador",
+    "desde": "1982",
+    "resumen": "Islote de unos 0,5 km² en el golfo de Fonseca, junto a la costa hondureña de Amapala. Honduras mantiene en él un pequeño destacamento militar desde 1982; El Salvador sostiene que la isla no fue adjudicada a Honduras en el fallo de la Corte Internacional de Justicia de 1992 sobre el golfo y reclama su soberanía. La disputa se reaviva periódicamente, sin que ninguno de los dos países la haya llevado de nuevo a la Corte.",
+    "geometria": "punto: 13.3478,-87.7428",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla Conejo (golfo de Fonseca)",
+      "url": "https://es.wikipedia.org/wiki/Isla_Conejo_(golfo_de_Fonseca)"
+     },
+     {
+      "titulo": "Wikipedia (en): Conejo Island",
+      "url": "https://en.wikipedia.org/wiki/Conejo_Island"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ni",
+  "regiones": [
+   {
+    "id": "raccn",
+    "nombre": "Región Autónoma de la Costa Caribe Norte",
+    "tipo": "autonoma",
+    "controla": "Gobierno de Nicaragua (Consejo y Gobierno regionales, en manos del FSLN)",
+    "reclama": "",
+    "desde": "1987",
+    "resumen": "Creada por el Estatuto de Autonomía de 1987 para los pueblos miskitu, mayangna y afrodescendientes y la población mestiza, con capital en Bilwi (Puerto Cabezas). La autonomía está muy vaciada: en 2023 se canceló la personalidad jurídica del partido indígena YATAMA y se encarceló a sus dirigentes, y las comunidades denuncian la invasión de sus tierras tituladas, incluida la reserva de Bosawás, por colonos armados, con decenas de muertos en la última década.",
+    "geometria": "ADM1: North Carribean Coast Autonomous Region",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Región Autónoma de la Costa Caribe Norte",
+      "url": "https://es.wikipedia.org/wiki/Regi%C3%B3n_Aut%C3%B3noma_de_la_Costa_Caribe_Norte"
+     },
+     {
+      "titulo": "Wikipedia (en): North Caribbean Coast Autonomous Region",
+      "url": "https://en.wikipedia.org/wiki/North_Caribbean_Coast_Autonomous_Region"
+     }
+    ]
+   },
+   {
+    "id": "raccs",
+    "nombre": "Región Autónoma de la Costa Caribe Sur",
+    "tipo": "autonoma",
+    "controla": "Gobierno de Nicaragua (Consejo y Gobierno regionales, en manos del FSLN)",
+    "reclama": "",
+    "desde": "1987",
+    "resumen": "Región autónoma creada en 1987, con capital en Bluefields, donde viven pueblos creoles, garífunas, ramas y miskitu junto a una mayoría mestiza; incluye las islas del Maíz. El régimen de autonomía se mantiene en la ley, pero los gobiernos regionales están controlados por el FSLN y las comunidades rama y creole denuncian el avance de colonos sobre sus tierras comunales.",
+    "geometria": "ADM1: South Atlantic Autonomous Region",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Región Autónoma de la Costa Caribe Sur",
+      "url": "https://es.wikipedia.org/wiki/Regi%C3%B3n_Aut%C3%B3noma_de_la_Costa_Caribe_Sur"
+     },
+     {
+      "titulo": "Wikipedia (en): South Caribbean Coast Autonomous Region",
+      "url": "https://en.wikipedia.org/wiki/South_Caribbean_Coast_Autonomous_Region"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "cr",
+  "regiones": [
+   {
+    "id": "limon-narcotrafico",
+    "nombre": "Provincia de Limón",
+    "tipo": "crimen-organizado",
+    "controla": "Bandas locales del narcotráfico ligadas a redes internacionales de exportación de cocaína",
+    "reclama": "Gobierno de Costa Rica",
+    "desde": "2021",
+    "resumen": "Limón, con la terminal de contenedores de Moín, es la principal puerta de salida de cocaína hacia Europa y la provincia más violenta del país: en 2026 encabeza los homicidios, que el OIJ atribuye a pugnas por el liderazgo de las bandas y el control territorial del narcomenudeo. Costa Rica superó los 800 homicidios por cuarto año seguido en 2026, la mayoría ligados al narcotráfico. Las autoridades destacan la caída de los doce principales jefes narco del Caribe en tres años, entre ellos Alejandro Arias, «Diablo», pero las bandas se reorganizan; Puntarenas, en el Pacífico, también registra un aumento de la violencia.",
+    "geometria": "ADM1: Provincia Limón",
+    "fuentes": [
+     {
+      "titulo": "CRHoy: Por cuarto año consecutivo, Costa Rica supera los 800 homicidios (diciembre de 2026)",
+      "url": "https://crhoy.com/nacionales/por-cuarto-ano-consecutivo-costa-rica-supera-los-800-homicidios/"
+     },
+     {
+      "titulo": "Infobae: Costa Rica reporta la caída de los 12 principales jefes narco del Caribe en tres años (26/07/2026)",
+      "url": "https://www.infobae.com/costa-rica/2026/07/26/autoridades-de-costa-rica-reportan-la-caida-de-los-12-principales-jefes-narco-del-caribe-en-tres-anos"
+     },
+     {
+      "titulo": "The Tico Times: Costa Rica passes 800 homicides for fourth year, Limón leads (10/12/2026)",
+      "url": "https://ticotimes.net/2026/12/10/costa-rica-800-homicides-fourth-year-limon"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "pa",
+  "regiones": [
+   {
+    "id": "guna-yala",
+    "nombre": "Comarca Guna Yala",
+    "tipo": "autonoma",
+    "controla": "Congreso General Guna, con el Estado panameño",
+    "reclama": "",
+    "desde": "1938",
+    "resumen": "Territorio indígena autónomo del pueblo guna en la costa caribe y el archipiélago de San Blas, reconocido como comarca en 1938 y regido por su Ley Fundamental y el Congreso General Guna, que controla la tierra, el turismo y la pesca. La subida del nivel del mar obligó en 2024 a trasladar a tierra firme a los habitantes de la isla Gardi Sugdub, la primera reubicación climática del país.",
+    "geometria": "ADM1: Comarca Guna Yala",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Comarca Guna Yala",
+      "url": "https://es.wikipedia.org/wiki/Comarca_Guna_Yala"
+     },
+     {
+      "titulo": "Wikipedia (en): Guna Yala",
+      "url": "https://en.wikipedia.org/wiki/Guna_Yala"
+     }
+    ]
+   },
+   {
+    "id": "ngabe-bugle",
+    "nombre": "Comarca Ngäbe-Buglé",
+    "tipo": "autonoma",
+    "controla": "Congreso General Ngäbe-Buglé, con el Estado panameño",
+    "reclama": "",
+    "desde": "1997",
+    "resumen": "Comarca creada en 1997 para los pueblos ngäbe y buglé, el mayor territorio indígena de Panamá, con autoridades tradicionales propias. Es la región con más pobreza del país y sus comunidades han protagonizado protestas contra proyectos mineros e hidroeléctricos y contra la reforma de la seguridad social en 2025.",
+    "geometria": "ADM1: Comarca Ngäbe-Buglé",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Comarca Ngäbe-Buglé",
+      "url": "https://es.wikipedia.org/wiki/Comarca_Ng%C3%A4be-Bugl%C3%A9"
+     },
+     {
+      "titulo": "Wikipedia (en): Ngäbe-Buglé Comarca",
+      "url": "https://en.wikipedia.org/wiki/Ng%C3%A4be-Bugl%C3%A9_Comarca"
+     }
+    ]
+   },
+   {
+    "id": "embera-wounaan",
+    "nombre": "Comarca Emberá-Wounaan",
+    "tipo": "autonoma",
+    "controla": "Congreso General Emberá-Wounaan, con el Estado panameño",
+    "reclama": "",
+    "desde": "1983",
+    "resumen": "Comarca de los pueblos emberá y wounaan en la selva del Darién, creada en 1983 y dividida en dos sectores (Cémaco y Sambú). Sus comunidades fueron paso obligado de la ruta migratoria del Darién y sufren la presión de la minería ilegal y del tráfico de drogas en la frontera con Colombia.",
+    "geometria": "ADM1: Comarca Emberá-Wounaan",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Comarca Emberá-Wounaan",
+      "url": "https://es.wikipedia.org/wiki/Comarca_Ember%C3%A1-Wounaan"
+     }
+    ]
+   },
+   {
+    "id": "darien-frontera",
+    "nombre": "Frontera del Darién con Colombia",
+    "tipo": "crimen-organizado",
+    "controla": "Redes del narcotráfico, del tráfico de migrantes y de la minería ilegal; el Clan del Golfo domina el lado colombiano",
+    "reclama": "Gobierno de Panamá",
+    "desde": "2021",
+    "resumen": "La selva del Darién fue entre 2021 y 2024 la ruta de más de un millón de migrantes, un negocio que del lado colombiano controlaba el Clan del Golfo (EGC); desde 2025 el flujo se ha desplomado. El Senafront ha detenido a colombianos ligados al Clan del Golfo por minería ilegal de oro y ha hallado minas antipersonales y material de adoctrinamiento cerca de la frontera, aunque el ministro de Seguridad, Frank Ábrego, negó en julio de 2026 que el grupo tenga presencia del lado panameño. Panamá y Colombia mantienen bases binacionales para impedir su repliegue a territorio panameño.",
+    "geometria": "ADM2: Pinogana; ADM2: Cémaco",
+    "fuentes": [
+     {
+      "titulo": "Infobae: El ministro de Seguridad de Panamá niega que el Clan del Golfo opere en el Darién (27/07/2026)",
+      "url": "https://www.infobae.com/panama/2026/07/27/ministro-de-seguridad-de-panama-niega-que-el-clan-del-golfo-opere-en-el-darien/"
+     },
+     {
+      "titulo": "La Prensa (Panamá): El Clan del Golfo desafía a Panamá: minas, adoctrinamiento de nacionales y tráfico de drogas",
+      "url": "https://www.prensa.com/politica/el-clan-del-golfo-desafia-a-panama-minas-adoctrinamiento-de-nacionales-y-trafico-de-drogas/"
+     },
+     {
+      "titulo": "InSight Crime: Los gaitanistas conceden el tráfico de migrantes en el Darién",
+      "url": "https://insightcrime.org/es/noticias/gaitanistas-concesionan-trafico-migrantes-darien/"
+     }
+    ]
+   }
+  ]
+ }
+]

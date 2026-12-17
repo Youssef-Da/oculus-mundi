@@ -1,0 +1,133 @@
+{
+ "id": "serbia",
+ "nombre": "Clanes de Belgrado",
+ "nuevo": true,
+ "paises": [
+  "Serbia"
+ ],
+ "centro": [
+  20.46,
+  44.77
+ ],
+ "encuadre": [
+  20.36,
+  44.66,
+  20.56,
+  44.83
+ ],
+ "region": "europa",
+ "intensidad": "media",
+ "terminos": "(Belgrade OR Belgrado OR Beograd OR Београд OR Serbia OR Serbian OR serbio OR Srbija OR Kumodraž OR Senjak OR Belivuk OR Kavač OR Škaljari) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR klan OR ubistvo OR pucnjava OR kriminalna grupa OR ubijen)",
+ "resumen": "Belgrado es la retaguardia serbia de la guerra entre los clanes montenegrinos Škaljari y Kavač, que se disputan desde 2014 el tráfico de cocaína y han dejado decenas de muertos en Serbia y el resto de Europa. En 2026 la capital vivió una racha de asesinatos y ataques con explosivos contra cafés: un sicario presuntamente contratado por el Kavač mató a un hombre al pie del Avala en enero, y en junio un tiroteo en un café de Kumodraž fue, según la oposición, el vigésimo incidente del año. El asesinato en mayo de un miembro de la llamada «Kekina grupa» en un restaurante de Senjak, durante una reunión de reconciliación organizada por el jefe de la policía de Belgrado, llevó a la detención de este. El clan de Veljko Belivuk, ligado a la grada del Partizan y desarticulado en 2021, sigue en juicio.",
+ "facciones": [
+  {
+   "id": "kavac",
+   "nombre": "Clan Kavač",
+   "color": "#d1495b"
+  },
+  {
+   "id": "skaljari",
+   "nombre": "Clan Škaljari",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "kekina",
+   "nombre": "«Kekina grupa» y rivales (caso Senjak)",
+   "color": "#8e5ea2"
+  },
+  {
+   "id": "belivuk",
+   "nombre": "Clan Belivuk-Miljković (desarticulado en 2021)",
+   "color": "#2a9d8f"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "kumodraz",
+   "nombre": "Kumodraž (Voždovac)",
+   "faccion": "skaljari",
+   "estado": "disputada",
+   "geometria": "osm: Kumodraž, Beograd",
+   "cifra": "«20.º incidente del año» (junio de 2026)",
+   "texto": "En junio de 2026 un tiroteo en un café de Kumodraž mató a un hombre que había sido acusado del asesinato de un miembro del clan Kavač y al que la prensa señalaba como sicario contratado por el Škaljari. La oposición verde-izquierda lo contó como el vigésimo incidente del año en Belgrado, sumando asesinatos y ataques con explosivos contra locales.",
+   "fuentes": [
+    {
+     "titulo": "Vreme: Kriminalne grupe u Beogradu, ubistvo u Kumodražu (24 jun 2026)",
+     "url": "https://vreme.com/en/drustvo/kriminalne-grupe-beograd-ubistvo-u-kumodrazu/"
+    }
+   ]
+  },
+  {
+   "id": "avala",
+   "nombre": "Monte Avala (Voždovac)",
+   "faccion": "kavac",
+   "estado": "disputada",
+   "geometria": "osm: Avala, Beograd",
+   "cifra": "encargo de 100.000 € según el detenido",
+   "texto": "El 16 de enero de 2026 un hombre de 43 años, procesado en Belgrado en un caso de 324 kg de cocaína, fue asesinado al pie del Avala. La fiscalía de crimen organizado sospecha que el autor detenido, un exmercenario en Ucrania, fue contratado por el clan Kavač, según documentos del caso consultados por BIRN.",
+   "fuentes": [
+    {
+     "titulo": "BIRN/N1: Ticket out, a Serbian’s journey from mercenary in Ukraine to gangland hitman (4 ago 2026)",
+     "url": "https://n1info.rs/english/news/birn-ticket-out-a-serbians-journey-from-mercenary-in-ukraine-to-gangland-hitman/"
+    }
+   ]
+  },
+  {
+   "id": "senjak",
+   "nombre": "Senjak (Savski venac)",
+   "faccion": "kekina",
+   "estado": "disputada",
+   "geometria": "punto: 44.7913,20.4359,0.5",
+   "cifra": "6 acusados; exjefe de policía detenido",
+   "texto": "El 12 de mayo de 2026 Aleksandar Nešović «Baja», presunto miembro de la «Kekina grupa», murió de al menos diez disparos en el restaurante «27» de Senjak, en una reunión para reconciliar a dos grupos criminales enfrentados. La fiscalía acusó en julio a Saša Vuković «Boske» del asesinato y a cinco personas de ocultar el cuerpo; el exjefe de la policía de Belgrado, Veselin Milić, fue detenido por no denunciar el crimen.",
+   "fuentes": [
+    {
+     "titulo": "N1: VJT podiglo optužnicu protiv Saše Vukovića zbog ubistva na Senjaku (10 jul 2026)",
+     "url": "https://n1info.rs/vesti/vjt-podiglo-optuznicu-protiv-sase-vukovica-zbog-ubistva-na-senjaku/"
+    },
+    {
+     "titulo": "Vreme/DW: Restoran 27, ubistvo i mirenje klanova na Senjaku (20 may 2026)",
+     "url": "https://vreme.com/vesti/restoran-27-ubistvo-mirjenje-klanova-senjak/"
+    }
+   ]
+  },
+  {
+   "id": "stadion-partizan",
+   "nombre": "Estadio del Partizan (Humska)",
+   "faccion": "belivuk",
+   "estado": "control",
+   "geometria": "osm: Stadion Partizana, Beograd; punto: 44.7886,20.4590,0.3",
+   "cifra": "antigua base; sentencia por blanqueo prevista el 25 dic 2026",
+   "texto": "El clan de Veljko Belivuk y Marko Miljković, surgido de un grupo de ultras del Partizan, usaba un búnker en el estadio para ocultar armas y droga hasta su desarticulación en 2021. Ambos siguen juzgados por un grupo criminal acusado de siete asesinatos; la sentencia de primera instancia del caso de blanqueo estaba fijada para el 25 de diciembre de 2026. La zona se mantiene como referencia histórica, no como control actual.",
+   "fuentes": [
+    {
+     "titulo": "Novosti: Izricanje presude Belivuku, Miljkoviću i njihovim suprugama 25. decembra (9 nov 2026)",
+     "url": "https://www.novosti.rs/hronika/sudjenja/1669678/veljko-belivuk-marko-miljkovic-sudjenje-presuda"
+    },
+    {
+     "titulo": "Novosti: Krv i ostaci kostiju u bunkeru na stadionu Partizana (2021)",
+     "url": "https://www.novosti.rs/hronika/hapsenja-i-istraga/983621/krv-ostaci-kostiju-stek-bunkeru-istrazitelji-prostoriji-stadionu-partizana-pronasli-veliki-broj-dokaza-protiv-belivuka-miljkovica"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Belgrado no tiene barrios bajo control territorial de un clan como Marsella o Nápoles: las zonas marcan los lugares de los ataques y sedes documentados en 2026 y el grupo al que la fiscalía o la prensa los vinculan. El lado montenegrino de la guerra Škaljari-Kavač está en el foco «Clanes de los Balcanes».",
+ "fuentes_zonas": [
+  {
+   "titulo": "BBC na srpskom/Danas: Brutalni sukob Škaljarskog i Kavačkog klana, Zvicer osuđen na 40 godina (jul 2026)",
+   "url": "https://www.danas.rs/bbc-news-serbian/brutalni-sukob-skaljarskog-i-kavackog-klana-zvicer-u-bekstvu-osudjen-na-40-godina/"
+  },
+  {
+   "titulo": "BCSP: The regional dimension of a Montenegro’s local feud",
+   "url": "https://bezbednost.org/en/publication/the-regional-dimension-of-a-montenegro-s-local-feud/"
+  },
+  {
+   "titulo": "OCCRP/KRIK: Bad Blood, a war between Montenegrin cocaine clans engulfs the Balkans",
+   "url": "https://www.occrp.org/en/project/balkan-cocaine-wars/bad-blood-a-war-between-montenegrin-cocaine-clans-engulfs-the-balkans"
+  },
+  {
+   "titulo": "BIRN/N1: Ticket out, a Serbian’s journey from mercenary in Ukraine to gangland hitman (4 ago 2026)",
+   "url": "https://n1info.rs/english/news/birn-ticket-out-a-serbians-journey-from-mercenary-in-ukraine-to-gangland-hitman/"
+  }
+ ]
+}

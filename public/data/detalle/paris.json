@@ -1,0 +1,68 @@
+[
+ {
+  "id": "beaudottes",
+  "nombre": "Les Beaudottes (Sevran)",
+  "cifra": "6.ª causa por tiroteos con kaláshnikov en el sector (feb 2026)",
+  "encuadre": [
+   2.51,
+   48.939,
+   2.537,
+   48.955
+  ],
+  "texto": "Barrio con puntos de venta disputados en una larga guerra con redes de la vecina Aulnay-sous-Bois. En mayo de 2024 un tiroteo con fusil de asalto mató a un hombre y dejó cuatro heridos, y en junio de 2025 un adolescente de 15 años resultó herido grave de bala. En febrero de 2026 ocho jóvenes fueron imputados y encarcelados por tiros de 2024; el fiscal habló del sexto sumario abierto en ese mismo contexto.",
+  "fuentes": [
+   {
+    "titulo": "Le Parisien: Un adolescent grièvement blessé par balles aux Beaudottes, un nouveau règlement de comptes à Sevran ? (9 jun 2025)",
+    "url": "https://www.leparisien.fr/seine-saint-denis-93/un-adolescent-grievement-blesse-par-balles-aux-beaudottes-un-nouveau-reglement-de-comptes-a-sevran-09-06-2025-7QP6B2IYFVAOZMJ6O7Y3255NU4.php"
+   },
+   {
+    "titulo": "AFP/Blick: Guerre des gangs de drogues, un mort et des blessés dans une fusillade en banlieue parisienne (4 may 2024)",
+    "url": "https://www.blick.ch/fr/monde/france/guerre-des-gangs-de-drogues-un-mort-et-des-blesses-dans-une-fusillade-en-banlieue-parisienne-id19707455.html"
+   },
+   {
+    "titulo": "75secondes: Règlements de comptes à Sevran et Aulnay, huit hommes écroués (feb 2026)",
+    "url": "https://www.75secondes.fr/actualites/maes-implique-reglements-de-comptes-a-sevran-et-aulnay"
+   }
+  ]
+ },
+ {
+  "id": "chemin-vert",
+  "nombre": "Cité du Chemin Vert (Bobigny)",
+  "cifra": "2 muertos y 1 herido grave (jul 2024)",
+  "encuadre": [
+   2.439,
+   48.898,
+   2.455,
+   48.911
+  ],
+  "texto": "Gran conjunto de viviendas junto a la prefectura descrito como un punto de venta codiciado. El 19 de julio de 2024, a una semana de los Juegos Olímpicos, un tiroteo atribuido al tráfico mató a dos personas e hirió gravemente a una tercera.",
+  "fuentes": [
+   {
+    "titulo": "Europe 1/AFP: Seine-Saint-Denis, deux morts par balles dans un probable règlement de compte (jul 2024)",
+    "url": "https://www.europe1.fr/faits-divers/seine-saint-denis-deux-morts-par-balles-dans-un-probable-reglement-de-compte-4259145"
+   },
+   {
+    "titulo": "Crisis24: Shooting kills at least two people in Bobigny (19 jul 2024)",
+    "url": "https://crisis24.garda.com/alerts/2024/07/france-shooting-reportedly-kills-at-least-two-people-and-wounds-third-in-vicinity-of-rue-du-chemin-vert-in-bobigny-seine-saint-denis-late-july-19"
+   }
+  ]
+ },
+ {
+  "id": "charles-schmidt",
+  "nombre": "Cité Charles-Schmidt (Saint-Ouen)",
+  "cifra": "14 imputados; último gran punto de venta de la ciudad (abr 2026)",
+  "encuadre": [
+   2.326,
+   48.898,
+   2.34,
+   48.911
+  ],
+  "texto": "Era el último gran punto de venta de cannabis y cocaína de Saint-Ouen. Tras una operación policial el 13 de abril de 2026, 14 presuntos organizadores fueron imputados; el ayuntamiento da por desmantelados seis de sus siete puntos de venta, aunque los vecinos siguen recelosos ante un posible regreso de la red.",
+  "fuentes": [
+   {
+    "titulo": "France 3 Paris Île-de-France: « Les opérations de la police, on en a eu plusieurs », dernier point de deal démantelé à Saint-Ouen (25 abr 2026)",
+    "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/les-operations-de-la-police-on-en-a-eu-plusieurs-dernier-point-de-deal-demantele-a-saint-ouen-les-habitants-restent-prudents-3340955.html"
+   }
+  ]
+ }
+]

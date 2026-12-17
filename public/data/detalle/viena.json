@@ -1,0 +1,82 @@
+[
+ {
+  "id": "reumannplatz",
+  "nombre": "Reumannplatz (Favoriten)",
+  "cifra": "nuevo apuñalamiento en dic 2025",
+  "encuadre": [
+   16.37,
+   48.168,
+   16.386,
+   48.182
+  ],
+  "texto": "Aquí empezó el conflicto el 1 de marzo de 2024, con una disputa por la venta de droga entre un joven checheno y un vendedor sirio. La plaza es zona de prohibición de armas desde marzo de 2024, pero los apuñalamientos continúan: el 3 de diciembre de 2025 un grupo de cinco jóvenes hirió con un cuchillo a un hombre.",
+  "fuentes": [
+   {
+    "titulo": "weekend.at: Guerras de bandas, del Reumannplatz a Brigittenau (2 oct 2024)",
+    "url": "https://www.weekend.at/bundesland/wien/bandenkriege-reumannplatz-brigittenau-syrer-tschetschenen"
+   },
+   {
+    "titulo": "ORF Wien: Otro apuñalamiento en la zona de prohibición de armas (4 dic 2025)",
+    "url": "https://wien.orf.at/stories/3332781/"
+   }
+  ]
+ },
+ {
+  "id": "arthaberpark",
+  "nombre": "Arthaberpark (Favoriten)",
+  "cifra": "apuñalamiento que escaló la disputa (jun 2024)",
+  "encuadre": [
+   16.364,
+   48.167,
+   16.379,
+   48.179
+  ],
+  "texto": "El 3 de junio de 2024 un joven sirio presuntamente apuñaló a un checheno en este parque, lo que avivó la rivalidad. Un mes después hubo una represalia atribuida al grupo sirio «505», con un hombre gravemente herido.",
+  "fuentes": [
+   {
+    "titulo": "weekend.at: Guerras de bandas, del Reumannplatz a Brigittenau (2 oct 2024)",
+    "url": "https://www.weekend.at/bundesland/wien/bandenkriege-reumannplatz-brigittenau-syrer-tschetschenen"
+   }
+  ]
+ },
+ {
+  "id": "kummerer-park",
+  "nombre": "Anton-Kummerer-Park (Brigittenau)",
+  "cifra": "14 años por intento de asesinato (may 2025)",
+  "encuadre": [
+   16.356,
+   48.228,
+   16.373,
+   48.242
+  ],
+  "texto": "El 5 de julio de 2024 decenas de jóvenes sirios armados con tablas, barras y machetes irrumpieron en el parque y un hombre de origen checheno disparó al menos seis veces contra ellos; dos personas resultaron heridas por rebotes. En mayo de 2025 fue condenado a 14 años por intento de asesinato (sentencia no firme).",
+  "fuentes": [
+   {
+    "titulo": "VOL.AT: Condena y absolución en el juicio por la guerra de bandas en un parque de Viena (7 may 2025)",
+    "url": "https://www.vol.at/schuld-und-freispruch-in-prozess-um-bandenkrieg-in-wiener-park/9385547"
+   }
+  ]
+ },
+ {
+  "id": "bahnhof-meidling",
+  "nombre": "Estación de Meidling",
+  "cifra": "24 acusados; 6 años al cabecilla (ene 2026)",
+  "encuadre": [
+   16.329,
+   48.168,
+   16.347,
+   48.182
+  ],
+  "texto": "El 7 de julio de 2024 un grupo de jóvenes chechenos atacó en la estación a quienes creían sirios y resultaron ser afganos; cuatro heridos. En el juicio a 24 acusados, el tribunal condenó el 21 de enero de 2026 a seis años al joven de 25 años considerado cabecilla del ataque (no firme).",
+  "fuentes": [
+   {
+    "titulo": "ORF Wien: Seis años de cárcel en el juicio de la «guerra de bandas» (21 ene 2026)",
+    "url": "https://wien.orf.at/stories/3338536/"
+   },
+   {
+    "titulo": "Falter: 24 jóvenes ante el tribunal (20 ene 2026)",
+    "url": "https://www.falter.at/zeitung/20260120/24-junge-maenner-vor-gericht"
+   }
+  ]
+ }
+]

@@ -1,0 +1,148 @@
+{
+ "id": "lisboa",
+ "nombre": "Narcotráfico en Lisboa y su área",
+ "nuevo": true,
+ "paises": [
+  "Portugal"
+ ],
+ "centro": [
+  -9.14,
+  38.72
+ ],
+ "encuadre": [
+  -9.36,
+  37.9,
+  -8.78,
+  38.79
+ ],
+ "region": "europa",
+ "intensidad": "baja",
+ "terminos": "(Lisboa OR Lisbon OR Lisbonne OR Amadora OR \"Cova da Moura\" OR Damaia OR Oeiras OR Sines OR Setúbal) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR tiroteio OR baleado OR baleada OR tráfico OR gangue OR gangues OR \"ajuste de contas\" OR \"tráfico de droga\" OR homicídio)",
+ "resumen": "Portugal se ha consolidado como puerta de entrada de cocaína a Europa: la Polícia Judiciária contaba en octubre de 2026 42 toneladas incautadas en el año, 17 más que en todo 2025, con grandes alijos en alta mar y en el puerto de Sines. En el área de Lisboa la violencia es menor que en otras capitales, pero se concentra en barrios de Amadora, donde la PSP registra 15 incidentes con armas de fuego en Cova da Moura desde 2025 y bandas juveniles rivales se enfrentan a tiros. Los servicios de información atribuyen además al PCC brasileño unos mil afiliados en el país, sobre todo en Lisboa.",
+ "facciones": [
+  {
+   "id": "grupos-amadora",
+   "nombre": "Grupos rivales de Amadora",
+   "color": "#d1495b"
+  },
+  {
+   "id": "400-nigas",
+   "nombre": "«400 Nigas» (banda juvenil)",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "redes-cocaina",
+   "nombre": "Redes internacionales de cocaína",
+   "color": "#2a9d8f"
+  },
+  {
+   "id": "venta-calle",
+   "nombre": "Grupos de venta callejera de la Baixa",
+   "color": "#8e5ea2"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "cova-da-moura",
+   "nombre": "Alto da Cova da Moura (Amadora)",
+   "faccion": "grupos-amadora",
+   "estado": "disputada",
+   "geometria": "punto: 38.7439,-9.2140,0.35",
+   "cifra": "15 incidentes con armas de fuego desde 2025",
+   "texto": "La PSP cuenta 15 incidentes con armas de fuego, heridos de bala y muertos en el barrio desde el inicio de 2025, ligados a conflictos entre grupos. El 4 de marzo de 2026 una operación de la PSP y la PJ incautó una carabina, munición y unas 5.000 dosis de heroína.",
+   "fuentes": [
+    {
+     "titulo": "RTP: PSP e PJ em operação especial no Bairro Alto da Cova da Moura (4 mar 2026)",
+     "url": "https://www.rtp.pt/noticias/pais/psp-e-pj-em-operacao-especial-no-bairro-alto-da-cova-da-moura_n1723339"
+    },
+    {
+     "titulo": "Observador: PSP e PJ estão a fazer operação especial de prevenção na Cova da Moura (4 mar 2026)",
+     "url": "https://observador.pt/2026/03/04/psp-e-pj-estao-a-fazer-operacao-especial-de-prevencao-na-cova-da-moura/"
+    }
+   ]
+  },
+  {
+   "id": "estrada-militar",
+   "nombre": "Estrada Militar (Damaia, Amadora)",
+   "faccion": "400-nigas",
+   "estado": "disputada",
+   "geometria": "punto: 38.7495,-9.2140,0.3",
+   "cifra": "1 adolescente muerto (22 ene 2026)",
+   "texto": "La tensión entre las bandas juveniles «400 Nigas» y «SDS», ambas de Amadora, crecía desde diciembre de 2025. El 22 de enero de 2026 un chico de 15 años cercano a SDS murió por cuatro disparos al salir de casa; la PJ detuvo a dos presuntos miembros de «400 Nigas».",
+   "fuentes": [
+    {
+     "titulo": "Correio da Manhã: Menor abatido com 4 disparos por dupla de gang rival (31 ene 2026)",
+     "url": "https://www.cmjornal.pt/portugal/detalhe/menor-abatido-com-4-disparos-por-dupla-de-gang-rival"
+    }
+   ]
+  },
+  {
+   "id": "navegadores",
+   "nombre": "Bairro dos Navegadores (Porto Salvo, Oeiras)",
+   "faccion": "redes-cocaina",
+   "estado": "disputada",
+   "geometria": "punto: 38.7304,-9.3155,0.35",
+   "cifra": "1 muerto con fusil de asalto (feb 2024)",
+   "texto": "En febrero de 2024 un hombre de 35 años murió por disparos de fusil tipo kaláshnikov en una emboscada. La PJ lo vinculaba al tráfico de grandes cantidades de cocaína entre Latinoamérica y Europa, con Portugal como tránsito, y a un intento de quitar territorio a una organización internacional.",
+   "fuentes": [
+    {
+     "titulo": "Observador: Por que foi Vítor morto a tiro de Kalashnikov em Oeiras? (24 feb 2024)",
+     "url": "https://observador.pt/especiais/por-que-foi-vitor-morto-a-tiro-de-kalashnikov-em-oeiras-um-crime-de-emboscada-por-disputa-com-organizacao-internacional-de-trafico-de-droga/"
+    }
+   ]
+  },
+  {
+   "id": "baixa",
+   "nombre": "Baixa (Rua Augusta)",
+   "faccion": "venta-calle",
+   "estado": "disputada",
+   "geometria": "punto: 38.7100,-9.1374,0.3",
+   "cifra": "3 en prisión preventiva (sep 2026)",
+   "texto": "El 10 de agosto de 2026 una turista sueca fue herida en el pecho por una bala perdida en la Rua Augusta durante un enfrentamiento entre dos grupos que venden droga falsa («louro prensado») a turistas, según la PSP. Tres sospechosos ingresaron en prisión preventiva en septiembre y el Gobierno reforzó la vigilancia en la Baixa.",
+   "fuentes": [
+    {
+     "titulo": "Renascença: Prisão preventiva para três suspeitos de tiroteio que feriu turista em Lisboa (17 sep 2026)",
+     "url": "https://rr.pt/noticia/pais/2026/09/17/prisao-preventiva-para-tres-suspeitos-de-tiroteio-que-feriu-turista-em-lisboa/485858/"
+    },
+    {
+     "titulo": "Euronews: Lisbona, turista colpita per errore durante una lite (11 ago 2026)",
+     "url": "https://it.euronews.com/2026/08/11/lisbona-turista-colpita-per-errore-durante-una-lite-piu-controlli-nelle-zone-turistiche"
+    }
+   ]
+  },
+  {
+   "id": "sines",
+   "nombre": "Puerto de Sines",
+   "faccion": "redes-cocaina",
+   "estado": "disputada",
+   "geometria": "punto: 37.9404,-8.8417,1.2",
+   "cifra": "unas 5 t de cocaína en un portacontenedores (ago 2026)",
+   "texto": "Principal puerto de contenedores del país y punto de llegada de la cocaína interceptada en el Atlántico. En agosto de 2026 la PJ escoltó hasta Sines un portacontenedores procedente de Panamá con unas cinco toneladas (operación Skydrop) y detuvo a tres tripulantes extranjeros.",
+   "fuentes": [
+    {
+     "titulo": "Renascença: Porta-contentores apreendido em Sines transportava cinco toneladas de cocaína (5 ago 2026)",
+     "url": "https://rr.pt/noticia/pais/2026/08/05/porta-contentores-apreendido-em-sines-transportava-cinco-toneladas-de-cocaina/480699/"
+    },
+    {
+     "titulo": "Renascença: Cocaína apreendida em 2026 já supera a totalidade de 2025 (5 ago 2026)",
+     "url": "https://rr.pt/noticia/pais/2026/08/05/cocaina-apreendida-em-2026-ja-supera-a-totalidade-de-2025/480765/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Círculos sobre los barrios y el puerto donde la PSP, la PJ y la prensa sitúan tiroteos, operaciones o alijos en 2024-2026; OpenStreetMap solo los tiene como punto. Son zonas de actividad, no territorios controlados; el Algarve y el puerto de Lisboa no se marcan por falta de fuentes recientes.",
+ "fuentes_zonas": [
+  {
+   "titulo": "RTP/Lusa: Polícias apreenderam 42 toneladas de cocaína desde o início do ano (oct 2026)",
+   "url": "https://www.rtp.pt/noticias/pais/policias-apreenderam-42-toneladas-de-cocaina-desde-o-inicio-do-ano_n1772915"
+  },
+  {
+   "titulo": "CNN Brasil: Relatório aponta que cerca de 1.000 membros do PCC atuam em Portugal",
+   "url": "https://www.cnnbrasil.com.br/internacional/relatorio-aponta-que-cerca-de-1-000-membros-do-pcc-atuam-em-portugal/"
+  },
+  {
+   "titulo": "Renascença: Mais de 4,6 toneladas de cocaína apreendidas em seis semanas (4 ago 2026)",
+   "url": "https://rr.pt/noticia/pais/2026/08/04/mais-de-46-toneladas-de-cocaina-apreendidas-em-seis-semanas-portugal-na-rota-maritima-da-droga/480655/"
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+[
+ {
+  "iso": "co",
+  "nombre": "Colombia",
+  "sistema": "República presidencialista unitaria",
+  "resumen": "Abelardo de la Espriella, abogado y candidato de derecha ajeno a los partidos tradicionales, ganó la segunda vuelta de junio de 2026 por unos 250 000 votos, el margen más estrecho en años, y asumió el 7 de agosto de 2026 en sustitución de Gustavo Petro. Ha puesto fin a la «paz total»: en septiembre retiró a sus negociadores de los diálogos con el ELN y el Clan del Golfo y en noviembre sancionó una Ley de Sometimiento que ofrece rebajas de pena sin estatus político ni suspensión de extradiciones. Ha reanudado los bombardeos contra el ELN en el Catatumbo y las disidencias de Mordisco, y aplica un fuerte ajuste fiscal. En octubre forzó la salida del ministro del Interior, Rodrigo Lara, sustituido por el exprocurador Alejandro Ordóñez.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+    "nombre": "Abelardo de la Espriella",
+    "partido": "Defensores de la Patria",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2026-08-07",
+    "wiki": "es:Abelardo de la Espriella",
+    "info": "Ganó la segunda vuelta de junio de 2026 y gobernará hasta 2030."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "José Manuel Restrepo",
+    "partido": "Independiente",
+    "ideologia": "Centroderecha",
+    "desde": "2026-08-07",
+    "wiki": "es:José Manuel Restrepo Abondano",
+    "info": "Economista, exrector de la Universidad del Rosario y exministro de Comercio de Iván Duque."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Omar Bula Escobar",
+    "desde": "2026-08-07",
+    "wiki": "es:Omar Bula Escobar",
+    "info": "Economista y diplomático, exfuncionario de Naciones Unidas."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Jorge Eduardo Mora López",
+    "partido": "Sin partido (militar retirado)",
+    "desde": "2026-08-07",
+    "wiki": "es:Jorge Eduardo Mora",
+    "info": "Mayor general retirado del Ejército."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Alejandro Ordóñez",
+    "partido": "Partido Conservador Colombiano",
+    "ideologia": "Conservadurismo",
+    "desde": "2026-10-31",
+    "wiki": "es:Alejandro Ordóñez",
+    "info": "Exprocurador general (2009-2016) y exembajador ante la OEA; sustituyó a Rodrigo Lara y tomó posesión formal el 4 de noviembre de 2026."
+   },
+   {
+    "cargo": "Ministro de Hacienda y Crédito Público",
+    "nombre": "Miguel Gómez Martínez",
+    "desde": "2026-08-07",
+    "wiki": "es:Miguel Gómez Martínez",
+    "info": "Dirige el ajuste fiscal y los recortes de gasto."
+   },
+   {
+    "cargo": "Ministro de Justicia y del Derecho",
+    "nombre": "Iván Cancino",
+    "desde": "2026-08-07",
+    "wiki": "en:Iván Cancino",
+    "info": "Abogado penalista; impulsó la Ley de Sometimiento."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Infobae: Así está conformado el gabinete de Abelardo de la Espriella (03/08/2026)",
+    "url": "https://www.infobae.com/colombia/2026/08/03/asi-esta-conformado-el-gabinete-de-abelardo-de-la-espriella-quienes-son-los-18-ministros-y-sus-perfiles/"
+   },
+   {
+    "titulo": "La República: De la Espriella posesionó oficialmente a Alejandro Ordóñez como ministro del Interior",
+    "url": "https://www.larepublica.co/economia/de-la-espriella-posesiono-oficialmente-a-alejandro-ordonez-como-ministro-del-interior-4517558"
+   },
+   {
+    "titulo": "Cambio: Gobierno radicó la Ley de Sometimiento, el proyecto con el que De la Espriella dice adiós a la paz total (octubre de 2026)",
+    "url": "https://cambiocolombia.com/poder/articulo/2026/10/gobierno-radico-la-ley-de-sometimiento-asi-quedo-el-proyecto-con-el-que-abelardo-de-la-espriella-le-dice-adios-a-la-paz-total"
+   },
+   {
+    "titulo": "La FM: De la Espriella sancionó la Ley de Sometimiento",
+    "url": "https://www.lafm.com.co/politica/ley-de-sometimiento-sancionada-416167"
+   }
+  ]
+ },
+ {
+  "iso": "ve",
+  "nombre": "Venezuela",
+  "sistema": "República presidencialista federal; Gobierno interino tras la captura de Maduro",
+  "resumen": "El 3 de enero de 2026 una operación militar de EE. UU. capturó a Nicolás Maduro, que espera en Nueva York un juicio por narcotráfico fijado para el 1 de junio de 2027. El Tribunal Supremo designó presidenta encargada a la vicepresidenta Delcy Rodríguez, con el respaldo de la cúpula militar, pero sin declarar la falta absoluta, por lo que el cargo sigue formalmente atribuido a Maduro. Rodríguez ha pactado con Washington: se restablecieron las relaciones diplomáticas en marzo (la embajada de EE. UU. reabrió el 30 de marzo), se reformó la ley de hidrocarburos para atraer inversión extranjera y se liberó a cientos de presos políticos; también destituyó a Padrino López y renovó gran parte del gabinete. En octubre prometió elecciones con una autoridad electoral renovada, pero sin fecha; la oposición de María Corina Machado y Edmundo González considera su Gobierno temporal y exige elecciones.",
+  "lideres": [
+   {
+    "cargo": "Presidenta encargada (designada por el Tribunal Supremo tras la captura de Maduro)",
+    "nombre": "Delcy Rodríguez",
+    "partido": "Partido Socialista Unido de Venezuela (PSUV)",
+    "ideologia": "Chavismo, socialismo bolivariano",
+    "desde": "2026-01-05",
+    "wiki": "es:Delcy Rodríguez",
+    "info": "Era vicepresidenta ejecutiva. EE. UU. trata con su Gobierno; la oposición lo considera temporal y no hay fecha de elecciones."
+   },
+   {
+    "cargo": "Presidente según el Tribunal Supremo (detenido en EE. UU., no ejerce)",
+    "nombre": "Nicolás Maduro",
+    "partido": "Partido Socialista Unido de Venezuela (PSUV)",
+    "ideologia": "Chavismo, socialismo bolivariano",
+    "desde": "2013-04-19",
+    "wiki": "es:Nicolás Maduro",
+    "info": "Capturado por fuerzas de EE. UU. el 3 de enero de 2026; se declaró no culpable y su juicio en Nueva York está fijado para junio de 2027. Su reelección de 2024 no fue reconocida por la oposición ni por gran parte de la comunidad internacional."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Canciller encargado (Relaciones Exteriores)",
+    "nombre": "Oliver Blanco",
+    "partido": "Independiente",
+    "desde": "2026-10-29",
+    "wiki": "es:Oliver Blanco",
+    "info": "Antiguo dirigente de Acción Democrática; sustituyó a Félix Plasencia."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Gustavo González López",
+    "partido": "Sin partido (militar)",
+    "desde": "2026-03-18",
+    "wiki": "es:Gustavo González López",
+    "info": "General en jefe, exdirector del SEBIN y de la DGCIM; sustituyó a Vladimir Padrino López."
+   },
+   {
+    "cargo": "Ministro de Relaciones Interiores, Justicia y Paz",
+    "nombre": "Diosdado Cabello",
+    "partido": "Partido Socialista Unido de Venezuela (PSUV)",
+    "ideologia": "Chavismo",
+    "desde": "2024-08-27",
+    "wiki": "es:Diosdado Cabello",
+    "info": "Secretario general del PSUV, controla la policía y los servicios de seguridad interior."
+   },
+   {
+    "cargo": "Ministra de Hidrocarburos",
+    "nombre": "Paula Henao",
+    "desde": "2026-03-11",
+    "wiki": "es:Paula Henao",
+    "info": "Ingeniera petrolera; gestiona la apertura del sector a empresas extranjeras."
+   },
+   {
+    "cargo": "Presidente de la Asamblea Nacional",
+    "nombre": "Jorge Rodríguez",
+    "partido": "Partido Socialista Unido de Venezuela (PSUV)",
+    "ideologia": "Chavismo",
+    "desde": "2021-01-05",
+    "wiki": "es:Jorge Rodríguez (político venezolano)",
+    "info": "Hermano de la presidenta encargada."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Gobierno de Delcy Rodríguez",
+    "url": "https://es.wikipedia.org/wiki/Gobierno_de_Delcy_Rodr%C3%ADguez"
+   },
+   {
+    "titulo": "El Espectador: Delcy Rodríguez ha cambiado 14 ministros (19/03/2026)",
+    "url": "https://www.elespectador.com/mundo/venezuela/delcy-rodriguez-ha-cambiado-14-ministros-ya-modifico-el-42-del-gabinete-que-dejo-maduro/"
+   },
+   {
+    "titulo": "Radio Universidad de Chile: Delcy Rodríguez promete elecciones con autoridad electoral renovada (29/10/2026)",
+    "url": "https://radio.uchile.cl/2026/10/29/con-el-mundo-como-testigo-delcy-rodriguez-promete-elecciones-en-venezuela-con-autoridad-electoral-renovada/"
+   },
+   {
+    "titulo": "Bloomberg Línea: Fijan para junio de 2027 la fecha del juicio contra Maduro",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/fijan-para-junio-de-2027-la-fecha-del-juicio-contra-maduro-por-narcotrafico-en-eeuu/?outputType=amp"
+   }
+  ]
+ },
+ {
+  "iso": "ec",
+  "nombre": "Ecuador",
+  "sistema": "República presidencialista unitaria",
+  "resumen": "Daniel Noboa (ADN), reelegido en abril de 2025, gobierna con una mayoría afín en la Asamblea y una política de mano dura: desde enero de 2024 rige la declaración de «conflicto armado interno» contra las bandas, consideradas terroristas, con los militares en las calles y las cárceles. En noviembre de 2025 los votantes rechazaron en referéndum sus propuestas de una Asamblea Constituyente y de permitir bases militares extranjeras. Los homicidios bajaron un 7,9 % entre enero y julio de 2026, pero siguen en niveles muy altos y la violencia se extiende a nuevos cantones. En junio de 2026 redujo los ministerios de 14 a 10.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+    "nombre": "Daniel Noboa",
+    "partido": "Acción Democrática Nacional (ADN)",
+    "ideologia": "Centroderecha",
+    "desde": "2023-11-23",
+    "wiki": "es:Daniel Noboa",
+    "info": "Completó el mandato de Guillermo Lasso y fue reelegido en abril de 2025; su segundo mandato empezó el 24 de mayo de 2025 y termina en 2029."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "María José Pinto",
+    "partido": "Acción Democrática Nacional (ADN)",
+    "ideologia": "Centroderecha",
+    "desde": "2025-05-24",
+    "wiki": "es:María José Pinto"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores y Movilidad Humana",
+    "nombre": "Roberto Kury",
+    "desde": "2026-06-07",
+    "info": "Sustituyó a Gabriela Sommerfeld; antes era ministro de Telecomunicaciones."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Gian Carlo Loffredo",
+    "wiki": "es:Gian Carlo Loffredo"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "John Reimberg",
+    "desde": "2025-02",
+    "wiki": "es:John Reimberg",
+    "info": "Dirige la ofensiva policial contra las bandas."
+   },
+   {
+    "cargo": "Ministra de Gobierno",
+    "nombre": "Nataly Morillo",
+    "partido": "Acción Democrática Nacional (ADN)",
+    "wiki": "en:Nataly Morillo"
+   },
+   {
+    "cargo": "Ministro de Desarrollo Económico y Productivo",
+    "nombre": "Bernardo Cordovez",
+    "desde": "2026-09",
+    "info": "Cartera que agrupa economía y producción tras la reducción de ministerios; sustituyó a Sariha Moya."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "LEXIS: Nuevo gabinete ministerial tras la reducción de carteras (08/06/2026)",
+    "url": "https://www.lexis.com.ec/noticias/nuevo-gabinete-ministerial-del-presidente-tras-reduccion-de-carteras-de-estado"
+   },
+   {
+    "titulo": "El Mercurio: El Gobierno oficializa tres cambios en el gabinete (28/09/2026)",
+    "url": "https://elmercurio.com.ec/nacional/2026/09/28/gobierno-oficializa-tres-cambios-en-el-gabinete-ministerial/"
+   },
+   {
+    "titulo": "LEXIS: El Decreto 415 designa a Roberto Kury nuevo canciller",
+    "url": "https://www.lexis.com.ec/noticias/decreto-415-designa-a-roberto-kury-como-nuevo-canciller-de-ecuador"
+   },
+   {
+    "titulo": "Primicias: Muertes violentas en Ecuador, estadísticas de 2026",
+    "url": "https://www.primicias.ec/seguridad/ecuador-homicidios-muertes-violentas-enero2026-estadisticas-data-historia-reciente-116412/"
+   }
+  ]
+ },
+ {
+  "iso": "gy",
+  "nombre": "Guyana",
+  "sistema": "República presidencialista con primer ministro",
+  "resumen": "Irfaan Ali, del Partido Progresista del Pueblo/Cívico (PPP/C), fue reelegido en las elecciones del 1 de septiembre de 2025 y juró su segundo mandato el 7 de septiembre. El auge petrolero de los yacimientos del bloque Stabroek, explotados por ExxonMobil frente a la costa del Esequibo, ha hecho de Guyana una de las economías de mayor crecimiento del mundo. La principal cuestión exterior es la reclamación venezolana del Esequibo, pendiente de sentencia en la Corte Internacional de Justicia tras las audiencias de mayo de 2026.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+    "nombre": "Irfaan Ali",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "ideologia": "Centroizquierda",
+    "desde": "2020-08-02",
+    "wiki": "es:Irfaan Ali",
+    "info": "Reelegido en septiembre de 2025 para un mandato hasta 2030."
+   },
+   {
+    "cargo": "Primer ministro y primer vicepresidente",
+    "nombre": "Mark Phillips",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "ideologia": "Centroizquierda",
+    "desde": "2020-08-02",
+    "wiki": "en:Mark Phillips (Guyanese politician)",
+    "info": "Brigadier retirado, exjefe del Estado Mayor de la Fuerza de Defensa; renovado en el cargo en septiembre de 2025."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Bharrat Jagdeo",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "ideologia": "Centroizquierda",
+    "desde": "2020-08-02",
+    "wiki": "es:Bharrat Jagdeo",
+    "info": "Expresidente (1999-2011) y secretario general del PPP; figura muy influyente en la política petrolera."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Hugh Todd",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "desde": "2020-08",
+    "wiki": "en:Hugh Todd"
+   },
+   {
+    "cargo": "Ministra del Interior (Home Affairs)",
+    "nombre": "Oneidge Walrond",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "desde": "2025-09-13",
+    "wiki": "en:Oneidge Walrond"
+   },
+   {
+    "cargo": "Ministro sénior en la Presidencia, encargado de Finanzas",
+    "nombre": "Ashni Singh",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "desde": "2020-08",
+    "wiki": "en:Ashni Singh"
+   },
+   {
+    "cargo": "Ministro de Recursos Naturales",
+    "nombre": "Vickram Bharrat",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "desde": "2020-08",
+    "wiki": "en:Vickram Bharrat",
+    "info": "Responsable del sector petrolero."
+   },
+   {
+    "cargo": "Fiscal general y ministro de Asuntos Jurídicos",
+    "nombre": "Anil Nandlall",
+    "partido": "Partido Progresista del Pueblo/Cívico (PPP/C)",
+    "desde": "2020-08",
+    "wiki": "en:Mohabir Anil Nandlall"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Guyana",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Guyana"
+   },
+   {
+    "titulo": "Kaieteur News: Few changes to Pres. Ali's Cabinet (14/09/2025)",
+    "url": "https://kaieteurnewsonline.com/2025/09/14/few-changes-to-pres-alis-cabinet/"
+   },
+   {
+    "titulo": "DPI Guyana: Irfaan Ali sworn in as Guyana's 9th Executive President",
+    "url": "https://dpi.gov.gy/dr-mohamed-irfaan-ali-sworn-in-as-guyanas-9th-executive-president"
+   }
+  ]
+ },
+ {
+  "iso": "sr",
+  "nombre": "Surinam",
+  "sistema": "República parlamentaria con presidente ejecutivo elegido por la Asamblea Nacional",
+  "resumen": "Tras las elecciones del 25 de mayo de 2025, en las que el Partido Nacional Democrático (NDP) superó por estrecho margen al VHP del presidente saliente Chan Santokhi, una coalición de seis partidos (NDP, ABOP, NPS, PL, A20 y BEP) eligió presidenta a Jennifer Geerlings-Simons, primera mujer en el cargo, que juró el 16 de julio de 2025. Su prioridad es gestionar los ingresos del gran proyecto petrolero marino GranMorgu, cuya primera producción se espera hacia 2028, en un país muy endeudado. En otoño de 2026 hubo roces dentro de la coalición, como el abandono de la sesión de la Asamblea por el ABOP en una disputa sobre el regulador de telecomunicaciones.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República (jefa del Estado y del Gobierno)",
+    "nombre": "Jennifer Geerlings-Simons",
+    "partido": "Partido Nacional Democrático (NDP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-07-16",
+    "wiki": "en:Jennifer Geerlings-Simons",
+    "info": "Médica y expresidenta de la Asamblea Nacional; elegida sin rival por la Asamblea el 6 de julio de 2025."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Gregory Rusland",
+    "partido": "Partido Nacional de Surinam (NPS)",
+    "desde": "2025-07-16",
+    "wiki": "es:Gregory Rusland",
+    "info": "Dirige a diario el Consejo de Ministros."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores, Negocios y Cooperación Internacional",
+    "nombre": "Melvin Bouva",
+    "desde": "2025-07"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Uraiqit Ramsaran",
+    "desde": "2025-07"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Marinus Bee",
+    "partido": "Partido Obrero General Liberación y Desarrollo (ABOP)",
+    "desde": "2025-07",
+    "wiki": "en:Marinus Bee"
+   },
+   {
+    "cargo": "Ministra de Finanzas y Planificación",
+    "nombre": "Adelien Wijnerman",
+    "desde": "2025-07",
+    "wiki": "en:Adelien Wijnerman",
+    "info": "Ya fue ministra de Finanzas entre 2011 y 2013."
+   },
+   {
+    "cargo": "Ministro de Petróleo, Gas y Medio Ambiente",
+    "nombre": "Patrick Brunings",
+    "desde": "2025-07",
+    "info": "Cartera creada en 2025 para el despegue petrolero."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Suriname elects first female president amid economic uncertainty (07/07/2025)",
+    "url": "https://www.aljazeera.com/economy/2025/7/7/suriname-elects-first-female-president-amid-economic-uncertainty"
+   },
+   {
+    "titulo": "CIA: World Leaders, Suriname (actualizado el 23/11/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/suriname"
+   },
+   {
+    "titulo": "OilNOW: Patrick Brunings nominated to lead new Oil and Gas Ministry",
+    "url": "https://oilnow.gy/featured/patrick-brunings-nominated-to-lead-new-oil-and-gas-ministry/"
+   }
+  ]
+ }
+]

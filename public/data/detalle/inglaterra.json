@@ -1,0 +1,74 @@
+[
+ {
+  "id": "handsworth",
+  "nombre": "Handsworth (Birmingham)",
+  "cifra": "cadena perpetua por disparar contra un velatorio (ene 2025)",
+  "encuadre": [
+   -1.945,
+   52.497,
+   -1.915,
+   52.518
+  ],
+  "texto": "La fiscalía enmarcó en una «guerra callejera» entre las bandas 9Boyz y Armed Response los cuatro disparos hechos en febrero de 2023 contra unas cien personas que asistían a un velatorio en Hamstead Road; tres jóvenes resultaron heridos. El autor, vecino de Lozells, fue condenado en enero de 2025 a cadena perpetua con un mínimo de 24 años.",
+  "fuentes": [
+   {
+    "titulo": "Hits Radio: Condenado a cadena perpetua el pistolero que disparó contra un velatorio en Birmingham (31 ene 2025)",
+    "url": "https://www.hellorayo.co.uk/downtown/uk/news/gunman-opened-fire-at-wake-birmingham-jailed-for-life"
+   }
+  ]
+ },
+ {
+  "id": "castle-vale",
+  "nombre": "Castle Vale (Birmingham)",
+  "cifra": "4 condenas por intento de asesinato (oct 2026)",
+  "encuadre": [
+   -1.804,
+   52.509,
+   -1.77,
+   52.533
+  ],
+  "texto": "Base de una banda que mantiene una larga disputa con un grupo rival, según el juicio por el tiroteo de enero de 2026 en Sutton Coldfield. Dos miembros, que buscaban a un rival en bicicletas eléctricas, fueron declarados culpables en octubre de 2026 de cuatro intentos de asesinato.",
+  "fuentes": [
+   {
+    "titulo": "Hits Radio: Dos pistoleros condenados por intentar matar a cuatro personas en Birmingham (2 oct 2026)",
+    "url": "https://www.hellorayo.co.uk/hits-radio/birmingham/news/two-gunmen-convicted-birmingham"
+   }
+  ]
+ },
+ {
+  "id": "falcon-lodge",
+  "nombre": "Falcon Lodge (Sutton Coldfield)",
+  "cifra": "1 herido paralizado (31 ene 2026)",
+  "encuadre": [
+   -1.795,
+   52.557,
+   -1.772,
+   52.574
+  ],
+  "texto": "El 31 de enero de 2026 dos hombres de la banda de Castle Vale preguntaron por un rival en un bloque de Mount View y dispararon contra un balcón: un hombre quedó paralizado y una mujer resultó rozada por una bala. Después volvieron a disparar contra un coche que los perseguía.",
+  "fuentes": [
+   {
+    "titulo": "Hits Radio: Dos pistoleros condenados por intentar matar a cuatro personas en Birmingham (2 oct 2026)",
+    "url": "https://www.hellorayo.co.uk/hits-radio/birmingham/news/two-gunmen-convicted-birmingham"
+   }
+  ]
+ },
+ {
+  "id": "moss-side",
+  "nombre": "Moss Side (Mánchester)",
+  "cifra": "más de 40 años de cárcel en total (abr 2025)",
+  "encuadre": [
+   -2.26,
+   53.444,
+   -2.228,
+   53.466
+  ],
+  "texto": "Barrio con larga historia de violencia armada entre bandas. En abril de 2024 la policía registró pisos francos de una red que vendía droga de clase A y halló un arma usada en cuatro tiroteos; su jefe, que presumía de sus delitos en vídeos de rap, y sus cómplices fueron condenados en abril de 2025 a más de 40 años en total.",
+  "fuentes": [
+   {
+    "titulo": "Greater Manchester Police: Condenada a más de 40 años una red que rapeaba sus delitos (abr 2025)",
+    "url": "https://www.gmp.police.uk/news/greater-manchester/news/news/2025/april/no-chill-from-the-old-bill-as-rapping-ocg-jailed-for-over-40-years/"
+   }
+  ]
+ }
+]

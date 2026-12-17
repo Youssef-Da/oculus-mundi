@@ -1,0 +1,184 @@
+[
+ {
+  "id": "zawiya-refineria",
+  "nombre": "Refinería de Zawiya",
+  "cifra": "más de 30 choques armados en Zawiya en 2026 (ACLED)",
+  "encuadre": [
+   12.684,
+   32.77,
+   12.719,
+   32.797
+  ],
+  "texto": "Grupos armados de Zawiya, entre ellos los de Mohammed Bahroun, la brigada al-Silaa, la brigada al-Nasr y la Guardia de Instalaciones Petroleras de Mohamed Kashlaf, se disputan los accesos a la mayor refinería en funcionamiento del país y el contrabando de combustible hacia Túnez; en agosto de 2026 hubo además ataques con drones. En mayo de 2026 los proyectiles alcanzaron el complejo, que paró su actividad, y las autoridades lanzaron una gran operación contra bandas acusadas de contrabando de personas, droga y armas.",
+  "fuentes": [
+   {
+    "titulo": "Euronews: Libya launches major security operation in Zawiya after clashes near key oil refinery (9 may 2026)",
+    "url": "https://euronews.com/2026/05/09/libya-launches-major-security-operation-in-zawiya-after-clashes-near-key-oil-refinery"
+   },
+   {
+    "titulo": "ACLED: Increasing drone attacks on Zawiya risk triggering an oil shutdown and wider conflict in western Libya (12 ago 2026)",
+    "url": "https://acleddata.com/report/increasing-drone-attacks-zawiya-risk-triggering-oil-shutdown-and-wider-conflict-western"
+   }
+  ]
+ },
+ {
+  "id": "zawiya-ciudad",
+  "nombre": "Zawiya (ciudad)",
+  "cifra": "hasta 3.500 $ por persona para cruzar",
+  "encuadre": [
+   12.716,
+   32.742,
+   12.756,
+   32.777
+  ],
+  "texto": "La red Busriba, políticamente poderosa y próxima al LAAF, salió reforzada de los choques de mayo de 2025, cuando Hassan Busriba pasó a dirigir los restos del SSA. Según la GI-TOC, el fin de la facilitación del contrabando por parte de elementos de esta red y de la 60.ª compañía antiterrorista, tras su acercamiento a al-Zoubi a finales de 2025, explica gran parte de la caída de salidas desde Zawiya.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   },
+   {
+    "titulo": "The New Arab: How Libya’s Zawiya became a focal point of conflict for militias (6 oct 2025)",
+    "url": "https://www.newarab.com/news/how-libyas-zawiya-became-focal-point-conflict-militias?amp"
+   }
+  ]
+ },
+ {
+  "id": "harsha",
+  "nombre": "Al-Harsha, Mutrud y Surman (oeste de Zawiya)",
+  "cifra": "principal origen de las salidas del oeste en 2026",
+  "encuadre": [
+   12.615,
+   32.737,
+   12.671,
+   32.773
+  ],
+  "texto": "En septiembre de 2025 hubo choques en al-Harsha entre el aparato de seguridad ASTA y la milicia al-Kabouat, que controla rutas hacia la refinería. La GI-TOC sitúa bajo control del ASTA de Mohammed Bahroun la franja costera de al-Harsha, Mutrud y Surman, desde donde salieron probablemente buena parte de las embarcaciones del primer semestre de 2026.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   },
+   {
+    "titulo": "The New Arab: How Libya’s Zawiya became a focal point of conflict for militias (6 oct 2025)",
+    "url": "https://www.newarab.com/news/how-libyas-zawiya-became-focal-point-conflict-militias?amp"
+   }
+  ]
+ },
+ {
+  "id": "sabratha",
+  "nombre": "Sabratha",
+  "cifra": "al-Dabbashi, muerto el 12 dic 2025",
+  "encuadre": [
+   12.476,
+   32.779,
+   12.502,
+   32.804
+  ],
+  "texto": "Ahmed al-Dabbashi, «al-Amu», traficante sancionado por la ONU que dominó el oeste de Sabratha, fue expulsado por el ASTA en junio de 2025 y murió el 12 de diciembre de 2025 en una operación tras atacar un control del ASTA. Su red, especializada en migrantes del Cuerno de África, pasó a antiguos socios aliados de Bahroun.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   }
+  ]
+ },
+ {
+  "id": "zuwara",
+  "nombre": "Zuwara",
+  "cifra": "salidas del oeste: 534 en mayo de 2026 (3.350 en 2025)",
+  "encuadre": [
+   12.061,
+   32.915,
+   12.101,
+   32.95
+  ],
+  "texto": "Tras un acuerdo con la sala de operaciones de Zuwara, el 80.º batallón de operaciones especiales de al-Zoubi se instaló en la ciudad y varios actores antes rivales aceptaron su autoridad, lo que coincidió con la contención de las salidas. Contrabandistas de Zuwara siguen activos, según la GI-TOC, en la franja controlada por el ASTA.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cambot",
+  "nombre": "Cambot (este de Tobruk)",
+  "cifra": "38.000 salidas desde la región de Tobruk (2025-jun 2026)",
+  "encuadre": [
+   24.461,
+   31.889,
+   24.501,
+   31.924
+  ],
+  "texto": "La mayoría de las salidas hacia Creta y Gavdos parten hoy de la zona de Cambot o de la bahía de Bomba. Según la GI-TOC, un pequeño grupo de conocidas familias de Tobruk, con influencia en el LAAF y en las fuerzas de seguridad, desempeña un papel central; mayo de 2026 marcó un récord de unas 5.200 salidas.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   },
+   {
+    "titulo": "GI-TOC: A smuggling route reawakens, movement surges between eastern Libya and Crete",
+    "url": "https://globalinitiative.net/analysis/a-smuggling-route-reawakens-movement-surges-between-eastern-libya-and-crete/"
+   }
+  ]
+ },
+ {
+  "id": "bomba",
+  "nombre": "Bahía de Bomba",
+  "cifra": "precios de 340 a 1.450 € (primavera de 2026)",
+  "encuadre": [
+   23.104,
+   32.404,
+   23.144,
+   32.439
+  ],
+  "texto": "Segundo gran punto de embarque de la ruta oriental, entre Tobruk y Derna. Los precios del cruce cayeron desde 2.100-3.500 € en 2024 hasta 425-1.278 € a finales de 2025, lo que alimentó el aumento de salidas de sudaneses, egipcios y bangladesíes.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   }
+  ]
+ },
+ {
+  "id": "benina",
+  "nombre": "Aeropuerto de Benina (Bengasi)",
+  "cifra": "3.000-4.230 € por llegada (asiáticos del sur)",
+  "encuadre": [
+   20.245,
+   32.068,
+   20.305,
+   32.134
+  ],
+  "texto": "Principal puerta de entrada del «contrabando híbrido»: migrantes, sobre todo bangladesíes y pakistaníes, llegan en avión con autorizaciones de seguridad y siguen por mar. Según la GI-TOC, cada vez más toman la ruta Tobruk-Creta en lugar de la costa oeste.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   }
+  ]
+ },
+ {
+  "id": "kufra",
+  "nombre": "Kufra",
+  "cifra": "150.000 refugiados en Kufra (ene 2025)",
+  "encuadre": [
+   23.275,
+   24.181,
+   23.313,
+   24.216
+  ],
+  "texto": "Ciudad más cercana a la frontera sudanesa y puerta de entrada de los refugiados de Darfur. La brigada Subul al-Salam, grupo armado zway afín al LAAF, controla el lado libio de la frontera; la cerró en abril de 2025 y, tras la toma del lado sudanés por las RSF en junio, el paso civil quedó restringido, aunque según la GI-TOC el contrabando sigue con puntos de recogida en el desierto que cambian cada vez. El traslado de Kufra a Trípoli cuesta 1.200-1.500 $.",
+  "fuentes": [
+   {
+    "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+   },
+   {
+    "titulo": "Chatham House: Transnational smuggling in Libya (feb 2025)",
+    "url": "https://chathamhouse.org/sites/default/files/2025-02/2025-02-13-transnational-smuggling-libya-eaton-and-yousef.pdf"
+   }
+  ]
+ }
+]

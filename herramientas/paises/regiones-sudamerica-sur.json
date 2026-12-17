@@ -1,0 +1,433 @@
+[
+ {
+  "iso": "br",
+  "regiones": [
+   {
+    "id": "yanomami-garimpo",
+    "nombre": "Tierra Indígena Yanomami: minería ilegal de oro",
+    "tipo": "crimen-organizado",
+    "controla": "Estado brasileño (Casa de Gobierno en Boa Vista, Policía Federal y Fuerzas Armadas), con focos residuales de garimpo ilegal",
+    "reclama": "Gobierno de Brasil",
+    "desde": "2018",
+    "resumen": "Unos 30.000 yanomamis y ye'kwanas viven en esta tierra indígena de Roraima y Amazonas, invadida por hasta 20.000 garimpeiros entre 2018 y 2022. Según Crisis Group, el PCC, presente en Roraima desde 2013, entró en el negocio del oro hacia 2018. El Gobierno declaró la emergencia sanitaria en enero de 2023 y desde marzo de 2024 mantiene operaciones permanentes: afirma haber reducido el área de minería activa en torno a un 99 % hasta mediados de 2026. La asociación Hutukara y las ONG advierten de que el garimpo se adapta con equipos más pequeños y que la mejora exige presencia continua del Estado.",
+    "geometria": "osm: Terra Indígena Yanomami",
+    "fuentes": [
+     {
+      "titulo": "Agência Gov: Garimpo perde força na Terra Yanomami após dois anos de operações permanentes (10/03/2026)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202603/garimpo-perde-forca-na-terra-yanomami-apos-dois-anos-de-operacoes-permanentes-do-governo-federal"
+     },
+     {
+      "titulo": "Casa Civil: boletín mensual de la Casa de Gobierno Yanomami (agosto de 2026)",
+      "url": "https://www.gov.br/casacivil/pt-br/casa-de-governo-yanomami/boletins-mensais/agosto2026relatoriomensalYanomamiv2.pdf"
+     },
+     {
+      "titulo": "Crisis Group: A Jungle Heist. Shielding the Amazon from Organised Crime (informe n.º 111, 13/05/2026)",
+      "url": "https://www.planetgold.org/sites/default/files/International%20Crisis%20Group.%202026.%20A%20Jungle%20Heist_.pdf"
+     }
+    ]
+   },
+   {
+    "id": "munduruku-garimpo",
+    "nombre": "Tierra Indígena Munduruku: minería ilegal en el Tapajós",
+    "tipo": "crimen-organizado",
+    "controla": "Garimpeiros ilegales en frentes dispersos; operaciones de desalojo de la Policía Federal",
+    "reclama": "Gobierno de Brasil",
+    "desde": "2019",
+    "resumen": "La tierra del pueblo munduruku, entre Jacareacanga e Itaituba (Pará), es uno de los grandes focos de garimpo de oro de la Amazonia, con ríos contaminados por mercurio. El Gobierno lanzó una operación de desintrusión a finales de 2024, pero entre marzo y julio de 2026 los propios munduruku y la ONG EIA detectaron nuevas frentes de minería, con 99 máquinas en tres puntos. La Policía Federal volvió a cerrar puntos de garimpo en septiembre de 2026, y una delegación de la Corte Interamericana visitó la zona ese mes.",
+    "geometria": "osm: Terra Indígena Munduruku",
+    "fuentes": [
+     {
+      "titulo": "Agência Gov: Operação fecha pontos de garimpo ilegal na Terra Indígena Munduruku (septiembre de 2026)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202609/operacao-fecha-pontos-de-garimpo-ilegal-na-terra-indigena-munduruku-pa"
+     },
+     {
+      "titulo": "Corte IDH: comunicado 61/2026 sobre la visita a Pará",
+      "url": "https://corteidh.or.cr/docs/comunicados/cp_61_2026_POR.pdf"
+     },
+     {
+      "titulo": "Agência Brasil: Estudo revela evolução do garimpo ilegal e novas táticas (mayo de 2026)",
+      "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-05/estudo-revela-evolucao-do-garimpo-ilegal-e-novas-taticas-de-exploracao"
+     }
+    ]
+   },
+   {
+    "id": "triple-frontera-amazonica",
+    "nombre": "Triple frontera amazónica y valle del Javari",
+    "tipo": "crimen-organizado",
+    "controla": "Comando Vermelho (CV), dominante en el tráfico de cocaína por el Solimões; el Estado mantiene presencia",
+    "reclama": "Gobierno de Brasil",
+    "desde": "2023",
+    "resumen": "Tabatinga, Benjamin Constant y Atalaia do Norte, junto a Leticia (Colombia) y el lado peruano productor de coca, forman un nudo del narcotráfico hacia el Atlántico por el río Solimões. Según Crisis Group, la guerra entre el CV y el grupo Os Crías, apoyado por el PCC, disparó los homicidios en Tabatinga hasta unos 80 por 100.000 habitantes entre 2020 y 2023; desde entonces el CV domina la zona y los homicidios han bajado. En el valle del Javari, la tierra indígena con más pueblos aislados del mundo, la pesca y la caza ilegales y el narcotráfico están detrás de los asesinatos de Bruno Pereira y Dom Phillips en 2022.",
+    "geometria": "ADM2: Tabatinga; ADM2: Benjamin Constant; ADM2: Atalaia do Norte; menos ADM1: Sao Paulo",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: A Jungle Heist. Shielding the Amazon from Organised Crime (informe n.º 111, 13/05/2026)",
+      "url": "https://www.planetgold.org/sites/default/files/International%20Crisis%20Group.%202026.%20A%20Jungle%20Heist_.pdf"
+     },
+     {
+      "titulo": "Global Initiative (GI-TOC): Illicit frontiers. Criminal governance in the Amazon's tri-border region (noviembre de 2024)",
+      "url": "https://globalinitiative.net/analysis/illicit-frontiers-criminal-governance-in-the-amazons-tri-border-region/"
+     },
+     {
+      "titulo": "GI-TOC: Brazilian Amazon. New trafficking corridors and expanding criminal control (septiembre de 2026)",
+      "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Gabriel-Funari-Brazilian-Amazon-New-trafficking-corridors-and-expanding-criminal-control-GI-TOC-September-2026-1.pdf"
+     }
+    ]
+   },
+   {
+    "id": "rio-de-janeiro-faccoes",
+    "nombre": "Estado de Río de Janeiro: Comando Vermelho y milicias",
+    "tipo": "crimen-organizado",
+    "controla": "Comando Vermelho, milicias parapoliciales y Terceiro Comando Puro en cientos de favelas y barrios; el Estado conserva el control general",
+    "reclama": "Gobierno de Brasil",
+    "desde": "1979",
+    "resumen": "El Comando Vermelho, nacido en 1979 en una cárcel de Río, y las milicias formadas por policías y exagentes se reparten el control armado de buena parte del Gran Río; según el grupo GENI/UFF, el CV superó en 2023 a las milicias y domina más de la mitad de las zonas bajo control criminal. El 28 de octubre de 2025, la Operación Contención en los complejos de Alemão y Penha dejó más de 120 muertos, entre ellos cuatro policías, la operación policial más letal de la historia de Brasil. La operación ha seguido por fases durante 2026 contra la expansión territorial y las finanzas del CV. El detalle por barrios está en la capa de crimen de la ciudad.",
+    "geometria": "ADM1: Rio de Jeneiro",
+    "fuentes": [
+     {
+      "titulo": "Agência Brasil: Ação no Rio é a maior em 15 anos e a mais letal (octubre de 2025)",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2025-10/acao-no-rio-e-maior-em-15-anos-e-mais-letal"
+     },
+     {
+      "titulo": "Band: Operação mira integrantes do CV que atuam na Cidade de Deus e Vila Sapê (14/07/2026)",
+      "url": "https://www.band.com.br/noticias/bora-brasil/ultimas/rj-operacao-mira-integrantes-do-cv-que-atuam-na-cidade-de-deus-e-vila-sape-202607140801"
+     },
+     {
+      "titulo": "Wikipedia: Operation Containment",
+      "url": "https://en.wikipedia.org/wiki/Operation_Containment"
+     }
+    ]
+   },
+   {
+    "id": "isla-brasilera",
+    "nombre": "Isla Brasilera",
+    "tipo": "disputada",
+    "controla": "Brasil",
+    "reclama": "Uruguay",
+    "desde": "1940",
+    "resumen": "Isla fluvial en la confluencia de los ríos Cuareim y Uruguay, frente a Bella Unión, administrada por Brasil como parte de Rio Grande do Sul. Uruguay la reclama desde 1940 y desde 1974 sus mapas oficiales la marcan como «límite contestado»; Brasil no reconoce la disputa. Es un litigio sin tensión, gestionado por la vía diplomática.",
+    "geometria": "NE: Brazilian Island",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla Brasilera",
+      "url": "https://es.wikipedia.org/wiki/Isla_Brasilera"
+     }
+    ]
+   },
+   {
+    "id": "rincon-de-artigas",
+    "nombre": "Rincón de Artigas",
+    "tipo": "disputada",
+    "controla": "Brasil",
+    "reclama": "Uruguay",
+    "desde": "1934",
+    "resumen": "Unos 237 km² junto a la frontera de Rivera, administrados por Brasil dentro del municipio de Santana do Livramento. Uruguay sostiene que la demarcación de 1856 siguió un arroyo equivocado y pide revisar el límite desde 1934; desde 1974 sus mapas la muestran como «límite contestado». Brasil afirma que no existe disputa.",
+    "geometria": "NE: Corner of Artigas",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Rincón de Artigas",
+      "url": "https://es.wikipedia.org/wiki/Rinc%C3%B3n_de_Artigas"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "pe",
+  "regiones": [
+   {
+    "id": "vraem",
+    "nombre": "VRAEM: coca y remanentes de Sendero Luminoso",
+    "tipo": "crimen-organizado",
+    "controla": "Remanentes de Sendero Luminoso (Militarizado Partido Comunista del Perú) aliados con clanes del narcotráfico; despliegue de las Fuerzas Armadas",
+    "reclama": "Gobierno del Perú",
+    "desde": "1999",
+    "resumen": "El valle de los ríos Apurímac, Ene y Mantaro es la principal zona cocalera del Perú. Allí sobrevive el último reducto de Sendero Luminoso, el Militarizado Partido Comunista del Perú de los hermanos Quispe Palomino, que hoy actúa sobre todo como brazo armado del narcotráfico. El Gobierno mantiene el estado de emergencia en una docena de distritos, prorrogado por 60 días en mayo de 2026, y en marzo de 2026 el Ejército mató a dos mandos del grupo. Se marcan los distritos donde más se concentran los enfrentamientos.",
+    "geometria": "osm: Vizcatán del Ene, Satipo; osm: Pichari, La Convención; osm: Kimbiri, La Convención; osm: Llochegua, Huanta; osm: Sivia, Huanta; osm: Canayre, Huanta; osm: Pangoa, Satipo",
+    "fuentes": [
+     {
+      "titulo": "Jamestown Foundation: Shining Path counter-terrorism operations revive Peruvian election-year security discourses (17/09/2026)",
+      "url": "https://jamestown.org/shining-path-counter-terrorism-operations-revive-peruvian-election-year-security-discourses/"
+     },
+     {
+      "titulo": "Wikipedia: Militarizado Partido Comunista del Perú",
+      "url": "https://es.wikipedia.org/wiki/Militarizado_Partido_Comunista_del_Per%C3%BA"
+     }
+    ]
+   },
+   {
+    "id": "pataz",
+    "nombre": "Pataz: minería ilegal de oro",
+    "tipo": "crimen-organizado",
+    "controla": "Bandas de la minería ilegal que se disputan los socavones; las Fuerzas Armadas tienen el control del orden interno",
+    "reclama": "Gobierno del Perú",
+    "desde": "2024",
+    "resumen": "La provincia de Pataz (La Libertad), la zona más rica en oro del Perú, vive una guerra entre bandas de minería ilegal y contra las empresas formales, con atentados con explosivos en los socavones, extorsión y sicariato; en mayo de 2025 fueron asesinados 13 trabajadores de una mina. Está en estado de emergencia con prórrogas sucesivas, toque de queda nocturno en el distrito de Pataz y las Fuerzas Armadas al mando del orden interno. La última prórroga, de 60 días, empezó el 2 de diciembre de 2026 (Decreto Supremo 157-2026-PCM).",
+    "geometria": "ADM2: Pataz",
+    "fuentes": [
+     {
+      "titulo": "El Peruano: Ejecutivo prorroga por 60 días el estado de emergencia en Pataz (01/12/2026)",
+      "url": "https://elperuano.pe/noticia/310070-normas-legales-ejecutivo-prorroga-por-60-dias-el-estado-de-emergencia-en-pataz"
+     },
+     {
+      "titulo": "El Peruano: Senado autoriza la prórroga de la emergencia en Pataz y provincias de Loreto (27/11/2026)",
+      "url": "https://elperuano.pe/noticia/309864-senado-autoriza-al-ejecutivo-prorroga-de-emergencia-en-pataz-y-provincias-de-loreto"
+     },
+     {
+      "titulo": "Gestión: al menos 13 personas vinculadas a la minería asesinadas en Pataz",
+      "url": "https://gestion.pe/peru/pataz-reportan-al-menos-13-personas-vinculadas-a-la-mineria-asesinadas-en-la-libertad-noticia/"
+     }
+    ]
+   },
+   {
+    "id": "frontera-loreto",
+    "nombre": "Frontera de Loreto con Colombia (Putumayo y Mariscal Ramón Castilla)",
+    "tipo": "crimen-organizado",
+    "controla": "Disidencias de las FARC (Comandos de la Frontera y otros grupos residuales), el Comando Vermelho y clanes del narcotráfico; despliegue militar peruano",
+    "reclama": "Gobierno del Perú",
+    "desde": "2023-02",
+    "resumen": "Las provincias de Putumayo y Mariscal Ramón Castilla, en la frontera con Colombia y Brasil, están en estado de emergencia desde febrero de 2023 por la presencia de lo que Lima llama Grupos Armados Organizados Residuales, disidencias colombianas de las FARC, además de narcotráfico, tala y minería ilegales. En junio de 2026 se añadieron los distritos de Torres Causana y Napo, y el Senado autorizó otra prórroga desde el 2 de diciembre de 2026. Según Crisis Group, el Comando Vermelho brasileño controla zonas de producción de coca en este lado de la triple frontera.",
+    "geometria": "ADM2: Putumayo; ADM2: Mariscal Ramon Castilla",
+    "fuentes": [
+     {
+      "titulo": "El Peruano: Senado autoriza la prórroga de la emergencia en Pataz y provincias de Loreto (27/11/2026)",
+      "url": "https://elperuano.pe/noticia/309864-senado-autoriza-al-ejecutivo-prorroga-de-emergencia-en-pataz-y-provincias-de-loreto"
+     },
+     {
+      "titulo": "Gob.pe: Gobierno prorroga emergencia en Pataz, Putumayo y Ramón Castilla",
+      "url": "https://www.gob.pe/institucion/presidencia/noticias/1400358-gobierno-prorroga-emergencia-en-pataz-putumayo-y-ramon-castilla-para-fortalecer-lucha-contra-la-criminalidad"
+     },
+     {
+      "titulo": "Crisis Group: A Jungle Heist. Shielding the Amazon from Organised Crime (informe n.º 111, 13/05/2026)",
+      "url": "https://www.planetgold.org/sites/default/files/International%20Crisis%20Group.%202026.%20A%20Jungle%20Heist_.pdf"
+     }
+    ]
+   },
+   {
+    "id": "madre-de-dios",
+    "nombre": "Madre de Dios: minería ilegal de oro",
+    "tipo": "crimen-organizado",
+    "controla": "Redes de minería ilegal de oro, en las que según Crisis Group el Comando Vermelho ha comprado participaciones importantes",
+    "reclama": "Gobierno del Perú",
+    "desde": "2010",
+    "resumen": "La provincia de Tambopata concentra la minería aluvial ilegal de oro del sur amazónico peruano, con deforestación masiva y contaminación por mercurio en zonas como La Pampa, junto a la Reserva Nacional Tambopata. Crisis Group señala en 2026 que el Comando Vermelho está adquiriendo participaciones importantes en este negocio y desplazando a los clanes locales, y que la violencia contra defensores ambientales es de las más altas de la región.",
+    "geometria": "ADM2: Tambopata",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: A Jungle Heist. Shielding the Amazon from Organised Crime (informe n.º 111, 13/05/2026)",
+      "url": "https://www.planetgold.org/sites/default/files/International%20Crisis%20Group.%202026.%20A%20Jungle%20Heist_.pdf"
+     },
+     {
+      "titulo": "Mongabay: Crimen organizado en la Amazonía, drogas y minería de oro (mayo de 2026)",
+      "url": "https://es.mongabay.com/2026/05/amazonia-crimen-organizado-drogas-mineria-oro-informe/"
+     }
+    ]
+   },
+   {
+    "id": "isla-santa-rosa",
+    "nombre": "Isla Santa Rosa (Chinería)",
+    "tipo": "disputada",
+    "controla": "Perú",
+    "reclama": "Colombia",
+    "desde": "2025-08",
+    "resumen": "Isla del río Amazonas frente a Leticia (Colombia), donde Perú creó en 2025 el distrito de Santa Rosa de Loreto. Perú sostiene que forma parte de la isla Chinería, que le asignó la comisión demarcadora de 1929; en agosto de 2025 el presidente colombiano Gustavo Petro dijo que Colombia no reconoce la soberanía peruana porque la isla surgió después del tratado. Perú reforzó su presencia y ambos países abrieron un diálogo sobre la soberanía y la navegabilidad del Amazonas, sin que la disputa se haya resuelto.",
+    "geometria": "punto: -4.222,-69.962,4",
+    "fuentes": [
+     {
+      "titulo": "El Tiempo: Colombia y Perú activan un diálogo formal sobre la soberanía de Santa Rosa",
+      "url": "https://www.eltiempo.com/politica/gobierno/colombia-y-peru-activan-dialogo-formal-sobre-soberania-de-santa-rosa-y-navegabilidad-del-amazonas-en-cumbre-de-lima-3489553"
+     },
+     {
+      "titulo": "El Espectador: Perú responde a Colombia por la disputa sobre la isla Santa Rosa",
+      "url": "https://www.elespectador.com/mundo/america/peru-responde-a-colombia-por-disputa-territorial-sobre-la-isla-santa-rosa/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "bo",
+  "regiones": [
+   {
+    "id": "tropico-cochabamba",
+    "nombre": "Trópico de Cochabamba (Chapare): coca y bastión de Evo Morales",
+    "tipo": "disputada",
+    "controla": "Federaciones cocaleras leales a Evo Morales, que impiden la entrada de la policía; redes de narcotráfico que desvían parte de la coca",
+    "reclama": "Gobierno de Bolivia",
+    "desde": "2024-10",
+    "resumen": "El Chapare es la principal zona cocalera de Bolivia y, según el Gobierno y la DEA, que volvió al país con el Gobierno de Rodrigo Paz, una fuente de coca para el narcotráfico. El expresidente Evo Morales vive desde octubre de 2024 en Lauca Ñ protegido por miles de cocaleros, con una orden de captura por trata de personas y otra emitida el 29 de julio de 2026 por terrorismo tras 53 días de bloqueos. La Fiscalía reconoce que no puede ejecutarlas sin riesgo de enfrentamientos, y Paz ha anunciado que el Estado «recuperará» la región. Morales denuncia una persecución judicial.",
+    "geometria": "ADM2: Chapare; ADM2: Tiraque; ADM2: Carrasco",
+    "fuentes": [
+     {
+      "titulo": "Bloomberg Línea: Bolivia alista ingreso al Chapare, donde Evo Morales permanece protegido por sus seguidores",
+      "url": "https://www.bloomberglinea.com/latinoamerica/bolivia/bolivia-alista-ingreso-al-chapare-donde-evo-morales-permanece-protegido-por-sus-seguidores/"
+     },
+     {
+      "titulo": "Los Tiempos: La falta de garantías impide ejecutar la orden de aprehensión contra Evo (13/05/2026)",
+      "url": "https://www.lostiempos.com/actualidad/seguridad/20260513/fiscalia-afirma-que-falta-garantias-impide-ejecutar-orden-aprehension"
+     },
+     {
+      "titulo": "La Nación: Nueva orden de captura contra Evo Morales por las protestas y cortes de ruta (29/07/2026)",
+      "url": "https://www.lanacion.com.ar/el-mundo/lanzan-una-nueva-orden-de-captura-contra-evo-morales-por-las-protestas-y-cortes-de-ruta-contra-nid29072026/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "cl",
+  "regiones": [
+   {
+    "id": "macrozona-sur",
+    "nombre": "Macrozona Sur: conflicto mapuche y estado de excepción",
+    "tipo": "disputada",
+    "controla": "Estado chileno, con las Fuerzas Armadas desplegadas en las rutas; grupos radicales mapuches como la CAM y la RML actúan en zonas rurales",
+    "reclama": "Organizaciones mapuches que reclaman la restitución de tierras ancestrales y autonomía territorial",
+    "desde": "1997",
+    "resumen": "El pueblo mapuche reclama las tierras que perdió con la ocupación de la Araucanía a finales del siglo XIX, hoy en manos de forestales y agricultores. La mayoría de sus organizaciones lo hace por vías pacíficas, pero grupos como la Coordinadora Arauco-Malleco (CAM, desde 1998) y la Resistencia Mapuche Lafkenche reivindican quemas de maquinaria y ataques. Desde mayo de 2022 rige un estado de excepción en La Araucanía y las provincias de Arauco y Biobío, que el Congreso prorroga cada 30 días; el Gobierno de Kast lo ha mantenido y ha instalado controles mixtos de Carabineros y Ejército en zonas como Temucuicui (Ercilla).",
+    "geometria": "ADM2: Provincia de Malleco; ADM2: Provincia de Cautín; ADM2: Provincia de Arauco; ADM2: Provincia de Bío-Bío",
+    "fuentes": [
+     {
+      "titulo": "Emol: El Senado aprueba la prórroga del estado de excepción en la Macrozona Sur (19/05/2026)",
+      "url": "https://www.emol.com/noticias/Nacional/2026/05/19/1200458/senado-estado-excepcion.html"
+     },
+     {
+      "titulo": "Cámara de Diputadas y Diputados: nueva prórroga del estado de excepción en la Macrozona Sur (08/09/2026)",
+      "url": "https://www.camara.cl/cms/2026/09/08/camara-aprobo-nueva-prorroga-del-estado-de-excepcion-en-la-macrozona-sur-2/"
+     },
+     {
+      "titulo": "Wikipedia: Conflicto mapuche",
+      "url": "https://es.wikipedia.org/wiki/Conflicto_mapuche"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ar",
+  "regiones": [
+   {
+    "id": "malvinas",
+    "nombre": "Islas Malvinas (Falkland Islands)",
+    "tipo": "disputada",
+    "controla": "Reino Unido",
+    "reclama": "Argentina",
+    "desde": "1833",
+    "resumen": "Territorio británico de ultramar desde 1833, que Argentina reclama como parte de la provincia de Tierra del Fuego. Tras la guerra de 1982, en la que murieron 649 argentinos y 255 británicos, el Reino Unido mantiene una guarnición en las islas, y en el referéndum de 2013 el 99,8 % de los isleños votó seguir siendo británico. Argentina mantiene el reclamo por la vía diplomática y la ONU insta a ambas partes a negociar.",
+    "geometria": "NE: país FLK",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Cuestión de las islas Malvinas",
+      "url": "https://es.wikipedia.org/wiki/Cuesti%C3%B3n_de_las_islas_Malvinas"
+     },
+     {
+      "titulo": "Wikipedia: Falkland Islands sovereignty dispute",
+      "url": "https://en.wikipedia.org/wiki/Falkland_Islands_sovereignty_dispute"
+     }
+    ]
+   },
+   {
+    "id": "georgias-sandwich",
+    "nombre": "Islas Georgias del Sur y Sandwich del Sur",
+    "tipo": "disputada",
+    "controla": "Reino Unido",
+    "reclama": "Argentina",
+    "desde": "1908",
+    "resumen": "Territorio británico de ultramar sin población permanente, salvo personal científico y administrativo, que Argentina reclama junto con las Malvinas. Fue el escenario del primer desembarco argentino de la guerra de 1982.",
+    "geometria": "NE: país SGS",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: South Georgia and the South Sandwich Islands",
+      "url": "https://en.wikipedia.org/wiki/South_Georgia_and_the_South_Sandwich_Islands"
+     },
+     {
+      "titulo": "Wikipedia: Cuestión de las islas Malvinas",
+      "url": "https://es.wikipedia.org/wiki/Cuesti%C3%B3n_de_las_islas_Malvinas"
+     }
+    ]
+   },
+   {
+    "id": "rosario",
+    "nombre": "Rosario: bandas del narcomenudeo",
+    "tipo": "crimen-organizado",
+    "controla": "Bandas del narcomenudeo (Los Monos y otras) dirigidas en parte desde las cárceles; fuerte presencia de las fuerzas federales y provinciales",
+    "reclama": "Gobierno de Argentina",
+    "desde": "2013",
+    "resumen": "Rosario, principal puerto de la hidrovía Paraná-Paraguay, fue durante una década la ciudad más violenta de Argentina por la guerra entre bandas de narcomenudeo como Los Monos; 2022 fue el año récord, con 288 muertes violentas en el Gran Rosario. En marzo de 2024 las bandas asesinaron a dos taxistas, un colectivero y un playero para presionar contra el endurecimiento carcelario. Con el Plan Bandera, lanzado en diciembre de 2023 por la Nación y la provincia de Santa Fe, el Gobierno afirma que los homicidios dolosos han caído más de un 57 %.",
+    "geometria": "ADM2: Rosario",
+    "fuentes": [
+     {
+      "titulo": "Ministerio de Seguridad Nacional: Plan Bandera",
+      "url": "https://www.argentina.gob.ar/seguridad/plan-bandera"
+     },
+     {
+      "titulo": "Wikipedia: Rosario (Argentina)",
+      "url": "https://es.wikipedia.org/wiki/Rosario_(Argentina)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "py",
+  "regiones": [
+   {
+    "id": "amambay-concepcion",
+    "nombre": "Amambay y Concepción: frontera seca, PCC y EPP",
+    "tipo": "crimen-organizado",
+    "controla": "Primer Comando de la Capital (PCC) brasileño, clanes del narcotráfico locales y restos del Ejército del Pueblo Paraguayo (EPP)",
+    "reclama": "Gobierno de Paraguay",
+    "desde": "2008",
+    "resumen": "Pedro Juan Caballero, separada por una calle de Ponta Porã (Brasil), es el gran cruce del cannabis paraguayo, el mayor productor de la región, y de la cocaína boliviana hacia Brasil; el PCC lleva desde 2010 implantándose en la zona y en las cárceles, aunque sin un control territorial indiscutido. En los montes de Concepción y Amambay opera desde 2008 el EPP, una guerrilla muy reducida (de unas decenas a 150 miembros) que vive de la extorsión y el secuestro; el exvicepresidente Óscar Denis, secuestrado en 2020, sigue desaparecido. Una fuerza de tarea conjunta de militares y policías patrulla la zona.",
+    "geometria": "ADM1: AMAMBAY; ADM1: CONCEPCION",
+    "fuentes": [
+     {
+      "titulo": "InSight Crime: Paraguay, perfil (actualizado en noviembre de 2026)",
+      "url": "https://insightcrime.org/paraguay-organized-crime-news/paraguay/"
+     },
+     {
+      "titulo": "Wikipedia: Paraguayan People's Army",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_People%27s_Army"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "uy",
+  "regiones": [
+   {
+    "id": "isla-brasilera",
+    "nombre": "Isla Brasilera (reclamada por Uruguay)",
+    "tipo": "disputada",
+    "controla": "Brasil",
+    "reclama": "Uruguay",
+    "desde": "1940",
+    "resumen": "Uruguay reclama desde 1940 esta isla en la desembocadura del Cuareim en el río Uruguay, frente a Bella Unión (Artigas), que Brasil administra. Sostiene que el último hito fronterizo lo colocó Brasil unilateralmente en 1862; desde 1974 sus mapas la marcan como «límite contestado». Brasil no reconoce la disputa.",
+    "geometria": "NE: Brazilian Island",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla Brasilera",
+      "url": "https://es.wikipedia.org/wiki/Isla_Brasilera"
+     }
+    ]
+   },
+   {
+    "id": "rincon-de-artigas",
+    "nombre": "Rincón de Artigas (reclamado por Uruguay)",
+    "tipo": "disputada",
+    "controla": "Brasil",
+    "reclama": "Uruguay",
+    "desde": "1934",
+    "resumen": "Uruguay considera que la demarcación de 1856 tomó un arroyo equivocado como límite y que este territorio de unos 237 km² junto a Rivera le pertenece; pide su revisión desde 1934. Brasil lo administra como parte de Santana do Livramento y afirma que no hay disputa.",
+    "geometria": "NE: Corner of Artigas",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Rincón de Artigas",
+      "url": "https://es.wikipedia.org/wiki/Rinc%C3%B3n_de_Artigas"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -493,5 +493,119 @@
   "iso3": "TTO",
   "nombre": "Trinidad y Tobago",
   "recortar": false
+ },
+ {
+  "iso": "gt",
+  "iso3": "GTM",
+  "nombre": "Guatemala",
+  "recortar": false
+ },
+ {
+  "iso": "bz",
+  "iso3": "BLZ",
+  "nombre": "Belice",
+  "recortar": false
+ },
+ {
+  "iso": "hn",
+  "iso3": "HND",
+  "nombre": "Honduras",
+  "recortar": false
+ },
+ {
+  "iso": "sv",
+  "iso3": "SLV",
+  "nombre": "El Salvador",
+  "recortar": false
+ },
+ {
+  "iso": "ni",
+  "iso3": "NIC",
+  "nombre": "Nicaragua",
+  "recortar": false
+ },
+ {
+  "iso": "cr",
+  "iso3": "CRI",
+  "nombre": "Costa Rica",
+  "recortar": false
+ },
+ {
+  "iso": "pa",
+  "iso3": "PAN",
+  "nombre": "Panamá",
+  "recortar": false
+ },
+ {
+  "iso": "co",
+  "iso3": "COL",
+  "nombre": "Colombia",
+  "recortar": false
+ },
+ {
+  "iso": "ve",
+  "iso3": "VEN",
+  "nombre": "Venezuela",
+  "recortar": false
+ },
+ {
+  "iso": "ec",
+  "iso3": "ECU",
+  "nombre": "Ecuador",
+  "recortar": false
+ },
+ {
+  "iso": "gy",
+  "iso3": "GUY",
+  "nombre": "Guyana",
+  "recortar": false
+ },
+ {
+  "iso": "sr",
+  "iso3": "SUR",
+  "nombre": "Surinam",
+  "recortar": false
+ },
+ {
+  "iso": "br",
+  "iso3": "BRA",
+  "nombre": "Brasil",
+  "recortar": false
+ },
+ {
+  "iso": "pe",
+  "iso3": "PER",
+  "nombre": "Perú",
+  "recortar": false
+ },
+ {
+  "iso": "bo",
+  "iso3": "BOL",
+  "nombre": "Bolivia",
+  "recortar": false
+ },
+ {
+  "iso": "cl",
+  "iso3": "CHL",
+  "nombre": "Chile",
+  "recortar": false
+ },
+ {
+  "iso": "ar",
+  "iso3": "ARG",
+  "nombre": "Argentina",
+  "recortar": false
+ },
+ {
+  "iso": "py",
+  "iso3": "PRY",
+  "nombre": "Paraguay",
+  "recortar": false
+ },
+ {
+  "iso": "uy",
+  "iso3": "URY",
+  "nombre": "Uruguay",
+  "recortar": false
  }
 ]

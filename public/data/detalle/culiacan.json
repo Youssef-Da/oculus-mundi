@@ -1,0 +1,122 @@
+[
+ {
+  "id": "el-salado",
+  "nombre": "Sindicatura de El Salado (sur de Culiacán)",
+  "cifra": "11 presuntos sicarios abatidos (mar. 2026)",
+  "encuadre": [
+   -107.179,
+   24.49,
+   -107.142,
+   24.525
+  ],
+  "texto": "La Razón describe la zona como bastión histórico de La Mayiza. En marzo de 2026 la Marina capturó en la localidad de El Álamo a «El Trono», lugarteniente de Los Mayos y objetivo prioritario, y en un segundo enfrentamiento en la sindicatura murieron 11 presuntos integrantes del grupo.",
+  "fuentes": [
+   {
+    "titulo": "La Razón: Fuerzas federales asestan mayor golpe a Los Mayos; cae objetivo prioritario (20 mar 2026)",
+    "url": "https://www.razon.com.mx/mexico/2026/03/20/fuerzas-federales-asestan-mayor-golpe-a-los-mayos-cae-objetivo-prioritario/"
+   }
+  ]
+ },
+ {
+  "id": "costa-rica",
+  "nombre": "Sindicatura de Costa Rica (sur de Culiacán)",
+  "cifra": "2 abatidos y 25 kg de metanfetamina (jul. 2026)",
+  "encuadre": [
+   -107.411,
+   24.572,
+   -107.373,
+   24.607
+  ],
+  "texto": "Zona de influencia de Los Mayos, que según Crisis Group dominan el sur del municipio. En julio de 2026 un enfrentamiento entre fuerzas federales y estatales y civiles armados dejó dos muertos y tres detenidos, con unos 25 kg de presunta metanfetamina; en diciembre de 2025 colectivos de búsqueda hallaron una fosa clandestina en la sindicatura.",
+  "fuentes": [
+   {
+    "titulo": "Posta: Abaten a dos civiles y aseguran 25 kilos de metanfetamina tras enfrentamiento en Costa Rica, Culiacán (jul 2026)",
+    "url": "https://www.posta.com.mx/mexico/abaten-a-dos-civiles-y-aseguran-25-kilos-de-metanfetamina-tras-enfrentamiento-en-costa-rica-culiacan/vl2232422"
+   },
+   {
+    "titulo": "Milenio: A dos años de la guerra en Sinaloa: jóvenes representan el 40% de los homicidios (7 jul 2026)",
+    "url": "https://amp.milenio.com/policia/jovenes-40-homicidios-mitad-desaparecidos-sinaloa"
+   }
+  ]
+ },
+ {
+  "id": "jesus-maria",
+  "nombre": "Jesús María (norte de Culiacán)",
+  "cifra": "antiguo feudo del clan Guzmán",
+  "encuadre": [
+   -107.466,
+   25.076,
+   -107.438,
+   25.102
+  ],
+  "texto": "Comunidad rural donde fue detenido Ovidio Guzmán en enero de 2023 y que estaba ligada a Los Chapitos. El informe de International Crisis Group de julio de 2026 la cita entre los territorios del clan Guzmán que han pasado a control de Los Mayos.",
+  "fuentes": [
+   {
+    "titulo": "KCH/Infobae: Mapa criminal de Sinaloa: 4 facciones y 20 células, según International Crisis Group (10 jul 2026)",
+    "url": "https://kchcomunicacion.com/?p=476609"
+   },
+   {
+    "titulo": "Animal Político: Jesús María, el poblado donde vivía Ovidio Guzmán (ene 2023)",
+    "url": "https://grupoanimal.mx/estados/jesus-maria-poblado-visitaban-autoridades-vivia-ovidio-guzman"
+   }
+  ]
+ },
+ {
+  "id": "villa-juarez",
+  "nombre": "Villa Juárez (Navolato)",
+  "cifra": "antiguo feudo del clan Guzmán",
+  "encuadre": [
+   -107.564,
+   24.64,
+   -107.526,
+   24.675
+  ],
+  "texto": "Zona agrícola a unos 45 minutos de Culiacán, señalada como centro de narcomenudeo, prostitución y extorsión. Según el informe de Crisis Group de julio de 2026, estaba bajo control histórico del clan Guzmán y ha pasado a manos de Los Mayos.",
+  "fuentes": [
+   {
+    "titulo": "KCH/Infobae: Mapa criminal de Sinaloa: 4 facciones y 20 células, según International Crisis Group (10 jul 2026)",
+    "url": "https://kchcomunicacion.com/?p=476609"
+   }
+  ]
+ },
+ {
+  "id": "las-trancas",
+  "nombre": "Las Trancas y costa de Navolato",
+  "cifra": "6 presuntos integrantes de Los Mayos detenidos (feb. 2026)",
+  "encuadre": [
+   -107.758,
+   24.7,
+   -107.727,
+   24.73
+  ],
+  "texto": "Navolato es uno de los frentes de la guerra: en octubre de 2025 se detuvo a 13 presuntos Mayitos tras un ataque a autoridades en la zona. En febrero de 2026 la Marina capturó en Las Trancas a seis presuntos integrantes de la célula de «Mayito Flaco» con nueve armas largas y vehículos robados.",
+  "fuentes": [
+   {
+    "titulo": "Infobae: Marina capturó a seis presuntos integrantes de Los Mayos con armamento en Sinaloa (4 feb 2026)",
+    "url": "https://www.infobae.com/mexico/2026/02/04/marina-capturo-a-seis-presuntos-integrantes-de-los-mayos-con-armamento-en-sinaloa/"
+   },
+   {
+    "titulo": "Expansión: Detienen a 13 presuntos Mayitos tras ataque a autoridades en Sinaloa (31 oct 2025)",
+    "url": "https://politica.expansion.mx/mexico/2025/10/31/detienen-a-13-presuntos-mayitos-tras-ataque-a-autoridades-en-sinaloa"
+   }
+  ]
+ },
+ {
+  "id": "tepuche",
+  "nombre": "Sindicatura de Tepuche (noreste de Culiacán)",
+  "cifra": "9 detenidos y 89 explosivos (feb. 2026)",
+  "encuadre": [
+   -107.368,
+   24.926,
+   -107.33,
+   24.961
+  ],
+  "texto": "Zona serrana de influencia de Los Chapitos. En febrero de 2026 una patrulla de la Marina fue atacada en El Limoncito por presuntos miembros de Los Chapitos: un agresor murió, nueve fueron detenidos y se aseguraron 89 artefactos explosivos y un lanzagranadas.",
+  "fuentes": [
+   {
+    "titulo": "El Imparcial: Marina detiene a nueve presuntos integrantes de Los Chapitos tras agresión armada (11 feb 2026)",
+    "url": "https://www.elimparcial.com/mexico/2026/02/11/enfrentamiento-en-culiacan-marina-detiene-a-nueve-presuntos-integrantes-de-los-chapitos-tras-agresion-armada/"
+   }
+  ]
+ }
+]

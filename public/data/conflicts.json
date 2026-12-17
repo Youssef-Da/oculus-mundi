@@ -2651,5 +2651,1018 @@
       }
     ],
     "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "guayaquil",
+    "nombre": "Bandas en Guayaquil y Durán",
+    "paises": [
+      "Ecuador"
+    ],
+    "centro": [
+      -79.897,
+      -2.175
+    ],
+    "encuadre": [
+      -79.993,
+      -2.308,
+      -79.802,
+      -2.043
+    ],
+    "intensidad": "alta",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(Guayaquil OR Durán OR Pascuales OR \"Nueva Prosperina\" OR \"Socio Vivienda\" OR \"Bastión Popular\" OR \"Flor de Bastión\" OR Guasmo OR \"Isla Trinitaria\" OR \"Cristo del Consuelo\" OR Esteros OR Portete OR Guayas) (tiroteo OR balacera OR banda OR bandas OR narcotráfico OR cocaína OR extorsión OR sicariato OR sicario OR sicarios OR \"crimen organizado\" OR masacre OR operativo OR Choneros OR Lobos OR Tiguerones OR Lagartos OR \"Chone Killers\" OR \"Latin Kings\" OR vacuna OR vacunas OR shooting OR shootings OR gang OR gangs OR drugs OR drug OR cocaine OR trafficking OR cartel OR extortion OR \"organized crime\" OR \"police raid\")",
+    "resumen": "La Zona 8 (Guayaquil, Durán y Samborondón) concentra la mayor parte de los homicidios de Ecuador: 1.759 entre enero y agosto de 2026, un 21 % menos que en 2025. La caída de cabecillas ha fragmentado a las grandes bandas (Los Choneros, Los Lobos, Los Tiguerones, Los Lagartos, Chone Killers) en decenas de facciones que se disputan el microtráfico y las «vacunas» barrio a barrio. En 2026 la violencia se ha desplazado del noroeste (Nueva Prosperina) al extremo norte (Pascuales) y al sur cercano a los puertos (Esteros).",
+    "facciones": [
+      {
+        "id": "lobos",
+        "nombre": "Los Lobos",
+        "color": "#7b2cbf"
+      },
+      {
+        "id": "choneros",
+        "nombre": "Los Choneros (Los Águilas, Los Fatales)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "tiguerones",
+        "nombre": "Los Tiguerones",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "lagartos",
+        "nombre": "Los Lagartos",
+        "color": "#2a9d8f"
+      },
+      {
+        "id": "chone-killers",
+        "nombre": "Chone Killers",
+        "color": "#8c5a3c"
+      }
+    ],
+    "nota_zonas": "Cada zona es un barrio, cooperativa o distrito donde la Policía y la prensa sitúan a una banda concreta; la fragmentación es tan rápida que el control cambia en meses y casi todas las zonas están en disputa. Las cifras de homicidios son por distrito policial (Ministerio del Interior), no por barrio; la gran mayoría de los vecinos son víctimas de las extorsiones, no parte de las bandas.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Primicias: Pascuales se convierte en la zona más violenta de Guayaquil (27 sep 2026)",
+        "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+      },
+      {
+        "titulo": "Extra: Nuevo mapa del crimen en Guayaquil tras caída de cabecillas (15 ene 2026)",
+        "url": "https://www.extra.ec/noticia/guayaquil/nuevo-mapa-crimen-guayaquil-caida-cabecillas-reordena-pugna-145088.html"
+      },
+      {
+        "titulo": "InSight Crime: Chone Killers (2026)",
+        "url": "https://insightcrime.org/es/noticias-crimen-organizado-ecuador/chone-killers/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "inglaterra",
+    "nombre": "Bandas en Mánchester y Birmingham",
+    "paises": [
+      "Reino Unido"
+    ],
+    "centro": [
+      -2.0,
+      52.99
+    ],
+    "encuadre": [
+      -2.27,
+      52.49,
+      -1.76,
+      53.47
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Manchester OR Mánchester OR Salford OR \"Moss Side\" OR \"West Midlands\" OR Birmingham OR Handsworth OR Lozells OR \"Castle Vale\" OR \"Sutton Coldfield\") (gang OR gangs OR shooting OR shootings OR shot OR gunman OR gunmen OR \"county lines\" OR firearm OR firearms OR drugs OR cocaine OR \"drug dealing\" OR \"drugs gang\" OR \"organised crime\")",
+    "resumen": "Fuera de Londres y Liverpool, Gran Mánchester y Birmingham concentran buena parte de la violencia de bandas de Inglaterra. En 2025 los tribunales de Mánchester condenaron a redes de droga y armas de Moss Side y Salford, entre ellas la de Jamie Rothwell (43 años de cárcel), que desde España encargaba tiroteos contra una banda rival. En Birmingham persisten rivalidades entre bandas de barrio, como la de 9Boyz y Armed Response en Handsworth o la de Castle Vale, responsable del tiroteo de enero de 2026 en Sutton Coldfield.",
+    "facciones": [
+      {
+        "id": "9boyz",
+        "nombre": "9Boyz (frente a Armed Response)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "castle-vale",
+        "nombre": "Banda de Castle Vale",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "moss-side",
+        "nombre": "Red de droga y armas de Moss Side",
+        "color": "#d4a017"
+      }
+    ],
+    "nota_zonas": "Solo se marcan barrios donde sentencias o informes policiales de 2025-2026 sitúan a una banda concreta; no es un mapa completo de las bandas de las dos ciudades. Los círculos son aproximados.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Hits Radio: Salford drugs kingpin jailed for 43 years (14 ago 2025)",
+        "url": "https://www.hellorayo.co.uk/hits-radio/manchester/news/salford-drugs-kingpin-jailed-for-43-years"
+      },
+      {
+        "titulo": "Hits Radio: Two gunmen convicted of attempted murder in Birmingham (2 oct 2026)",
+        "url": "https://www.hellorayo.co.uk/hits-radio/birmingham/news/two-gunmen-convicted-birmingham"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "lisboa",
+    "nombre": "Narcotráfico en Lisboa y su área",
+    "paises": [
+      "Portugal"
+    ],
+    "centro": [
+      -9.14,
+      38.72
+    ],
+    "encuadre": [
+      -9.36,
+      37.9,
+      -8.78,
+      38.79
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Lisboa OR Lisbon OR Lisbonne OR Amadora OR \"Cova da Moura\" OR Damaia OR Oeiras OR Sines OR Setúbal) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR tiroteio OR baleado OR baleada OR tráfico OR gangue OR gangues OR \"ajuste de contas\" OR \"tráfico de droga\" OR homicídio)",
+    "resumen": "Portugal se ha consolidado como puerta de entrada de cocaína a Europa: la Polícia Judiciária contaba en octubre de 2026 42 toneladas incautadas en el año, 17 más que en todo 2025, con grandes alijos en alta mar y en el puerto de Sines. En el área de Lisboa la violencia es menor que en otras capitales, pero se concentra en barrios de Amadora, donde la PSP registra 15 incidentes con armas de fuego en Cova da Moura desde 2025 y bandas juveniles rivales se enfrentan a tiros. Los servicios de información atribuyen además al PCC brasileño unos mil afiliados en el país, sobre todo en Lisboa.",
+    "facciones": [
+      {
+        "id": "grupos-amadora",
+        "nombre": "Grupos rivales de Amadora",
+        "color": "#d1495b"
+      },
+      {
+        "id": "400-nigas",
+        "nombre": "«400 Nigas» (banda juvenil)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "redes-cocaina",
+        "nombre": "Redes internacionales de cocaína",
+        "color": "#2a9d8f"
+      },
+      {
+        "id": "venta-calle",
+        "nombre": "Grupos de venta callejera de la Baixa",
+        "color": "#8e5ea2"
+      }
+    ],
+    "nota_zonas": "Círculos sobre los barrios y el puerto donde la PSP, la PJ y la prensa sitúan tiroteos, operaciones o alijos en 2024-2026; OpenStreetMap solo los tiene como punto. Son zonas de actividad, no territorios controlados; el Algarve y el puerto de Lisboa no se marcan por falta de fuentes recientes.",
+    "fuentes_zonas": [
+      {
+        "titulo": "RTP/Lusa: Polícias apreenderam 42 toneladas de cocaína desde o início do ano (oct 2026)",
+        "url": "https://www.rtp.pt/noticias/pais/policias-apreenderam-42-toneladas-de-cocaina-desde-o-inicio-do-ano_n1772915"
+      },
+      {
+        "titulo": "CNN Brasil: Relatório aponta que cerca de 1.000 membros do PCC atuam em Portugal",
+        "url": "https://www.cnnbrasil.com.br/internacional/relatorio-aponta-que-cerca-de-1-000-membros-do-pcc-atuam-em-portugal/"
+      },
+      {
+        "titulo": "Renascença: Mais de 4,6 toneladas de cocaína apreendidas em seis semanas (4 ago 2026)",
+        "url": "https://rr.pt/noticia/pais/2026/08/04/mais-de-46-toneladas-de-cocaina-apreendidas-em-seis-semanas-portugal-na-rota-maritima-da-droga/480655/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "madrid",
+    "nombre": "Bandas y narcotráfico en Madrid",
+    "paises": [
+      "España"
+    ],
+    "centro": [
+      -3.68,
+      40.42
+    ],
+    "encuadre": [
+      -3.8,
+      40.29,
+      -3.53,
+      40.6
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Madrid OR Vallecas OR Villaverde OR Usera OR Carabanchel OR \"Ciudad Lineal\" OR \"Cañada Real\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR reyerta OR apuñalado OR machete OR Trinitarios OR DDP OR Ñetas OR \"bandas latinas\")",
+    "resumen": "En Madrid la violencia del crimen organizado se concentra en las bandas juveniles de origen dominicano (Trinitarios, Dominican Don't Play) y en los Ñetas, que se disputan barrios del sur y del este y controlan narcopisos; desde 2025 sus choques han dejado al menos cinco muertos y más de 20 heridos. En 2026 la detención de varios cabecillas abrió una guerra interna de los Trinitarios en Puente de Vallecas, y en julio la Policía desmanteló una rama de los DDP que fabricaba drogas sintéticas. La venta de heroína y cocaína al por menor sigue concentrada en el sector 6 de la Cañada Real, en manos de clanes familiares.",
+    "facciones": [
+      {
+        "id": "trinitarios",
+        "nombre": "Trinitarios",
+        "color": "#d1495b"
+      },
+      {
+        "id": "ddp",
+        "nombre": "Dominican Don't Play (DDP)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "netas",
+        "nombre": "Ñetas",
+        "color": "#8e5ea2"
+      },
+      {
+        "id": "clanes-canada",
+        "nombre": "Clanes de la Cañada Real",
+        "color": "#2a9d8f"
+      }
+    ],
+    "nota_zonas": "Distritos y barrios donde la Policía y la prensa sitúan coros de las bandas, sus narcopisos o sus choques recientes; son zonas de influencia con varias bandas a la vez, no territorios exclusivos. La Cañada Real se marca con un círculo sobre el sector 6.",
+    "fuentes_zonas": [
+      {
+        "titulo": "El Español: Un ñeta mata a un trinitario en Vallecas en plena guerra civil de los coros (25 abr 2026)",
+        "url": "https://www.elespanol.com/reportajes/20260425/neta-mata-trinitario-vallecas-plena-guerra-civil-coros-luchan-control-pureza-dominicana/1003744221112_0.html"
+      },
+      {
+        "titulo": "Moncloa.com: Ciudad Lineal, muerto un joven de 23 años y dos menores heridos en reyerta entre bandas (18 jul 2026)",
+        "url": "https://www.moncloa.com/2026/07/18/reyerta-ciudad-lineal-muerto-joven-3402023/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "milan",
+    "nombre": "'Ndrangheta y narcotráfico en Milán",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      9.08,
+      45.48
+    ],
+    "encuadre": [
+      8.67,
+      45.36,
+      9.24,
+      45.64
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Milano OR Milan OR Milán OR Buccinasco OR Corsico OR Rho OR \"Quarto Oggiaro\" OR Legnano OR \"Lonate Pozzolo\") ('ndrangheta OR ’ndrangheta OR Ndrangheta OR cosca OR clan OR spaccio OR \"Doppia Curva\" OR Hydra OR narcotraffico)",
+    "resumen": "Milán es, según la Fiscalía Antimafia, el principal centro de importación y distribución de cocaína de Italia, y quien vende droga en la ciudad debe entenderse con las familias calabresas. En noviembre de 2025 la Guardia di Finanza detuvo a 25 personas de una red ligada a las 'ndrine de Platì con base en Buccinasco y Corsico, que movió unas 3,5 toneladas de cocaína. En enero de 2026 el juicio Hydra condenó a 62 acusados y dio por probada una alianza entre 'Ndrangheta, Cosa Nostra y Camorra en Lombardía, y en 2025 la causa «Doppia Curva» acreditó la protección del clan Bellocco a la cúpula ultra del Inter en San Siro.",
+    "facciones": [
+      {
+        "id": "plati",
+        "nombre": "'Ndrine de Platì (Barbaro, Papalia, Trimboli, Perre)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "otras-ndrine",
+        "nombre": "Otras 'ndrine (Bruzzaniti, Bandiera)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "hydra",
+        "nombre": "«Sistema mafioso lombardo» (causa Hydra)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "curvas",
+        "nombre": "Cúpulas ultras de San Siro y clan Bellocco",
+        "color": "#16a085"
+      },
+      {
+        "id": "redes-locales",
+        "nombre": "Redes locales de venta de droga",
+        "color": "#e67e22"
+      }
+    ],
+    "nota_zonas": "Las zonas son municipios o barrios donde investigaciones de la Fiscalía Antimafia de Milán de 2022-2026 sitúan la base de un grupo; la presencia de la 'Ndrangheta en Lombardía es sobre todo económica y no implica control visible del territorio.",
+    "fuentes_zonas": [
+      {
+        "titulo": "il Giornale: Alianza entre narcos y 'Ndrangheta, ríos de cocaína hacia Lombardía (26 nov 2025)",
+        "url": "https://www.ilgiornale.it/news/alleanza-narcos-e-ndrangheta-fiumi-coca-verso-lombardia-2573664.html"
+      },
+      {
+        "titulo": "L'Indipendente: Una sentencia confirma la alianza entre mafias en Lombardía (13 ene 2026)",
+        "url": "https://www.lindipendente.online/2026/01/13/una-sentenza-conferma-lesistenza-di-unalleanza-tra-mafie-in-lombardia-62-condanne/"
+      },
+      {
+        "titulo": "Il Giorno: Curvas de Milan e Inter, los motivos de la sentencia (16 dic 2025)",
+        "url": "https://www.ilgiorno.it/milano/cronaca/curve-milan-inter-motivazioni-gl9l6yvy"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "paris",
+    "nombre": "Narcotráfico en París y su periferia",
+    "paises": [
+      "Francia"
+    ],
+    "centro": [
+      2.42,
+      48.98
+    ],
+    "encuadre": [
+      2.2,
+      48.86,
+      2.6,
+      49.2
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Paris OR París OR \"Seine-Saint-Denis\" OR Sevran OR Aulnay OR \"Aulnay-sous-Bois\" OR Bobigny OR \"Saint-Ouen\" OR \"Val-d'Oise\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR fusillade OR \"règlement de comptes\" OR narcotrafic OR narchomicide OR \"point de deal\" OR stupéfiants OR kalachnikov OR \"tué par balles\")",
+    "resumen": "En la periferia norte de París el tráfico se organiza en redes de cité que controlan puntos de venta concretos, sin un cártel dominante como la DZ Mafia en Marsella. La fiscalía de Bobigny contó 15 «narcomicidios» en Seine-Saint-Denis en 2024, frente a 4 en 2023, con uso frecuente de fusiles de asalto. El eje más violento es la rivalidad entre las Beaudottes (Sevran) y el Gros Saule (Aulnay-sous-Bois), con seis causas judiciales por tiroteos con kaláshnikov; en abril de 2026 Saint-Ouen desmanteló su último gran punto de venta, en la cité Charles-Schmidt.",
+    "facciones": [
+      {
+        "id": "red-beaudottes",
+        "nombre": "Red de las Beaudottes (Sevran)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "redes-locales",
+        "nombre": "Redes locales de puntos de venta",
+        "color": "#8e5ea2"
+      }
+    ],
+    "nota_zonas": "Barrios y cités donde la fiscalía y la prensa sitúan puntos de venta y ajustes de cuentas recientes; son zonas de influencia de redes locales, no territorios cerrados. Los círculos marcan cités que OpenStreetMap solo tiene como punto; Persan se dibuja como municipio entero.",
+    "fuentes_zonas": [
+      {
+        "titulo": "franceinfo: Trois fois plus d'homicides volontaires liés au trafic de drogue en 2024 qu'en 2023 en Seine-Saint-Denis (24 ene 2025)",
+        "url": "https://www.francetvinfo.fr/faits-divers/trois-fois-plus-d-homicides-volontaires-lies-au-trafic-de-drogue-en-2024-qu-en-2023-en-seine-saint-denis-annonce-le-parquet_7034633.html"
+      },
+      {
+        "titulo": "Libération: En Seine-Saint-Denis, le nombre de narchomicides a triplé en 2024 (24 ene 2025)",
+        "url": "https://www.liberation.fr/societe/police-justice/en-seine-saint-denis-le-nombre-de-narchomicides-a-triple-en-2024-20250124_AXGYRMJUQNDXBLWTBKVNH24PSE/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "riodejaneiro",
+    "nombre": "Facciones y milicias en Río de Janeiro",
+    "paises": [
+      "Brasil"
+    ],
+    "centro": [
+      -43.297,
+      -22.896
+    ],
+    "encuadre": [
+      -43.377,
+      -23.013,
+      -43.217,
+      -22.78
+    ],
+    "intensidad": "alta",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(\"Rio de Janeiro\" OR \"Complexo do Alemão\" OR \"Complexo da Penha\" OR \"Vila Cruzeiro\" OR \"Complexo da Maré\" OR \"Complexo de Israel\" OR \"Rio das Pedras\" OR \"Gardênia Azul\" OR Muzema OR \"Comando Vermelho\" OR \"Terceiro Comando Puro\") (tiroteio OR tiroteios OR facção OR facções OR milícia OR milícias OR tráfico OR traficantes OR cocaína OR baleado OR baleados OR operação OR megaoperação OR \"crime organizado\" OR shooting OR shootings OR gang OR gangs OR drugs OR drug OR cocaine OR trafficking OR cartel OR extortion OR \"organized crime\" OR \"police raid\" OR tiroteo OR balacera OR banda OR bandas OR narcotráfico OR cocaína OR extorsión OR sicariato OR sicario OR sicarios OR \"crimen organizado\" OR masacre OR operativo)",
+    "resumen": "El Comando Vermelho (CV) es la facción dominante en las favelas de Río y desde 2024 avanza sobre zonas que controlaban las milicias, sobre todo en la Zona Sudoeste. La «Operação Contenção» del 28 de octubre de 2025 en los complejos del Alemão y la Penha dejó 121 muertos según el balance oficial (132 según la Defensoría Pública), la operación policial más letal de la historia del estado. En 2026 la policía ocupa por tiempo indefinido la Gardênia Azul y el Complexo de Israel (TCP), mientras la Maré vive una frontera tensa entre CV y TCP.",
+    "facciones": [
+      {
+        "id": "cv",
+        "nombre": "Comando Vermelho (CV)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "tcp",
+        "nombre": "Terceiro Comando Puro (TCP)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "milicias",
+        "nombre": "Milicias",
+        "color": "#7b2cbf"
+      }
+    ],
+    "nota_zonas": "Cada zona es una favela, complejo o barrio donde la prensa sitúa la base o la disputa de una facción; son zonas de influencia, no territorios cerrados, y la gran mayoría de sus vecinos son ajenos a ellas. Las milicias conservan buena parte de la Zona Oeste (Campo Grande, Santa Cruz), que no se dibuja por falta de fuentes recientes por barrio.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Jornal de Brasília: Comando Vermelho avança na briga por territórios no Rio, diz estudo (dic 2025)",
+        "url": "https://jornaldebrasilia.com.br/noticias/brasil/comando-vermelho-avanca-na-briga-por-territorios-no-rio-diz-estudo-2/"
+      },
+      {
+        "titulo": "Band: Mapa do crime no RJ mostra CV dominante, milícias recuando e TCP como 3.ª força (4 dic 2025)",
+        "url": "https://www.band.com.br/noticias/mapa-do-crime-no-rj-mostra-cv-dominante-milicias-recuando-e-tcp-3-forca-202512040950"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "saopaulo",
+    "nombre": "El PCC en São Paulo y el puerto de Santos",
+    "paises": [
+      "Brasil"
+    ],
+    "centro": [
+      -46.492,
+      -23.75
+    ],
+    "encuadre": [
+      -46.709,
+      -23.995,
+      -46.275,
+      -23.506
+    ],
+    "intensidad": "media",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(\"São Paulo\" OR \"Sao Paulo\" OR Cracolândia OR \"Favela do Moinho\" OR \"Porto de Santos\" OR \"puerto de Santos\" OR \"port of Santos\" OR PCC OR \"Primeiro Comando da Capital\") (tiroteio OR tiroteios OR facção OR facções OR milícia OR milícias OR tráfico OR traficantes OR cocaína OR baleado OR baleados OR operação OR megaoperação OR \"crime organizado\" OR lavagem OR fintech OR fintechs OR shooting OR shootings OR gang OR gangs OR drugs OR drug OR cocaine OR trafficking OR cartel OR extortion OR \"organized crime\" OR \"police raid\" OR tiroteo OR balacera OR banda OR bandas OR narcotráfico OR cocaína OR extorsión OR sicariato OR sicario OR sicarios OR \"crimen organizado\" OR masacre OR operativo)",
+    "resumen": "El Primeiro Comando da Capital (PCC), la mayor organización criminal de Brasil, ejerce en São Paulo un dominio casi sin rivales: su poder no se mide en tiroteos sino en el control del menudeo, la exportación de cocaína por el puerto de Santos y el blanqueo en la economía formal. La operación Carbono Oculto (agosto de 2025) destapó su red de fintechs y fondos en la avenida Faria Lima, y en 2025-2026 la demolición de la Favela do Moinho y la dispersión de la Cracolândia golpearon su principal punto de venta del centro.",
+    "facciones": [
+      {
+        "id": "pcc",
+        "nombre": "Primeiro Comando da Capital (PCC)",
+        "color": "#d1495b"
+      }
+    ],
+    "nota_zonas": "El PCC no disputa barrios a tiros como las facciones de Río: se marcan los lugares donde la justicia sitúa sus negocios principales (venta, abastecimiento, salida de cocaína y blanqueo). Los círculos son aproximados y no implican que los vecinos o las empresas de esas zonas formen parte de la red.",
+    "fuentes_zonas": [
+      {
+        "titulo": "BBC/O Povo: Como PCC usa a Faria Lima para lucrar bilhões, segundo investigações da Receita e a PF (28 ago 2025)",
+        "url": "https://www.opovo.com.br/agencia/bbc/2025/08/28/como-pcc-usa-a-faria-lima-para-lucrar-bilhoes-segundo-investigacoes-da-receita-e-a-pf.html"
+      },
+      {
+        "titulo": "Metrópoles: Mergulhadores da PF acham cocaína do PCC em casco de navio em Santos (25 ene 2026)",
+        "url": "https://www.metropoles.com/sao-paulo/cocaina-porto-de-santos-sp"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "toulouse",
+    "nombre": "Narcotráfico en Toulouse",
+    "paises": [
+      "Francia"
+    ],
+    "centro": [
+      1.42,
+      43.6
+    ],
+    "encuadre": [
+      1.37,
+      43.55,
+      1.47,
+      43.66
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Toulouse OR Tolosa OR Mirail OR Reynerie OR Bellefontaine OR Izards OR Empalot OR \"Haute-Garonne\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR fusillade OR \"règlement de comptes\" OR narcotrafic OR narchomicide OR \"point de deal\" OR stupéfiants OR kalachnikov OR \"tué par balles\")",
+    "resumen": "Toulouse vive en 2026 su peor año de violencia ligada al tráfico: el fiscal David Charmatz contó seis «narcomicidios» en los barrios hasta noviembre, y en el primer semestre Haute-Garonne superó a Bouches-du-Rhône en homicidios y tentativas en banda organizada (48, seis de ellos mortales). No hay un gran cártel: varias rivalidades locales se disputan los puntos de venta, sobre todo entre la Reynerie y Bellefontaine, en el Mirail. Las autoridades reconocen tiroteos cada uno a tres días en los barrios más afectados; una petición vecinal contra la violencia superó las 18.000 firmas.",
+    "facciones": [
+      {
+        "id": "redes-reynerie",
+        "nombre": "Redes de la Reynerie",
+        "color": "#d1495b"
+      },
+      {
+        "id": "redes-bellefontaine",
+        "nombre": "Redes de Bellefontaine",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "redes-locales",
+        "nombre": "Otras redes locales de puntos de venta",
+        "color": "#8e5ea2"
+      }
+    ],
+    "nota_zonas": "Círculos alrededor de los barrios donde la fiscalía y la prensa sitúan puntos de venta y tiroteos en 2026; OpenStreetMap solo los tiene como punto. Son zonas de influencia de redes locales sin nombre público, no territorios cerrados.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Sud Radio/AFP: Plus de règlements de comptes dans la région de Toulouse que dans celle de Marseille (19 nov 2026)",
+        "url": "https://www.sudradio.fr/societe/plus-de-reglements-de-comptes-dans-la-region-de-toulouse-que-dans-celle-de-marseille"
+      },
+      {
+        "titulo": "Stéphane Larue (según ICI Occitanie): Toulouse, un trentenaire tué par balle à la Reynerie trois jours après Montaudran (18 nov 2026)",
+        "url": "https://stephanelarue.com/toulouse-un-trentenaire-tue-par-balle-a-la-reynerie-trois-jours-apres-montaudran/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "viena",
+    "nombre": "Choques entre bandas juveniles en Viena",
+    "paises": [
+      "Austria"
+    ],
+    "centro": [
+      16.36,
+      48.2
+    ],
+    "encuadre": [
+      16.32,
+      48.16,
+      16.39,
+      48.245
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Wien OR Viena OR Vienna OR Favoriten OR Brigittenau OR Meidling OR Reumannplatz) (Bandenkrieg OR Bande OR Banden OR Messerangriff OR Schüsse OR Drogen OR Drogenhandel OR Schuss OR Schießerei OR Messer OR Jugendbande OR gang OR stabbing OR shooting)",
+    "resumen": "En 2024 una disputa por la venta de droga en el Reumannplatz derivó en meses de choques entre grupos de jóvenes de origen checheno y sirio, con apuñalamientos, disparos en un parque de Brigittenau y una pelea masiva en la estación de Meidling. La policía hizo 23 detenciones en dos semanas de julio de 2024. En 2025 y enero de 2026 llegaron las condenas (14 años por los disparos y 6 años al cabecilla del ataque de Meidling, aún no firmes); la tensión bajó, pero el Reumannplatz, zona de prohibición de armas, sigue registrando apuñalamientos.",
+    "facciones": [
+      {
+        "id": "chechenos",
+        "nombre": "Grupos de jóvenes de origen checheno",
+        "color": "#c0392b"
+      },
+      {
+        "id": "sirios",
+        "nombre": "Grupos de jóvenes de origen sirio (entre ellos el «505»)",
+        "color": "#16a085"
+      }
+    ],
+    "nota_zonas": "Son los lugares de los choques de 2024 y de sus secuelas, no territorios controlados: se trata de grupos juveniles sin estructura estable, por eso todas las zonas figuran como disputadas. Los círculos son aproximados.",
+    "fuentes_zonas": [
+      {
+        "titulo": "weekend.at: Guerras de bandas, del Reumannplatz a Brigittenau (2 oct 2024)",
+        "url": "https://www.weekend.at/bundesland/wien/bandenkriege-reumannplatz-brigittenau-syrer-tschetschenen"
+      },
+      {
+        "titulo": "ORF Wien: El presunto cabecilla declara en el juicio de la «guerra de bandas» (13 ene 2026)",
+        "url": "https://wien.orf.at/stories/3337583/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "ciudadjuarez",
+    "nombre": "Pandillas y cárteles en Ciudad Juárez",
+    "paises": [
+      "México"
+    ],
+    "centro": [
+      -106.4,
+      31.66
+    ],
+    "encuadre": [
+      -106.53,
+      31.54,
+      -106.27,
+      31.77
+    ],
+    "intensidad": "media",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(\"Ciudad Juárez\" OR \"Cd. Juárez\" OR Mexicles OR \"La Línea\" OR \"Barrio Azteca\") (cartel OR cártel OR narco OR narcotráfico OR narcotraficantes OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR droga OR fentanilo OR metanfetamina OR shooting OR gunmen OR killings OR \"drug cartel\" OR \"organized crime\" OR gang)",
+    "resumen": "Ciudad Juárez se reparte entre La Línea, brazo armado del Cártel de Juárez que hoy opera como «Nuevo Cártel de Juárez», con la pandilla Barrio Azteca en el centro, y bandas aliadas del Cártel de Sinaloa como Los Mexicles y los Artistas Asesinos en el sur y el sureste. El «Jueves Rojo» de julio de 2025 dejó 22 muertos y ese mes fue el más violento del año, con 103 homicidios. En 2026 las autoridades han golpeado a Los Mexicles: desde marzo detuvieron a 48 presuntos miembros de una célula ligada a 24 homicidios y en julio a su presunto jefe, «El Tokio»; en octubre cayó en Ojinaga el «Señor de la A», jefe de plaza regional de La Línea.",
+    "facciones": [
+      {
+        "id": "linea",
+        "nombre": "La Línea y Barrio Azteca (Cártel de Juárez)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "mexicles",
+        "nombre": "Los Mexicles (aliados del Cártel de Sinaloa)",
+        "color": "#e09f3e"
+      }
+    ],
+    "nota_zonas": "Solo se dibujan los barrios con reparto documentado en 2025-2026: el centro de La Línea y Barrio Azteca y los fraccionamientos del suroriente ligados a Los Mexicles. Las zonas de los Artistas Asesinos (sur y suroeste, según InSight Crime) no se dibujan porque no hay colonias atribuidas en fuentes recientes.",
+    "fuentes_zonas": [
+      {
+        "titulo": "InSight Crime: Viejos criminales forman la nueva guardia criminal de Ciudad Juárez (7 ago 2025)",
+        "url": "https://insightcrime.org/es/noticias/viejos-criminales-forman-nueva-guardia-criminal-juarez-mexico/"
+      },
+      {
+        "titulo": "N+: Julio cierra con 103 homicidios dolosos en Ciudad Juárez; es el mes más violento del 2025 (ago 2025)",
+        "url": "https://www.nmas.com.mx/chihuahua/seguridad/asesinatos/julio-cierra-con-103-homicidios-dolosos-en-ciudad-juarez-es-el-mes-mas-violento-del-2025/"
+      },
+      {
+        "titulo": "UnoTV: Cae el «Señor de la A», presunto jefe de plaza del Nuevo Cártel de Juárez (29 oct 2026)",
+        "url": "https://www.unotv.com/nacional/cae-el-senor-de-la-a-presunto-jefe-de-plaza-del-nuevo-cartel-de-juarez/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "culiacan",
+    "nombre": "Guerra del Cártel de Sinaloa en Culiacán",
+    "paises": [
+      "México"
+    ],
+    "centro": [
+      -107.39,
+      24.8
+    ],
+    "encuadre": [
+      -107.82,
+      24.45,
+      -107.05,
+      25.15
+    ],
+    "intensidad": "alta",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(Culiacán OR Culiacan OR Navolato OR Chapitos OR Mayiza OR \"Los Mayos\" OR Mayitos) (cartel OR cártel OR narco OR narcotráfico OR narcotraficantes OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR droga OR fentanilo OR metanfetamina OR shooting OR gunmen OR killings OR \"drug cartel\" OR \"organized crime\" OR gang)",
+    "resumen": "Desde septiembre de 2024 las dos facciones del Cártel de Sinaloa, Los Chapitos (hijos de Joaquín «El Chapo» Guzmán) y Los Mayos o La Mayiza (leales a Ismael «El Mayo» Zambada, dirigidos por su hijo «Mayito Flaco»), libran en Culiacán y Navolato una guerra que ha dejado más de 2.400 homicidios en el estado hasta febrero de 2026. Según International Crisis Group (julio de 2026), Los Mayos han arrebatado gran parte de la capital y dominan sus zonas sur y este, además de antiguos feudos del clan Guzmán como Jesús María y Villa Juárez. El despliegue de unos 15.000 efectivos federales, el 80 % en Culiacán, ha reducido los choques abiertos en la ciudad, pero la violencia se ha desplazado a las sindicaturas rurales.",
+    "facciones": [
+      {
+        "id": "mayos",
+        "nombre": "Los Mayos / La Mayiza (Cártel de Sinaloa)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "chapitos",
+        "nombre": "Los Chapitos (Cártel de Sinaloa)",
+        "color": "#e09f3e"
+      }
+    ],
+    "nota_zonas": "Círculos aproximados en torno a sindicaturas y localidades donde la prensa y Crisis Group sitúan bases o golpes contra cada facción en 2025-2026. La ciudad de Culiacán no se divide por colonias porque no hay reparto público fiable: Crisis Group solo indica que Los Mayos dominan el sur y el este y que Los Chapitos conservan peso en la extorsión urbana.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Milenio: A dos años de la guerra en Sinaloa: jóvenes representan el 40% de los homicidios (7 jul 2026)",
+        "url": "https://amp.milenio.com/policia/jovenes-40-homicidios-mitad-desaparecidos-sinaloa"
+      },
+      {
+        "titulo": "KCH/Infobae: Mapa criminal de Sinaloa: 4 facciones y 20 células, según International Crisis Group (10 jul 2026)",
+        "url": "https://kchcomunicacion.com/?p=476609"
+      },
+      {
+        "titulo": "Expansión: Más de 2.400 homicidios deja guerra entre Los Chapitos y Los Mayitos en Sinaloa (11 feb 2026)",
+        "url": "https://politica.expansion.mx/estados/2026/02/11/mas-de-2-400-homicidios-deja-guerra-entre-los-chapitos-y-los-mayitos-en-sinaloa"
+      },
+      {
+        "titulo": "N+: Abaten al «Texas», jefe de plaza de Los Chapitos en Culiacán (8 jul 2026)",
+        "url": "https://www.nmas.com.mx/seguridad/narcotrafico/abaten-al-texas-jefe-de-plaza-de-los-chapitos-en-culiacan-sinaloa/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "tijuana",
+    "nombre": "Guerra de cárteles en Tijuana",
+    "paises": [
+      "México"
+    ],
+    "centro": [
+      -116.93,
+      32.47
+    ],
+    "encuadre": [
+      -117.13,
+      32.37,
+      -116.69,
+      32.56
+    ],
+    "intensidad": "alta",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(Tijuana OR Tecate OR Rosarito OR \"Baja California\") (cartel OR cártel OR narco OR narcotráfico OR narcotraficantes OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR droga OR fentanilo OR metanfetamina OR shooting OR gunmen OR killings OR \"drug cartel\" OR \"organized crime\" OR gang)",
+    "resumen": "Tijuana sufre desde diciembre de 2025 dos guerras superpuestas: la pugna interna de Los Mayos del Cártel de Sinaloa (hermanos René y Alfonso Arzate), que enfrenta a la célula del «Cabo 27» con los operadores del «Ranchero» y el «Cabo 100», y la ruptura entre el CJNG, aliado con el Cártel Arellano Félix, y el Cártel de Sinaloa por la Zona Este y el corredor hacia Tecate. Zeta contó 78 homicidios en diciembre de 2025 y 133 en enero de 2026; según el Índice de Paz México 2026, Baja California concentra el 55 % de las muertes de la rivalidad CJNG-Sinaloa desde 2015.",
+    "facciones": [
+      {
+        "id": "mayos",
+        "nombre": "Cártel de Sinaloa: Los Mayos (Arzate; «Ranchero», «Cabo 100»)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "cjng",
+        "nombre": "CJNG y aliados (Cártel Arellano Félix, célula del «Cabo 27»)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "uriarte",
+        "nombre": "Cártel de Sinaloa: clan Uriarte (Zona Este)",
+        "color": "#e09f3e"
+      }
+    ],
+    "nota_zonas": "Círculos aproximados en torno a colonias y localidades que Zeta Tijuana, citando a la mesa de seguridad, atribuye a cada grupo en 2025-2026. Las alianzas cambian con rapidez (el «Cabo 27» ha cambiado de bando varias veces) y gran parte de la ciudad no tiene un dueño claro.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Zeta Tijuana: 27 narcos en guerra; el Pedrito y el Ranchero, los principales (feb 2026)",
+        "url": "https://zetatijuana.com/2026/02/27-narcos-en-guerra-el-pedrito-y-el-ranchero-los-principales/"
+      },
+      {
+        "titulo": "Zeta Tijuana: Caen líderes del CJNG… y llegan 25 más (27 may 2026)",
+        "url": "https://zetatijuana.com/2026/05/caen-lideres-del-cjng-y-llegan-25-mas/"
+      },
+      {
+        "titulo": "El Financiero: «Rompen» CJNG y Cártel de Sinaloa en Baja California; comienzan nueva guerra (28 may 2026)",
+        "url": "https://www.elfinanciero.com.mx/estados/2026/05/28/rompen-cjng-y-cartel-de-sinaloa-en-baja-california-comienzan-nueva-guerra-por-el-control-del-estado/"
+      },
+      {
+        "titulo": "Zeta Tijuana: Mayos enfrentados: desaparecidos y muerte (8 ene 2026)",
+        "url": "https://zetatijuana.com/2026/01/mayos-enfrentados-desparecidos-y-muerte/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "bekaa",
+    "nombre": "Captagón en el Bekaa",
+    "paises": [
+      "Líbano"
+    ],
+    "centro": [
+      36.2,
+      34.2
+    ],
+    "encuadre": [
+      35.93,
+      33.93,
+      36.56,
+      34.56
+    ],
+    "intensidad": "media",
+    "region": "mediterraneo",
+    "tipo": "crimen",
+    "terminos": "(Baalbek OR Hermel OR Bekaa OR Beqaa OR Becá OR بعلبك OR الهرمل OR البقاع) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR captagon OR captagón OR كبتاغون OR wanted OR drug lord OR smuggler OR raid)",
+    "resumen": "Tras la caída de Asad en diciembre de 2024, el Ejército libanés ha multiplicado las redadas contra la producción y el contrabando de captagón en Baalbek-Hermel, una región fronteriza con Siria donde esa industria prosperó durante la guerra y donde, según la prensa, el Estado ha tenido históricamente poca presencia. En 2025 desmanteló grandes laboratorios en Yammouneh y Boudai (64 millones de pastillas), mató en agosto a tres traficantes en el barrio de Sharawneh y en noviembre detuvo a Nouh Zaiter, el narcotraficante más buscado del país. Las redadas siguen en 2026 en los pueblos fronterizos de Hermel.",
+    "facciones": [
+      {
+        "id": "zaiter",
+        "nombre": "Red de Nouh Zaiter y buscados de Sharawneh",
+        "color": "#d1495b"
+      },
+      {
+        "id": "labs-baalbek",
+        "nombre": "Laboratorios de captagón de Baalbek",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "redes-hermel",
+        "nombre": "Redes de contrabando de Hermel (frontera siria)",
+        "color": "#8e5ea2"
+      }
+    ],
+    "nota_zonas": "Las zonas son los barrios y pueblos de las redadas del Ejército libanés en 2025-2026; marcan dónde operaban las redes, no un control territorial pleno. Las fuentes no atribuyen estos laboratorios a ningún partido político; la acusación de EE. UU. sobre vínculos de Zaiter con Hezbolá es una alegación de Washington.",
+    "fuentes_zonas": [
+      {
+        "titulo": "The New Arab: Lebanese army kills three top drug lords in major Baalbek raid (6 ago 2025)",
+        "url": "https://www.newarab.com/news/lebanese-army-kills-three-top-drug-lords-major-baalbek-raid"
+      },
+      {
+        "titulo": "Al Jazeera: Lebanon arrests alleged drug kingpin sanctioned by US State Department (21 nov 2025)",
+        "url": "https://www.aljazeera.com/news/2025/11/21/lebanon-arrests-alleged-drug-kingpin-sanctioned-by-us-state-department"
+      },
+      {
+        "titulo": "Ejército libanés: The Army pursues security offenders… arrests 3 and seizes 1.5 million Captagon pills (13 dic 2025)",
+        "url": "https://www.lebarmy.gov.lb/en/node/139017"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "chipre",
+    "nombre": "Hampa de Chipre",
+    "paises": [
+      "Chipre"
+    ],
+    "centro": [
+      33.4,
+      34.85
+    ],
+    "encuadre": [
+      32.9,
+      34.6,
+      34.15,
+      35.08
+    ],
+    "intensidad": "baja",
+    "region": "mediterraneo",
+    "tipo": "crimen",
+    "terminos": "(Cyprus OR Chipre OR Cypriot OR chipriota OR Limassol OR Limasol OR Larnaca OR Lárnaca OR \"Ayia Napa\" OR Pyla OR Λεμεσός OR Λάρνακα) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR \"drug trafficking\" OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR racket OR bomb OR bombing OR car bomb OR underworld OR έκρηξη OR βόμβα OR υπόκοσμος)",
+    "resumen": "En la parte de la isla bajo control del Gobierno chipriota, el hampa recurre a bombas caseras contra coches y comercios, tiroteos y extorsión a locales nocturnos y empresas. En 2026 la nueva unidad policial de élite llevó a juicio a una red de Limasol vinculada a un prófugo en Dubái con al menos 14 ataques desde 2025, y en noviembre la policía reveló un encargo de 800.000 € para matar con un coche bomba a un exconvicto en Limasol. En Lárnaca, una pelea a hachazos y tiros en enero de 2026 a 100 metros de la jefatura destapó una guerra por el «impuesto de protección» a bares y discotecas.",
+    "facciones": [
+      {
+        "id": "red-dubai",
+        "nombre": "Red de extorsión de Limasol (prófugo en Dubái)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "proteccion-larnaca",
+        "nombre": "Bandas de protección de Lárnaca",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "sicarios-extranjeros",
+        "nombre": "Redes de sicariato escandinavas",
+        "color": "#8e5ea2"
+      }
+    ],
+    "nota_zonas": "Las zonas son municipios donde la policía chipriota sitúa los ataques y la actividad de cada red; los grupos no tienen nombre propio y se describen como lo hace la prensa. No incluye el norte de la isla, del que no hay fuentes fiables equivalentes.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Politis: Prison inmate linked to attacks and €300,000 dispute",
+        "url": "https://en.politis.com.cy/news/cy-news/1010588/prison-inmate-allegedly-directed-attacks-amid-threats-arson-and-eur300000-dispute"
+      },
+      {
+        "titulo": "SigmaLive: Larnaca protection racket clash – Suspects remanded (19 ene 2026)",
+        "url": "https://en.sigmalive.com/?p=45627"
+      },
+      {
+        "titulo": "Cyprus Mail: Dubai financier behind €800,000 car bomb assassination plot in Limassol (11 nov 2026)",
+        "url": "https://cyprus-mail.com/2026/11/11/dubai-financier-behind-e800000-car-bomb-assassination-plot-in-limassol"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "libia-contrabando",
+    "nombre": "Contrabando en Libia",
+    "paises": [
+      "Libia"
+    ],
+    "centro": [
+      13.5,
+      32.3
+    ],
+    "encuadre": [
+      11.85,
+      23.95,
+      24.75,
+      33.15
+    ],
+    "intensidad": "alta",
+    "region": "mediterraneo",
+    "tipo": "crimen",
+    "terminos": "(Zawiya OR Zawiyah OR Sabratha OR Zuwara OR Tobruk OR Kufra OR Benghazi OR Bengasi OR الزاوية OR صبراتة OR زوارة OR طبرق) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR migrants OR migrantes OR smugglers OR traffickers OR militia OR milicia OR fuel OR combustible OR Crete OR Creta OR تهريب OR مهربين)",
+    "resumen": "Libia siguió siendo entre 2025 y mediados de 2026 el principal punto de salida de migrantes hacia Europa, con al menos 140.000 partidas en 18 meses según la GI-TOC. En la costa oeste, milicias que mezclan funciones de seguridad oficiales con el contrabando de combustible y personas se disputan Zawiya y Sabratha: más de 30 choques armados en Zawiya en 2026 y la refinería paralizada en mayo. Desde finales de 2025 las fuerzas que coordina el viceministro de Defensa Abdel Salam al-Zoubi han frenado las salidas del oeste (534 en mayo de 2026 frente a más de 3.350 un año antes), mientras el negocio se desplaza al este, a la ruta Tobruk-Creta, en territorio del LAAF de Haftar.",
+    "facciones": [
+      {
+        "id": "busriba",
+        "nombre": "Red Busriba (Zawiya)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "asta",
+        "nombre": "ASTA de Mohammed Bahroun",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "alzoubi",
+        "nombre": "Fuerzas coordinadas por al-Zoubi (GNU)",
+        "color": "#2a9d8f"
+      },
+      {
+        "id": "redes-este",
+        "nombre": "Redes del este (Tobruk y Bengasi, zona del LAAF)",
+        "color": "#8e5ea2"
+      },
+      {
+        "id": "kufra",
+        "nombre": "Brigada Subul al-Salam (Kufra, afín al LAAF)",
+        "color": "#c9a227"
+      }
+    ],
+    "nota_zonas": "Las zonas son puntos de embarque, rutas y nodos que los informes de la GI-TOC y la prensa atribuyen a cada actor; muchos de estos grupos son a la vez fuerzas de seguridad oficiales. La guerra civil y el reparto general del país están en el conflicto «Libia».",
+    "fuentes_zonas": [
+      {
+        "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+        "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+      },
+      {
+        "titulo": "ACLED: Increasing drone attacks on Zawiya risk triggering an oil shutdown and wider conflict in western Libya (12 ago 2026)",
+        "url": "https://acleddata.com/report/increasing-drone-attacks-zawiya-risk-triggering-oil-shutdown-and-wider-conflict-western"
+      },
+      {
+        "titulo": "Euronews: Libya launches major security operation in Zawiya after clashes near key oil refinery (9 may 2026)",
+        "url": "https://euronews.com/2026/05/09/libya-launches-major-security-operation-in-zawiya-after-clashes-near-key-oil-refinery"
+      },
+      {
+        "titulo": "Amnistía Internacional: Libya, rival authorities intensify crackdown on refugees and migrants (jun 2026)",
+        "url": "https://www.amnesty.org/en/latest/news/2026/06/libya-eu-rival-authorities-intensify-xenophobic-and-racist-crackdown-on-refugees-and-migrants-in-libya-as-eu-seeks-to-deepen-ties/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "serbia",
+    "nombre": "Clanes de Belgrado",
+    "paises": [
+      "Serbia"
+    ],
+    "centro": [
+      20.46,
+      44.77
+    ],
+    "encuadre": [
+      20.36,
+      44.66,
+      20.56,
+      44.83
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Belgrade OR Belgrado OR Beograd OR Београд OR Kumodraž OR Senjak OR Belivuk OR Kavač OR Škaljari) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR klan OR ubistvo OR pucnjava OR kriminalna grupa OR ubijen)",
+    "resumen": "Belgrado es la retaguardia serbia de la guerra entre los clanes montenegrinos Škaljari y Kavač, que se disputan desde 2014 el tráfico de cocaína y han dejado decenas de muertos en Serbia y el resto de Europa. En 2026 la capital vivió una racha de asesinatos y ataques con explosivos contra cafés: un sicario presuntamente contratado por el Kavač mató a un hombre al pie del Avala en enero, y en junio un tiroteo en un café de Kumodraž fue, según la oposición, el vigésimo incidente del año. El asesinato en mayo de un miembro de la llamada «Kekina grupa» en un restaurante de Senjak, durante una reunión de reconciliación organizada por el jefe de la policía de Belgrado, llevó a la detención de este. El clan de Veljko Belivuk, ligado a la grada del Partizan y desarticulado en 2021, sigue en juicio.",
+    "facciones": [
+      {
+        "id": "kavac",
+        "nombre": "Clan Kavač",
+        "color": "#d1495b"
+      },
+      {
+        "id": "skaljari",
+        "nombre": "Clan Škaljari",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "kekina",
+        "nombre": "«Kekina grupa» y rivales (caso Senjak)",
+        "color": "#8e5ea2"
+      },
+      {
+        "id": "belivuk",
+        "nombre": "Clan Belivuk-Miljković (desarticulado en 2021)",
+        "color": "#2a9d8f"
+      }
+    ],
+    "nota_zonas": "Belgrado no tiene barrios bajo control territorial de un clan como Marsella o Nápoles: las zonas marcan los lugares de los ataques y sedes documentados en 2026 y el grupo al que la fiscalía o la prensa los vinculan. El lado montenegrino de la guerra Škaljari-Kavač está en el foco «Clanes de los Balcanes».",
+    "fuentes_zonas": [
+      {
+        "titulo": "BBC na srpskom/Danas: Brutalni sukob Škaljarskog i Kavačkog klana, Zvicer osuđen na 40 godina (jul 2026)",
+        "url": "https://www.danas.rs/bbc-news-serbian/brutalni-sukob-skaljarskog-i-kavackog-klana-zvicer-u-bekstvu-osudjen-na-40-godina/"
+      },
+      {
+        "titulo": "BCSP: The regional dimension of a Montenegro’s local feud",
+        "url": "https://bezbednost.org/en/publication/the-regional-dimension-of-a-montenegro-s-local-feud/"
+      },
+      {
+        "titulo": "OCCRP/KRIK: Bad Blood, a war between Montenegrin cocaine clans engulfs the Balkans",
+        "url": "https://www.occrp.org/en/project/balkan-cocaine-wars/bad-blood-a-war-between-montenegrin-cocaine-clans-engulfs-the-balkans"
+      },
+      {
+        "titulo": "BIRN/N1: Ticket out, a Serbian’s journey from mercenary in Ukraine to gangland hitman (4 ago 2026)",
+        "url": "https://n1info.rs/english/news/birn-ticket-out-a-serbians-journey-from-mercenary-in-ukraine-to-gangland-hitman/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "sursiria",
+    "nombre": "Captagón en el sur de Siria",
+    "paises": [
+      "Siria"
+    ],
+    "centro": [
+      36.45,
+      32.62
+    ],
+    "encuadre": [
+      35.95,
+      32.38,
+      36.95,
+      32.85
+    ],
+    "intensidad": "media",
+    "region": "mediterraneo",
+    "tipo": "crimen",
+    "terminos": "(Suwayda OR Sweida OR Sueida OR Daraa OR Deraa OR Nasib OR السويداء OR درعا OR نصيب OR \"Jordanian border\" OR \"frontera jordana\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR captagon OR captagón OR كبتاغون OR balloons OR smugglers OR contrabandistas OR airstrike OR مخدرات)",
+    "resumen": "Tras la caída de Asad, el Gobierno de Ahmed al-Sharaa afirma haber cerrado los grandes laboratorios de captagón: según la ONUDD citada por Middle East Eye, desmanteló 15 laboratorios industriales y 13 almacenes e incautó más de 500 millones de pastillas entre diciembre de 2024 y noviembre de 2025. El negocio se ha fragmentado en talleres pequeños y se ha desplazado a Sweida, fuera del control de Damasco desde los combates de julio de 2025, donde el contrabando hacia Jordania aumentó más de un 325 %. Jordania ha bombardeado depósitos al otro lado de la frontera y en mayo de 2026 lanzó con Siria una campaña conjunta; en Daraa el tráfico ha bajado por las patrullas en torno al paso de Nasib.",
+    "facciones": [
+      {
+        "id": "redes-sweida",
+        "nombre": "Redes de captagón de Sweida",
+        "color": "#d1495b"
+      },
+      {
+        "id": "abu-zureiq",
+        "nombre": "Hermanos Abu Zureiq (Nasib)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "redes-daraa",
+        "nombre": "Redes de contrabando de Daraa",
+        "color": "#8e5ea2"
+      }
+    ],
+    "nota_zonas": "Las zonas marcan los lugares de producción, bombardeos e incautaciones citados en 2025-2026; las autoridades de Sweida no reconocen a Damasco y las acusaciones sobre su papel proceden de Jordania y de terceros, no de una sentencia. Los combates de Sweida como tal están en el conflicto de Siria.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Middle East Eye: How Syria’s captagon trade shifted to Sweida after Assad’s fall (8 jun 2026)",
+        "url": "https://www.middleeasteye.net/news/how-syrias-captagon-trade-shifted-sweida-after-assads-fall"
+      },
+      {
+        "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+        "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+      },
+      {
+        "titulo": "Enab Baladi: Syria, Jordan launch anti-drug campaign from Damascus to Suwayda (may 2026)",
+        "url": "https://english.enabbaladi.net/archives/2026/05/syria-jordan-launch-anti-drug-campaign-from-damascus-to-suwayda/"
+      },
+      {
+        "titulo": "The National: Syria seizes 75 hot-air balloons from Captagon smugglers (3 feb 2026)",
+        "url": "https://thenationalnews.com/news/mena/2026/02/03/syria-seizes-2-million-captagon-pills/"
+      },
+      {
+        "titulo": "Arab News: Syrian authorities arrest leading trafficker in latest anti-drug operation (4 jul 2026)",
+        "url": "https://www.arabnews.pk/node/2649612"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
   }
 ]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "alemao",
+  "nombre": "Complexo do Alemão",
+  "cifra": "objetivo de la operación más letal de la historia de Río (oct 2025)",
+  "encuadre": [
+   -43.29,
+   -22.873,
+   -43.253,
+   -22.849
+  ],
+  "texto": "Uno de los feudos históricos del Comando Vermelho en la Zona Norte. El 28 de octubre de 2025 unos 2.500 agentes entraron en el Alemão y la Penha con 100 órdenes de detención contra la cúpula del CV; el Gobierno del estado contabilizó 121 muertos, cuatro de ellos policías.",
+  "fuentes": [
+   {
+    "titulo": "SBT News: Megaoperação contra lideranças de facção criminosa tem 64 mortos e 81 presos no Rio (28 oct 2025)",
+    "url": "https://sbtnews.sbt.com.br/noticia/policia/megaoperacao-no-rio-de-janeiro-mobiliza-2-5-mil-policiais-e-mira-liderancas-do-comando-vermelho"
+   },
+   {
+    "titulo": "Yahoo/AFP: Rio police: Nine drug lords among 117 dead in operation (oct 2025)",
+    "url": "https://www.yahoo.com/news/articles/rio-police-nine-drug-lords-205435218.html"
+   }
+  ]
+ },
+ {
+  "id": "penha",
+  "nombre": "Complexo da Penha y Vila Cruzeiro",
+  "cifra": "132 muertos en la operación según la Defensoría Pública",
+  "encuadre": [
+   -43.301,
+   -22.857,
+   -43.251,
+   -22.815
+  ],
+  "texto": "Base del Comando Vermelho junto al Alemão, con los que comparte la sierra boscosa por la que huyeron los hombres armados durante la operación de octubre de 2025. Vecinos retiraron de esa zona más de 60 cuerpos que no figuraban en el primer recuento oficial; la Defensoría Pública elevó el total a 132 (128 civiles y 4 policías).",
+  "fuentes": [
+   {
+    "titulo": "CNN Brasil: Número de mortes em megaoperação no Rio passa de 130, diz defensoria (29 oct 2025)",
+    "url": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/numero-de-mortes-em-megaoperacao-no-rio-passa-de-120-diz-defensoria/"
+   },
+   {
+    "titulo": "Agência Brasil: Rio faces deadliest police operation in recent years (oct 2025)",
+    "url": "https://agenciabrasil.ebc.com.br/en/geral/noticia/2025-10/rio-faces-deadliest-police-operation-recent-years"
+   }
+  ]
+ },
+ {
+  "id": "mare-cv",
+  "nombre": "Maré: Parque União y Nova Holanda",
+  "cifra": "frontera con el TCP en la calle Nova Jerusalém",
+  "encuadre": [
+   -43.253,
+   -22.863,
+   -43.237,
+   -22.844
+  ],
+  "texto": "Las comunidades del norte del complejo de la Maré están en la zona de influencia del Comando Vermelho; el resto del complejo es del TCP. En septiembre de 2026 se levantaron nuevas barricadas en la calle Nova Jerusalém, en la frontera con la Baixa do Sapateiro, y en noviembre una operación de la PM contra el CV cortó la Avenida Brasil y la Linha Vermelha.",
+  "fuentes": [
+   {
+    "titulo": "Diário do Rio: Maré vive aumento da tensão entre facções com barricadas, restrições a moradores e roubos de veículos (29 sep 2026)",
+    "url": "https://diariodorio.com/seguranca/2026/09/29/mare-vive-aumento-da-tensao-entre-faccoes-com-barricadas-restricoes-a-moradores-e-roubos-de-veiculos.html"
+   },
+   {
+    "titulo": "O Globo/RJ em Foco: PM realiza operação contra o Comando Vermelho na Maré (11 nov 2026)",
+    "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/11/11/1019012-pm-realiza-operacao-contra-o-comando-vermelho-na-mare"
+   }
+  ]
+ },
+ {
+  "id": "mare-tcp",
+  "nombre": "Maré: Baixa do Sapateiro, Timbau y Vila do João",
+  "cifra": "25 detenidos en la operación de junio de 2026",
+  "encuadre": [
+   -43.25,
+   -22.88,
+   -43.233,
+   -22.854
+  ],
+  "texto": "Comunidades del sur de la Maré bajo influencia del Terceiro Comando Puro. La muerte de su jefe local «TH da Maré» en una operación del BOPE en mayo de 2025 abrió una reorganización interna; en junio de 2026 una operación contra el TCP en ocho comunidades acabó con 25 detenidos y en septiembre otra dejó un muerto y nueve heridos.",
+  "fuentes": [
+   {
+    "titulo": "Band: Operação tem tiroteio e barricadas em chamas no Complexo da Maré (10 jun 2026)",
+    "url": "https://www.band.com.br/noticias/operacao-tem-tiroteio-e-barricadas-em-chamas-no-complexo-da-mare-no-rj-202606100642"
+   },
+   {
+    "titulo": "Correio da Manhã: Operação na Maré deixa morto e baleados e fecha 41 escolas no Rio (sep 2026)",
+    "url": "https://www.correiodamanha.com.br/rio-de-janeiro/2026/09/amp/322538-operacao-na-mare-deixa-morto-e-baleados-e-fecha-41-escolas-no-rio.html"
+   },
+   {
+    "titulo": "Diário do Rio: Maré vive aumento da tensão entre facções (29 sep 2026)",
+    "url": "https://diariodorio.com/seguranca/2026/09/29/mare-vive-aumento-da-tensao-entre-faccoes-com-barricadas-restricoes-a-moradores-e-roubos-de-veiculos.html"
+   }
+  ]
+ },
+ {
+  "id": "complexo-israel",
+  "nombre": "Complexo de Israel (Parada de Lucas, Vigário Geral, Cidade Alta)",
+  "cifra": "ocupación policial indefinida desde agosto de 2026",
+  "encuadre": [
+   -43.325,
+   -22.836,
+   -43.269,
+   -22.796
+  ],
+  "texto": "Conjunto de favelas (Cidade Alta, Parada de Lucas, Vigário Geral, Cinco Bocas y Pica-Pau) controlado por el TCP bajo el mando de Álvaro Malaquias Santa Rosa, «Peixão», que sigue prófugo. Tras ataques y cortes de la Avenida Brasil, la PM anunció en agosto de 2026 una ocupación por tiempo indefinido.",
+  "fuentes": [
+   {
+    "titulo": "Diário do Rio: Operação mira TCP no Complexo de Israel após ataques e bloqueios na Avenida Brasil (25 ago 2026)",
+    "url": "https://diariodorio.com/seguranca/2026/08/25/operacao-mira-tcp-no-complexo-de-israel-apos-ataques-e-bloqueios-na-avenida-brasil.html"
+   },
+   {
+    "titulo": "Revista Oeste: PM ocupa o Complexo de Israel por tempo indeterminado (ago 2026)",
+    "url": "https://revistaoeste.com/brasil/pm-ocupa-o-complexo-de-israel-por-tempo-indeterminado/"
+   }
+  ]
+ },
+ {
+  "id": "rio-das-pedras",
+  "nombre": "Rio das Pedras (Jacarepaguá)",
+  "cifra": "R$ 2 millones al mes para la milicia (estimación policial)",
+  "encuadre": [
+   -43.347,
+   -22.987,
+   -43.323,
+   -22.964
+  ],
+  "texto": "Considerada la cuna de las milicias, que según los investigadores obtienen unos 2 millones de reales al mes de sus negocios ilegales en la comunidad. Desde junio de 2026 el Comando Vermelho intenta tomarla desde la Muzema y la Gardênia Azul, con ataques con drones, invasiones de condominios y autobuses usados como barricadas.",
+  "fuentes": [
+   {
+    "titulo": "Extra/TNH1: Granada, tiroteios, invasão de condomínio e ônibus sequestrados: a disputa entre CV e milícia no Rio (28 jul 2026)",
+    "url": "https://www.tnh1.com.br/noticia/nid/granada-tiroteios-invasao-de-condominio-e-onibus-sequestrados-a-disputa-entre-cv-e-milicia-no-rio/"
+   },
+   {
+    "titulo": "O Globo/RJ em Foco: Zona Sudoeste tem reforço de policiamento e barracas do Bope (4 sep 2026)",
+    "url": "https://tribunadosertao.com.br/rj-em-foco/2026/09/04/973197-zona-sudoeste-tem-reforco-de-policiamento-e-barracas-do-bope"
+   }
+  ]
+ },
+ {
+  "id": "gardenia-azul",
+  "nombre": "Gardênia Azul",
+  "cifra": "ocupada por la PM desde mayo de 2026",
+  "encuadre": [
+   -43.361,
+   -22.968,
+   -43.339,
+   -22.949
+  ],
+  "texto": "Comunidad de la Zona Sudoeste desde la que el Comando Vermelho avanza sobre territorio miliciano. La PM la ocupa desde mayo de 2026 para frenar esa expansión; la detención en julio del gerente del tráfico de la zona provocó bloqueos con al menos cinco autobuses.",
+  "fuentes": [
+   {
+    "titulo": "Extra/TNH1: a disputa entre CV e milícia no Rio (28 jul 2026)",
+    "url": "https://www.tnh1.com.br/noticia/nid/granada-tiroteios-invasao-de-condominio-e-onibus-sequestrados-a-disputa-entre-cv-e-milicia-no-rio/"
+   }
+  ]
+ },
+ {
+  "id": "muzema",
+  "nombre": "Muzema (Itanhangá)",
+  "cifra": "110 tiroteos en la Zona Sudoeste entre junio y septiembre de 2026",
+  "encuadre": [
+   -43.329,
+   -22.997,
+   -43.313,
+   -22.982
+  ],
+  "texto": "Antigua zona miliciana que hoy sirve de apoyo al Comando Vermelho en su ofensiva sobre Rio das Pedras; los investigadores creen que la facción quiere formar un «cinturón» alrededor del bosque de Tijuca. En septiembre de 2026 el BOPE instaló una base avanzada entre la Muzema y Rio das Pedras.",
+  "fuentes": [
+   {
+    "titulo": "O Globo/RJ em Foco: Zona Sudoeste tem reforço de policiamento e barracas do Bope (4 sep 2026)",
+    "url": "https://tribunadosertao.com.br/rj-em-foco/2026/09/04/973197-zona-sudoeste-tem-reforco-de-policiamento-e-barracas-do-bope"
+   },
+   {
+    "titulo": "Extra/TNH1: a disputa entre CV e milícia no Rio (28 jul 2026)",
+    "url": "https://www.tnh1.com.br/noticia/nid/granada-tiroteios-invasao-de-condominio-e-onibus-sequestrados-a-disputa-entre-cv-e-milicia-no-rio/"
+   }
+  ]
+ }
+]

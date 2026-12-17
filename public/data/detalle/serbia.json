@@ -1,0 +1,82 @@
+[
+ {
+  "id": "kumodraz",
+  "nombre": "Kumodraž (Voždovac)",
+  "cifra": "«20.º incidente del año» (junio de 2026)",
+  "encuadre": [
+   20.488,
+   44.721,
+   20.55,
+   44.764
+  ],
+  "texto": "En junio de 2026 un tiroteo en un café de Kumodraž mató a un hombre que había sido acusado del asesinato de un miembro del clan Kavač y al que la prensa señalaba como sicario contratado por el Škaljari. La oposición verde-izquierda lo contó como el vigésimo incidente del año en Belgrado, sumando asesinatos y ataques con explosivos contra locales.",
+  "fuentes": [
+   {
+    "titulo": "Vreme: Kriminalne grupe u Beogradu, ubistvo u Kumodražu (24 jun 2026)",
+    "url": "https://vreme.com/en/drustvo/kriminalne-grupe-beograd-ubistvo-u-kumodrazu/"
+   }
+  ]
+ },
+ {
+  "id": "avala",
+  "nombre": "Monte Avala (Voždovac)",
+  "cifra": "encargo de 100.000 € según el detenido",
+  "encuadre": [
+   20.498,
+   44.676,
+   20.543,
+   44.705
+  ],
+  "texto": "El 16 de enero de 2026 un hombre de 43 años, procesado en Belgrado en un caso de 324 kg de cocaína, fue asesinado al pie del Avala. La fiscalía de crimen organizado sospecha que el autor detenido, un exmercenario en Ucrania, fue contratado por el clan Kavač, según documentos del caso consultados por BIRN.",
+  "fuentes": [
+   {
+    "titulo": "BIRN/N1: Ticket out, a Serbian’s journey from mercenary in Ukraine to gangland hitman (4 ago 2026)",
+    "url": "https://n1info.rs/english/news/birn-ticket-out-a-serbians-journey-from-mercenary-in-ukraine-to-gangland-hitman/"
+   }
+  ]
+ },
+ {
+  "id": "senjak",
+  "nombre": "Senjak (Savski venac)",
+  "cifra": "6 acusados; exjefe de policía detenido",
+  "encuadre": [
+   20.426,
+   44.783,
+   20.446,
+   44.8
+  ],
+  "texto": "El 12 de mayo de 2026 Aleksandar Nešović «Baja», presunto miembro de la «Kekina grupa», murió de al menos diez disparos en el restaurante «27» de Senjak, en una reunión para reconciliar a dos grupos criminales enfrentados. La fiscalía acusó en julio a Saša Vuković «Boske» del asesinato y a cinco personas de ocultar el cuerpo; el exjefe de la policía de Belgrado, Veselin Milić, fue detenido por no denunciar el crimen.",
+  "fuentes": [
+   {
+    "titulo": "N1: VJT podiglo optužnicu protiv Saše Vukovića zbog ubistva na Senjaku (10 jul 2026)",
+    "url": "https://n1info.rs/vesti/vjt-podiglo-optuznicu-protiv-sase-vukovica-zbog-ubistva-na-senjaku/"
+   },
+   {
+    "titulo": "Vreme/DW: Restoran 27, ubistvo i mirenje klanova na Senjaku (20 may 2026)",
+    "url": "https://vreme.com/vesti/restoran-27-ubistvo-mirjenje-klanova-senjak/"
+   }
+  ]
+ },
+ {
+  "id": "stadion-partizan",
+  "nombre": "Estadio del Partizan (Humska)",
+  "cifra": "antigua base; sentencia por blanqueo prevista el 25 dic 2026",
+  "encuadre": [
+   20.451,
+   44.782,
+   20.467,
+   44.795
+  ],
+  "texto": "El clan de Veljko Belivuk y Marko Miljković, surgido de un grupo de ultras del Partizan, usaba un búnker en el estadio para ocultar armas y droga hasta su desarticulación en 2021. Ambos siguen juzgados por un grupo criminal acusado de siete asesinatos; la sentencia de primera instancia del caso de blanqueo estaba fijada para el 25 de diciembre de 2026. La zona se mantiene como referencia histórica, no como control actual.",
+  "fuentes": [
+   {
+    "titulo": "Novosti: Izricanje presude Belivuku, Miljkoviću i njihovim suprugama 25. decembra (9 nov 2026)",
+    "url": "https://www.novosti.rs/hronika/sudjenja/1669678/veljko-belivuk-marko-miljkovic-sudjenje-presuda"
+   },
+   {
+    "titulo": "Novosti: Krv i ostaci kostiju u bunkeru na stadionu Partizana (2021)",
+    "url": "https://www.novosti.rs/hronika/hapsenja-i-istraga/983621/krv-ostaci-kostiju-stek-bunkeru-istrazitelji-prostoriji-stadionu-partizana-pronasli-veliki-broj-dokaza-protiv-belivuka-miljkovica"
+   }
+  ]
+ }
+]

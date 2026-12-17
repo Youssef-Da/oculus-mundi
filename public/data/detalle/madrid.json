@@ -1,0 +1,126 @@
+[
+ {
+  "id": "puente-de-vallecas",
+  "nombre": "Puente de Vallecas",
+  "cifra": "unos 40 miembros de los Trinitarios; 1 muerto (abr 2026)",
+  "encuadre": [
+   -3.694,
+   40.357,
+   -3.618,
+   40.41
+  ],
+  "texto": "Los Trinitarios tienen aquí la mayoría de los narcopisos, por delante de los Ñetas; un solo territorio puede dejar más de 100.000 € al mes, según la Policía. Tras la detención de su jefe en el distrito, coros de Tetuán y Torrejón chocan con los locales desde inicios de 2026; en febrero dos menores Ñetas apuñalaron a un rival y el 24 de abril un Trinitario de 17 años murió apuñalado.",
+  "fuentes": [
+   {
+    "titulo": "El Español: Un ñeta mata a un trinitario en Vallecas en plena guerra civil de los coros (25 abr 2026)",
+    "url": "https://www.elespanol.com/reportajes/20260425/neta-mata-trinitario-vallecas-plena-guerra-civil-coros-luchan-control-pureza-dominicana/1003744221112_0.html"
+   },
+   {
+    "titulo": "Última Hora/Europa Press: Detenidos en Vallecas dos menores de los Ñetas acusados de intentar matar a un miembro de una banda rival (17 mar 2026)",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/03/17/2590757/detenidos-vallecas-dos-menores-netas-acusados-intentar-matar-miembro-banda-rival.html"
+   },
+   {
+    "titulo": "The Olive Press: How a brutal gang war broke out in Madrid after leaders were jailed (21 abr 2026)",
+    "url": "https://www.theolivepress.es/spain-news/2026/04/21/how-a-brutal-gang-war-broke-out-in-madrid-after-leaders-were-jailed/"
+   }
+  ]
+ },
+ {
+  "id": "pueblo-nuevo",
+  "nombre": "Pueblo Nuevo (Ciudad Lineal)",
+  "cifra": "1 muerto y 2 menores heridos (17 jul 2026)",
+  "encuadre": [
+   -3.652,
+   40.409,
+   -3.616,
+   40.442
+  ],
+  "texto": "La noche del 17 de julio de 2026 un joven de 23 años murió apuñalado y dos menores resultaron heridos en la calle Elfo. Según fuentes policiales citadas por ABC, las víctimas eran Trinitarios y los agresores, DDP; fue el segundo homicidio de bandas del año en Madrid.",
+  "fuentes": [
+   {
+    "titulo": "Moncloa.com: Ciudad Lineal, muerto un joven de 23 años y dos menores heridos en reyerta entre bandas (18 jul 2026)",
+    "url": "https://www.moncloa.com/2026/07/18/reyerta-ciudad-lineal-muerto-joven-3402023/"
+   }
+  ]
+ },
+ {
+  "id": "villaverde",
+  "nombre": "Villaverde Alto",
+  "cifra": "1 menor muerto en choque Ñetas-DDP (mar 2026)",
+  "encuadre": [
+   -3.729,
+   40.316,
+   -3.689,
+   40.37
+  ],
+  "texto": "Distrito con presencia de Trinitarios, DDP y Ñetas. En marzo de 2026 un chico de 16 años murió apuñalado en una pelea entre Ñetas y DDP. En noviembre comenzó el juicio a tres presuntos Trinitarios por un ataque a machetazos en el parque de Ingenieros en febrero de 2025, por el que la Fiscalía pide hasta 23 años y medio.",
+  "fuentes": [
+   {
+    "titulo": "Demócrata: La Fiscalía pide hasta 23 años para tres trinitarios por un ataque a machetazos en Villaverde (18 nov 2026)",
+    "url": "https://www.democrata.es/en/courts/the-office-of-the-prosecutor-is-seeking-up-to-23-years-in-prison-for-three-trinitarios-for-a-brutal-machete-attack-in-villaverde-in-2025/"
+   },
+   {
+    "titulo": "Moncloa.com: Ciudad Lineal, muerto un joven de 23 años y dos menores heridos en reyerta entre bandas (18 jul 2026)",
+    "url": "https://www.moncloa.com/2026/07/18/reyerta-ciudad-lineal-muerto-joven-3402023/"
+   }
+  ]
+ },
+ {
+  "id": "carabanchel",
+  "nombre": "Carabanchel (coro «4 Chorros»)",
+  "cifra": "11 detenidos, 10 en prisión (jul 2025)",
+  "encuadre": [
+   -3.776,
+   40.353,
+   -3.701,
+   40.41
+  ],
+  "texto": "Base del coro «4 Chorros», una de las células más activas y violentas de los DDP en la región, según la Policía Nacional. En julio de 2025 se detuvo a once de sus miembros, entre ellos varios mandos, por intento de asesinato, tenencia de armas y pertenencia a grupo criminal; la investigación sigue abierta.",
+  "fuentes": [
+   {
+    "titulo": "Última Hora/Europa Press: Golpe al Coro de los '4 Chorros', una de las células más peligrosas de los DDP en la región (28 jul 2025)",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2025/07/28/2439001/golpe-coro-chorros-las-celulas-mas-peligrosas-ddp-region.html"
+   }
+  ]
+ },
+ {
+  "id": "usera",
+  "nombre": "Usera",
+  "cifra": "zona de influencia de los Trinitarios",
+  "encuadre": [
+   -3.725,
+   40.357,
+   -3.678,
+   40.399
+  ],
+  "texto": "La investigación contra el coro «4 Chorros» de los DDP arrancó en enero de 2024 tras un ataque con disparo y machetazos a un joven en una calle de Usera dominada por los Trinitarios, según la Policía. El distrito es escenario recurrente de incursiones entre ambas bandas.",
+  "fuentes": [
+   {
+    "titulo": "Última Hora/Europa Press: Golpe al Coro de los '4 Chorros', una de las células más peligrosas de los DDP en la región (28 jul 2025)",
+    "url": "https://www.ultimahora.es/noticias/comunidades/2025/07/28/2439001/golpe-coro-chorros-las-celulas-mas-peligrosas-ddp-region.html"
+   }
+  ]
+ },
+ {
+  "id": "canada-real",
+  "nombre": "Cañada Real Galiana (sector 6)",
+  "cifra": "más de 500 dosis diarias en un solo punto de venta (2023)",
+  "encuadre": [
+   -3.622,
+   40.312,
+   -3.586,
+   40.342
+  ],
+  "texto": "Asentamiento donde se concentra la venta de heroína y cocaína de Madrid desde que los vendedores se trasladaron al sector 6 hacia 2011. Clanes familiares se han sucedido en el control: tras los Kikos, la Policía desarticuló en 2023 a los Saavedra (24 detenidos), y en junio de 2024 la Guardia Civil desmanteló otro grupo de cocaína asentado en la Cañada y Mejorada del Campo.",
+  "fuentes": [
+   {
+    "titulo": "Vozpópuli: La Policía desarticula a los 'Saavedra', los nuevos jefes de la droga de la Cañada Real (abr 2023)",
+    "url": "https://www.vozpopuli.com/espana/madrid/policia-saavedra-droga-canada-real.html"
+   },
+   {
+    "titulo": "Deia/EFE: Desmantelado un grupo criminal dedicado al tráfico de cocaína en Madrid (9 jun 2024)",
+    "url": "https://www.deia.eus/actualidad/sociedad/2024/06/09/desmantelado-grupo-criminal-dedicado-trafico-8336702.amp.html"
+   }
+  ]
+ }
+]

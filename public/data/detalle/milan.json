@@ -1,0 +1,178 @@
+[
+ {
+  "id": "buccinasco",
+  "nombre": "Buccinasco",
+  "cifra": "25 detenidos; unas 3,5 t de cocaína (nov 2025)",
+  "encuadre": [
+   9.083,
+   45.373,
+   9.137,
+   45.442
+  ],
+  "texto": "Feudo histórico de las 'ndrine de Platì en el suroeste de Milán. El 25 de noviembre de 2025 la Guardia di Finanza ejecutó 25 órdenes de prisión contra una red encabezada, según los investigadores, por Franco Barbaro, con apoyo de las familias Trimboli y Perre y de un intermediario albanés; se le atribuyen unas 3,5 toneladas de cocaína llegadas de Brasil, 400 kilos de ellas incautadas. El alcalde habló de «ríos de droga» gestionados por el clan Barbaro.",
+  "fuentes": [
+   {
+    "titulo": "il Giornale: Alianza entre narcos y 'Ndrangheta, ríos de cocaína hacia Lombardía (26 nov 2025)",
+    "url": "https://www.ilgiornale.it/news/alleanza-narcos-e-ndrangheta-fiumi-coca-verso-lombardia-2573664.html"
+   },
+   {
+    "titulo": "Comune di Buccinasco: Nota del alcalde sobre la operación de la Guardia di Finanza (26 nov 2025)",
+    "url": "https://cloud.municipiumapp.it/s3/970/allegati/26-novembre-2025_operazione-gdf.pdf"
+   }
+  ]
+ },
+ {
+  "id": "corsico",
+  "nombre": "Corsico",
+  "cifra": "base de la «locale» Corsico-Buccinasco",
+  "encuadre": [
+   9.071,
+   45.415,
+   9.124,
+   45.455
+  ],
+  "texto": "Corsico forma con Buccinasco la «locale» de la 'Ndrangheta del suroeste milanés, vinculada a los Barbaro-Papalia de Platì, que controla la venta de droga en la zona según varias investigaciones de la Fiscalía Antimafia. La operación de noviembre de 2025 volvió a situar en Corsico y Buccinasco los asentamientos de la red que importaba cocaína por contenedor.",
+  "fuentes": [
+   {
+    "titulo": "il Giornale: Alianza entre narcos y 'Ndrangheta, ríos de cocaína hacia Lombardía (26 nov 2025)",
+    "url": "https://www.ilgiornale.it/news/alleanza-narcos-e-ndrangheta-fiumi-coca-verso-lombardia-2573664.html"
+   },
+   {
+    "titulo": "Il Giorno: 'Ndrangheta, 17 medidas cautelares en Corsico, Buccinasco y Cesano Boscone (6 jul 2020)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/arresti-ndrangheta-corsico-cf3d57d6"
+   }
+  ]
+ },
+ {
+  "id": "quarto-oggiaro",
+  "nombre": "Quarto Oggiaro (Milán)",
+  "cifra": "40 medidas cautelares contra la red Bruzzaniti",
+  "encuadre": [
+   9.117,
+   45.502,
+   9.157,
+   45.527
+  ],
+  "texto": "Una de las plazas de venta de droga más antiguas de Milán. La Fiscalía Antimafia atribuye a la familia calabresa Bruzzaniti el papel de proveedor de referencia de los grupos que controlan los mercados de la ciudad; en 2023 desarticuló una organización que operaba en el barrio, y en noviembre de 2025 la investigación de la Guardia di Finanza volvió a situar en Quarto Oggiaro, «territorio de la familia Bruzzaniti», un punto de llegada de la cocaína.",
+  "fuentes": [
+   {
+    "titulo": "Il Giorno: Los jefes de la droga interceptados, «Milán me corresponde por derecho» (3 may 2023)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/boss-droga-intercettati-sjlrgydz"
+   },
+   {
+    "titulo": "il Giornale: Alianza entre narcos y 'Ndrangheta, ríos de cocaína hacia Lombardía (26 nov 2025)",
+    "url": "https://www.ilgiornale.it/news/alleanza-narcos-e-ndrangheta-fiumi-coca-verso-lombardia-2573664.html"
+   }
+  ]
+ },
+ {
+  "id": "rho",
+  "nombre": "Rho",
+  "cifra": "49 detenidos (2022); unas 40 condenas",
+  "encuadre": [
+   9.002,
+   45.498,
+   9.1,
+   45.564
+  ],
+  "texto": "La «locale» de Rho, dirigida por Gaetano Bandiera y su hijo Cristian, fue desarticulada en 2022 con 49 detenidos por asociación mafiosa, tráfico de droga y extorsiones; ninguna de las 15 víctimas de amenazas denunció. Los procesos derivados suman unas cuarenta condenas. Bandiera, uno de los jefes históricos de la 'Ndrangheta en Lombardía, murió en mayo de 2026 en arresto domiciliario, pendiente de un nuevo juicio de apelación.",
+  "fuentes": [
+   {
+    "titulo": "Il Giorno: Muere Gaetano Bandiera, jefe histórico de la 'Ndrangheta en Rho (14 may 2026)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/gaetano-bandiera-morto-boss-ndrangheta-a3b215ff"
+   },
+   {
+    "titulo": "Il Giorno: Golpe a las cosche, el jefe reconstruía la «locale» de Rho: 49 detenidos (23 nov 2022)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/arresti-rho-8a3a3e26"
+   }
+  ]
+ },
+ {
+  "id": "legnano",
+  "nombre": "Legnano",
+  "cifra": "16 años para el jefe de la «locale» (ene 2026)",
+  "encuadre": [
+   8.862,
+   45.564,
+   8.95,
+   45.628
+  ],
+  "texto": "Sede, con Lonate Pozzolo, de la «locale» de la 'Ndrangheta que según la causa Hydra se integró en un consorcio con miembros de Cosa Nostra y de la Camorra para repartirse negocios entre Milán y Varese. El 12 de enero de 2026 el juez condenó a 62 de 80 acusados en juicio abreviado y a 16 años a Massimo Rosi, considerado regente de la «locale».",
+  "fuentes": [
+   {
+    "titulo": "Il Giorno: Juicio Hydra, peticiones de condena para la «locale» de Legnano-Lonate (13 nov 2025)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/hydra-processo-richieste-di-condanna-locale-lonate-legnano-mafia-camorra-ndrangheta-knch1aze"
+   },
+   {
+    "titulo": "L'Indipendente: Una sentencia confirma la alianza entre mafias en Lombardía, 62 condenas (13 ene 2026)",
+    "url": "https://www.lindipendente.online/2026/01/13/una-sentenza-conferma-lesistenza-di-unalleanza-tra-mafie-in-lombardia-62-condanne/"
+   }
+  ]
+ },
+ {
+  "id": "lonate-pozzolo",
+  "nombre": "Lonate Pozzolo",
+  "cifra": "62 condenados en el juicio Hydra",
+  "encuadre": [
+   8.685,
+   45.554,
+   8.791,
+   45.622
+  ],
+  "texto": "Segundo polo de la «locale» de Legnano-Lonate Pozzolo, junto al aeropuerto de Malpensa. La sentencia de enero de 2026 dio por probado que los jefes de las tres mafias actuaban al mismo nivel dentro de un único «sistema mafioso lombardo» dedicado a extorsión, blanqueo, facturas falsas y droga; un segundo proceso contra otros 45 acusados sigue abierto.",
+  "fuentes": [
+   {
+    "titulo": "Il Giorno: Juicio Hydra, peticiones de condena para la «locale» de Legnano-Lonate (13 nov 2025)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/hydra-processo-richieste-di-condanna-locale-lonate-legnano-mafia-camorra-ndrangheta-knch1aze"
+   },
+   {
+    "titulo": "Sky TG24: Juicio Hydra, se arrepiente el presunto jefe Amico (19 mar 2026)",
+    "url": "https://tg24.sky.it/cronaca/2026/03/19/processo-hydra-gioacchino-amico-pentito"
+   }
+  ]
+ },
+ {
+  "id": "san-siro-estadio",
+  "nombre": "Estadio de San Siro (Giuseppe Meazza)",
+  "cifra": "16 condenas, casi 90 años de cárcel (jun 2025)",
+  "encuadre": [
+   9.118,
+   45.473,
+   9.13,
+   45.483
+  ],
+  "texto": "La causa «Doppia Curva» acreditó que las cúpulas ultras del Inter y del Milan usaban las gradas como cobertura de negocios ilícitos (reventa de entradas, extorsiones, agresiones). La jueza describió una protección «de matriz mafiosa» del clan Bellocco sobre la Curva Nord; Antonio Bellocco murió asesinado en septiembre de 2024. En junio de 2025 los antiguos jefes de las dos curvas fueron condenados a 10 años cada uno.",
+  "fuentes": [
+   {
+    "titulo": "Il Giorno: Curvas de Milan e Inter, los motivos de la sentencia (16 dic 2025)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/curve-milan-inter-motivazioni-gl9l6yvy"
+   },
+   {
+    "titulo": "Sky Sport: Investigación ultras de Inter y Milan, 10 años a Beretta y Lucci (17 jun 2025)",
+    "url": "https://sport.sky.it/calcio/serie-a/2025/06/17/beretta-lucci-condanna-ultra-inter-milan"
+   }
+  ]
+ },
+ {
+  "id": "selinunte",
+  "nombre": "Barrio de San Siro (piazzale Selinunte)",
+  "cifra": "21 detenidos de dos redes (feb 2024)",
+  "encuadre": [
+   9.123,
+   45.463,
+   9.15,
+   45.483
+  ],
+  "texto": "En las viviendas sociales del barrio de San Siro la policía desarticuló en febrero de 2024 dos asociaciones que vendían cocaína, hachís y pastillas en piazzale Selinunte y calles cercanas, con un «teléfono rojo» para pedidos las 24 horas. En octubre de 2025 volvió a haber una gran operación de control contra la venta de droga y la ocupación ilegal de pisos en Selinunte y Segesta.",
+  "fuentes": [
+   {
+    "titulo": "VareseNews: Venta de droga en el barrio de San Siro, la policía detiene a 21 personas (feb 2024)",
+    "url": "https://www.varesenews.it/2024/02/spaccio-al-quartiere-san-siro-la-polizia-di-milano-arresta-21-persone-35-mila-conversazioni-telefoniche-tra-clienti-e-indagati/1850970/"
+   },
+   {
+    "titulo": "Il Giorno: Zona San Siro, gran operación al alba contra la venta de droga y las ocupaciones (oct 2025)",
+    "url": "https://www.ilgiorno.it/milano/cronaca/zona-san-siro-maxi-blitz-allaba-delle-forze-dellordine-contro-spaccio-e-occupazione-abusiva-degli-alloggi-popolari-n6bpp8ly"
+   }
+  ]
+ }
+]

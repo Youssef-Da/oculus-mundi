@@ -1,0 +1,103 @@
+{
+ "id": "saopaulo",
+ "nombre": "El PCC en São Paulo y el puerto de Santos",
+ "nuevo": true,
+ "paises": [
+  "Brasil"
+ ],
+ "centro": [
+  -46.492,
+  -23.75
+ ],
+ "encuadre": [
+  -46.709,
+  -23.995,
+  -46.275,
+  -23.506
+ ],
+ "region": "america",
+ "intensidad": "media",
+ "terminos": "(\"São Paulo\" OR \"Sao Paulo\" OR Cracolândia OR \"Favela do Moinho\" OR \"Faria Lima\" OR \"Porto de Santos\" OR \"puerto de Santos\" OR \"port of Santos\" OR PCC OR \"Primeiro Comando da Capital\") (tiroteio OR tiroteios OR facção OR facções OR milícia OR milícias OR tráfico OR traficantes OR cocaína OR baleado OR baleados OR operação OR megaoperação OR \"crime organizado\" OR lavagem OR fintech OR fintechs OR shooting OR shootings OR gang OR gangs OR drugs OR drug OR cocaine OR trafficking OR cartel OR extortion OR \"organized crime\" OR \"police raid\" OR tiroteo OR balacera OR banda OR bandas OR narcotráfico OR cocaína OR extorsión OR sicariato OR sicario OR sicarios OR \"crimen organizado\" OR masacre OR operativo)",
+ "resumen": "El Primeiro Comando da Capital (PCC), la mayor organización criminal de Brasil, ejerce en São Paulo un dominio casi sin rivales: su poder no se mide en tiroteos sino en el control del menudeo, la exportación de cocaína por el puerto de Santos y el blanqueo en la economía formal. La operación Carbono Oculto (agosto de 2025) destapó su red de fintechs y fondos en la avenida Faria Lima, y en 2025-2026 la demolición de la Favela do Moinho y la dispersión de la Cracolândia golpearon su principal punto de venta del centro.",
+ "facciones": [
+  {
+   "id": "pcc",
+   "nombre": "Primeiro Comando da Capital (PCC)",
+   "color": "#d1495b"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "cracolandia",
+   "nombre": "Cracolândia (Campos Elíseos y Santa Ifigênia)",
+   "faccion": "pcc",
+   "estado": "control",
+   "geometria": "punto: -23.5355,-46.6385,0.5",
+   "cifra": "el «flujo» de consumidores desapareció en mayo de 2025",
+   "texto": "Según la Fiscalía de São Paulo, el PCC mantenía en la Cracolândia un «ecosistema» criminal de venta de droga, receptación y extorsión a comerciantes. En mayo de 2025 el gran grupo de consumidores se dispersó, algo que el Ayuntamiento vincula a la acción contra el abastecimiento desde la Favela do Moinho.",
+   "fuentes": [
+    {
+     "titulo": "CNN Brasil: MP denuncia 11 pessoas por participação em «ecossistema» do PCC na Cracolândia (ago 2024)",
+     "url": "https://www.cnnbrasil.com.br/nacional/mp-denuncia-11-pessoas-por-participacao-em-ecossistema-do-pcc-na-cracolandia/"
+    },
+    {
+     "titulo": "Band: Usuários da Cracolândia sumiram; remoção da Favela do Moinho pode explicar situação (14 may 2025)",
+     "url": "https://www.band.com.br/radio-bandeirantes/noticias/usuarios-da-cracolandia-sumiram-remocao-da-favela-do-moinho-pode-explicar-situacao-202505140952"
+    }
+   ]
+  },
+  {
+   "id": "moinho",
+   "nombre": "Favela do Moinho",
+   "faccion": "pcc",
+   "estado": "control",
+   "geometria": "punto: -23.5280,-46.6455,0.25",
+   "cifra": "«cuartel general» del PCC en el centro (Fiscalía)",
+   "texto": "La Fiscalía la describe como el cuartel general y punto de abastecimiento de la red que surtía la Cracolândia, dirigida por la familia de alias «Leo do Moinho». En 2025 el Gobierno del estado empezó a retirar a las familias y a demoler las casas, con la PM desplegada en la favela.",
+   "fuentes": [
+    {
+     "titulo": "CNN Brasil: Governo começa a retirar famílias da Favela do Moinho, no centro de SP (2025)",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/governo-comeca-a-retirar-familias-da-favela-do-moinho-no-centro-de-sp/"
+    },
+    {
+     "titulo": "CNN Brasil: MP denuncia 11 pessoas por participação em «ecossistema» do PCC na Cracolândia (ago 2024)",
+     "url": "https://www.cnnbrasil.com.br/nacional/mp-denuncia-11-pessoas-por-participacao-em-ecossistema-do-pcc-na-cracolandia/"
+    }
+   ]
+  },
+  {
+   "id": "porto-santos",
+   "nombre": "Puerto de Santos",
+   "faccion": "pcc",
+   "estado": "control",
+   "geometria": "punto: -23.935,-46.345,1.2; punto: -23.965,-46.305,1.0",
+   "cifra": "~60 % de la cocaína de Brasil a Europa sale de Santos (Gaeco)",
+   "texto": "Principal salida de la cocaína del PCC hacia Europa y África, escondida en contenedores o en cascos de barcos. En 2026 la PF halló unos 150 kg en el casco de un buque con destino a Países Bajos (enero) y 437 kg en julio.",
+   "fuentes": [
+    {
+     "titulo": "Metrópoles: Mergulhadores da PF acham cocaína do PCC em casco de navio em Santos (25 ene 2026)",
+     "url": "https://www.metropoles.com/sao-paulo/cocaina-porto-de-santos-sp"
+    },
+    {
+     "titulo": "Policía Federal: PF apreende cocaína no Porto de Santos/SP (jul 2026)",
+     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/07/pf-apreende-cocaina-no-porto-de-santos-sp"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "El PCC no disputa barrios a tiros como las facciones de Río: se marcan los lugares donde la justicia sitúa sus negocios principales (venta, abastecimiento, salida de cocaína y blanqueo). Los círculos son aproximados y no implican que los vecinos o las empresas de esas zonas formen parte de la red.",
+ "fuentes_zonas": [
+  {
+   "titulo": "BBC/O Povo: Como PCC usa a Faria Lima para lucrar bilhões, segundo investigações da Receita e a PF (28 ago 2025)",
+   "url": "https://www.opovo.com.br/agencia/bbc/2025/08/28/como-pcc-usa-a-faria-lima-para-lucrar-bilhoes-segundo-investigacoes-da-receita-e-a-pf.html"
+  },
+  {
+   "titulo": "Metrópoles: Mergulhadores da PF acham cocaína do PCC em casco de navio em Santos (25 ene 2026)",
+   "url": "https://www.metropoles.com/sao-paulo/cocaina-porto-de-santos-sp"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

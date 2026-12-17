@@ -1,0 +1,86 @@
+[
+ {
+  "id": "centro",
+  "nombre": "Centro histórico, junto a la frontera",
+  "cifra": "territorio de La Línea y Barrio Azteca",
+  "encuadre": [
+   -106.494,
+   31.728,
+   -106.472,
+   31.75
+  ],
+  "texto": "Según InSight Crime, el centro de la ciudad a lo largo de la frontera con Estados Unidos está bajo control de La Línea y Barrio Azteca, que permiten la venta de heroína, cocaína, crack y marihuana pero tratan de suprimir la de metanfetamina; su zona se extiende a los distritos de ocio nocturno del este.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Viejos criminales forman la nueva guardia criminal de Ciudad Juárez (7 ago 2025)",
+    "url": "https://insightcrime.org/es/noticias/viejos-criminales-forman-nueva-guardia-criminal-juarez-mexico/"
+   }
+  ]
+ },
+ {
+  "id": "riberas-del-bravo",
+  "nombre": "Riberas del Bravo (suroriente)",
+  "cifra": "7 detenidos de una célula ligada a 24 homicidios (jul. 2026)",
+  "encuadre": [
+   -106.331,
+   31.609,
+   -106.297,
+   31.639
+  ],
+  "texto": "El suroriente fronterizo es la base de Los Mexicles, que según InSight Crime formaron allí su organización. En julio de 2026 la policía estatal detuvo en Riberas del Bravo a siete presuntos escoltas de «El Tokio», célula vinculada a 24 homicidios, un feminicidio y cuatro ataques armados entre marzo y julio.",
+  "fuentes": [
+   {
+    "titulo": "El Tiempo (Juárez): Ligan al Tokio a 29 ejecuciones; desarticuló SSPE célula (27 jul 2026)",
+    "url": "https://tiempo.com.mx/local/ligan-al-tokio-a-29-ejecuciones-desarticulo-sspe-celula-ciudad-juarez/"
+   },
+   {
+    "titulo": "Latin Times: Mexican authorities arrest criminal cell allegedly tied to Los Mexicles accused of 24 homicides (31 jul 2026)",
+    "url": "https://www.latintimes.com/mexican-authorities-arrest-criminal-cell-allegedly-tied-los-mexicles-accused-24-homicides-juarez-598386"
+   },
+   {
+    "titulo": "InSight Crime: Viejos criminales forman la nueva guardia criminal de Ciudad Juárez (7 ago 2025)",
+    "url": "https://insightcrime.org/es/noticias/viejos-criminales-forman-nueva-guardia-criminal-juarez-mexico/"
+   }
+  ]
+ },
+ {
+  "id": "urbivilla-del-cedro",
+  "nombre": "Urbivilla del Cedro (Loma Blanca)",
+  "cifra": "ataque a una adolescente que destapó la célula (17 jul. 2026)",
+  "encuadre": [
+   -106.348,
+   31.555,
+   -106.329,
+   31.575
+  ],
+  "texto": "El 17 de julio de 2026 una adolescente fue atacada en este fraccionamiento del suroriente; la investigación llevó a la célula de seguridad de «El Tokio», a la que la Secretaría de Seguridad estatal atribuye 29 hechos violentos en la zona.",
+  "fuentes": [
+   {
+    "titulo": "El Tiempo (Juárez): Ligan al Tokio a 29 ejecuciones; desarticuló SSPE célula (27 jul 2026)",
+    "url": "https://tiempo.com.mx/local/ligan-al-tokio-a-29-ejecuciones-desarticulo-sspe-celula-ciudad-juarez/"
+   }
+  ]
+ },
+ {
+  "id": "bosques-de-senecu",
+  "nombre": "Bosques de Senecú",
+  "cifra": "detención de «El Tokio» (jul. 2026)",
+  "encuadre": [
+   -106.413,
+   31.713,
+   -106.392,
+   31.731
+  ],
+  "texto": "En julio de 2026 la Agencia Estatal de Investigación detuvo en este fraccionamiento a Gerardo León Gil, «El Tokio», señalado como posible sucesor de «El Neto» al frente de Los Mexicles, con ocho armas, cocaína y dinero; fue procesado por acopio de armas y narcotráfico.",
+  "fuentes": [
+   {
+    "titulo": "Milenio: Vinculan a proceso a «El Tokio», presunto líder de Los Mexicles (5 ago 2026)",
+    "url": "https://amp.milenio.com/policia/vinculan-proceso-el-tokio-generador-violencia-chihuahua"
+   },
+   {
+    "titulo": "Infobae: Procesan a «El Tokio», presunto sucesor del líder de Los Mexicles (6 ago 2026)",
+    "url": "https://www.infobae.com/mexico/2026/08/06/procesan-a-el-tokio-el-presunto-sucesor-del-lider-de-los-mexicles-detenido-con-armas-y-droga-en-juarez/"
+   }
+  ]
+ }
+]

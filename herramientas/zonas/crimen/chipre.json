@@ -1,0 +1,132 @@
+{
+ "id": "chipre",
+ "nombre": "Hampa de Chipre",
+ "nuevo": true,
+ "paises": [
+  "Chipre"
+ ],
+ "centro": [
+  33.4,
+  34.85
+ ],
+ "encuadre": [
+  32.9,
+  34.6,
+  34.15,
+  35.08
+ ],
+ "region": "mediterraneo",
+ "intensidad": "baja",
+ "terminos": "(Cyprus OR Chipre OR Cypriot OR chipriota OR Limassol OR Limasol OR Larnaca OR Lárnaca OR \"Ayia Napa\" OR Pyla OR Λεμεσός OR Λάρνακα) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR racket OR bomb OR bombing OR car bomb OR underworld OR έκρηξη OR βόμβα OR υπόκοσμος)",
+ "resumen": "En la parte de la isla bajo control del Gobierno chipriota, el hampa recurre a bombas caseras contra coches y comercios, tiroteos y extorsión a locales nocturnos y empresas. En 2026 la nueva unidad policial de élite llevó a juicio a una red de Limasol vinculada a un prófugo en Dubái con al menos 14 ataques desde 2025, y en noviembre la policía reveló un encargo de 800.000 € para matar con un coche bomba a un exconvicto en Limasol. En Lárnaca, una pelea a hachazos y tiros en enero de 2026 a 100 metros de la jefatura destapó una guerra por el «impuesto de protección» a bares y discotecas.",
+ "facciones": [
+  {
+   "id": "red-dubai",
+   "nombre": "Red de extorsión de Limasol (prófugo en Dubái)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "proteccion-larnaca",
+   "nombre": "Bandas de protección de Lárnaca",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "sicarios-extranjeros",
+   "nombre": "Redes de sicariato escandinavas",
+   "color": "#8e5ea2"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "limasol",
+   "nombre": "Limasol (municipio)",
+   "faccion": "red-dubai",
+   "estado": "disputada",
+   "geometria": "osm: Δήμος Λεμεσού",
+   "cifra": "al menos 14 ataques desde 2025",
+   "texto": "La fiscalía atribuye a una pareja que actuaba como correo financiero de un prófugo radicado en Dubái al menos 14 incidentes en Limasol desde principios de 2025: tiroteos contra oficinas de forex, bombas, extorsión a empresarios y protección de discotecas. En noviembre de 2026 la policía detalló un encargo de 800.000 €, financiado desde Emiratos, para matar con un coche bomba a un exconvicto en la ciudad. En mayo de 2025 una semana de tiroteos y bombas en Zakaki y Havouza se investigó como venganza entre traficantes de droga.",
+   "fuentes": [
+    {
+     "titulo": "Politis: Bombs, shootings at forex offices and extortion of businessmen – the first major cases of the «Cypriot FBI» (23 may 2026)",
+     "url": "https://en.politis.com.cy/news/1007268/bombs-shootings-at-forex-offices-and-extortion-of-businessmen-the-first-major-cases-of-the-cypriot-fbi"
+    },
+    {
+     "titulo": "Cyprus Mail: Dubai financier behind €800,000 car bomb assassination plot in Limassol (11 nov 2026)",
+     "url": "https://cyprus-mail.com/2026/11/11/dubai-financier-behind-e800000-car-bomb-assassination-plot-in-limassol"
+    },
+    {
+     "titulo": "Cyprus Mail: Overnight Limassol crime spree under investigation (30 may 2025)",
+     "url": "https://cyprus-mail.com/2025/05/30/shots-fired-in-limassol-overnight"
+    }
+   ]
+  },
+  {
+   "id": "larnaca",
+   "nombre": "Lárnaca (centro y ocio nocturno)",
+   "faccion": "proteccion-larnaca",
+   "estado": "disputada",
+   "geometria": "osm: Larnaca",
+   "cifra": "7.000 € de entrada y 1.000 € al mes exigidos",
+   "texto": "El 17 de enero de 2026 unos veinte hombres con hachas, palancas y una pistola atacaron a un empresario a unos 100 metros de la jefatura de policía. Según la policía, el sindicato que controlaba el cobro de protección en las discotecas de Lárnaca, presuntamente dirigido por un empresario de 47 años, está acusado también de extorsión, blanqueo y tráfico de drogas; el caso se enlaza con tres intentos de asesinato y quemas de coches en el verano de 2025.",
+   "fuentes": [
+    {
+     "titulo": "SigmaLive: Larnaca protection racket clash – Suspects remanded (19 ene 2026)",
+     "url": "https://en.sigmalive.com/?p=45627"
+    },
+    {
+     "titulo": "Cyprus Mail: 48-year-old prisoner remanded again as organised crime probe widens (6 feb 2026)",
+     "url": "https://cyprus-mail.com/2026/02/06/48-year-old-prisoner-remanded-again-as-organised-crime-probe-widens"
+    }
+   ]
+  },
+  {
+   "id": "pyla",
+   "nombre": "Pyla",
+   "faccion": "proteccion-larnaca",
+   "estado": "control",
+   "geometria": "osm: Pyla, Cyprus",
+   "cifra": "paliza por negarse a pagar (enero de 2026)",
+   "texto": "Según la investigación del caso de Lárnaca, la misma red de extorsión dio una paliza en Pyla, días antes del ataque de enero de 2026, a un ciudadano europeo que se negó a pagar protección. Zona de influencia señalada por la policía, sin control territorial demostrado.",
+   "fuentes": [
+    {
+     "titulo": "SigmaLive: Larnaca protection racket clash – Suspects remanded (19 ene 2026)",
+     "url": "https://en.sigmalive.com/?p=45627"
+    }
+   ]
+  },
+  {
+   "id": "ayia-napa",
+   "nombre": "Ayia Napa",
+   "faccion": "sicarios-extranjeros",
+   "estado": "disputada",
+   "geometria": "osm: Ayia Napa",
+   "cifra": "8 detenidos; 60.000 $ en criptomonedas ofrecidos",
+   "texto": "En agosto de 2026 un agente encubierto danés se hizo pasar por sicario ante un encargo publicado en Signal para matar a dos gemelos británicos de vacaciones en Chipre; la entrega de dinero se escenificó en Ayia Napa. El 28 de agosto fueron detenidos cinco suecos, dos noruegos y un irlandés; en septiembre seis quedaron libres para ser deportados y las armas habían entrado, según la investigación, desde Turquía.",
+   "fuentes": [
+    {
+     "titulo": "OCCRP: Murder for hire, details emerge about alleged cross-border plot to kill twin brothers in Cyprus (8 sep 2026)",
+     "url": "https://occrp.org/en/news/murder-for-hire-details-emerge-about-cross-border-plot-to-kill-twin-brothers-in-cyprus"
+    },
+    {
+     "titulo": "Irish Times: Irish man linked to Cyprus assassination plot still in custody (15 sep 2026)",
+     "url": "https://www.irishtimes.com/crime-law/2026/09/15/irish-man-linked-to-cyprus-assassination-plot-still-in-custody-as-other-suspects-released/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Las zonas son municipios donde la policía chipriota sitúa los ataques y la actividad de cada red; los grupos no tienen nombre propio y se describen como lo hace la prensa. No incluye el norte de la isla, del que no hay fuentes fiables equivalentes.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Politis: Prison inmate linked to attacks and €300,000 dispute",
+   "url": "https://en.politis.com.cy/news/cy-news/1010588/prison-inmate-allegedly-directed-attacks-amid-threats-arson-and-eur300000-dispute"
+  },
+  {
+   "titulo": "SigmaLive: Larnaca protection racket clash – Suspects remanded (19 ene 2026)",
+   "url": "https://en.sigmalive.com/?p=45627"
+  },
+  {
+   "titulo": "Cyprus Mail: Dubai financier behind €800,000 car bomb assassination plot in Limassol (11 nov 2026)",
+   "url": "https://cyprus-mail.com/2026/11/11/dubai-financier-behind-e800000-car-bomb-assassination-plot-in-limassol"
+  }
+ ]
+}

@@ -377,6 +377,29 @@
       "url": "https://www.turkishminute.com/feed/",
       "idioma": "en",
       "contexto": "Turkey"
+    },
+    {
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/mexico/",
+      "idioma": "es"
+    },
+    {
+      "url": "https://zetatijuana.com/feed/",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.birminghammail.co.uk/news/midlands-news/?service=rss",
+      "idioma": "en",
+      "contexto": "West Midlands"
+    },
+    {
+      "url": "https://cyprus-mail.com/category/cyprus/feed/",
+      "idioma": "en",
+      "contexto": "Cyprus"
+    },
+    {
+      "url": "https://rss.orf.at/wien.xml",
+      "idioma": "en",
+      "contexto": "Wien"
     }
   ],
   "confianza": [
@@ -498,7 +521,12 @@
     "ukrinform.net",
     "unrwa.org",
     "wafa.ps",
-    "yemenmonitor.com"
+    "yemenmonitor.com",
+    "infobae.com",
+    "zetatijuana.com",
+    "birminghammail.co.uk",
+    "cyprus-mail.com",
+    "orf.at"
   ],
   "por_conflicto": {
     "palestina": [

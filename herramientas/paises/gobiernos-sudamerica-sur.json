@@ -1,0 +1,568 @@
+[
+ {
+  "iso": "br",
+  "nombre": "Brasil",
+  "sistema": "República federal presidencialista",
+  "resumen": "Luiz Inácio Lula da Silva (PT) fue reelegido el 25 de octubre de 2026 en la segunda vuelta contra el senador Flávio Bolsonaro (PL), con el 51,8 % frente al 48,2 %; es la primera vez que el candidato que iba segundo en la primera vuelta gana la presidencia. Su cuarto mandato empieza el 5 de enero de 2027, primera investidura en esa fecha tras la reforma constitucional de 2021. El expresidente Jair Bolsonaro cumple una condena de 27 años por intento de golpe de Estado. Lula está anunciando el gabinete de 2027 (el banquero Luiz Carlos Trabuco irá a Hacienda); los ministros de abajo son los actuales, hasta el cambio de mandato.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe de Estado y de Gobierno)",
+    "nombre": "Luiz Inácio Lula da Silva",
+    "partido": "PT (Partido de los Trabajadores)",
+    "ideologia": "Socialdemocracia, izquierda",
+    "desde": "2023-01-01",
+    "wiki": "es:Luiz Inácio Lula da Silva",
+    "info": "Presidente también de 2003 a 2010. Reelegido en octubre de 2026 para un cuarto mandato, de 2027 a 2030."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Geraldo Alckmin",
+    "partido": "PSB (Partido Socialista Brasileño)",
+    "ideologia": "Centro, socialdemocracia",
+    "desde": "2023-01-01",
+    "wiki": "es:Geraldo Alckmin",
+    "info": "Repite como vicepresidente en el mandato que empieza en 2027."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Mauro Vieira",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2023-01-01",
+    "wiki": "es:Mauro Vieira"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "José Múcio Monteiro",
+    "partido": "Independiente",
+    "ideologia": "Centro",
+    "desde": "2023-01-01",
+    "wiki": "en:José Múcio"
+   },
+   {
+    "cargo": "Ministro de Justicia y Seguridad Pública",
+    "nombre": "Wellington César Lima e Silva",
+    "partido": "Independiente",
+    "ideologia": "Jurista",
+    "desde": "2026-01-13",
+    "info": "Sustituyó a Ricardo Lewandowski."
+   },
+   {
+    "cargo": "Ministro de Hacienda",
+    "nombre": "Dario Durigan",
+    "partido": "Independiente",
+    "ideologia": "Gestor público, próximo al PT",
+    "desde": "2026-03-19",
+    "wiki": "en:Dario Durigan",
+    "info": "Sustituyó a Fernando Haddad, que dejó el cargo para presentarse a las elecciones de 2026. Desde 2027 le sucederá Luiz Carlos Trabuco."
+   },
+   {
+    "cargo": "Ministra jefa de la Casa Civil",
+    "nombre": "Miriam Belchior",
+    "partido": "PT",
+    "ideologia": "Izquierda",
+    "desde": "2026-04-03",
+    "wiki": "es:Miriam Belchior",
+    "info": "Sustituyó a Rui Costa."
+   },
+   {
+    "cargo": "Ministro de los Pueblos Indígenas",
+    "nombre": "Eloy Terena",
+    "partido": "Independiente",
+    "ideologia": "Movimiento indígena",
+    "desde": "2026-04-01",
+    "wiki": "en:Eloy Terena",
+    "info": "Abogado y antropólogo del pueblo terena; sustituyó a Sônia Guajajara."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Senado Federal: Lula é reeleito para quarto mandato de presidente (25/10/2026)",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/10/25/lula-e-reeleito-para-quarto-mandato-de-presidente"
+   },
+   {
+    "titulo": "Wikipedia: Lista de membros do gabinete de Lula (2023–presente)",
+    "url": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Lula_(2023%E2%80%93presente)"
+   },
+   {
+    "titulo": "Diário do Comércio: Veja quem são os ministros escolhidos por Lula para o novo governo (28/11/2026)",
+    "url": "https://diariodocomercio.com.br/politica/ministros-escolhidos-lula/"
+   }
+  ]
+ },
+ {
+  "iso": "pe",
+  "nombre": "Perú",
+  "sistema": "República presidencialista con Congreso bicameral",
+  "resumen": "Keiko Fujimori (Fuerza Popular) ganó la segunda vuelta del 7 de junio de 2026 a Roberto Sánchez (Juntos por el Perú) por menos de 50.000 votos (50,1 %); Sánchez no reconoció el resultado. Juró el 28 de julio de 2026 como la primera mujer elegida presidenta del Perú, en el noveno cambio de mandatario en diez años: Dina Boluarte fue destituida en octubre de 2025, José Jerí en febrero de 2026 y José María Balcázar gobernó de forma interina hasta la investidura. El Congreso vuelve a tener Senado desde 2026, y el Gobierno mantiene estados de emergencia por la criminalidad en zonas como Pataz y la frontera amazónica.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República",
+    "nombre": "Keiko Fujimori",
+    "partido": "Fuerza Popular",
+    "ideologia": "Derecha, conservadurismo, fujimorismo",
+    "desde": "2026-07-28",
+    "wiki": "es:Keiko Fujimori",
+    "info": "Hija del expresidente Alberto Fujimori; había perdido las segundas vueltas de 2011, 2016 y 2021."
+   },
+   {
+    "cargo": "Presidente del Consejo de Ministros y primer vicepresidente",
+    "nombre": "Luis Galarreta",
+    "partido": "Fuerza Popular",
+    "ideologia": "Derecha, fujimorismo",
+    "desde": "2026-07-28",
+    "wiki": "es:Luis Galarreta"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Carlos Espá",
+    "partido": "Independiente",
+    "ideologia": "Conservadurismo",
+    "desde": "2026-07-28",
+    "wiki": "es:Carlos Espá"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Rafael Belaúnde Llosa",
+    "partido": "Independiente",
+    "ideologia": "Centroderecha",
+    "desde": "2026-07-28",
+    "wiki": "es:Rafael Belaúnde Llosa"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "César Astudillo",
+    "partido": "Independiente",
+    "ideologia": "General del Ejército en retiro",
+    "desde": "2026-07-28",
+    "wiki": "en:César Astudillo",
+    "info": "Exjefe del Comando Conjunto de las Fuerzas Armadas."
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Elmer Cuba",
+    "partido": "Independiente",
+    "ideologia": "Liberalismo económico",
+    "desde": "2026-07-28",
+    "wiki": "es:Elmer Cuba",
+    "info": "Exdirector del Banco Central de Reserva."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "El Peruano: Estos son los ministros que integran el Gabinete presidido por Luis Galarreta",
+    "url": "https://elperuano.pe/noticia/301303-estos-son-los-ministros-que-integran-el-gabinete-presidido-por-luis-galarreta"
+   },
+   {
+    "titulo": "Infobae: Keiko Fujimori asume la presidencia del Perú (28/07/2026)",
+    "url": "https://www.infobae.com/peru/2026/07/28/el-fujimorismo-vuelve-al-poder-keiko-fujimori-asume-la-presidencia-de-peru-en-el-mismo-dia-en-que-su-padre-lo-hizo-hace-36-anos/"
+   },
+   {
+    "titulo": "La Gaceta: Keiko Fujimori proclamada presidenta electa tras un ajustado recuento",
+    "url": "https://www.lagaceta.com.ar/nota/1143960/mundo/keiko-fujimori-fue-proclamada-presidenta-electa-peru-tras-ajustado-recuento.html"
+   }
+  ]
+ },
+ {
+  "iso": "bo",
+  "nombre": "Bolivia",
+  "sistema": "República presidencialista (Estado Plurinacional)",
+  "resumen": "Rodrigo Paz (PDC) gobierna desde el 8 de noviembre de 2025, tras ganar la segunda vuelta a Jorge «Tuto» Quiroga y cerrar casi dos décadas de predominio del MAS. Quitó los subsidios a los combustibles en diciembre de 2025 y firmó un acuerdo con el FMI en julio de 2026, en plena crisis económica. En mayo y junio de 2026 los seguidores de Evo Morales mantuvieron 53 días de bloqueos; Morales, con dos órdenes de captura, sigue atrincherado en el Chapare. El vicepresidente Edmand Lara se declaró opositor en diciembre de 2025 y la alianza Unidad de Samuel Doria Medina retiró su apoyo al Gobierno el 27 de julio de 2026.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe de Estado y de Gobierno)",
+    "nombre": "Rodrigo Paz",
+    "partido": "PDC (Partido Demócrata Cristiano)",
+    "ideologia": "Centro, centroderecha",
+    "desde": "2025-11-08",
+    "wiki": "es:Rodrigo Paz Pereira",
+    "info": "Hijo del expresidente Jaime Paz Zamora."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Edmand Lara",
+    "partido": "PDC",
+    "ideologia": "Populismo, antimás",
+    "desde": "2025-11-08",
+    "wiki": "es:Edmand Lara",
+    "info": "Expolicía; enfrentado con Paz, se declaró opositor al Gobierno en diciembre de 2025."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Héctor Huanca",
+    "partido": "Independiente",
+    "ideologia": "Diplomático",
+    "desde": "2026-08-03",
+    "info": "Sustituyó a Fernando Aramayo, que pasó al Ministerio de la Presidencia."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Ernesto Justiniano",
+    "partido": "Independiente",
+    "ideologia": "Centroderecha",
+    "desde": "2026-06-02"
+   },
+   {
+    "cargo": "Ministro de Gobierno (Interior)",
+    "nombre": "Marco Antonio Oviedo",
+    "partido": "Independiente",
+    "ideologia": "Centroderecha",
+    "desde": "2025-11-09",
+    "wiki": "es:Marco Antonio Oviedo"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas Públicas",
+    "nombre": "Christian Morales Burgos",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2026-08-25",
+    "info": "Sustituyó a José Gabriel Espinoza tras un periodo interino."
+   },
+   {
+    "cargo": "Ministro de la Presidencia",
+    "nombre": "Fernando Aramayo",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2026-08-03",
+    "wiki": "es:Fernando Aramayo",
+    "info": "Fue canciller de noviembre de 2025 a agosto de 2026."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Gobierno de Rodrigo Paz",
+    "url": "https://es.wikipedia.org/wiki/Gobierno_de_Rodrigo_Paz"
+   },
+   {
+    "titulo": "El Observador: Rodrigo Paz reacomoda su gabinete tras la ruptura con Unidad Nacional (04/08/2026)",
+    "url": "https://www.elobservador.com.uy/estados-unidos/america-latina/bolivia-rodrigo-paz-reacomoda-su-gabinete-la-ruptura-el-partido-unidad-nacional-su-principal-aliado-politico-n6053068"
+   },
+   {
+    "titulo": "La Nación: Nueva orden de captura contra Evo Morales (29/07/2026)",
+    "url": "https://www.lanacion.com.ar/el-mundo/lanzan-una-nueva-orden-de-captura-contra-evo-morales-por-las-protestas-y-cortes-de-ruta-contra-nid29072026/"
+   }
+  ]
+ },
+ {
+  "iso": "cl",
+  "nombre": "Chile",
+  "sistema": "República presidencialista",
+  "resumen": "José Antonio Kast (Partido Republicano) gobierna desde el 11 de marzo de 2026, tras ganar la segunda vuelta de diciembre de 2025 a Jeannette Jara (Partido Comunista), candidata de la izquierda. Su agenda se centra en la seguridad, la migración y el recorte del gasto. Ha hecho varios cambios de gabinete: en mayo de 2026 destituyó a la ministra de Seguridad Pública y a la portavoz, el cambio más rápido desde 1990, y el 9 de diciembre de 2026 cambió las carteras de Vivienda y la Secretaría General de Gobierno. Mantiene el estado de excepción en la Macrozona Sur.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe de Estado y de Gobierno)",
+    "nombre": "José Antonio Kast",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2026-03-11",
+    "wiki": "es:José Antonio Kast"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Claudio Alvarado",
+    "partido": "UDI (Unión Demócrata Independiente)",
+    "ideologia": "Derecha",
+    "desde": "2026-03-11",
+    "wiki": "es:Claudio Alvarado",
+    "info": "Fue también ministro de la Secretaría General de Gobierno de mayo a diciembre de 2026."
+   },
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Francisco Pérez Mackenna",
+    "partido": "Independiente",
+    "ideologia": "Centroderecha",
+    "desde": "2026-03-11",
+    "wiki": "es:Francisco Pérez Mackenna"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Fernando Barros",
+    "partido": "Independiente",
+    "ideologia": "Centroderecha",
+    "desde": "2026-03-11",
+    "wiki": "es:Fernando Barros",
+    "info": "Abogado tributarista."
+   },
+   {
+    "cargo": "Ministro de Hacienda",
+    "nombre": "Jorge Quiroz",
+    "partido": "Independiente",
+    "ideologia": "Liberalismo económico",
+    "desde": "2026-03-11",
+    "wiki": "es:Jorge Quiroz"
+   },
+   {
+    "cargo": "Ministro de Seguridad Pública",
+    "nombre": "Martín Arrau",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha",
+    "desde": "2026-05-19",
+    "wiki": "es:Martín Arrau",
+    "info": "Sustituyó a Trinidad Steinert; antes fue ministro de Obras Públicas."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Emol: Así queda el gabinete de Kast tras el cambio de ministros (09/12/2026)",
+    "url": "https://www.emol.com/noticias/Nacional/2026/12/09/1219461/gabinete-kast-conformacion-cambio-ministros.html"
+   },
+   {
+    "titulo": "CNN Chile: Primer cambio de gabinete de Kast, salen Steinert y Sedini y Arrau va a Seguridad",
+    "url": "https://www.cnnchile.com/pais/primer-cambio-de-gabinete-del-presidente-kast-salen-steinert-y-sedini-arrau-a-seguridad-alvarado-a-voceria-y-se-crean-biministros/"
+   },
+   {
+    "titulo": "Wikipedia: Gobierno de José Antonio Kast",
+    "url": "https://es.wikipedia.org/wiki/Gobierno_de_Jos%C3%A9_Antonio_Kast"
+   }
+  ]
+ },
+ {
+  "iso": "ar",
+  "nombre": "Argentina",
+  "sistema": "República federal presidencialista",
+  "resumen": "Javier Milei (La Libertad Avanza) gobierna desde diciembre de 2023 con un programa de ajuste fiscal y desregulación. Su partido ganó las elecciones legislativas de medio mandato del 26 de octubre de 2025 con algo más del 40 % de los votos, lo que reforzó su posición en el Congreso. El jefe de Gabinete Manuel Adorni dimitió el 27 de junio de 2026, investigado por presunto enriquecimiento ilícito; le sustituyó Diego Santilli, y el Ministerio del Interior se suprimió y pasó a la Jefatura de Gabinete. La vicepresidenta Victoria Villarruel está distanciada del presidente. Las próximas elecciones presidenciales son en 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe de Estado y de Gobierno)",
+    "nombre": "Javier Milei",
+    "partido": "La Libertad Avanza",
+    "ideologia": "Libertarismo, derecha",
+    "desde": "2023-12-10",
+    "wiki": "es:Javier Milei"
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Victoria Villarruel",
+    "partido": "La Libertad Avanza",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2023-12-10",
+    "wiki": "es:Victoria Villarruel",
+    "info": "Preside el Senado; enfrentada con Milei desde 2024."
+   },
+   {
+    "cargo": "Jefe de Gabinete de Ministros",
+    "nombre": "Diego Santilli",
+    "partido": "PRO / La Libertad Avanza",
+    "ideologia": "Centroderecha",
+    "desde": "2026-06-30",
+    "wiki": "es:Diego Santilli",
+    "info": "Antes ministro del Interior; asumió también sus funciones al suprimirse ese ministerio."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Pablo Quirno",
+    "partido": "Independiente",
+    "ideologia": "Liberalismo económico",
+    "desde": "2025-10-28",
+    "wiki": "es:Pablo Quirno"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Carlos Presti",
+    "partido": "Independiente",
+    "ideologia": "Militar (teniente general en actividad)",
+    "desde": "2025-12-10",
+    "wiki": "es:Carlos Presti",
+    "info": "Primer militar en activo al frente de Defensa desde la vuelta a la democracia."
+   },
+   {
+    "cargo": "Ministra de Seguridad Nacional",
+    "nombre": "Alejandra Monteoliva",
+    "partido": "Independiente",
+    "ideologia": "Centroderecha",
+    "desde": "2025-12-02",
+    "wiki": "es:Alejandra Monteoliva",
+    "info": "Sustituyó a Patricia Bullrich, elegida senadora."
+   },
+   {
+    "cargo": "Ministro de Economía",
+    "nombre": "Luis Caputo",
+    "partido": "Independiente",
+    "ideologia": "Liberalismo económico",
+    "desde": "2023-12-10",
+    "wiki": "es:Luis Caputo"
+   },
+   {
+    "cargo": "Ministro de Justicia",
+    "nombre": "Juan Bautista Mahiques",
+    "partido": "Independiente",
+    "ideologia": "Jurista (fiscal)",
+    "desde": "2026-03-05",
+    "wiki": "es:Juan Bautista Mahiques"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Gobierno de Javier Milei",
+    "url": "https://es.wikipedia.org/wiki/Gobierno_de_Javier_Milei"
+   },
+   {
+    "titulo": "La Capital: Milei le tomó juramento a Santilli, su cuarto jefe de Gabinete",
+    "url": "https://www.lacapital.com.ar/politica/milei-le-tomo-juramento-santilli-su-cuarto-jefe-gabinete-n10267321.html"
+   },
+   {
+    "titulo": "Infobae: El Gobierno eliminó el Ministerio del Interior y Santilli absorberá sus funciones (03/07/2026)",
+    "url": "https://www.infobae.com/politica/2026/07/03/el-gobierno-elimino-el-ministerio-del-interior-y-santilli-absorbera-sus-funciones-bajo-la-jefatura-de-gabinete/"
+   }
+  ]
+ },
+ {
+  "iso": "py",
+  "nombre": "Paraguay",
+  "sistema": "República presidencialista",
+  "resumen": "El 6 de noviembre de 2026 el Senado destituyó en juicio político al presidente Santiago Peña por 44 votos, por mal desempeño de funciones en la quiebra del Ueno Bank, después de rechazar su renuncia. Le sucedió el vicepresidente Pedro Alliana, que gobernará hasta agosto de 2028, y el Congreso eligió vicepresidente al senador Antonio Barrios; los tres son del Partido Colorado, que mantiene la mayoría en ambas cámaras. Peña está detenido e imputado por la Fiscalía. Alliana ha cambiado a parte del gabinete y ha mantenido a otros ministros.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe de Estado y de Gobierno)",
+    "nombre": "Pedro Alliana",
+    "partido": "ANR (Partido Colorado)",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2026-11-06",
+    "wiki": "es:Pedro Alliana",
+    "info": "Era vicepresidente desde 2023; asumió tras la destitución de Santiago Peña."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Antonio Barrios",
+    "partido": "ANR (Partido Colorado)",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2026-11-06",
+    "wiki": "es:Antonio Barrios",
+    "info": "Médico y senador; designado por el Congreso para cubrir la vacante."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Rubén Ramírez Lezcano",
+    "partido": "ANR (Partido Colorado)",
+    "ideologia": "Derecha",
+    "desde": "2023-08-15",
+    "wiki": "es:Rubén Ramírez Lezcano",
+    "info": "Continúa con Alliana."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Óscar González",
+    "partido": "Independiente",
+    "ideologia": "General del Ejército en retiro",
+    "desde": "2023-08-15",
+    "info": "Continúa con Alliana."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ariel Martínez",
+    "partido": "ANR (Partido Colorado)",
+    "ideologia": "Derecha",
+    "desde": "2026-11-09",
+    "info": "Ya fue ministro del Interior con Horacio Cartes; sustituyó a Enrique Riera."
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Óscar Lovera",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2026-04",
+    "info": "Sustituyó a Carlos Fernández Valdovinos; confirmado por Alliana."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "La Estrella de Panamá: El Senado de Paraguay destituye a Santiago Peña con 44 votos tras la caída de Ueno Bank",
+    "url": "https://www.laestrella.com.pa/mundo/america/senado-de-paraguay-destituye-a-santiago-pena-con-44-votos-tras-la-caida-de-ueno-bank-JH27138881"
+   },
+   {
+    "titulo": "Poder Judicial: juramento de las nuevas autoridades del Poder Ejecutivo (06/11/2026)",
+    "url": "https://www.pj.gov.py/notas/30932-presidente-de-la-corte-suprema-participo-del-juramento-de-nuevas-autoridades-del-poder-ejecutivo"
+   },
+   {
+    "titulo": "Última Hora: Quiénes mantienen sus cargos con Pedro Alliana",
+    "url": "https://www.ultimahora.com/quienes-mantienen-sus-cargos-con-pedro-alliana"
+   },
+   {
+    "titulo": "Poder Judicial: juramento de nuevos ministros del Ejecutivo (09/11/2026)",
+    "url": "https://www.pj.gov.py/notas/30934-presidente-de-la-corte-suprema-de-justicia-integro-mesa-de-honor-en-juramento-de-nuevos-ministros-del-ejecutivo"
+   }
+  ]
+ },
+ {
+  "iso": "uy",
+  "nombre": "Uruguay",
+  "sistema": "República presidencialista",
+  "resumen": "Yamandú Orsi (Frente Amplio) gobierna desde el 1 de marzo de 2025, tras ganar la segunda vuelta de noviembre de 2024 a Álvaro Delgado (Partido Nacional). El Frente Amplio tiene mayoría en el Senado pero no en la Cámara de Diputados, por lo que negocia con la oposición. La seguridad y el crimen ligado al narcotráfico son la principal preocupación; en 2026 Uruguay ejerce la presidencia pro tempore de la CELAC.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe de Estado y de Gobierno)",
+    "nombre": "Yamandú Orsi",
+    "partido": "Frente Amplio (MPP)",
+    "ideologia": "Izquierda, socialdemocracia",
+    "desde": "2025-03-01",
+    "wiki": "es:Yamandú Orsi"
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Carolina Cosse",
+    "partido": "Frente Amplio",
+    "ideologia": "Izquierda",
+    "desde": "2025-03-01",
+    "wiki": "es:Carolina Cosse",
+    "info": "Preside la Asamblea General y el Senado."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Mario Lubetkin",
+    "partido": "Frente Amplio",
+    "ideologia": "Izquierda",
+    "desde": "2025-03-01",
+    "wiki": "es:Mario Lubetkin"
+   },
+   {
+    "cargo": "Ministra de Defensa Nacional",
+    "nombre": "Sandra Lazo",
+    "partido": "Frente Amplio (MPP)",
+    "ideologia": "Izquierda",
+    "desde": "2025-03-01",
+    "wiki": "es:Sandra Lazo"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Carlos Negro",
+    "partido": "Frente Amplio",
+    "ideologia": "Izquierda",
+    "desde": "2025-03-01",
+    "wiki": "es:Carlos Negro",
+    "info": "Exfiscal."
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Gabriel Oddone",
+    "partido": "Frente Amplio",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-03-01",
+    "wiki": "es:Gabriel Oddone"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Presidencia de Uruguay: el presidente Orsi puso en funciones a los ministros",
+    "url": "https://www.gub.uy/presidencia/comunicacion/noticias/presidente-yamandu-orsi-impuso-ministros-otros-jerarcas-sus-cargos"
+   },
+   {
+    "titulo": "Montevideo Portal: quiénes son los ministros del gabinete de Yamandú Orsi",
+    "url": "https://www.montevideo.com.uy/Noticias/Uno-por-uno--quienes-son-los-ministros-y-subsecretarios-del-gabinete-de-Yamandu-Orsi--uc909628"
+   }
+  ]
+ }
+]

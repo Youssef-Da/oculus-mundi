@@ -1,0 +1,447 @@
+[
+ {
+  "iso": "co",
+  "regiones": [
+   {
+    "id": "catatumbo",
+    "nombre": "Catatumbo",
+    "tipo": "grupos-armados",
+    "controla": "ELN, que desde 2025 ha desplazado al Frente 33 de las disidencias de las FARC; fuerte presencia militar del Estado",
+    "reclama": "Gobierno de Colombia",
+    "desde": "2025-01",
+    "resumen": "En enero de 2025 el ELN lanzó una ofensiva contra el Frente 33 de las disidencias de las FARC por el control de la principal zona cocalera del país, en la frontera con Venezuela, y provocó la mayor crisis humanitaria reciente: más de 100 000 desplazados en un año según la Unidad para las Víctimas. El ELN mantiene el control de buena parte del área rural. El Gobierno de Abelardo de la Espriella ordenó en agosto de 2026 los primeros bombardeos contra campamentos del ELN en Tibú y San Calixto, y el grupo respondió con ataques con drones, como el que mató a tres militares en Ocaña en septiembre.",
+    "geometria": "ADM2: Tibú; ADM2: El Tarra; ADM2: Teorama; ADM2: Convención; ADM2: Hacarí; ADM2: San Calixto; ADM2: El Carmen; ADM2: Sardinata; menos ADM1: Chocó",
+    "fuentes": [
+     {
+      "titulo": "Infobae: Primer bombardeo en el Catatumbo bajo el mando de Abelardo de la Espriella (12/08/2026)",
+      "url": "https://www.infobae.com/colombia/2026/08/12/primer-bombardeo-en-el-catatumbo-bajo-el-mando-de-abelardo-de-la-espriella-la-defensoria-del-pueblo-denuncio-afectacion-a-civiles/"
+     },
+     {
+      "titulo": "La Silla Vacía: A un año de la guerra en el Catatumbo van más de 100 000 desplazados",
+      "url": "https://www.lasillavacia.com/en-vivo/a-un-ano-de-la-guerra-en-el-catatumbo-van-mas-de-100-mil-desplazados/"
+     },
+     {
+      "titulo": "InSight Crime: Major criminal powers dispute key corridors in Colombia",
+      "url": "https://insightcrime.org/news/major-criminal-powers-dispute-key-corridors-in-colombia/"
+     }
+    ]
+   },
+   {
+    "id": "arauca",
+    "nombre": "Piedemonte de Arauca",
+    "tipo": "grupos-armados",
+    "controla": "ELN (Frente de Guerra Oriental), en guerra con el Frente 10 de las disidencias de las FARC",
+    "reclama": "Gobierno de Colombia",
+    "desde": "2022-01",
+    "resumen": "Arauca es el bastión histórico del ELN, que ejerce control social sobre buena parte del campo y usa el lado venezolano de la frontera como retaguardia. Desde enero de 2022 libra una guerra con el Frente 10 de las disidencias de las FARC que ha dejado cientos de muertos y desplazados, y que se reactivó en 2025 al extenderse la ofensiva del Catatumbo. La caída de Maduro y los bombardeos venezolanos contra campamentos del ELN en Apure (octubre de 2026) han debilitado esa retaguardia, pero el grupo sigue siendo el actor armado dominante.",
+    "geometria": "ADM2: Arauquita; ADM2: Saravena; ADM2: Tame; ADM2: Fortul",
+    "fuentes": [
+     {
+      "titulo": "InSight Crime: Major criminal powers dispute key corridors in Colombia",
+      "url": "https://insightcrime.org/news/major-criminal-powers-dispute-key-corridors-in-colombia/"
+     },
+     {
+      "titulo": "InSight Crime: El bombardeo venezolano contra el ELN sacude dos décadas de tolerancia chavista",
+      "url": "https://insightcrime.org/es/noticias/bombardeo-venezolano-contra-eln-sacude-dos-decadas-tolerancia-chavista/"
+     }
+    ]
+   },
+   {
+    "id": "cauca",
+    "nombre": "Cauca: zona de las disidencias de Mordisco",
+    "tipo": "grupos-armados",
+    "controla": "Estado Mayor Central (EMC) de Iván Mordisco: frentes Jaime Martínez, Dagoberto Ramos y Carlos Patiño",
+    "reclama": "Gobierno de Colombia",
+    "desde": "2017",
+    "resumen": "Las disidencias de las FARC agrupadas en el EMC de Iván Mordisco dominan amplias zonas rurales del Cauca (cañón del Micay, Argelia, El Tambo, norte del departamento y la zona de Jamundí, en el Valle), con economías de coca y marihuana. En 2026 han lanzado oleadas de atentados con explosivos y drones: Indepaz contó 35 ataques entre el 24 y el 28 de abril y El Espectador 26 en 48 horas en agosto, casi todos del frente Jaime Martínez. El Gobierno de De la Espriella anunció a finales de agosto de 2026 una operación para capturar o abatir a Mordisco.",
+    "geometria": "ADM2: Argelia; ADM2: El Tambo; ADM2: Suárez; ADM2: Buenos Aires; ADM2: Morales; ADM2: Toribío; ADM2: Caldono; ADM2: Jambaló; ADM2: Corinto; ADM2: Miranda; menos ADM1: Antioquia; menos ADM1: Valle del Cauca; menos ADM1: Nariño; menos ADM1: Bolívar",
+    "fuentes": [
+     {
+      "titulo": "El Espectador: Los 26 ataques en 48 horas como eje de la guerra de Iván Mordisco",
+      "url": "https://www.elespectador.com/colombia-20/paz-y-memoria/ataques-en-cauca-y-valle-del-cauca-los-26-ataques-en-48-horas-como-eje-de-la-guerra-de-ivan-mordisco-petro-paz-total/"
+     },
+     {
+      "titulo": "Infobae: La cronología de los atentados ordenados por Iván Mordisco según Indepaz (30/04/2026)",
+      "url": "https://www.infobae.com/colombia/2026/04/30/asi-fue-la-cronologia-de-los-sangrientos-atentados-ordenados-por-ivan-mordisco-segun-revelo-indepaz-cuatro-dias-de-terror-en-el-suroccidente-colombiano/"
+     },
+     {
+      "titulo": "Euronews: De la Espriella lanza una operación contra las disidencias de las FARC (31/08/2026)",
+      "url": "https://es.euronews.com/2026/08/31/espriella-lanza-operacion-disidencias-de-las-farc-colombia"
+     }
+    ]
+   },
+   {
+    "id": "guaviare",
+    "nombre": "Guaviare: guerra entre disidencias",
+    "tipo": "grupos-armados",
+    "controla": "Disputada entre el Estado Mayor de Bloques y Frentes (EMBF) de Calarcá y el EMC de Iván Mordisco",
+    "reclama": "Gobierno de Colombia",
+    "desde": "2024-04",
+    "resumen": "Tras la ruptura del Estado Mayor Central en 2024, las facciones de Calarcá y de Mordisco se disputan las zonas cocaleras y los corredores amazónicos del Guaviare. Los combates dejaron 26 muertos en enero de 2026 y unos 50 en mayo en zona rural de San José del Guaviare; El Retorno, Calamar y San José son los municipios más afectados. El Ejército ha intensificado los bombardeos y operaciones contra Mordisco en la zona.",
+    "geometria": "ADM2: San José Del Guaviare; ADM2: El Retorno; ADM2: Calamar; ADM2: Miraflores; menos ADM1: Bolívar; menos ADM1: Boyacá",
+    "fuentes": [
+     {
+      "titulo": "Semana: 26 muertos en guerra entre disidencias en Guaviare",
+      "url": "https://www.semana.com/nacion/articulo/ejercito-adelanta-operaciones-en-guaviare-26-muertos-en-guerra-entre-disidencias/202638/"
+     },
+     {
+      "titulo": "Cambio: Combates entre disidencias en el Guaviare dejan alrededor de 50 muertos (mayo de 2026)",
+      "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/5/combates-entre-disidencias-en-el-guaviare-dejan-alrededor-de-50-muertos-entre-ellos-un-importante-cabecilla"
+     },
+     {
+      "titulo": "El País (Cali): Intensifican la ofensiva militar contra las disidencias de Iván Mordisco en Guaviare",
+      "url": "https://www.elpais.com.co/judicial/intensifican-la-ofensiva-militar-contra-las-disidencias-de-ivan-mordisco-en-guaviare-0106.html"
+     }
+    ]
+   },
+   {
+    "id": "clan-del-golfo",
+    "nombre": "Urabá, Bajo Cauca y sur de Córdoba: Clan del Golfo",
+    "tipo": "crimen-organizado",
+    "controla": "Clan del Golfo o Ejército Gaitanista de Colombia (EGC), con el Estado presente en cabeceras",
+    "reclama": "Gobierno de Colombia",
+    "desde": "2008",
+    "resumen": "El Clan del Golfo, que se hace llamar Ejército Gaitanista de Colombia, es el mayor grupo armado del país y ejerce control social y del narcotráfico en el Urabá antioqueño y chocoano, el Bajo Cauca y el sur de Córdoba, desde donde se ha expandido al Chocó y al sur de Bolívar, donde disputa el oro y la coca al ELN. El Gobierno de Petro pactó en Doha (diciembre de 2025) zonas de ubicación temporal en Tierralta, Belén de Bajirá y Unguía, pero el traslado se aplazó. El Gobierno de De la Espriella retiró a sus delegados en septiembre de 2026 y aprobó una Ley de Sometimiento que ofrece rebajas de pena sin estatus político; el EGC pide garantías y dice estar dispuesto a negociar.",
+    "geometria": "ADM2: Turbo; ADM2: Apartadó; ADM2: Necoclí; ADM2: Carepa; ADM2: Chigorodó; ADM2: Mutatá; ADM2: San Pedro De Uraba; ADM2: San Juan De Urabá; ADM2: Arboletes; ADM2: Acandí; ADM2: Unguía; ADM2: Riosucio; ADM2: Carmen Del Darién  (Curbaradó); ADM2: Tierralta; ADM2: Valencia; ADM2: Puerto Libertador; ADM2: Montelíbano; ADM2: Cáceres; ADM2: Caucasia; ADM2: Tarazá; ADM2: Zaragoza; ADM2: El Bagre; ADM2: Nechí; menos ADM1: Caldas",
+    "fuentes": [
+     {
+      "titulo": "Indepaz: El Clan del Golfo (EGC), expansión territorial y redes con la mafia internacional (abril de 2026)",
+      "url": "https://indepaz.org.co/wp-content/uploads/2026/04/El-Clan-del-Golfo-EGC-expansion-territorial-y-redes-con-la-mafia-internacional.pdf"
+     },
+     {
+      "titulo": "Publimetro: El Gobierno de De la Espriella revoca a los delegados de diálogos con el ELN y el Clan del Golfo (11/09/2026)",
+      "url": "https://www.publimetro.co/noticias/2026/09/11/gobierno-de-la-espriella-revoca-delegados-de-dialogos-con-el-eln-y-el-clan-del-golfo-y-cambia-el-rumbo-de-la-politica-de-paz/"
+     },
+     {
+      "titulo": "El Espectador: El Clan del Golfo responde a De la Espriella sobre el sometimiento",
+      "url": "https://www.elespectador.com/colombia-20/paz-y-memoria/clan-del-golfo-responde-a-abelardo-de-la-espriella-sobre-sometimiento-a-justicia-y-reitera-disposicion-de-negociar/"
+     }
+    ]
+   },
+   {
+    "id": "san-andres",
+    "nombre": "Archipiélago de San Andrés, Providencia y Santa Catalina",
+    "tipo": "autonoma",
+    "controla": "Colombia (departamento con régimen especial)",
+    "reclama": "",
+    "desde": "1991",
+    "resumen": "La Constitución de 1991 da al archipiélago un régimen especial en materia administrativa, migratoria, fiscal y de fomento, con control de la residencia para proteger al pueblo raizal, de lengua creole. Nicaragua reclamó las islas, pero la Corte Internacional de Justicia confirmó en 2012 la soberanía colombiana sobre ellas y otorgó a Nicaragua buena parte de las aguas circundantes; en 2023 rechazó la pretensión nicaragüense de una plataforma continental extendida.",
+    "geometria": "ADM1: San Andrés, Providencia y Santa Catalina",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Archipiélago de San Andrés, Providencia y Santa Catalina",
+      "url": "https://es.wikipedia.org/wiki/Archipi%C3%A9lago_de_San_Andr%C3%A9s,_Providencia_y_Santa_Catalina"
+     },
+     {
+      "titulo": "CIJ: Territorial and Maritime Dispute (Nicaragua c. Colombia)",
+      "url": "https://www.icj-cij.org/case/124"
+     }
+    ]
+   },
+   {
+    "id": "serranilla-bajo-nuevo",
+    "nombre": "Bancos de Serranilla y Bajo Nuevo",
+    "tipo": "disputada",
+    "controla": "Colombia",
+    "reclama": "Honduras (Serranilla), Jamaica (Bajo Nuevo) y EE. UU. (ambos, por la Ley de Islas Guaneras)",
+    "desde": "2012",
+    "resumen": "Cayos y bancos deshabitados del Caribe occidental bajo soberanía colombiana, confirmada frente a Nicaragua por la Corte Internacional de Justicia en 2012. EE. UU. los reclama desde el siglo XIX en virtud de su Ley de Islas Guaneras, Honduras reivindica Serranilla y Jamaica, Bajo Nuevo. Colombia mantiene una pequeña presencia de la Armada en Serranilla.",
+    "geometria": "NE: Serranilla Bank; NE: Bajo Nuevo Bank (Petrel Is.)",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Serranilla Bank",
+      "url": "https://en.wikipedia.org/wiki/Serranilla_Bank"
+     },
+     {
+      "titulo": "Wikipedia: Bajo Nuevo Bank",
+      "url": "https://en.wikipedia.org/wiki/Bajo_Nuevo_Bank"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ve",
+  "regiones": [
+   {
+    "id": "esequibo",
+    "nombre": "Guayana Esequiba (reclamación sobre el Esequibo)",
+    "tipo": "disputada",
+    "controla": "Guyana",
+    "reclama": "Venezuela",
+    "desde": "1966",
+    "resumen": "Venezuela reclama el territorio al oeste del río Esequibo, unos 160 000 km² y dos tercios de Guyana, que lo administra. Considera nulo el laudo arbitral de París de 1899 e invoca el Acuerdo de Ginebra de 1966; en 2024 lo declaró por ley «estado Guayana Esequiba» y en 2025 eligió a un gobernador simbólico. La Corte Internacional de Justicia celebró las audiencias sobre el fondo del 4 al 11 de mayo de 2026 y a finales de noviembre aún no había dictado sentencia; el Gobierno de Delcy Rodríguez sostiene que no reconoce la competencia de la Corte.",
+    "geometria": "NE: West of Essequibo River",
+    "fuentes": [
+     {
+      "titulo": "Infobae: La CIJ iniciará las audiencias sobre el Esequibo del 4 al 11 de mayo (23/04/2026)",
+      "url": "https://www.infobae.com/venezuela/2026/04/23/la-corte-internacional-de-justicia-iniciara-las-audiencias-sobre-la-disputa-por-la-region-de-esequibo-entre-guyana-y-venezuela-del-4-al-11-de-mayo/"
+     },
+     {
+      "titulo": "CNN en Español (KEYT): Culmina la última audiencia en La Haya por el Esequibo (12/05/2026)",
+      "url": "https://keyt.com/latino/cnn-spanish/2026/05/12/culmina-ultima-audiencia-en-la-haya-por-el-esequibo-venezuela-cita-derechos-historicos-y-guyana-alegatos-persuasivos/"
+     },
+     {
+      "titulo": "La Patilla: ExxonMobil condiciona sus nuevos planes de exploración al fallo de la CIJ sobre el Esequibo (24/11/2026)",
+      "url": "https://lapatilla.com/2026/11/24/exxonmobil-condiciona-sus-nuevos-planes-de-exploracion-petrolera-al-fallo-de-la-cij-sobre-el-esequibo/"
+     },
+     {
+      "titulo": "La Patilla: El chavismo dice que no reconocerá el fallo de la CIJ sobre el Esequibo (07/06/2026)",
+      "url": "https://lapatilla.com/2026/06/07/chavismo-dijo-que-no-reconocera-el-fallo-de-la-cij-sobre-el-esequibo-tras-declaraciones-de-guyana/"
+     }
+    ]
+   },
+   {
+    "id": "arco-minero",
+    "nombre": "Arco Minero del Orinoco (Bolívar)",
+    "tipo": "crimen-organizado",
+    "controla": "«Sindicatos» mineros armados, el ELN y disidencias de las FARC, con complicidad documentada de mandos de la FANB",
+    "reclama": "Gobierno de Venezuela",
+    "desde": "2016",
+    "resumen": "En el cinturón aurífero del norte de Bolívar (El Callao, Tumeremo, Las Claritas, Guasipati) las minas las controlan bandas armadas llamadas «sindicatos», junto al ELN y grupos procedentes de las FARC; SOS Orinoco cuenta al menos 26 grupos armados en el sur del país. La misión de la ONU ha documentado alianzas entre la FANB y el crimen organizado. Tras la caída de Maduro, el Gobierno de Delcy Rodríguez lanzó en junio y julio de 2026 operaciones militares en Las Claritas, coordinadas con EE. UU., pero una investigación del Pulitzer Center concluyó en septiembre que apenas tocaron las estructuras criminales.",
+    "geometria": "ADM2: El Callao; ADM2: Sifontes; ADM2: Roscio",
+    "fuentes": [
+     {
+      "titulo": "Pulitzer Center: Cambio de gobierno en el Arco Minero de Venezuela, ¿quién manda y quién cobra en las minas?",
+      "url": "https://pulitzercenter.org/es/stories/cambio-de-gobierno-en-el-arco-minero-de-venezuela-quien-manda-y-quien-cobra-en-las-minas"
+     },
+     {
+      "titulo": "El Espectador: EE. UU. y Venezuela coordinan esfuerzos para recuperar el control del Arco Minero",
+      "url": "https://www.elespectador.com/mundo/venezuela/ee-uu-y-venezuela-coordinan-esfuerzos-para-recuperar-el-control-del-arco-minero/"
+     },
+     {
+      "titulo": "Mongabay: Pueblos indígenas de Venezuela bajo fuego de grupos armados y minería ilegal (septiembre de 2026)",
+      "url": "https://es.mongabay.com/2026/09/pueblos-indigenas-venezuela-bajo-fuego-grupos-armados-mineria-ilegal-arco-minero-orinoco/"
+     }
+    ]
+   },
+   {
+    "id": "apure-amazonas-eln",
+    "nombre": "Apure y Amazonas: retaguardia del ELN",
+    "tipo": "crimen-organizado",
+    "controla": "ELN y disidencias de las FARC (Segunda Marquetalia, frente Acacio Medina), con presencia del Estado venezolano",
+    "reclama": "Gobierno de Venezuela",
+    "desde": "2000",
+    "resumen": "El ELN usa desde hace dos décadas el alto Apure como retaguardia, con estricto control social, y en Amazonas su frente José Daniel Pérez Carrero controla la minería ilegal de oro (como en el cerro Yapacana) junto a disidencias de las FARC. Con la tolerancia del chavismo, la frontera fue su santuario; tras la captura de Maduro y bajo presión de EE. UU., el Gobierno de Delcy Rodríguez bombardeó con drones un campamento del ELN en Apure a finales de octubre de 2026, con al menos nueve muertos según la prensa.",
+    "geometria": "ADM2: Páez; ADM2: Rómulo Gallegos; ADM2: Pedro Camejo; ADM2: Autónomo Atabapo; ADM2: Autónomo Autana; ADM2: Autónomo Manapiare; menos ADM1: Zulia; menos ADM1: Portuguesa; menos ADM1: Miranda; menos ADM1: Cojedes",
+    "fuentes": [
+     {
+      "titulo": "InSight Crime: El bombardeo venezolano contra el ELN sacude dos décadas de tolerancia chavista",
+      "url": "https://insightcrime.org/es/noticias/bombardeo-venezolano-contra-eln-sacude-dos-decadas-tolerancia-chavista/"
+     },
+     {
+      "titulo": "Vanguardia: Al menos nueve muertos habría dejado un bombardeo en Venezuela contra el ELN (01/11/2026)",
+      "url": "https://www.vanguardia.com/mundo/2026/11/01/al-menos-nueve-muertos-habria-dejado-bombardeo-en-venezuela-contra-el-eln/"
+     },
+     {
+      "titulo": "InSight Crime: ELN en Venezuela",
+      "url": "https://insightcrime.org/es/venezuela-organized-crime-news/eln-en-venezuela/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ec",
+  "regiones": [
+   {
+    "id": "guayaquil",
+    "nombre": "Gran Guayaquil",
+    "tipo": "crimen-organizado",
+    "controla": "Bandas como Los Lobos, Los Choneros, Los Lagartos, Latin Kings y Tiguerones, con fuerte despliegue militar y policial",
+    "reclama": "Gobierno de Ecuador",
+    "desde": "2021",
+    "resumen": "El puerto de Guayaquil es la principal salida de cocaína del Pacífico y el centro de la guerra entre bandas que convirtió a Ecuador en uno de los países más violentos de América. Los Lobos, hoy la mayor organización, Los Choneros y grupos emergentes se disputan barrios como Nueva Prosperina, Pascuales y Monte Sinaí, y los cantones vecinos de Durán y Daule. Bajo el «conflicto armado interno» decretado por Noboa en enero de 2024, los homicidios bajaron en algunos distritos en 2026, pero la violencia se ha desplazado a otras zonas.",
+    "geometria": "ADM2: Guayaquil; ADM2: Duran; ADM2: Daule; ADM2: Samborondon",
+    "fuentes": [
+     {
+      "titulo": "Primicias: La nueva trilogía criminal de Guayas: Lobos, Lagartos y Latin Kings",
+      "url": "https://www.primicias.ec/seguridad/nueva-trilogia-criminal-lobos-lagartos-latin-kings-bandas-criminales-guayas-mapa-delictivo-130674/"
+     },
+     {
+      "titulo": "Primicias: Pascuales, el distrito de mayor violencia de Guayaquil",
+      "url": "https://www.primicias.ec/seguridad/distrito-pascuales-norte-guayaquil-mayor-violencia-homicidios-bandas-criminales-pandillas-emergentes-133244/"
+     },
+     {
+      "titulo": "Expreso: Los homicidios bajan en Ecuador, pero la violencia se desplaza",
+      "url": "https://www.expreso.ec/ecuador/homicidios-bajan-ecuador-violencia-desplaza-zonas-288153.html"
+     }
+    ]
+   },
+   {
+    "id": "los-rios",
+    "nombre": "Los Ríos",
+    "tipo": "crimen-organizado",
+    "controla": "Disputada entre Los Lobos, Los Choneros y otras bandas",
+    "reclama": "Gobierno de Ecuador",
+    "desde": "2023",
+    "resumen": "Provincia agrícola del interior de la costa, corredor de la droga hacia los puertos, con algunas de las tasas de homicidio más altas del país. Expreso contó 319 homicidios y 11 masacres en los cuatro primeros meses de 2026, en plena expansión de las bandas hacia cantones como Quevedo, Babahoyo, Vinces y Buena Fe. Está bajo estado de excepción casi permanente.",
+    "geometria": "ADM1: Los Ríos",
+    "fuentes": [
+     {
+      "titulo": "Expreso: Los homicidios bajan en Ecuador, pero la violencia se desplaza",
+      "url": "https://www.expreso.ec/ecuador/homicidios-bajan-ecuador-violencia-desplaza-zonas-288153.html"
+     },
+     {
+      "titulo": "Primicias: Provincias con estados de excepción y récord de muertes violentas en 2025",
+      "url": "https://www.primicias.ec/seguridad/provincias-estados-excepcion-muertes-violentas-guayas-manabi-rios-oro-violencia-record-2025-112801/"
+     }
+    ]
+   },
+   {
+    "id": "el-oro",
+    "nombre": "El Oro",
+    "tipo": "crimen-organizado",
+    "controla": "Los Lobos y Los Choneros, entre otras bandas",
+    "reclama": "Gobierno de Ecuador",
+    "desde": "2022",
+    "resumen": "Provincia fronteriza con Perú, con el puerto bananero de Puerto Bolívar (Machala) como salida de cocaína y minería de oro (Portovelo, Zaruma, y la vecina Camilo Ponce Enríquez) en la que las bandas cobran extorsiones. La guerra entre Los Lobos y Los Choneros por rutas y puertos la ha situado entre las provincias más violentas, bajo estado de excepción.",
+    "geometria": "ADM1: El Oro",
+    "fuentes": [
+     {
+      "titulo": "Primicias: Guerras territoriales de Los Lobos en el sur y el norte de la costa de Ecuador",
+      "url": "https://www.primicias.ec/seguridad/guerras-territoriales-lobos-sur-norte-costa-ecuador-violencia-criminal-112146/"
+     },
+     {
+      "titulo": "Primicias: Provincias con estados de excepción y récord de muertes violentas en 2025",
+      "url": "https://www.primicias.ec/seguridad/provincias-estados-excepcion-muertes-violentas-guayas-manabi-rios-oro-violencia-record-2025-112801/"
+     }
+    ]
+   },
+   {
+    "id": "manabi",
+    "nombre": "Manabí: Manta y Portoviejo",
+    "tipo": "crimen-organizado",
+    "controla": "Los Choneros, en retroceso ante Los Lobos",
+    "reclama": "Gobierno de Ecuador",
+    "desde": "2020",
+    "resumen": "Manabí es la cuna de Los Choneros y el puerto pesquero de Manta, una plataforma del narcotráfico marítimo. Desde 2025 Los Lobos atacan los últimos bastiones choneros en la provincia, lo que ha disparado la violencia en Manta, Portoviejo y cantones vecinos.",
+    "geometria": "ADM2: Manta; ADM2: Portoviejo; ADM2: Montecristi; ADM2: Jaramijo; ADM2: Chone",
+    "fuentes": [
+     {
+      "titulo": "Primicias: Los Lobos se expanden y atacan los últimos bastiones de Los Choneros en Manabí",
+      "url": "https://www.primicias.ec/seguridad/lobos-expansion-ataques-ultimos-bastiones-choneros-narcotrafico-manabi-120670/"
+     },
+     {
+      "titulo": "Primicias: Pacto de facciones de Los Lobos, Chone Killers y Tiguerones",
+      "url": "https://www.primicias.ec/seguridad/lobos-pacto-facciones-chone-killers-tiguerones-nuevo-ciclo-violencia-fragmentacion-criminal-ecuador-106219/"
+     }
+    ]
+   },
+   {
+    "id": "galapagos",
+    "nombre": "Galápagos",
+    "tipo": "autonoma",
+    "controla": "Ecuador (régimen especial)",
+    "reclama": "",
+    "desde": "2008",
+    "resumen": "La Constitución de 2008 (artículo 258) da a Galápagos un régimen especial de gobierno, con un Consejo de Gobierno propio, limitación de los derechos de residencia, trabajo y propiedad para proteger el ecosistema y control migratorio desde el continente. Es Patrimonio de la Humanidad y reserva marina.",
+    "geometria": "ADM1: Galápagos",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Provincia de Galápagos",
+      "url": "https://es.wikipedia.org/wiki/Provincia_de_Gal%C3%A1pagos"
+     },
+     {
+      "titulo": "Wikipedia: Islas Galápagos",
+      "url": "https://es.wikipedia.org/wiki/Islas_Gal%C3%A1pagos"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "gy",
+  "regiones": [
+   {
+    "id": "esequibo",
+    "nombre": "Esequibo",
+    "tipo": "disputada",
+    "controla": "Guyana",
+    "reclama": "Venezuela",
+    "desde": "1966",
+    "resumen": "Venezuela reclama los dos tercios occidentales de Guyana, al oeste del río Esequibo, que incluyen las regiones mineras del interior y la proyección marítima donde ExxonMobil explota los grandes yacimientos petroleros. Guyana defiende la validez del laudo arbitral de 1899 y llevó el caso a la Corte Internacional de Justicia, que celebró las audiencias sobre el fondo en mayo de 2026 y a finales de noviembre aún no había fallado. Venezuela no reconoce la competencia de la Corte y en 2024 declaró el territorio «estado Guayana Esequiba».",
+    "geometria": "NE: West of Essequibo River",
+    "fuentes": [
+     {
+      "titulo": "Infobae: La CIJ iniciará las audiencias sobre el Esequibo del 4 al 11 de mayo (23/04/2026)",
+      "url": "https://www.infobae.com/venezuela/2026/04/23/la-corte-internacional-de-justicia-iniciara-las-audiencias-sobre-la-disputa-por-la-region-de-esequibo-entre-guyana-y-venezuela-del-4-al-11-de-mayo/"
+     },
+     {
+      "titulo": "CNN en Español (KEYT): Culmina la última audiencia en La Haya por el Esequibo (12/05/2026)",
+      "url": "https://keyt.com/latino/cnn-spanish/2026/05/12/culmina-ultima-audiencia-en-la-haya-por-el-esequibo-venezuela-cita-derechos-historicos-y-guyana-alegatos-persuasivos/"
+     },
+     {
+      "titulo": "La Patilla: ExxonMobil condiciona sus nuevos planes de exploración al fallo de la CIJ sobre el Esequibo (24/11/2026)",
+      "url": "https://lapatilla.com/2026/11/24/exxonmobil-condiciona-sus-nuevos-planes-de-exploracion-petrolera-al-fallo-de-la-cij-sobre-el-esequibo/"
+     }
+    ]
+   },
+   {
+    "id": "tigri",
+    "nombre": "Área de Tigri (New River Triangle)",
+    "tipo": "disputada",
+    "controla": "Guyana",
+    "reclama": "Surinam",
+    "desde": "1969",
+    "resumen": "Triángulo del Alto Courantyne (New River Triangle), entre los ríos Courantyne y New River, que Guyana administra y Surinam reclama como parte de su distrito de Sipaliwini. La Fuerza de Defensa de Guyana tomó el control en 1969, tras escaramuzas en el campamento de Tigri el 19 de agosto de ese año; el acuerdo de Trinidad de 1970 para retirar tropas no se cumplió. Es una zona selvática casi deshabitada y la disputa sigue sin resolver, aunque ambos Gobiernos mantienen buenas relaciones.",
+    "geometria": "NE: Courantyne Headwaters",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Tigri Area",
+      "url": "https://en.wikipedia.org/wiki/Tigri_Area"
+     },
+     {
+      "titulo": "Wikipedia: Borders of Suriname",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_Suriname"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "sr",
+  "regiones": [
+   {
+    "id": "tigri",
+    "nombre": "Área de Tigri (reclamación sobre el New River Triangle)",
+    "tipo": "disputada",
+    "controla": "Guyana",
+    "reclama": "Surinam",
+    "desde": "1969",
+    "resumen": "Triángulo del Alto Courantyne (New River Triangle), entre los ríos Courantyne y New River, que Guyana administra y Surinam reclama como parte de su distrito de Sipaliwini. La Fuerza de Defensa de Guyana tomó el control en 1969, tras escaramuzas en el campamento de Tigri el 19 de agosto de ese año; el acuerdo de Trinidad de 1970 para retirar tropas no se cumplió. Es una zona selvática casi deshabitada y la disputa sigue sin resolver, aunque ambos Gobiernos mantienen buenas relaciones.",
+    "geometria": "NE: Courantyne Headwaters",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Tigri Area",
+      "url": "https://en.wikipedia.org/wiki/Tigri_Area"
+     },
+     {
+      "titulo": "Wikipedia: Borders of Suriname",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_Suriname"
+     }
+    ]
+   },
+   {
+    "id": "lawa",
+    "nombre": "Cabecera del Lawa (reclamación frente a la Guayana Francesa)",
+    "tipo": "disputada",
+    "controla": "Francia (Guayana Francesa)",
+    "reclama": "Surinam",
+    "desde": "1975",
+    "resumen": "Surinam reclama el triángulo selvático entre los ríos Litani y Marouini, en el alto Maroni (Lawa), que Francia administra como parte de la Guayana Francesa. La disputa, heredada de la época colonial, sigue abierta pero sin tensión militar; ambos países cooperan en la frontera contra la minería ilegal de oro.",
+    "geometria": "NE: Lawa Headwaters",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: France–Suriname border",
+      "url": "https://en.wikipedia.org/wiki/France%E2%80%93Suriname_border"
+     },
+     {
+      "titulo": "Wikipedia: Borders of Suriname",
+      "url": "https://en.wikipedia.org/wiki/Borders_of_Suriname"
+     }
+    ]
+   }
+  ]
+ }
+]

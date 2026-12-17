@@ -1,0 +1,140 @@
+{
+ "id": "sursiria",
+ "nombre": "Captagón en el sur de Siria",
+ "nuevo": true,
+ "paises": [
+  "Siria"
+ ],
+ "centro": [
+  36.45,
+  32.62
+ ],
+ "encuadre": [
+  35.95,
+  32.38,
+  36.95,
+  32.85
+ ],
+ "region": "mediterraneo",
+ "intensidad": "media",
+ "terminos": "(Suwayda OR Sweida OR Sueida OR Daraa OR Deraa OR Nasib OR السويداء OR درعا OR نصيب OR \"Jordanian border\" OR \"frontera jordana\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR captagon OR captagón OR كبتاغون OR balloons OR smugglers OR contrabandistas OR airstrike OR مخدرات)",
+ "resumen": "Tras la caída de Asad, el Gobierno de Ahmed al-Sharaa afirma haber cerrado los grandes laboratorios de captagón: según la ONUDD citada por Middle East Eye, desmanteló 15 laboratorios industriales y 13 almacenes e incautó más de 500 millones de pastillas entre diciembre de 2024 y noviembre de 2025. El negocio se ha fragmentado en talleres pequeños y se ha desplazado a Sweida, fuera del control de Damasco desde los combates de julio de 2025, donde el contrabando hacia Jordania aumentó más de un 325 %. Jordania ha bombardeado depósitos al otro lado de la frontera y en mayo de 2026 lanzó con Siria una campaña conjunta; en Daraa el tráfico ha bajado por las patrullas en torno al paso de Nasib.",
+ "facciones": [
+  {
+   "id": "redes-sweida",
+   "nombre": "Redes de captagón de Sweida",
+   "color": "#d1495b"
+  },
+  {
+   "id": "abu-zureiq",
+   "nombre": "Hermanos Abu Zureiq (Nasib)",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "redes-daraa",
+   "nombre": "Redes de contrabando de Daraa",
+   "color": "#8e5ea2"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "sweida-ciudad",
+   "nombre": "Ciudad de Sweida",
+   "faccion": "redes-sweida",
+   "estado": "control",
+   "geometria": "punto: 32.7094,36.5687,1.5",
+   "cifra": "12-15 instalaciones de producción en la provincia",
+   "texto": "Según el medio local Suwayda 24, citado por Middle East Eye, en la provincia funcionan entre 12 y 15 instalaciones de producción, incluida una fábrica nueva en una zona residencial de la ciudad. Evaluaciones de inteligencia jordanas, también citadas por MEE, sostienen que las autoridades locales que gobiernan Sweida desde julio de 2025 crearon un entorno permisivo para los traficantes; New Lines describe una producción ya en farmacias y talleres pequeños. Zona de influencia, no control acreditado de un grupo concreto.",
+   "fuentes": [
+    {
+     "titulo": "Middle East Eye: How Syria’s captagon trade shifted to Sweida after Assad’s fall (8 jun 2026)",
+     "url": "https://www.middleeasteye.net/news/how-syrias-captagon-trade-shifted-sweida-after-assads-fall"
+    },
+    {
+     "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+     "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "arman",
+   "nombre": "Arman (sur de Sweida)",
+   "faccion": "redes-sweida",
+   "estado": "disputada",
+   "geometria": "punto: 32.5100,36.7625,1.0",
+   "cifra": "128 intentos de contrabando interceptados en nueve meses",
+   "texto": "El 3 de mayo de 2026 Jordania bombardeó en Arman depósitos de droga y armas, dentro de la operación «Disuasión Jordana», que alcanzó al menos seis puntos de Sweida. Jordania interceptó 21 intentos desde la zona entre enero y julio de 2025 y 128 en los nueve meses siguientes, según MEE.",
+   "fuentes": [
+    {
+     "titulo": "Middle East Eye: How Syria’s captagon trade shifted to Sweida after Assad’s fall (8 jun 2026)",
+     "url": "https://www.middleeasteye.net/news/how-syrias-captagon-trade-shifted-sweida-after-assads-fall"
+    },
+    {
+     "titulo": "Al Jazeera: Jordan strikes drug, arms smugglers in Syria border region (25 dic 2025)",
+     "url": "https://www.aljazeera.com/news/2025/12/25/jordan-strikes-drug-arms-smugglers-in-syria-border-region-reports"
+    }
+   ]
+  },
+  {
+   "id": "nasib",
+   "nombre": "Nasib y su paso fronterizo",
+   "faccion": "abu-zureiq",
+   "estado": "disputada",
+   "geometria": "punto: 32.5517,36.1844,1.0",
+   "cifra": "10 t de captagón atribuidas a los Abu Zureiq",
+   "texto": "Según New Lines, los hermanos Ghassan e Imad Abu Zureiq, traficantes ya conocidos antes de 2024, habrían obtenido 10 toneladas de captagón de la casa de un mando de la antigua Cuarta División y seguirían operando en torno a Nasib. En julio de 2026 la policía antinarcóticos detuvo en Nasib a un destacado traficante con pastillas y armas.",
+   "fuentes": [
+    {
+     "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+     "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+    },
+    {
+     "titulo": "Arab News: Syrian authorities arrest leading trafficker in latest anti-drug operation (4 jul 2026)",
+     "url": "https://www.arabnews.pk/node/2649612"
+    }
+   ]
+  },
+  {
+   "id": "daraa",
+   "nombre": "Daraa y su frontera con Jordania",
+   "faccion": "redes-daraa",
+   "estado": "disputada",
+   "geometria": "punto: 32.6189,36.1021,1.5",
+   "cifra": "200.000 pastillas y 6 globos (jul 2026)",
+   "texto": "El 16 de julio de 2026 la policía antinarcóticos desarticuló una red en la provincia de Daraa con 200.000 pastillas y seis globos usados para pasar droga a Jordania. Según funcionarios citados por New Lines, el tráfico en Daraa ha caído por las patrullas, drones y controles, y muchas redes se han trasladado a Sweida.",
+   "fuentes": [
+    {
+     "titulo": "Arab News: Syrian authorities seize another 200,000 captagon pills (17 jul 2026)",
+     "url": "https://www.arabnews.pk/middle-east/syrian-authorities-seize-another-200000-captagon-pills-2651211"
+    },
+    {
+     "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+     "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Las zonas marcan los lugares de producción, bombardeos e incautaciones citados en 2025-2026; las autoridades de Sweida no reconocen a Damasco y las acusaciones sobre su papel proceden de Jordania y de terceros, no de una sentencia. Los combates de Sweida como tal están en el conflicto de Siria.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Middle East Eye: How Syria’s captagon trade shifted to Sweida after Assad’s fall (8 jun 2026)",
+   "url": "https://www.middleeasteye.net/news/how-syrias-captagon-trade-shifted-sweida-after-assads-fall"
+  },
+  {
+   "titulo": "New Lines Institute: Captagon creeps into Syria’s contested areas (jun 2026)",
+   "url": "https://newlinesinstitute.org/wp-content/uploads/Captagon-Creeps-into-Syrias-Contested-Areas-policy-report-July-2026.pdf"
+  },
+  {
+   "titulo": "Enab Baladi: Syria, Jordan launch anti-drug campaign from Damascus to Suwayda (may 2026)",
+   "url": "https://english.enabbaladi.net/archives/2026/05/syria-jordan-launch-anti-drug-campaign-from-damascus-to-suwayda/"
+  },
+  {
+   "titulo": "The National: Syria seizes 75 hot-air balloons from Captagon smugglers (3 feb 2026)",
+   "url": "https://thenationalnews.com/news/mena/2026/02/03/syria-seizes-2-million-captagon-pills/"
+  },
+  {
+   "titulo": "Arab News: Syrian authorities arrest leading trafficker in latest anti-drug operation (4 jul 2026)",
+   "url": "https://www.arabnews.pk/node/2649612"
+  }
+ ]
+}

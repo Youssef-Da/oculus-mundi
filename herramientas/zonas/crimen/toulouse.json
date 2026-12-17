@@ -1,0 +1,124 @@
+{
+ "id": "toulouse",
+ "nombre": "Narcotráfico en Toulouse",
+ "nuevo": true,
+ "paises": [
+  "Francia"
+ ],
+ "centro": [
+  1.42,
+  43.6
+ ],
+ "encuadre": [
+  1.37,
+  43.55,
+  1.47,
+  43.66
+ ],
+ "region": "europa",
+ "intensidad": "media",
+ "terminos": "(Toulouse OR Tolosa OR Mirail OR Reynerie OR Bellefontaine OR Izards OR Empalot OR \"Haute-Garonne\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR fusillade OR \"règlement de comptes\" OR narcotrafic OR narchomicide OR \"point de deal\" OR stupéfiants OR kalachnikov OR \"tué par balles\")",
+ "resumen": "Toulouse vive en 2026 su peor año de violencia ligada al tráfico: el fiscal David Charmatz contó seis «narcomicidios» en los barrios hasta noviembre, y en el primer semestre Haute-Garonne superó a Bouches-du-Rhône en homicidios y tentativas en banda organizada (48, seis de ellos mortales). No hay un gran cártel: varias rivalidades locales se disputan los puntos de venta, sobre todo entre la Reynerie y Bellefontaine, en el Mirail. Las autoridades reconocen tiroteos cada uno a tres días en los barrios más afectados; una petición vecinal contra la violencia superó las 18.000 firmas.",
+ "facciones": [
+  {
+   "id": "redes-reynerie",
+   "nombre": "Redes de la Reynerie",
+   "color": "#d1495b"
+  },
+  {
+   "id": "redes-bellefontaine",
+   "nombre": "Redes de Bellefontaine",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "redes-locales",
+   "nombre": "Otras redes locales de puntos de venta",
+   "color": "#8e5ea2"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "reynerie",
+   "nombre": "La Reynerie (Mirail)",
+   "faccion": "redes-reynerie",
+   "estado": "disputada",
+   "geometria": "punto: 43.5714,1.4005,0.45",
+   "cifra": "6.º narcomicidio del año (18 nov 2026)",
+   "texto": "Un hombre de unos 30 años murió tiroteado en un punto de venta la madrugada del 18 de noviembre de 2026; el fiscal lo atribuyó a una guerra de territorio entre grupos que tienen puntos de venta entre la Reynerie y Bellefontaine. El 12 de diciembre otro hombre de 38 años murió por disparos en el mismo barrio, cerca de un punto de venta.",
+   "fuentes": [
+    {
+     "titulo": "Sud Radio/AFP: Un homme abattu par balles à Toulouse, deuxième règlement de compte mortel en trois jours (18 nov 2026)",
+     "url": "https://www.sudradio.fr/societe/un-homme-abattu-par-balles-a-toulouse-deuxieme-reglement-de-compte-mortel-en-trois-jours"
+    },
+    {
+     "titulo": "Le Tribunal du Net: Toulouse, un homme de 38 ans tué par balles à la Reynerie (dic 2026)",
+     "url": "https://www.letribunaldunet.fr/faits-divers/toulouse-reynerie-homme-38-ans-tue-balles.html"
+    }
+   ]
+  },
+  {
+   "id": "bellefontaine",
+   "nombre": "Bellefontaine (Mirail)",
+   "faccion": "redes-bellefontaine",
+   "estado": "disputada",
+   "geometria": "punto: 43.5651,1.3984,0.45",
+   "cifra": "control armado nocturno durante semanas (abr 2026)",
+   "texto": "Enfrentada con la Reynerie desde hace casi un año. En abril de 2026 la prensa informó de un control nocturno improvisado con hombres armados en el chemin de Lestang, que según la policía servía para proteger el punto de venta; el 14 de noviembre un joven fue herido de bala en la plaza Niki-de-Saint-Phalle.",
+   "fuentes": [
+    {
+     "titulo": "Le Tribunal du Net: Checkpoint sauvage de trafiquants armés de kalachnikov à Bellefontaine (28 abr 2026)",
+     "url": "https://www.letribunaldunet.fr/faits-divers/checkpoint-sauvage-trafiquants-kalachnikov-toulouse-bellefontaine.html"
+    },
+    {
+     "titulo": "Sud Radio/AFP: Un homme abattu par balles à Toulouse, deuxième règlement de compte mortel en trois jours (18 nov 2026)",
+     "url": "https://www.sudradio.fr/societe/un-homme-abattu-par-balles-a-toulouse-deuxieme-reglement-de-compte-mortel-en-trois-jours"
+    }
+   ]
+  },
+  {
+   "id": "izards",
+   "nombre": "Les Izards-Trois Cocus",
+   "faccion": "redes-locales",
+   "estado": "control",
+   "geometria": "punto: 43.6405,1.4442,0.5",
+   "cifra": "1 muerto (2 may 2026)",
+   "texto": "Barrio del norte con un punto de venta conocido desde hace décadas. El 2 de mayo de 2026 un joven de 22 años, conocido por tráfico, murió por varios disparos en la plaza Micoulaud; dos semanas después hubo otro herido de bala en la vecina Borderouge.",
+   "fuentes": [
+    {
+     "titulo": "France 3 Occitanie: Nouvelle fusillade à Toulouse, un homme blessé par balle en pleine soirée (19 may 2026)",
+     "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/nouvelle-fusillade-a-toulouse-un-homme-blesse-par-balle-en-pleine-soiree-les-suspects-en-fuite-3352909.html"
+    },
+    {
+     "titulo": "Observ'Algérie: Un Algérien de 22 ans tué par balles à Toulouse (5 may 2026)",
+     "url": "https://observalgerie.com/2026/05/05/faits-divers/un-algerien-de-22-ans-tue-par-balles-a-toulouse/"
+    }
+   ]
+  },
+  {
+   "id": "empalot",
+   "nombre": "Empalot",
+   "faccion": "redes-locales",
+   "estado": "control",
+   "geometria": "punto: 43.5798,1.4420,0.45",
+   "cifra": "protesta vecinal tras disparos junto a una escuela (oct 2026)",
+   "texto": "Barrio del sur con puntos de venta activos. En octubre de 2026 los vecinos se manifestaron después de un tiroteo cerca de una escuela, uno de los episodios de la ola de violencia que vive la ciudad.",
+   "fuentes": [
+    {
+     "titulo": "Sud Radio/AFP: Un homme abattu par balles à Toulouse, deuxième règlement de compte mortel en trois jours (18 nov 2026)",
+     "url": "https://www.sudradio.fr/societe/un-homme-abattu-par-balles-a-toulouse-deuxieme-reglement-de-compte-mortel-en-trois-jours"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Círculos alrededor de los barrios donde la fiscalía y la prensa sitúan puntos de venta y tiroteos en 2026; OpenStreetMap solo los tiene como punto. Son zonas de influencia de redes locales sin nombre público, no territorios cerrados.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Sud Radio/AFP: Plus de règlements de comptes dans la région de Toulouse que dans celle de Marseille (19 nov 2026)",
+   "url": "https://www.sudradio.fr/societe/plus-de-reglements-de-comptes-dans-la-region-de-toulouse-que-dans-celle-de-marseille"
+  },
+  {
+   "titulo": "Stéphane Larue (según ICI Occitanie): Toulouse, un trentenaire tué par balle à la Reynerie trois jours après Montaudran (18 nov 2026)",
+   "url": "https://stephanelarue.com/toulouse-un-trentenaire-tue-par-balle-a-la-reynerie-trois-jours-apres-montaudran/"
+  }
+ ]
+}

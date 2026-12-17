@@ -1,0 +1,123 @@
+{
+ "id": "ciudadjuarez",
+ "nombre": "Pandillas y cárteles en Ciudad Juárez",
+ "nuevo": true,
+ "paises": [
+  "México"
+ ],
+ "centro": [
+  -106.4,
+  31.66
+ ],
+ "encuadre": [
+  -106.53,
+  31.54,
+  -106.27,
+  31.77
+ ],
+ "region": "america",
+ "intensidad": "media",
+ "terminos": "(\"Ciudad Juárez\" OR \"Cd. Juárez\" OR Juárez OR Mexicles OR \"La Línea\" OR \"Barrio Azteca\") (cartel OR cártel OR narco OR narcotráfico OR narcotraficantes OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR droga OR fentanilo OR metanfetamina OR shooting OR gunmen OR killings OR \"drug cartel\" OR \"organized crime\" OR gang)",
+ "resumen": "Ciudad Juárez se reparte entre La Línea, brazo armado del Cártel de Juárez que hoy opera como «Nuevo Cártel de Juárez», con la pandilla Barrio Azteca en el centro, y bandas aliadas del Cártel de Sinaloa como Los Mexicles y los Artistas Asesinos en el sur y el sureste. El «Jueves Rojo» de julio de 2025 dejó 22 muertos y ese mes fue el más violento del año, con 103 homicidios. En 2026 las autoridades han golpeado a Los Mexicles: desde marzo detuvieron a 48 presuntos miembros de una célula ligada a 24 homicidios y en julio a su presunto jefe, «El Tokio»; en octubre cayó en Ojinaga el «Señor de la A», jefe de plaza regional de La Línea.",
+ "facciones": [
+  {
+   "id": "linea",
+   "nombre": "La Línea y Barrio Azteca (Cártel de Juárez)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "mexicles",
+   "nombre": "Los Mexicles (aliados del Cártel de Sinaloa)",
+   "color": "#e09f3e"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "centro",
+   "nombre": "Centro histórico, junto a la frontera",
+   "faccion": "linea",
+   "estado": "control",
+   "geometria": "osm: Centro, Ciudad Juárez",
+   "cifra": "territorio de La Línea y Barrio Azteca",
+   "texto": "Según InSight Crime, el centro de la ciudad a lo largo de la frontera con Estados Unidos está bajo control de La Línea y Barrio Azteca, que permiten la venta de heroína, cocaína, crack y marihuana pero tratan de suprimir la de metanfetamina; su zona se extiende a los distritos de ocio nocturno del este.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Viejos criminales forman la nueva guardia criminal de Ciudad Juárez (7 ago 2025)",
+     "url": "https://insightcrime.org/es/noticias/viejos-criminales-forman-nueva-guardia-criminal-juarez-mexico/"
+    }
+   ]
+  },
+  {
+   "id": "riberas-del-bravo",
+   "nombre": "Riberas del Bravo (suroriente)",
+   "faccion": "mexicles",
+   "estado": "control",
+   "geometria": "punto: 31.6239,-106.3141,1.2",
+   "cifra": "7 detenidos de una célula ligada a 24 homicidios (jul. 2026)",
+   "texto": "El suroriente fronterizo es la base de Los Mexicles, que según InSight Crime formaron allí su organización. En julio de 2026 la policía estatal detuvo en Riberas del Bravo a siete presuntos escoltas de «El Tokio», célula vinculada a 24 homicidios, un feminicidio y cuatro ataques armados entre marzo y julio.",
+   "fuentes": [
+    {
+     "titulo": "El Tiempo (Juárez): Ligan al Tokio a 29 ejecuciones; desarticuló SSPE célula (27 jul 2026)",
+     "url": "https://tiempo.com.mx/local/ligan-al-tokio-a-29-ejecuciones-desarticulo-sspe-celula-ciudad-juarez/"
+    },
+    {
+     "titulo": "Latin Times: Mexican authorities arrest criminal cell allegedly tied to Los Mexicles accused of 24 homicides (31 jul 2026)",
+     "url": "https://www.latintimes.com/mexican-authorities-arrest-criminal-cell-allegedly-tied-los-mexicles-accused-24-homicides-juarez-598386"
+    },
+    {
+     "titulo": "InSight Crime: Viejos criminales forman la nueva guardia criminal de Ciudad Juárez (7 ago 2025)",
+     "url": "https://insightcrime.org/es/noticias/viejos-criminales-forman-nueva-guardia-criminal-juarez-mexico/"
+    }
+   ]
+  },
+  {
+   "id": "urbivilla-del-cedro",
+   "nombre": "Urbivilla del Cedro (Loma Blanca)",
+   "faccion": "mexicles",
+   "estado": "control",
+   "geometria": "osm: Urbivilla del Cedro",
+   "cifra": "ataque a una adolescente que destapó la célula (17 jul. 2026)",
+   "texto": "El 17 de julio de 2026 una adolescente fue atacada en este fraccionamiento del suroriente; la investigación llevó a la célula de seguridad de «El Tokio», a la que la Secretaría de Seguridad estatal atribuye 29 hechos violentos en la zona.",
+   "fuentes": [
+    {
+     "titulo": "El Tiempo (Juárez): Ligan al Tokio a 29 ejecuciones; desarticuló SSPE célula (27 jul 2026)",
+     "url": "https://tiempo.com.mx/local/ligan-al-tokio-a-29-ejecuciones-desarticulo-sspe-celula-ciudad-juarez/"
+    }
+   ]
+  },
+  {
+   "id": "bosques-de-senecu",
+   "nombre": "Bosques de Senecú",
+   "faccion": "mexicles",
+   "estado": "control",
+   "geometria": "punto: 31.7220,-106.4025,0.6",
+   "cifra": "detención de «El Tokio» (jul. 2026)",
+   "texto": "En julio de 2026 la Agencia Estatal de Investigación detuvo en este fraccionamiento a Gerardo León Gil, «El Tokio», señalado como posible sucesor de «El Neto» al frente de Los Mexicles, con ocho armas, cocaína y dinero; fue procesado por acopio de armas y narcotráfico.",
+   "fuentes": [
+    {
+     "titulo": "Milenio: Vinculan a proceso a «El Tokio», presunto líder de Los Mexicles (5 ago 2026)",
+     "url": "https://amp.milenio.com/policia/vinculan-proceso-el-tokio-generador-violencia-chihuahua"
+    },
+    {
+     "titulo": "Infobae: Procesan a «El Tokio», presunto sucesor del líder de Los Mexicles (6 ago 2026)",
+     "url": "https://www.infobae.com/mexico/2026/08/06/procesan-a-el-tokio-el-presunto-sucesor-del-lider-de-los-mexicles-detenido-con-armas-y-droga-en-juarez/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Solo se dibujan los barrios con reparto documentado en 2025-2026: el centro de La Línea y Barrio Azteca y los fraccionamientos del suroriente ligados a Los Mexicles. Las zonas de los Artistas Asesinos (sur y suroeste, según InSight Crime) no se dibujan porque no hay colonias atribuidas en fuentes recientes.",
+ "fuentes_zonas": [
+  {
+   "titulo": "InSight Crime: Viejos criminales forman la nueva guardia criminal de Ciudad Juárez (7 ago 2025)",
+   "url": "https://insightcrime.org/es/noticias/viejos-criminales-forman-nueva-guardia-criminal-juarez-mexico/"
+  },
+  {
+   "titulo": "N+: Julio cierra con 103 homicidios dolosos en Ciudad Juárez; es el mes más violento del 2025 (ago 2025)",
+   "url": "https://www.nmas.com.mx/chihuahua/seguridad/asesinatos/julio-cierra-con-103-homicidios-dolosos-en-ciudad-juarez-es-el-mes-mas-violento-del-2025/"
+  },
+  {
+   "titulo": "UnoTV: Cae el «Señor de la A», presunto jefe de plaza del Nuevo Cártel de Juárez (29 oct 2026)",
+   "url": "https://www.unotv.com/nacional/cae-el-senor-de-la-a-presunto-jefe-de-plaza-del-nuevo-cartel-de-juarez/"
+  }
+ ]
+}

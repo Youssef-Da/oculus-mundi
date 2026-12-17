@@ -1,0 +1,225 @@
+{
+ "id": "libia-contrabando",
+ "nombre": "Contrabando en Libia",
+ "nuevo": true,
+ "paises": [
+  "Libia"
+ ],
+ "centro": [
+  13.5,
+  32.3
+ ],
+ "encuadre": [
+  11.85,
+  23.95,
+  24.75,
+  33.15
+ ],
+ "region": "mediterraneo",
+ "intensidad": "alta",
+ "terminos": "(Libya OR Libia OR Libyan OR libio OR Zawiya OR Zawiyah OR Sabratha OR Zuwara OR Tobruk OR Kufra OR Benghazi OR Bengasi OR الزاوية OR صبراتة OR زوارة OR طبرق) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR migrants OR migrantes OR smugglers OR traffickers OR militia OR milicia OR fuel OR combustible OR Crete OR Creta OR تهريب OR مهربين)",
+ "resumen": "Libia siguió siendo entre 2025 y mediados de 2026 el principal punto de salida de migrantes hacia Europa, con al menos 140.000 partidas en 18 meses según la GI-TOC. En la costa oeste, milicias que mezclan funciones de seguridad oficiales con el contrabando de combustible y personas se disputan Zawiya y Sabratha: más de 30 choques armados en Zawiya en 2026 y la refinería paralizada en mayo. Desde finales de 2025 las fuerzas que coordina el viceministro de Defensa Abdel Salam al-Zoubi han frenado las salidas del oeste (534 en mayo de 2026 frente a más de 3.350 un año antes), mientras el negocio se desplaza al este, a la ruta Tobruk-Creta, en territorio del LAAF de Haftar.",
+ "facciones": [
+  {
+   "id": "busriba",
+   "nombre": "Red Busriba (Zawiya)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "asta",
+   "nombre": "ASTA de Mohammed Bahroun",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "alzoubi",
+   "nombre": "Fuerzas coordinadas por al-Zoubi (GNU)",
+   "color": "#2a9d8f"
+  },
+  {
+   "id": "redes-este",
+   "nombre": "Redes del este (Tobruk y Bengasi, zona del LAAF)",
+   "color": "#8e5ea2"
+  },
+  {
+   "id": "kufra",
+   "nombre": "Brigada Subul al-Salam (Kufra, afín al LAAF)",
+   "color": "#c9a227"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "zawiya-refineria",
+   "nombre": "Refinería de Zawiya",
+   "faccion": "busriba",
+   "estado": "disputada",
+   "geometria": "osm: مصفاة الزاوية",
+   "cifra": "más de 30 choques armados en Zawiya en 2026 (ACLED)",
+   "texto": "Grupos armados de Zawiya, entre ellos los de Mohammed Bahroun, la brigada al-Silaa, la brigada al-Nasr y la Guardia de Instalaciones Petroleras de Mohamed Kashlaf, se disputan los accesos a la mayor refinería en funcionamiento del país y el contrabando de combustible hacia Túnez; en agosto de 2026 hubo además ataques con drones. En mayo de 2026 los proyectiles alcanzaron el complejo, que paró su actividad, y las autoridades lanzaron una gran operación contra bandas acusadas de contrabando de personas, droga y armas.",
+   "fuentes": [
+    {
+     "titulo": "Euronews: Libya launches major security operation in Zawiya after clashes near key oil refinery (9 may 2026)",
+     "url": "https://euronews.com/2026/05/09/libya-launches-major-security-operation-in-zawiya-after-clashes-near-key-oil-refinery"
+    },
+    {
+     "titulo": "ACLED: Increasing drone attacks on Zawiya risk triggering an oil shutdown and wider conflict in western Libya (12 ago 2026)",
+     "url": "https://acleddata.com/report/increasing-drone-attacks-zawiya-risk-triggering-oil-shutdown-and-wider-conflict-western"
+    }
+   ]
+  },
+  {
+   "id": "zawiya-ciudad",
+   "nombre": "Zawiya (ciudad)",
+   "faccion": "busriba",
+   "estado": "control",
+   "geometria": "punto: 32.7597,12.7356,1.5",
+   "cifra": "hasta 3.500 $ por persona para cruzar",
+   "texto": "La red Busriba, políticamente poderosa y próxima al LAAF, salió reforzada de los choques de mayo de 2025, cuando Hassan Busriba pasó a dirigir los restos del SSA. Según la GI-TOC, el fin de la facilitación del contrabando por parte de elementos de esta red y de la 60.ª compañía antiterrorista, tras su acercamiento a al-Zoubi a finales de 2025, explica gran parte de la caída de salidas desde Zawiya.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    },
+    {
+     "titulo": "The New Arab: How Libya’s Zawiya became a focal point of conflict for militias (6 oct 2025)",
+     "url": "https://www.newarab.com/news/how-libyas-zawiya-became-focal-point-conflict-militias?amp"
+    }
+   ]
+  },
+  {
+   "id": "harsha",
+   "nombre": "Al-Harsha, Mutrud y Surman (oeste de Zawiya)",
+   "faccion": "asta",
+   "estado": "control",
+   "geometria": "punto: 32.7517,12.6540,1.2; punto: 32.7597,12.6293,1.0",
+   "cifra": "principal origen de las salidas del oeste en 2026",
+   "texto": "En septiembre de 2025 hubo choques en al-Harsha entre el aparato de seguridad ASTA y la milicia al-Kabouat, que controla rutas hacia la refinería. La GI-TOC sitúa bajo control del ASTA de Mohammed Bahroun la franja costera de al-Harsha, Mutrud y Surman, desde donde salieron probablemente buena parte de las embarcaciones del primer semestre de 2026.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    },
+    {
+     "titulo": "The New Arab: How Libya’s Zawiya became a focal point of conflict for militias (6 oct 2025)",
+     "url": "https://www.newarab.com/news/how-libyas-zawiya-became-focal-point-conflict-militias?amp"
+    }
+   ]
+  },
+  {
+   "id": "sabratha",
+   "nombre": "Sabratha",
+   "faccion": "asta",
+   "estado": "disputada",
+   "geometria": "osm: Sabratha",
+   "cifra": "al-Dabbashi, muerto el 12 dic 2025",
+   "texto": "Ahmed al-Dabbashi, «al-Amu», traficante sancionado por la ONU que dominó el oeste de Sabratha, fue expulsado por el ASTA en junio de 2025 y murió el 12 de diciembre de 2025 en una operación tras atacar un control del ASTA. Su red, especializada en migrantes del Cuerno de África, pasó a antiguos socios aliados de Bahroun.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    }
+   ]
+  },
+  {
+   "id": "zuwara",
+   "nombre": "Zuwara",
+   "faccion": "alzoubi",
+   "estado": "control",
+   "geometria": "punto: 32.9328,12.0806,1.5",
+   "cifra": "salidas del oeste: 534 en mayo de 2026 (3.350 en 2025)",
+   "texto": "Tras un acuerdo con la sala de operaciones de Zuwara, el 80.º batallón de operaciones especiales de al-Zoubi se instaló en la ciudad y varios actores antes rivales aceptaron su autoridad, lo que coincidió con la contención de las salidas. Contrabandistas de Zuwara siguen activos, según la GI-TOC, en la franja controlada por el ASTA.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cambot",
+   "nombre": "Cambot (este de Tobruk)",
+   "faccion": "redes-este",
+   "estado": "control",
+   "geometria": "punto: 31.9069,24.4812,1.5",
+   "cifra": "38.000 salidas desde la región de Tobruk (2025-jun 2026)",
+   "texto": "La mayoría de las salidas hacia Creta y Gavdos parten hoy de la zona de Cambot o de la bahía de Bomba. Según la GI-TOC, un pequeño grupo de conocidas familias de Tobruk, con influencia en el LAAF y en las fuerzas de seguridad, desempeña un papel central; mayo de 2026 marcó un récord de unas 5.200 salidas.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    },
+    {
+     "titulo": "GI-TOC: A smuggling route reawakens, movement surges between eastern Libya and Crete",
+     "url": "https://globalinitiative.net/analysis/a-smuggling-route-reawakens-movement-surges-between-eastern-libya-and-crete/"
+    }
+   ]
+  },
+  {
+   "id": "bomba",
+   "nombre": "Bahía de Bomba",
+   "faccion": "redes-este",
+   "estado": "control",
+   "geometria": "punto: 32.4213,23.1236,1.5",
+   "cifra": "precios de 340 a 1.450 € (primavera de 2026)",
+   "texto": "Segundo gran punto de embarque de la ruta oriental, entre Tobruk y Derna. Los precios del cruce cayeron desde 2.100-3.500 € en 2024 hasta 425-1.278 € a finales de 2025, lo que alimentó el aumento de salidas de sudaneses, egipcios y bangladesíes.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    }
+   ]
+  },
+  {
+   "id": "benina",
+   "nombre": "Aeropuerto de Benina (Bengasi)",
+   "faccion": "redes-este",
+   "estado": "control",
+   "geometria": "osm: Benina International Airport",
+   "cifra": "3.000-4.230 € por llegada (asiáticos del sur)",
+   "texto": "Principal puerta de entrada del «contrabando híbrido»: migrantes, sobre todo bangladesíes y pakistaníes, llegan en avión con autorizaciones de seguridad y siguen por mar. Según la GI-TOC, cada vez más toman la ruta Tobruk-Creta en lugar de la costa oeste.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kufra",
+   "nombre": "Kufra",
+   "faccion": "kufra",
+   "estado": "control",
+   "geometria": "punto: 24.1985,23.2939,1.5",
+   "cifra": "150.000 refugiados en Kufra (ene 2025)",
+   "texto": "Ciudad más cercana a la frontera sudanesa y puerta de entrada de los refugiados de Darfur. La brigada Subul al-Salam, grupo armado zway afín al LAAF, controla el lado libio de la frontera; la cerró en abril de 2025 y, tras la toma del lado sudanés por las RSF en junio, el paso civil quedó restringido, aunque según la GI-TOC el contrabando sigue con puntos de recogida en el desierto que cambian cada vez. El traslado de Kufra a Trípoli cuesta 1.200-1.500 $.",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+    },
+    {
+     "titulo": "Chatham House: Transnational smuggling in Libya (feb 2025)",
+     "url": "https://chathamhouse.org/sites/default/files/2025-02/2025-02-13-transnational-smuggling-libya-eaton-and-yousef.pdf"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Las zonas son puntos de embarque, rutas y nodos que los informes de la GI-TOC y la prensa atribuyen a cada actor; muchos de estos grupos son a la vez fuerzas de seguridad oficiales. La guerra civil y el reparto general del país están en el conflicto «Libia».",
+ "fuentes_zonas": [
+  {
+   "titulo": "GI-TOC: Libya, human smuggling shifts east (nov 2026)",
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/09/Matt-Herbert-Rupert-Horsley-Henry-Harbottle-Libya-Human-smuggling-shifts-east-GI-TOC-November-2026_web.pdf"
+  },
+  {
+   "titulo": "ACLED: Increasing drone attacks on Zawiya risk triggering an oil shutdown and wider conflict in western Libya (12 ago 2026)",
+   "url": "https://acleddata.com/report/increasing-drone-attacks-zawiya-risk-triggering-oil-shutdown-and-wider-conflict-western"
+  },
+  {
+   "titulo": "Euronews: Libya launches major security operation in Zawiya after clashes near key oil refinery (9 may 2026)",
+   "url": "https://euronews.com/2026/05/09/libya-launches-major-security-operation-in-zawiya-after-clashes-near-key-oil-refinery"
+  },
+  {
+   "titulo": "Amnistía Internacional: Libya, rival authorities intensify crackdown on refugees and migrants (jun 2026)",
+   "url": "https://www.amnesty.org/en/latest/news/2026/06/libya-eu-rival-authorities-intensify-xenophobic-and-racist-crackdown-on-refugees-and-migrants-in-libya-as-eu-seeks-to-deepen-ties/"
+  }
+ ]
+}
