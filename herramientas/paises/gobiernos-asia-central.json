@@ -45,12 +45,12 @@
    },
    {
     "cargo": "Ministro de Defensa",
-    "nombre": "Dauren Kosánov",
+    "nombre": "Aidos Myrzajmétov",
     "partido": "Independiente",
     "ideologia": "Militar de carrera",
-    "desde": "2025-06",
-    "wiki": "en:Däuren Qosanov",
-    "info": "General; confirmado en el Gobierno formado en septiembre de 2026."
+    "desde": "2026-09-27",
+    "wiki": "ru:Мырзахметов, Айдос Сакенович",
+    "info": "General de división, excomandante de las Fuerzas de Operaciones Especiales. Sustituyó a Dauren Kosánov, destituido tras la muerte de reclutas en unas maniobras."
    },
    {
     "cargo": "Ministro del Interior",
@@ -75,7 +75,7 @@
     "nombre": "Serik Zhumangarin",
     "partido": "Independiente",
     "ideologia": "Tecnocracia",
-    "desde": "2026-09",
+    "desde": "2024-12-21",
     "wiki": "en:Serik Jumanğarin",
     "info": "Viceprimer ministro desde 2022; dirige de nuevo la Economía Nacional en el Gobierno formado en septiembre de 2026."
    }
@@ -139,7 +139,7 @@
     "nombre": "Bajtiyor Saídov",
     "partido": "Independiente",
     "ideologia": "Diplomacia multivectorial",
-    "desde": "2022",
+    "desde": "2022-12-30",
     "wiki": "en:Bakhtiyor Saidov",
     "info": "Exministro de Educación y exembajador en China; dirige la diplomacia desde 2022."
    },
@@ -165,7 +165,7 @@
     "nombre": "Jamshid Kuchkárov",
     "partido": "Independiente",
     "ideologia": "Tecnocracia",
-    "desde": "2022-12",
+    "desde": "2023-08-03",
     "info": "Viceprimer ministro desde 2017; dirige el ministerio unificado de Economía y Finanzas."
    }
   ],
@@ -219,7 +219,7 @@
     "nombre": "Raşit Meredow",
     "partido": "Partido Democrático de Turkmenistán",
     "ideologia": "Neutralidad permanente",
-    "desde": "2001",
+    "desde": "2001-07-07",
     "wiki": "es:Raşit Meredow",
     "info": "Jefe de la diplomacia desde 2001 con tres presidentes distintos."
    },
@@ -295,7 +295,7 @@
     "nombre": "Zheenbek Kulubáyev",
     "partido": "Independiente",
     "ideologia": "Diplomacia multivectorial",
-    "desde": "2022-05",
+    "desde": "2022-04-22",
     "wiki": "en:Jeenbek Kulubayev",
     "info": "Diplomático de carrera, en el cargo desde 2022."
    },
@@ -304,7 +304,7 @@
     "nombre": "Ruslan Mukambétov",
     "partido": "Independiente",
     "ideologia": "Militar de carrera",
-    "desde": "2025-05",
+    "desde": "2025-05-15",
     "wiki": "en:Ruslan Mukambetov",
     "info": "Exjefe del Estado Mayor; nombrado primero ministro interino en mayo de 2025."
    },
@@ -318,10 +318,10 @@
    },
    {
     "cargo": "Ministro de Finanzas",
-    "nombre": "Ruslan Suyunáliyev",
+    "nombre": "Ruslan Suinálíyev",
     "partido": "Independiente",
     "ideologia": "Tecnocracia",
-    "desde": "2026-03",
+    "desde": "2026-03-18",
     "info": "El Parlamento aprobó su nombramiento el 18 de marzo de 2026."
    }
   ],
@@ -380,7 +380,7 @@
     "nombre": "Sirojiddin Muhriddin",
     "partido": "Independiente",
     "ideologia": "Diplomacia",
-    "desde": "2013-11",
+    "desde": "2013-11-29",
     "wiki": "en:Sirojiddin Muhriddin",
     "info": "Exrepresentante permanente ante la ONU (2006-2013)."
    },
@@ -389,7 +389,7 @@
     "nombre": "Emomali Sobirzoda",
     "partido": "Independiente",
     "ideologia": "Militar de carrera",
-    "desde": "2025-01",
+    "desde": "2025-01-23",
     "wiki": "en:Emomali Sobirzoda",
     "info": "Teniente general; jefe del Estado Mayor entre 2015 y 2025, sustituyó a Sherali Mirzo."
    },
@@ -398,7 +398,7 @@
     "nombre": "Ramazon Rahimzoda",
     "partido": "Independiente",
     "ideologia": "Policía de carrera",
-    "desde": "2012",
+    "desde": "2012-01-05",
     "wiki": "en:Ramazon Rahimzoda",
     "info": "Coronel general; uno de los ministros más veteranos del Gobierno."
    }

@@ -104,7 +104,7 @@
     "nombre": "Raina Forbin",
     "partido": "Independiente",
     "ideologia": "Independiente",
-    "desde": "2026-03",
+    "desde": "2026-03-02",
     "wiki": "en:Raina Forbin",
     "info": "Fue jefa de gabinete del coordinador del Consejo Presidencial, Laurent Saint-Cyr."
    },
@@ -113,7 +113,7 @@
     "nombre": "Mario Andrésol",
     "partido": "Independiente",
     "ideologia": "Expolicía (ex director general de la Policía Nacional)",
-    "desde": "2026-03",
+    "desde": "2026-03-02",
     "wiki": "en:Mario Andrésol"
    },
    {
@@ -121,14 +121,15 @@
     "nombre": "Patrick Pélissier",
     "partido": "Independiente",
     "ideologia": "Independiente",
-    "desde": "2024-11"
+    "desde": "2024-11-15"
    },
    {
     "cargo": "Ministro del Interior y de las Colectividades Territoriales",
     "nombre": "Paul Antoine Bien-Aimé",
     "partido": "Independiente",
     "ideologia": "Independiente",
-    "wiki": "en:Paul Antoine Bien-Aimé"
+    "wiki": "en:Paul Antoine Bien-Aimé",
+    "desde": "2024-11-15"
    },
    {
     "cargo": "Ministro de Economía y Finanzas",

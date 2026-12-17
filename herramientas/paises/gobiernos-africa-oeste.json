@@ -48,7 +48,7 @@
     "nombre": "Malik Agar",
     "partido": "SPLM-N (facción de Agar)",
     "ideologia": "Antiguo rebelde, aliado del Ejército",
-    "desde": "2023-05",
+    "desde": "2023-05-19",
     "wiki": "es:Malik Agar",
     "info": "Sustituyó a Hemedti como número dos del Consejo tras el inicio de la guerra."
    },
@@ -64,14 +64,14 @@
     "nombre": "Hassan Daoud Kabroun",
     "partido": "Sin partido (Fuerzas Armadas)",
     "ideologia": "Militar (teniente general)",
-    "desde": "2025-06"
+    "desde": "2025-06-24"
    },
    {
     "cargo": "Ministro del Interior",
     "nombre": "Babiker Samra Mustafa",
     "partido": "Sin partido",
     "ideologia": "Militar (teniente general)",
-    "desde": "2025-06"
+    "desde": "2025-06-24"
    },
    {
     "cargo": "Ministro de Finanzas y Planificación Económica",
@@ -145,25 +145,29 @@
     "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
     "nombre": "Abdoulaye Diop",
     "partido": "Independiente",
-    "ideologia": "Soberanismo"
+    "ideologia": "Soberanismo",
+    "desde": "2021-06-11"
    },
    {
-    "cargo": "Ministro de Economía y Finanzas",
+    "cargo": "Ministro de Estado, ministro de Economía y Finanzas",
     "nombre": "Alousséni Sanou",
     "partido": "Independiente",
-    "ideologia": "Tecnócrata"
+    "ideologia": "Tecnócrata",
+    "desde": "2021-06-11"
    },
    {
     "cargo": "Ministro de Seguridad y Protección Civil",
     "nombre": "Daoud Aly Mohammedine",
     "partido": "Sin partido (militar)",
-    "ideologia": "Militar (coronel mayor)"
+    "ideologia": "Militar (coronel mayor)",
+    "desde": "2021-06-11"
    },
    {
     "cargo": "Ministro de Administración Territorial y Descentralización",
     "nombre": "Issa Ousmane Coulibaly",
     "partido": "Sin partido (militar)",
-    "ideologia": "Militar (general)"
+    "ideologia": "Militar (general)",
+    "desde": "2026-02-12"
    }
   ],
   "fuentes": [
@@ -216,7 +220,7 @@
     "nombre": "Célestin Simporé",
     "partido": "Sin partido (militar)",
     "ideologia": "Militar (general de brigada)",
-    "desde": "2024-12",
+    "desde": "2024-12-07",
     "wiki": "en:Célestin Simpore",
     "info": "Antiguo jefe del Estado Mayor General."
    },
@@ -225,7 +229,8 @@
     "nombre": "Karamoko Jean-Marie Traoré",
     "partido": "Independiente",
     "ideologia": "Diplomático",
-    "wiki": "en:Karamoko Jean-Marie Traoré"
+    "wiki": "en:Karamoko Jean-Marie Traoré",
+    "desde": "2023-12-17"
    },
    {
     "cargo": "Ministro de Seguridad",
@@ -238,13 +243,15 @@
     "cargo": "Ministro de Economía y Finanzas",
     "nombre": "Aboubakar Nacanabo",
     "partido": "Independiente",
-    "ideologia": "Tecnócrata"
+    "ideologia": "Tecnócrata",
+    "desde": "2022-10-25"
    },
    {
     "cargo": "Ministro de Administración Territorial y Movilidad",
     "nombre": "Émile Zerbo",
     "partido": "Independiente",
-    "ideologia": "Alineado con la junta"
+    "ideologia": "Alineado con la junta",
+    "desde": "2022-10-25"
    }
   ],
   "fuentes": [
@@ -387,7 +394,7 @@
     "nombre": "Bianca Odumegwu-Ojukwu",
     "partido": "Gran Alianza de Todos los Progresistas (APGA)",
     "ideologia": "Centro",
-    "desde": "2026",
+    "desde": "2026-04-29",
     "wiki": "es:Bianca Odumegwu-Ojukwu",
     "info": "Era ministra de Estado de Exteriores; ascendió tras la dimisión de Yusuf Tuggar para presentarse a las elecciones de 2027."
    },
@@ -396,7 +403,7 @@
     "nombre": "Taiwo Oyedele",
     "partido": "Independiente",
     "ideologia": "Tecnócrata, reformista fiscal",
-    "desde": "2026-04",
+    "desde": "2026-04-21",
     "wiki": "en:Taiwo Oyedele",
     "info": "Sustituyó a Wale Edun; antes era ministro de Estado de Finanzas."
    },

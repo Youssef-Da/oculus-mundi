@@ -38,15 +38,20 @@ const HOJAS = Object.keys(BOTON) as Hoja[];
 
 async function iniciar() {
   const now = new Date();
-  const [crudos, meta, eventos, nombres, paisesCrudos] = await Promise.all([
+  // Las fichas de país pesan más que todo lo demás junto: se descargan aparte, sin retrasar el arranque.
+  const paises: Pais[] = [];
+  const paisesListos = cargar<Pais[]>("paises.json").then((ps) => {
+    for (const p of ps ?? []) {
+      paises.push(p);
+      PAISES_CON_FICHA.add(p.iso);
+    }
+  });
+  const [crudos, meta, eventos, nombres] = await Promise.all([
     cargar<Conflicto[]>("conflicts.json"),
     cargar<Meta>("live/meta.json"),
     cargar<Evento[]>("live/events.json"),
     cargar<{ lugares: LugarPalestino[] }>("nombres-palestinos.json"),
-    cargar<Pais[]>("paises.json"),
   ]);
-  const paises = paisesCrudos ?? [];
-  for (const p of paises) PAISES_CON_FICHA.add(p.iso);
   const estado = $("estado");
   if (!crudos) {
     estado.textContent = "No se ha podido cargar la lista de conflictos. Recargue la página.";
@@ -206,6 +211,7 @@ async function iniciar() {
     });
   };
   const abrirPais = async (iso: string, vista: "regiones" | "gobierno") => {
+    await paisesListos;
     const pais = paises.find((p) => p.iso === iso);
     if (!pais) return;
     popup.remove();

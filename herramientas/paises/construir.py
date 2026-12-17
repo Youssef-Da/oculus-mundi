@@ -82,6 +82,6 @@ for p in lista:
                      'actualizado': g.get('actualizado', date.today().isoformat())} if g else None,
     })
     if not g: print('  sin gobierno:', iso, file=sys.stderr)
-json.dump(salida, open(SALIDA, 'w'), ensure_ascii=False, indent=1)
+json.dump(salida, open(SALIDA, 'w'), ensure_ascii=False, separators=(',', ':'))  # compacto: lo descarga la web
 n = sum(1 for c in personas if c['wiki'].partition(':')[2] and (c['wiki'].partition(':')[0], c['wiki'].partition(':')[2]) in miniaturas)
 print(f'{len(salida)} países, {len(personas)} personas con artículo, {n} con foto ->', SALIDA)
