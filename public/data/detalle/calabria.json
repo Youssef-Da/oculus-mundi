@@ -1,0 +1,238 @@
+[
+ {
+  "id": "san-luca",
+  "nombre": "San Luca",
+  "cifra": "76 condenados en el juicio Eureka",
+  "encuadre": [
+   15.909,
+   38.1,
+   16.131,
+   38.21
+  ],
+  "texto": "Considerado por la DIA el primer locale de la ’Ndrangheta y depositario de sus reglas, con las cosche Pelle-Vottari-Romeo y Nirta-Strangio. En octubre de 2025 el juicio Eureka condenó a 76 miembros de estas familias y aliadas por un tráfico internacional de cocaína con una base logística en Genk (Bélgica); la motivación de la sentencia se depositó en septiembre de 2026.",
+  "fuentes": [
+   {
+    "titulo": "Gazzetta del Sud: De San Luca y Platì a Locri y Siderno, la DIA dibuja el mapa de las ’ndrine (10 dic 2026)",
+    "url": "https://reggio.gazzettadelsud.it/articoli/cronaca/2026/12/10/da-san-luca-e-plati-a-locri-e-siderno-la-dia-disegna-la-mappa-delle-ndrine-9fcbd81d-0f0b-49ad-8756-82e3db265725/"
+   },
+   {
+    "titulo": "LaC News24: Juicio Eureka, condenas de hasta 20 años para las cosche de San Luca y Africo (1 oct 2025)",
+    "url": "https://www.lacnews24.it/cronaca/processo-eureka-a-reggio-colpite-le-cosche-di-san-luca-e-africo-per-narcotraffico-e-armi-condanne-fino-a-20-anni-dchnem6k"
+   },
+   {
+    "titulo": "Gazzetta del Sud: San Luca, la motivación de la sentencia Eureka arroja luz sobre el narcotráfico (18 sep 2026)",
+    "url": "https://reggio.gazzettadelsud.it/articoli/cronaca/2026/09/18/san-luca-processo-eureka-dalle-motivazioni-della-sentenza-nuova-luce-sul-traffico-di-droga-50cda026-4af5-4cdd-a3b9-9ebbbed17640/"
+   }
+  ]
+ },
+ {
+  "id": "plati",
+  "nombre": "Platì",
+  "cifra": "28 detenidos en la operación Skyfall (nov 2025)",
+  "encuadre": [
+   15.998,
+   38.185,
+   16.143,
+   38.261
+  ],
+  "texto": "Según la DIA operan aquí las cosche federadas Barbaro-Trimboli-Marando, junto a los Sergi, Perre, Agresta y Papalia. En noviembre de 2025 una investigación de Milán detuvo a 28 personas de una red de importación de cocaína en contenedores encabezada por el clan Barbaro, y la operación «Pratì» dictó 21 medidas entre Platì, Siderno y el norte de Italia.",
+  "fuentes": [
+   {
+    "titulo": "Gazzetta del Sud: De San Luca y Platì a Locri y Siderno, la DIA dibuja el mapa de las ’ndrine (10 dic 2026)",
+    "url": "https://reggio.gazzettadelsud.it/articoli/cronaca/2026/12/10/da-san-luca-e-plati-a-locri-e-siderno-la-dia-disegna-la-mappa-delle-ndrine-9fcbd81d-0f0b-49ad-8756-82e3db265725/"
+   },
+   {
+    "titulo": "Gazzetta del Sud: Cocaína en buques portacontenedores, 28 detenidos; en la cúpula, el clan Barbaro de Platì (25 nov 2025)",
+    "url": "https://gazzettadelsud.it/articoli/cronaca/2025/11/25/ndrangheta-cocaina-dal-sudamerica-su-navi-container-28-arresti-in-tutta-italia-il-vertice-era-il-clan-dei-barbaro-di-plati-d4f3aea2-6363-4c37-9046-5ff7f9ef9e23/"
+   }
+  ]
+ },
+ {
+  "id": "africo",
+  "nombre": "Africo",
+  "cifra": "cosca Morabito-Palamara-Bruzzaniti",
+  "encuadre": [
+   15.898,
+   38.004,
+   16.153,
+   38.162
+  ],
+  "texto": "La DIA sitúa en el locale de Africo a la cosca Morabito-Palamara-Bruzzaniti, con miembros condenados en el juicio Eureka y presencia en municipios del norte de Roma. El juicio reconstruyó también la fuga del jefe Rocco Morabito de una cárcel de Uruguay en 2019.",
+  "fuentes": [
+   {
+    "titulo": "Gazzetta del Sud: De San Luca y Platì a Locri y Siderno, la DIA dibuja el mapa de las ’ndrine (10 dic 2026)",
+    "url": "https://reggio.gazzettadelsud.it/articoli/cronaca/2026/12/10/da-san-luca-e-plati-a-locri-e-siderno-la-dia-disegna-la-mappa-delle-ndrine-9fcbd81d-0f0b-49ad-8756-82e3db265725/"
+   },
+   {
+    "titulo": "LaC News24: Juicio Eureka, condenas de hasta 20 años para las cosche de San Luca y Africo (1 oct 2025)",
+    "url": "https://www.lacnews24.it/cronaca/processo-eureka-a-reggio-colpite-le-cosche-di-san-luca-e-africo-per-narcotraffico-e-armi-condanne-fino-a-20-anni-dchnem6k"
+   },
+   {
+    "titulo": "Corriere della Calabria: Así se mueve la ’ndrangheta en Roma y el Lacio (13 dic 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/12/13/snodo-strategico-per-traffici-riciclaggio-e-pressioni-sulleconomia-legale-cosi-la-ndrangheta-si-muove-a-roma-e-nel-lazio/"
+   }
+  ]
+ },
+ {
+  "id": "siderno",
+  "nombre": "Siderno",
+  "cifra": "7 detenidos en la operación Risiko (feb 2026)",
+  "encuadre": [
+   16.233,
+   38.246,
+   16.325,
+   38.325
+  ],
+  "texto": "Sede de la cosca Commisso, con ramificaciones en Canadá y Estados Unidos y enfrentada a la de los Costa, según la DIA. En febrero de 2026 la operación Risiko, con apoyo del FBI, detuvo a siete personas, entre ellas el presunto nuevo jefe de la cosca, por asociación mafiosa y extorsión.",
+  "fuentes": [
+   {
+    "titulo": "Corriere della Calabria: Golpe a la cosca Commisso de Siderno, detenido también el presunto «nuevo jefe» (17 feb 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/02/17/ndrangheta-colpo-alla-cosca-commisso-di-siderno-fermato-anche-il-presunto-nuovo-boss-antonio/"
+   },
+   {
+    "titulo": "ANSA: Demostrada la presencia de una cosca de Siderno en Estados Unidos (21 feb 2026)",
+    "url": "https://www.ansa.it/sito/notizie/cronaca/2026/02/21/ndrangheta-dimostrata-la-presenza-di-una-cosca-di-siderno-negli-usa_0c42c81c-0157-4c28-8e08-1ba72f5d7603.html"
+   },
+   {
+    "titulo": "Gazzetta del Sud: De San Luca y Platì a Locri y Siderno, la DIA dibuja el mapa de las ’ndrine (10 dic 2026)",
+    "url": "https://reggio.gazzettadelsud.it/articoli/cronaca/2026/12/10/da-san-luca-e-plati-a-locri-e-siderno-la-dia-disegna-la-mappa-delle-ndrine-9fcbd81d-0f0b-49ad-8756-82e3db265725/"
+   }
+  ]
+ },
+ {
+  "id": "gioia-tauro",
+  "nombre": "Gioia Tauro y su puerto",
+  "cifra": "26 detenidos (sep 2025)",
+  "encuadre": [
+   15.872,
+   38.376,
+   15.97,
+   38.486
+  ],
+  "texto": "Feudo de la cosca Piromalli, aliada de los Molè. En septiembre de 2025 el ROS detuvo a 26 personas, entre ellas el jefe Giuseppe «Pino» Piromalli, al que la Fiscalía llama «el amo de Gioia Tauro». El puerto es la principal puerta de la cocaína en Italia: en julio de 2026 se reconstruyó la llegada por él de más de 300 kilos para la cosca Alvaro, con ayuda de estibadores.",
+  "fuentes": [
+   {
+    "titulo": "Sky TG24: Operación del ROS contra la cosca Piromalli, 26 detenidos (23 sep 2025)",
+    "url": "https://tg24.sky.it/cronaca/2025/09/23/ndrangheta-arresti-cosca-piromalli"
+   },
+   {
+    "titulo": "Open: Pino Piromalli, «el amo de Gioia Tauro», detenido (23 sep 2025)",
+    "url": "https://www.open.online/2025/09/23/giuseppe-piromalli-facciazza-padrone-gioia-tauro-arresto/"
+   },
+   {
+    "titulo": "Corriere della Calabria: Narcotráfico, 35 detenidos: la red de los Alvaro entre Sinopoli y el puerto de Gioia Tauro (22 jul 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/07/22/ndrangheta-e-narcotraffico-35-arresti-la-rete-degli-alvaro-tra-sinopoli-e-il-porto-di-gioia-tauro/"
+   }
+  ]
+ },
+ {
+  "id": "rosarno",
+  "nombre": "Rosarno",
+  "cifra": "cosche Pesce y Bellocco",
+  "encuadre": [
+   15.914,
+   38.429,
+   16.04,
+   38.513
+  ],
+  "texto": "Las cosche Pesce y Bellocco, unidas por matrimonios, dominan Rosarno y San Ferdinando, con intereses en el juego y las apuestas y proyección en el norte de Italia, incluidas las gradas de clubes de fútbol, según la comisión antimafia (diciembre de 2026). En mayo de 2026, entre los seis detenidos de una red de cocaína entre Rosarno y la provincia de Catania figuraba un hombre de Rosarno considerado parte de la ’ndrina Bellocco.",
+  "fuentes": [
+   {
+    "titulo": "Corriere della Calabria: La ’ndrangheta no se infiltra en las gradas, la llaman: el hilo parte de Rosarno (9 dic 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/12/09/calabria-ndrangheta-curve-stadi-relazione-commissione-antimafia-sport-walter-verini-pesce-bellocco-nord/"
+   },
+   {
+    "titulo": "Corriere della Calabria: Tráfico de droga entre Catania y Rosarno, seis detenidos; la sombra de la ’ndrina Bellocco (31 may 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/05/31/traffico-di-droga-tra-la-provincia-di-catania-e-rosarno-sei-arresti-lombra-della-ndrina-bellocco-nomi-video/"
+   }
+  ]
+ },
+ {
+  "id": "sinopoli",
+  "nombre": "Sinopoli",
+  "cifra": "35 detenidos, más de 300 kg de cocaína (jul 2026)",
+  "encuadre": [
+   15.854,
+   38.15,
+   15.928,
+   38.328
+  ],
+  "texto": "Sede de la cosca Alvaro. En julio de 2026 la DDA de Reggio Calabria detuvo a 35 personas en varias regiones por importar cocaína de Sudamérica a través del puerto de Gioia Tauro; según la investigación, dos jefes la dirigían desde la cárcel con teléfonos cifrados.",
+  "fuentes": [
+   {
+    "titulo": "Corriere della Calabria: Narcotráfico, 35 detenidos: la red de los Alvaro entre Sinopoli y el puerto de Gioia Tauro (22 jul 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/07/22/ndrangheta-e-narcotraffico-35-arresti-la-rete-degli-alvaro-tra-sinopoli-e-il-porto-di-gioia-tauro/"
+   },
+   {
+    "titulo": "Il Fatto Quotidiano: Cosca Alvaro, 35 detenidos, criptoteléfonos y el puerto de Gioia Tauro (22 jul 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/07/22/ndrangheta-cosca-alvaro-35-arresti-notizie/8455861/"
+   }
+  ]
+ },
+ {
+  "id": "archi",
+  "nombre": "Archi (Reggio Calabria)",
+  "cifra": "79 detenidos (14 jul 2026)",
+  "encuadre": [
+   15.643,
+   38.139,
+   15.678,
+   38.168
+  ],
+  "texto": "Barrio del norte de Reggio Calabria donde tienen su base las cosche De Stefano, Tegano y Condello, protagonistas de la guerra de mafia de 1985-1991. El 14 de julio de 2026 más de 500 agentes detuvieron a 79 personas por asociación mafiosa, tráfico de droga y extorsión; la investigación describe también su influencia en las contratas del polo ferroviario de la ciudad.",
+  "fuentes": [
+   {
+    "titulo": "Il Fatto Quotidiano: Macrooperación en Reggio Calabria contra los De Stefano, Tegano y Condello, 79 detenidos (14 jul 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/07/14/ndrangheta-arresti-reggio-calabria-cosche-notizie/8448022/"
+   },
+   {
+    "titulo": "AGI: Golpe a las cosche históricas de Reggio Calabria, 79 investigados (14 jul 2026)",
+    "url": "https://www.agi.it/cronaca/news/2026-07-14/ndrangheta-arresti-dda-reggio-calabria-38016937/"
+   }
+  ]
+ },
+ {
+  "id": "limbadi",
+  "nombre": "Limbadi",
+  "cifra": "79 condenas en el juicio Maestrale (jul 2026)",
+  "encuadre": [
+   15.945,
+   38.514,
+   16.017,
+   38.603
+  ],
+  "texto": "Cuna de la cosca Mancuso, la más influyente de la provincia de Vibo Valentia. En diciembre de 2025 la apelación del juicio Rinascita Scott confirmó 30 años para Luigi Mancuso, y en julio de 2026 el macrojuicio Maestrale-Olimpo-Imperium lo condenó a otros 13 años y 4 meses, con 79 condenas y unos cien absueltos.",
+  "fuentes": [
+   {
+    "titulo": "Il Vibonese: Sentencia del macrojuicio Maestrale-Olimpo-Imperium: 13 años y 4 meses para Luigi Mancuso (jul 2026)",
+    "url": "https://www.ilvibonese.it/cronaca/il-giorno-della-sentenza-del-maxiprocesso-maestrale-olimpo-imperium-le-richieste-di-pena-per-i-183-imputati-nomi-x5xnttzg"
+   },
+   {
+    "titulo": "Gazzetta del Sud: Rinascita Scott, confirmada en apelación la condena de 30 años al jefe de Limbadi Luigi Mancuso (18 dic 2025)",
+    "url": "https://catanzaro.gazzettadelsud.it/articoli/cronaca/2025/12/18/ndrangheta-rinascita-scott-confermata-la-condanna-a-30-anni-per-il-boss-di-limbadi-luigi-mancuso-21-anni-per-saverio-razionale-5d64ddf0-603b-4c49-951f-57a7c812037f/"
+   }
+  ]
+ },
+ {
+  "id": "isola-capo-rizzuto",
+  "nombre": "Isola di Capo Rizzuto",
+  "cifra": "19 medidas cautelares (operación Libeccio, mar 2026)",
+  "encuadre": [
+   16.981,
+   38.888,
+   17.176,
+   39.03
+  ],
+  "texto": "El locale de Isola di Capo Rizzuto reúne a las cosche Arena, Manfredi y Nicoscia. En febrero de 2026 la operación Black Flower detuvo a siete personas por imponer vigilancia, empleos y mantenimiento en un gran complejo turístico, y en marzo la operación Libeccio llevó a prisión a 18 personas más, que según los carabineros se habían reorganizado con rapidez tras golpes anteriores.",
+  "fuentes": [
+   {
+    "titulo": "Corriere della Calabria: Golpe a las cosche de Isola y Crotone (operación Libeccio) (10 mar 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/03/10/ndrangheta-colpo-alle-cosche-di-isola-e-crotone-ecco-tutti-gli-arrestati-i-nomi/"
+   },
+   {
+    "titulo": "Corriere della Calabria: El «sistema Arena-Scerbo» para la vigilancia mafiosa de los complejos turísticos (16 feb 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/02/16/ndrangheta-a-isola-capo-rizzuto-il-sistema-arena-scerbo-per-la-guardiania-mafiosa-dei-villaggi/"
+   }
+  ]
+ }
+]

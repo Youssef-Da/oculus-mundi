@@ -1,0 +1,170 @@
+[
+ {
+  "id": "san-cristoforo",
+  "nombre": "San Cristoforo (Passareddu)",
+  "cifra": "35 disparos de kalashnikov (sep 2026)",
+  "encuadre": [
+   15.068,
+   37.491,
+   15.087,
+   37.507
+  ],
+  "texto": "El Passareddu, en torno a via Poulet, es el cuartel histórico de los Bonaccorsi, brazo armado del clan Cappello, y el barrio concentra muchos puntos de venta de droga. En junio de 2026 hubo disparos al aire en via Fratelli d'Antoni atribuidos al choque con el grupo de Monte Po, y en septiembre al menos cuatro hombres dispararon 35 tiros, la mayoría de kalashnikov, en la via delle Mandre.",
+  "fuentes": [
+   {
+    "titulo": "La Sicilia: Kalashnikov entre las casas de San Cristoforo, ¿emboscada o ajuste de cuentas entre clanes? (10 sep 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3072335/catania-i-colpi-di-kalashnikov-fra-le-case-a-san-cristoforo-agguato-o-regolamento-di-conti-tra-clan.html"
+   },
+   {
+    "titulo": "La Sicilia: Los tiroteos de Catania y la tensión entre los grupos de Monte Po y del Passareddu (3 jun 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3045364/le-sparatorie-a-catania-le-tensioni-criminali-fra-le-squadre-di-monte-po-e-de-u-passareddu.html"
+   }
+  ]
+ },
+ {
+  "id": "angeli-custodi",
+  "nombre": "Angeli Custodi",
+  "cifra": "2 tiroteos enlazados (jul 2026)",
+  "encuadre": [
+   15.079,
+   37.488,
+   15.095,
+   37.502
+  ],
+  "texto": "Barrio donde conviven los Santapaola-Ercolano, representados por el grupo Nizza, y los Cappello-Bonaccorsi. En julio de 2026 un tiroteo en via Ammiraglio Caracciolo tuvo respuesta una hora después en via Stella Polare, donde resultó herido un hombre ajeno a los clanes.",
+  "fuentes": [
+   {
+    "titulo": "La Sicilia: Choque entre clanes, la mecha del sábado de fuego en Catania (7 jul 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3055500/scontro-fra-clan-la-miccia-del-sabato-sera-di-fuoco-a-catania.html"
+   }
+  ]
+ },
+ {
+  "id": "monte-po",
+  "nombre": "Monte Po",
+  "cifra": "7 detenidos (sep 2026)",
+  "encuadre": [
+   15.025,
+   37.499,
+   15.048,
+   37.52
+  ],
+  "texto": "Feudo del grupo Strano, antigua rama de los Santapaola-Ercolano que hoy actúa de forma autónoma. En agosto de 2026 se enfrentó a los Cursoti Milanesi por el paso de un afiliado al bando contrario: tiroteos en Motta Sant'Anastasia y en corso Indipendenza y disparos contra un quiosco de Monte Po. En septiembre la Fiscalía detuvo a siete personas que preparaban otra emboscada.",
+  "fuentes": [
+   {
+    "titulo": "La Sicilia: La «migración mafiosa» que desata la guerra entre Monte Po y los Cursoti Milanesi (5 sep 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3070931/la-migrazione-mafiosa-che-scatena-la-guerra-fra-i-carusi-di-monte-po-e-i-cursoti-milanesi.html"
+   },
+   {
+    "titulo": "BlogSicilia: Armas y tiroteos en Catania, siete detenidos para frenar la escalada (9 sep 2026)",
+    "url": "https://www.blogsicilia.it/catania/armi-e-sparatorie-a-catania-sette-fermi-bloccata-unescalation-e-nuovo-conflitto/1296068/"
+   }
+  ]
+ },
+ {
+  "id": "san-berillo-nuovo",
+  "nombre": "San Berillo Nuovo (corso Indipendenza)",
+  "cifra": "disparos contra su base (oct 2026)",
+  "encuadre": [
+   15.059,
+   37.497,
+   15.077,
+   37.513
+  ],
+  "texto": "En este tramo de corso Indipendenza tiene una de sus bases logísticas la nueva generación de los Cursoti Milanesi, que también gestiona la venta de droga en San Berillo. Fue blanco del grupo de Monte Po en agosto de 2026 y de nuevos disparos de advertencia en octubre.",
+  "fuentes": [
+   {
+    "titulo": "La Sicilia: Disparos contra una de las bases de los jóvenes Cursoti Milanesi (7 oct 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3079765/spari-in-una-delle-basi-logistiche-dei-baby-cursoti-milanesi.html"
+   },
+   {
+    "titulo": "La Sicilia: Los «milaneses» del parque infantil contra los «americanos» de Monte Po (20 nov 2025)",
+    "url": "https://www.lasicilia.it/news/cronaca/3006616/i-milanesi-del-parco-giochi-contro-i-gli-americani-di-monte-po-stanno-sparando-al-37.html"
+   }
+  ]
+ },
+ {
+  "id": "san-giorgio",
+  "nombre": "San Giorgio (piazza Peter Pan)",
+  "cifra": "10 detenidos (nov 2025)",
+  "encuadre": [
+   15.035,
+   37.485,
+   15.052,
+   37.5
+  ],
+  "texto": "Base operativa de otra rama de los Cursoti Milanesi, que usaba el escudo del Milan como emblema. En noviembre de 2025 los carabineros desarticularon su red de venta de crack y cocaína, organizada a través de un chat llamado «parque infantil» por el lugar de reunión del barrio.",
+  "fuentes": [
+   {
+    "titulo": "La Sicilia: Los «milaneses» del parque infantil contra los «americanos» de Monte Po (20 nov 2025)",
+    "url": "https://www.lasicilia.it/news/cronaca/3006616/i-milanesi-del-parco-giochi-contro-i-gli-americani-di-monte-po-stanno-sparando-al-37.html"
+   },
+   {
+    "titulo": "La Sicilia: Disparos contra una de las bases de los jóvenes Cursoti Milanesi (7 oct 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3079765/spari-in-una-delle-basi-logistiche-dei-baby-cursoti-milanesi.html"
+   }
+  ]
+ },
+ {
+  "id": "villaggio-sant-agata",
+  "nombre": "Villaggio Sant'Agata",
+  "cifra": "22 detenidos (jul 2026)",
+  "encuadre": [
+   15.053,
+   37.481,
+   15.07,
+   37.496
+  ],
+  "texto": "Base operativa histórica del clan Cappello-Bonaccorsi. En julio de 2026 la policía detuvo a 22 personas, en su mayoría jóvenes, que vendían droga en Villaggio Sant'Agata, San Cristoforo y Librino y la introducían con drones en las cárceles; el grupo vivió un enfrentamiento interno a tiros en 2023.",
+  "fuentes": [
+   {
+    "titulo": "CataniaToday: Droga y móviles en la cárcel con drones, 22 detenidos de las nuevas generaciones del clan Cappello (15 jul 2026)",
+    "url": "https://www.cataniatoday.it/cronaca/blitz-catania-arresti-clan-cappello-droni-carcere-droga.html"
+   }
+  ]
+ },
+ {
+  "id": "librino",
+  "nombre": "Librino",
+  "cifra": "zona de influencia",
+  "encuadre": [
+   15.038,
+   37.474,
+   15.059,
+   37.493
+  ],
+  "texto": "Gran barrio periférico de vivienda pública con varios puntos de venta de droga. La investigación de julio de 2026 sitúa aquí puntos de venta del grupo juvenil del clan Cappello-Bonaccorsi. En septiembre un joven resultó herido de bala en el barrio.",
+  "fuentes": [
+   {
+    "titulo": "CataniaToday: Droga y móviles en la cárcel con drones, 22 detenidos de las nuevas generaciones del clan Cappello (15 jul 2026)",
+    "url": "https://www.cataniatoday.it/cronaca/blitz-catania-arresti-clan-cappello-droni-carcere-droga.html"
+   },
+   {
+    "titulo": "La Sicilia: Kalashnikov entre las casas de San Cristoforo, ¿emboscada o ajuste de cuentas entre clanes? (10 sep 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3072335/catania-i-colpi-di-kalashnikov-fra-le-case-a-san-cristoforo-agguato-o-regolamento-di-conti-tra-clan.html"
+   }
+  ]
+ },
+ {
+  "id": "trappeto-nord",
+  "nombre": "Trappeto Nord (piazza Beppe Montana)",
+  "cifra": "3 menores heridos (jun 2026)",
+  "encuadre": [
+   15.05,
+   37.526,
+   15.07,
+   37.543
+  ],
+  "texto": "En junio de 2026 un grupo armado disparó contra tres menores en piazza Beppe Montana. La investigación lo atribuye al choque entre jóvenes de una corriente del clan Cappello y un grupo del narcotráfico de via Capo Passero. Seis personas fueron detenidas a finales de junio.",
+  "fuentes": [
+   {
+    "titulo": "La Sicilia: Disparos contra tres menores en Trappeto Nord, temor a una guerra entre clanes (12 jun 2026)",
+    "url": "https://www.lasicilia.it/video/cronaca/3048169/hanno-sparato-a-dei-picciriddi-la-notte-di-terrore-a-trappeto-nord-che-rischia-di-far-scoppiare-una-guerra-tra-clan.html"
+   },
+   {
+    "titulo": "La Sicilia: Detenidos los pistoleros de piazza Beppe Montana (1 jul 2026)",
+    "url": "https://www.lasicilia.it/news/cronaca/3053729/gli-spari-la-fuga-la-latitanza-e-le-telefonate-col-boss-detenuto-arrestati-i-pistoleri-di-piazza-montana-nomi.html"
+   }
+  ]
+ }
+]

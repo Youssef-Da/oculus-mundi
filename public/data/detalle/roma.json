@@ -1,0 +1,150 @@
+[
+ {
+  "id": "tuscolano-quadraro",
+  "nombre": "Tuscolano, Quadraro y Cinecittà",
+  "cifra": "2 intentos de homicidio (nov y dic 2025)",
+  "encuadre": [
+   12.505,
+   41.846,
+   12.565,
+   41.893
+  ],
+  "texto": "Zona de influencia histórica del clan Senese según la DIA. En noviembre y diciembre de 2025 dos tiroteos en el Tuscolano hirieron a miembros de grupos rivales que se disputaban las plazas de venta; en mayo de 2026 los carabineros detuvieron a 18 personas de una red cuya cúpula estaba vinculada a los Senese y que había contratado a un sicario en España.",
+  "fuentes": [
+   {
+    "titulo": "Il Fatto Quotidiano: 18 detenidos en Roma, la cúpula estaba vinculada al clan Senese (6 may 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/05/06/clan-senese-roma-arresti-notizie/8376733/"
+   },
+   {
+    "titulo": "AGI: Roma, 18 detenidos por tráfico de droga; dos intentos de homicidio en el Tuscolano (6 may 2026)",
+    "url": "https://www.agi.it/cronaca/news/2026-05-06/roma-criminalita-spaccio-droga-tuscolano-36912384/"
+   },
+   {
+    "titulo": "Affaritaliani: La ciudad rehén de los clanes, el mapa de la DIA de las familias mafiosas en Roma (29 nov 2026)",
+    "url": "https://www.affaritaliani.it/roma/la-citta-ostaggio-dei-clan-la-mappa-della-dia-tutti-i-nomi-delle-famiglie-mafiose-che-operano-nella-capitale.html"
+   }
+  ]
+ },
+ {
+  "id": "centocelle",
+  "nombre": "Centocelle",
+  "cifra": "atentados con explosivos (2026)",
+  "encuadre": [
+   12.55,
+   41.872,
+   12.578,
+   41.894
+  ],
+  "texto": "La DIA cita Centocelle entre los barrios de actividad del clan Senese. El cuadrante este y sureste de la ciudad concentra la oleada de bombas de 2026 contra comercios y edificios, que los investigadores vinculan en parte al reparto de las plazas de venta tras el debilitamiento del clan.",
+  "fuentes": [
+   {
+    "titulo": "Affaritaliani: La ciudad rehén de los clanes, el mapa de la DIA de las familias mafiosas en Roma (29 nov 2026)",
+    "url": "https://www.affaritaliani.it/roma/la-citta-ostaggio-dei-clan-la-mappa-della-dia-tutti-i-nomi-delle-famiglie-mafiose-che-operano-nella-capitale.html"
+   },
+   {
+    "titulo": "L'Espresso: Oleada de atentados en el sureste de Roma, vacío de poder en el control de la droga (18 nov 2026)",
+    "url": "https://lespresso.it/c/attualita/2026/11/18/mafia-bombe-attentati-roma/65839"
+   },
+   {
+    "titulo": "Internazionale: Las bombas de Roma y el vacío de poder en el mercado de la droga (12 nov 2026)",
+    "url": "https://www.internazionale.it/notizie/annalisa-camilli/2026/11/12/criminalita-organizzata-roma-bombe"
+   }
+  ]
+ },
+ {
+  "id": "tor-bella-monaca",
+  "nombre": "Tor Bella Monaca",
+  "cifra": "1 bomba en noviembre de 2026",
+  "encuadre": [
+   12.625,
+   41.856,
+   12.657,
+   41.881
+  ],
+  "texto": "Uno de los mayores mercados de droga de Roma, con plazas en torno a via dell'Archeologia. La DIA destaca el papel del clan camorrista Moccia en el narcotráfico del barrio. En 2026 la policía hizo varias operaciones, en abril y junio entre otras, y en noviembre estalló un artefacto en un edificio entre Torre Gaia y Tor Bella Monaca.",
+  "fuentes": [
+   {
+    "titulo": "Affaritaliani: La ciudad rehén de los clanes, el mapa de la DIA de las familias mafiosas en Roma (29 nov 2026)",
+    "url": "https://www.affaritaliani.it/roma/la-citta-ostaggio-dei-clan-la-mappa-della-dia-tutti-i-nomi-delle-famiglie-mafiose-che-operano-nella-capitale.html"
+   },
+   {
+    "titulo": "LaPresse: Operación contra la delincuencia en Tor Bella Monaca, unas 100 personas identificadas (12 jun 2026)",
+    "url": "https://www.lapresse.it/cronaca/2026/06/12/roma-blitz-anticrimine-a-tor-bella-monaca-due-arresti-identificate-circa-100-persone/"
+   },
+   {
+    "titulo": "Avvenire: Desmantelados varios centros de venta de droga entre Roma este y Ostia (abr 2026)",
+    "url": "https://www.avvenire.it/smantellati-diversi-hub-di-spaccio-tra-roma-est-e-ostia_107430"
+   },
+   {
+    "titulo": "Internazionale: Las bombas de Roma y el vacío de poder en el mercado de la droga (12 nov 2026)",
+    "url": "https://www.internazionale.it/notizie/annalisa-camilli/2026/11/12/criminalita-organizzata-roma-bombe"
+   }
+  ]
+ },
+ {
+  "id": "san-basilio",
+  "nombre": "San Basilio",
+  "cifra": "28 detenidos (operación Anemone, jul 2025)",
+  "encuadre": [
+   12.562,
+   41.929,
+   12.605,
+   41.962
+  ],
+  "texto": "La operación Anemone (julio de 2025) documentó en San Basilio una organización estable con miembros próximos a la cosca Marando-Trimboli de Platì, capaz de mover más de una tonelada de cocaína y una y media de hachís con apoyo de grupos albaneses. En abril de 2025 la policía ya había desmantelado otro punto de venta abierto las 24 horas entre via Corinaldo y via Montegiorgio.",
+  "fuentes": [
+   {
+    "titulo": "Corriere della Calabria: Así se mueve la ’ndrangheta en Roma y el Lacio, según la DIA (13 dic 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/12/13/snodo-strategico-per-traffici-riciclaggio-e-pressioni-sulleconomia-legale-cosi-la-ndrangheta-si-muove-a-roma-e-nel-lazio/"
+   },
+   {
+    "titulo": "AGI: Nueva operación antidroga en San Basilio (8 abr 2025)",
+    "url": "https://www.agi.it/cronaca/news/2025-04-08/nuovo-blitz-antidroga-a-san-basilio-arresti-e-perquisizioni-30807862/"
+   }
+  ]
+ },
+ {
+  "id": "nuova-ostia",
+  "nombre": "Nuova Ostia (piazza Gasparri)",
+  "cifra": "clan reconocido como mafia",
+  "encuadre": [
+   12.249,
+   41.727,
+   12.271,
+   41.746
+  ],
+  "texto": "Las viviendas públicas en torno a piazza Gasparri son el feudo del clan Spada, cuyo carácter mafioso han confirmado los tribunales. La DIA señala que en el litoral, de Ostia a Anzio, los clanes autóctonos Fasciani y Spada han ganado autonomía; la policía sigue desmantelando puntos de venta de droga ligados a su entorno.",
+  "fuentes": [
+   {
+    "titulo": "Corriere della Calabria: Así se mueve la ’ndrangheta en Roma y el Lacio, según la DIA (13 dic 2026)",
+    "url": "https://www.corrieredellacalabria.it/2026/12/13/snodo-strategico-per-traffici-riciclaggio-e-pressioni-sulleconomia-legale-cosi-la-ndrangheta-si-muove-a-roma-e-nel-lazio/"
+   },
+   {
+    "titulo": "LaPresse: Ostia, nueve detenidos por venta de droga, entre ellos el cuñado de Roberto Spada (19 jul 2024)",
+    "url": "https://www.lapresse.it/cronaca/2024/07/19/ostia-nove-arresti-per-spaccio-ce-anche-il-cognato-di-roberto-spada/"
+   }
+  ]
+ },
+ {
+  "id": "romanina-anagnina",
+  "nombre": "Romanina y Anagnina",
+  "cifra": "zona de influencia",
+  "encuadre": [
+   12.584,
+   41.824,
+   12.616,
+   41.85
+  ],
+  "texto": "Zona de asentamiento de la rama territorial del clan Casamonica, cuyo carácter mafioso confirmó el Supremo en 2023. La DIA, en su informe del segundo semestre de 2025, sigue citando a los Casamonica entre los grupos autóctonos que controlan barrios concretos de Roma.",
+  "fuentes": [
+   {
+    "titulo": "Affaritaliani: La ciudad rehén de los clanes, el mapa de la DIA de las familias mafiosas en Roma (29 nov 2026)",
+    "url": "https://www.affaritaliani.it/roma/la-citta-ostaggio-dei-clan-la-mappa-della-dia-tutti-i-nomi-delle-famiglie-mafiose-che-operano-nella-capitale.html"
+   },
+   {
+    "titulo": "L'Indipendente: El Supremo confirma que el clan Casamonica es mafia (7 dic 2023)",
+    "url": "https://www.lindipendente.online/2023/12/07/la-corte-di-cassazione-conferma-il-clan-dei-casamonica-e-mafia/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,193 @@
+{
+ "id": "bari",
+ "nombre": "Clanes de Bari",
+ "nuevo": true,
+ "paises": [
+  "Italia"
+ ],
+ "centro": [
+  16.75,
+  41.12
+ ],
+ "encuadre": [
+  16.4,
+  41.04,
+  16.95,
+  41.29
+ ],
+ "region": "europa",
+ "intensidad": "media",
+ "terminos": "(Bari OR Bisceglie) (clan OR mafia OR Strisciuglio OR Capriati OR Parisi OR agguato)",
+ "resumen": "La mafia barese se reparte la ciudad por barrios: los Strisciuglio dominan Libertà, San Paolo y Carbonara, los Capriati Bari Vecchia y los Parisi-Palermiti Japigia. En abril de 2026 el asesinato de un hombre de los Strisciuglio en una discoteca de Bisceglie, presunta venganza por la muerte de Lello Capriati en 2024, reabrió una guerra entre ambos clanes que según la Fiscalía viene de 1997; el 5 de mayo la policía detuvo a 14 personas. Durante 2026 hubo además tensiones internas en los Strisciuglio y detenciones de jóvenes herederos del clan de Japigia.",
+ "facciones": [
+  {
+   "id": "strisciuglio",
+   "nombre": "Clan Strisciuglio",
+   "color": "#c0392b"
+  },
+  {
+   "id": "capriati",
+   "nombre": "Clan Capriati",
+   "color": "#d4a017"
+  },
+  {
+   "id": "parisi",
+   "nombre": "Clan Parisi-Palermiti",
+   "color": "#16a085"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "bari-vecchia",
+   "nombre": "Bari Vecchia",
+   "faccion": "capriati",
+   "estado": "disputada",
+   "geometria": "osm: Bari Vecchia",
+   "cifra": "1 herido de bala (abr 2026)",
+   "texto": "Casco antiguo y feudo histórico del clan Capriati. El 19 de abril de 2026, horas después del asesinato de un hombre de los Strisciuglio en Bisceglie, un joven cercano a los Capriati resultó herido de un disparo en el corazón del barrio. El 5 de mayo 14 personas de ambos clanes fueron detenidas por los asesinatos de Lello Capriati (2024) y del hombre de Bisceglie.",
+   "fuentes": [
+    {
+     "titulo": "Quotidiano.net: Tiroteo en Bari Vecchia, herido un joven cercano a los Capriati (20 abr 2026)",
+     "url": "https://www.quotidiano.net/cronaca/omicidio-scavo-agguato-bari-pzcfbabu"
+    },
+    {
+     "titulo": "Quotidiano di Puglia: Guerra de mafia en Bari, 11 detenidos y tres retenidos (5 may 2026)",
+     "url": "https://www.quotidianodipuglia.it/bari/bari_guerra_clan_mafia_arresti_oggi_5_maggio_2026-9512557.html"
+    },
+    {
+     "titulo": "Gazzetta del Mezzogiorno: Golpe a los clanes antes de San Nicolás, detenidos herederos de los Strisciuglio y los Capriati (may 2026)",
+     "url": "https://www.lagazzettadelmezzogiorno.it/news/home/1981639/bari-scatta-il-blitz-contro-i-clan-14-arresti-per-gli-omicidi-scavo-e-capriati.html"
+    }
+   ]
+  },
+  {
+   "id": "liberta",
+   "nombre": "Libertà",
+   "faccion": "strisciuglio",
+   "estado": "control",
+   "geometria": "osm: Libertà, Bari",
+   "cifra": "41 órdenes de prisión firmes (ago 2025)",
+   "texto": "Bastión de los Strisciuglio, que impusieron máquinas de juego a los comercios del barrio según la investigación Vortice Maestrale, cuyas condenas firmes llevaron a 41 órdenes de prisión en 2025. En abril de 2026 un joven fue herido en las piernas en via Dante en un choque interno del clan por un punto de venta de droga.",
+   "fuentes": [
+    {
+     "titulo": "BariToday: Inchiesta «Vortice Maestrale» sobre el clan Strisciuglio, condenas firmes y 41 órdenes de prisión (ago 2025)",
+     "url": "https://www.baritoday.it/cronaca/condanne-definitive-clan-strisciuglio-arresti-nomi.html"
+    },
+    {
+     "titulo": "BariToday: Las tensiones internas de los Strisciuglio detrás de los disparos a las piernas en Bari (27 jul 2026)",
+     "url": "https://www.baritoday.it/cronaca/ragazzi-gambizzati-faida-strisciuglio-liberta-san-paolo-arresti.html"
+    }
+   ]
+  },
+  {
+   "id": "san-paolo",
+   "nombre": "San Paolo",
+   "faccion": "strisciuglio",
+   "estado": "control",
+   "geometria": "punto: 41.1248,16.7979,1.0",
+   "cifra": "articulación propia del clan",
+   "texto": "Barrio periférico donde opera una articulación de los Strisciuglio. En 2026 sus vendedores chocaron con los de la articulación de Carbonara por el mercado de droga de Carrassi; las víctimas de los tiroteos de abril eran camellos de la rama de San Paolo.",
+   "fuentes": [
+    {
+     "titulo": "Gazzetta del Mezzogiorno: Dos detenidos por los tiroteos en Carrassi y Libertà (27 jul 2026)",
+     "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2069693/dda-bari-la-polizia-di-stato-esegue-due-arresti-per-le-sparatorie-nei-quartieri-carrassi-e-liberta.html"
+    },
+    {
+     "titulo": "BariToday: Las tensiones internas de los Strisciuglio detrás de los disparos a las piernas en Bari (27 jul 2026)",
+     "url": "https://www.baritoday.it/cronaca/ragazzi-gambizzati-faida-strisciuglio-liberta-san-paolo-arresti.html"
+    }
+   ]
+  },
+  {
+   "id": "carrassi",
+   "nombre": "Carrassi",
+   "faccion": "strisciuglio",
+   "estado": "disputada",
+   "geometria": "osm: Carrassi, Bari",
+   "cifra": "2 tiroteos (abr 2026)",
+   "texto": "Su punto de venta es objeto de disputa interna entre las articulaciones de Carbonara y San Paolo de los Strisciuglio. El 9 de abril de 2026 un joven fue herido frente a una sala de juegos de viale della Repubblica; en julio la policía detuvo a dos hombres por este ataque y otro en Libertà.",
+   "fuentes": [
+    {
+     "titulo": "Gazzetta del Mezzogiorno: Dos detenidos por los tiroteos en Carrassi y Libertà (27 jul 2026)",
+     "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2069693/dda-bari-la-polizia-di-stato-esegue-due-arresti-per-le-sparatorie-nei-quartieri-carrassi-e-liberta.html"
+    },
+    {
+     "titulo": "BariToday: Las tensiones internas de los Strisciuglio detrás de los disparos a las piernas en Bari (27 jul 2026)",
+     "url": "https://www.baritoday.it/cronaca/ragazzi-gambizzati-faida-strisciuglio-liberta-san-paolo-arresti.html"
+    }
+   ]
+  },
+  {
+   "id": "carbonara",
+   "nombre": "Carbonara",
+   "faccion": "strisciuglio",
+   "estado": "control",
+   "geometria": "punto: 41.0740,16.8706,0.8",
+   "cifra": "articulación propia del clan",
+   "texto": "Barrio del sur de Bari con una articulación de los Strisciuglio a la que la Fiscalía atribuye los ataques de abril de 2026 contra camellos de la rama de San Paolo por el control de Carrassi.",
+   "fuentes": [
+    {
+     "titulo": "Gazzetta del Mezzogiorno: Dos detenidos por los tiroteos en Carrassi y Libertà (27 jul 2026)",
+     "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2069693/dda-bari-la-polizia-di-stato-esegue-due-arresti-per-le-sparatorie-nei-quartieri-carrassi-e-liberta.html"
+    }
+   ]
+  },
+  {
+   "id": "japigia",
+   "nombre": "Japigia",
+   "faccion": "parisi",
+   "estado": "control",
+   "geometria": "punto: 41.1086,16.9023,0.8",
+   "cifra": "7 detenidos (4 nov 2026)",
+   "texto": "Feudo del clan Parisi-Palermiti. En junio de 2026 los carabineros hallaron en un centro comercial un escondite atribuido al clan con 60 kilos de marihuana, 9 de hachís y 3 de cocaína; en noviembre siete jóvenes del entorno del clan, entre ellos familiares de sus jefes, fueron detenidos por dos tiroteos y amenazas armadas.",
+   "fuentes": [
+    {
+     "titulo": "Gazzetta del Mezzogiorno: Quiénes son los herederos del clan de Japigia detenidos en Bari (4 nov 2026)",
+     "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2197939/chi-sono-i-rampolli-del-clan-di-japigia-arrestati-a-bari-i-fratelli-di-sangue-tra-sparatorie-e-minacce.html"
+    },
+    {
+     "titulo": "Gazzetta del Mezzogiorno: El escondite del clan Parisi en el centro comercial Mongolfiera (jun 2026)",
+     "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2031769/bari-la-cupa-nel-centro-commerciale-ipercoop-mongolfiera-a-disposizione-del-clan-parisi.html"
+    }
+   ]
+  },
+  {
+   "id": "bisceglie",
+   "nombre": "Bisceglie",
+   "faccion": "capriati",
+   "estado": "disputada",
+   "geometria": "osm: Bisceglie",
+   "cifra": "1 asesinato en una discoteca (19 abr 2026)",
+   "texto": "Ciudad costera al norte de Bari que la DIA describe como «tierra de en medio» bajo influencia de los Capriati en hostelería y ocio. El 19 de abril de 2026 un hombre de los Strisciuglio fue asesinado en una discoteca; la Fiscalía lo atribuye a una venganza del bando Capriati.",
+   "fuentes": [
+    {
+     "titulo": "Il Fatto Quotidiano: Bisceglie, «tierra de en medio» bajo el dominio de los Capriati (6 may 2026)",
+     "url": "https://www.ilfattoquotidiano.it/2026/05/06/mafia-bisceglie-clan-omicidi-notizie/8376188/"
+    },
+    {
+     "titulo": "Quotidiano di Puglia: Guerra de mafia en Bari, 11 detenidos y tres retenidos (5 may 2026)",
+     "url": "https://www.quotidianodipuglia.it/bari/bari_guerra_clan_mafia_arresti_oggi_5_maggio_2026-9512557.html"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Los barrios con límites en OpenStreetMap usan su polígono; el resto, un círculo sobre su núcleo. Los clanes no controlan barrios enteros: el color indica el grupo que la prensa sitúa como dominante en sus puntos de venta.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Quotidiano di Puglia: Guerra de mafia en Bari, 11 detenidos y tres retenidos (5 may 2026)",
+   "url": "https://www.quotidianodipuglia.it/bari/bari_guerra_clan_mafia_arresti_oggi_5_maggio_2026-9512557.html"
+  },
+  {
+   "titulo": "Gazzetta del Mezzogiorno: Dos detenidos por los tiroteos en Carrassi y Libertà (27 jul 2026)",
+   "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2069693/dda-bari-la-polizia-di-stato-esegue-due-arresti-per-le-sparatorie-nei-quartieri-carrassi-e-liberta.html"
+  },
+  {
+   "titulo": "Gazzetta del Mezzogiorno: Quiénes son los herederos del clan de Japigia detenidos en Bari (4 nov 2026)",
+   "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2197939/chi-sono-i-rampolli-del-clan-di-japigia-arrestati-a-bari-i-fratelli-di-sangue-tra-sparatorie-e-minacce.html"
+  },
+  {
+   "titulo": "Il Fatto Quotidiano: Bisceglie, «tierra de en medio» bajo el dominio de los Capriati (6 may 2026)",
+   "url": "https://www.ilfattoquotidiano.it/2026/05/06/mafia-bisceglie-clan-omicidi-notizie/8376188/"
+  }
+ ]
+}

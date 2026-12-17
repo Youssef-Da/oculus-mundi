@@ -246,6 +246,137 @@
       "url": "https://www.yemenmonitor.com/en/rss",
       "idioma": "en",
       "contexto": "Yemen"
+    },
+    {
+      "url": "https://www.lavanguardia.com/rss/sucesos.xml",
+      "idioma": "es"
+    },
+    {
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.diariosur.es/rss/2.0/?section=sucesos",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.euronews.com/rss?format=mrss&level=theme&name=news",
+      "idioma": "en"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+      "idioma": "en",
+      "contexto": "UK"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
+      "idioma": "en",
+      "contexto": "England"
+    },
+    {
+      "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/?service=rss",
+      "idioma": "en",
+      "contexto": "Liverpool"
+    },
+    {
+      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss",
+      "idioma": "en",
+      "contexto": "Manchester"
+    },
+    {
+      "url": "https://www.mylondon.news/news/?service=rss",
+      "idioma": "en",
+      "contexto": "London"
+    },
+    {
+      "url": "https://www.standard.co.uk/news/crime/rss",
+      "idioma": "en",
+      "contexto": "London"
+    },
+    {
+      "url": "https://www.thejournal.ie/feed/",
+      "idioma": "en",
+      "contexto": "Ireland"
+    },
+    {
+      "url": "https://www.irishexaminer.com/feed/35-top_news.xml",
+      "idioma": "en",
+      "contexto": "Ireland"
+    },
+    {
+      "url": "https://www.lemonde.fr/en/france/rss_full.xml",
+      "idioma": "en",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.france24.com/en/france/rss",
+      "idioma": "en",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.rfi.fr/en/france/rss",
+      "idioma": "en",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.ansa.it/english/news/english_nr_rss.xml",
+      "idioma": "en",
+      "contexto": "Italy"
+    },
+    {
+      "url": "https://timesofmalta.com/rss/",
+      "idioma": "en",
+      "contexto": "Malta"
+    },
+    {
+      "url": "https://www.thelocal.de/feeds/rss.php",
+      "idioma": "en",
+      "contexto": "Germany"
+    },
+    {
+      "url": "https://cphpost.dk/feed/",
+      "idioma": "en",
+      "contexto": "Denmark"
+    },
+    {
+      "url": "https://www.thelocal.dk/feeds/rss.php",
+      "idioma": "en",
+      "contexto": "Denmark"
+    },
+    {
+      "url": "https://www.newsinenglish.no/feed/",
+      "idioma": "en",
+      "contexto": "Norway"
+    },
+    {
+      "url": "https://www.thelocal.no/feeds/rss.php",
+      "idioma": "en",
+      "contexto": "Norway"
+    },
+    {
+      "url": "https://greekreporter.com/feed/",
+      "idioma": "en",
+      "contexto": "Greece"
+    },
+    {
+      "url": "https://www.keeptalkinggreece.com/feed/",
+      "idioma": "en",
+      "contexto": "Greece"
+    },
+    {
+      "url": "https://euronews.al/en/feed/",
+      "idioma": "en",
+      "contexto": "Albania"
+    },
+    {
+      "url": "https://bianet.org/english.rss",
+      "idioma": "en",
+      "contexto": "Turkey"
+    },
+    {
+      "url": "https://www.turkishminute.com/feed/",
+      "idioma": "en",
+      "contexto": "Turkey"
     }
   ],
   "confianza": [
@@ -265,13 +396,16 @@
     "balkaninsight.com",
     "bbc.co.uk",
     "bbc.com",
+    "bianet.org",
     "brusselstimes.com",
     "btselem.org",
     "cbc.ca",
+    "cphpost.dk",
     "cuartopoder.es",
     "dabangasudan.org",
     "dci-palestine.org",
     "democracynow.org",
+    "diariosur.es",
     "dropsitenews.com",
     "dutchnews.nl",
     "dw.com",
@@ -282,17 +416,21 @@
     "elperiodico.com",
     "elsaltodiario.com",
     "enabbaladi.net",
+    "euronews.al",
     "euronews.com",
     "europapress.es",
     "france24.com",
     "garoweonline.com",
+    "greekreporter.com",
     "haitiantimes.com",
     "hiiraan.com",
     "hrw.org",
     "icj-cij.org",
     "insightcrime.org",
+    "irishexaminer.com",
     "irishtimes.com",
     "irrawaddy.com",
+    "keeptalkinggreece.com",
     "kurdistan24.net",
     "kyivindependent.com",
     "lamarea.com",
@@ -300,17 +438,21 @@
     "lemonde.fr",
     "libyaherald.com",
     "libyaobserver.ly",
+    "liverpoolecho.co.uk",
     "lorientlejour.com",
     "maannews.net",
+    "manchestereveningnews.co.uk",
     "meduza.io",
     "middleeasteye.net",
     "mondoweiss.net",
     "msf.org",
     "myanmar-now.org",
+    "mylondon.news",
     "naharnet.com",
     "naiz.eus",
     "newarab.com",
     "news.un.org",
+    "newsinenglish.no",
     "nltimes.nl",
     "npr.org",
     "occrp.org",
@@ -332,6 +474,7 @@
     "rudaw.net",
     "savethechildren.net",
     "shafaq.com",
+    "standard.co.uk",
     "sudantribune.com",
     "svt.se",
     "syriadirect.org",
@@ -340,12 +483,18 @@
     "theafricareport.com",
     "theguardian.com",
     "theintercept.com",
+    "thejournal.ie",
+    "thelocal.de",
+    "thelocal.dk",
     "thelocal.es",
     "thelocal.fr",
     "thelocal.it",
+    "thelocal.no",
     "thelocal.se",
     "thenationalnews.com",
+    "timesofmalta.com",
     "trtworld.com",
+    "turkishminute.com",
     "ukrinform.net",
     "unrwa.org",
     "wafa.ps",

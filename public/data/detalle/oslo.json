@@ -1,0 +1,156 @@
+[
+ {
+  "id": "gronland",
+  "nombre": "Grønland y Vaterland (Gamle Oslo)",
+  "cifra": "476 delitos que generan inseguridad (análisis policial 2026)",
+  "encuadre": [
+   10.745,
+   59.903,
+   10.775,
+   59.922
+  ],
+  "texto": "El mercado de drogas de Vaterland y Grønland atrae a distintos entornos criminales, y la policía describe «varios actores y redes visibles» que venden droga y reclutan a jóvenes. La prensa sitúa aquí y en Tøyen al grupo apodado «313». Es zona prioritaria de la policía desde la primavera de 2024.",
+  "fuentes": [
+   {
+    "titulo": "Policía de Oslo: Análisis de áreas prioritarias 2026, Unidad Centro (jun 2026)",
+    "url": "https://www.politiet.no/nyhetspublisering/public/filer/dokument/71e8ac0d-eaca-4aea-a1f1-a3eb36b3347e"
+   },
+   {
+    "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+    "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+   }
+  ]
+ },
+ {
+  "id": "toyen",
+  "nombre": "Nedre Tøyen y Enerhaugen",
+  "cifra": "red criminal visible (policía, 2026)",
+  "encuadre": [
+   10.758,
+   59.906,
+   10.786,
+   59.924
+  ],
+  "texto": "Zona de influencia del grupo «313», según Dagbladet. La policía registra menos delitos que en Grønland pero un problema ligado al suyo: una red criminal visible, captación de jóvenes y baja confianza vecinal en la policía.",
+  "fuentes": [
+   {
+    "titulo": "Policía de Oslo: Análisis de áreas prioritarias 2026, Unidad Centro (jun 2026)",
+    "url": "https://www.politiet.no/nyhetspublisering/public/filer/dokument/71e8ac0d-eaca-4aea-a1f1-a3eb36b3347e"
+   },
+   {
+    "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+    "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+   }
+  ]
+ },
+ {
+  "id": "mortensrud",
+  "nombre": "Mortensrud y Bjørnerud (Søndre Nordstrand)",
+  "cifra": "red con «control territorial» (policía, 2025)",
+  "encuadre": [
+   10.812,
+   59.838,
+   10.848,
+   59.86
+  ],
+  "texto": "La policía describe una red visible con control territorial en Mortensrud y Bjørnerud, dedicada al narcotráfico organizado y metida en varias líneas de conflicto con intentos de asesinato a tiros y con cuchillo. Según Dagbladet, la antigua Young Bloods se ha partido en dos facciones, una en Mortensrud y otra en Holmlia.",
+  "fuentes": [
+   {
+    "titulo": "Policía de Oslo: Unidad Este, informe de situación estratégica 2025-2026 (oct 2025)",
+    "url": "https://www.politiet.no/globalassets/dokumenter-strategier-og-horinger/oslo/rapporter/ipo/enhet-ost-sitt-geografiske-ansvarsomrade-i-oslo-politidistrikt---rapport-basert-pa-strategisk-situasjonsbilde-2025-2026.pdf"
+   },
+   {
+    "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+    "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+   }
+  ]
+ },
+ {
+  "id": "holmlia",
+  "nombre": "Holmlia",
+  "cifra": "red visible con varias líneas de conflicto",
+  "encuadre": [
+   10.772,
+   59.826,
+   10.808,
+   59.848
+  ],
+  "texto": "La policía conoce una red criminal visible en Holmlia, implicada en varias líneas de conflicto que han dejado incidentes graves, y señala más resistencia a su trabajo que en otros barrios del este. Es la segunda facción de la antigua Young Bloods, según Dagbladet.",
+  "fuentes": [
+   {
+    "titulo": "Policía de Oslo: Unidad Este, informe de situación estratégica 2025-2026 (oct 2025)",
+    "url": "https://www.politiet.no/globalassets/dokumenter-strategier-og-horinger/oslo/rapporter/ipo/enhet-ost-sitt-geografiske-ansvarsomrade-i-oslo-politidistrikt---rapport-basert-pa-strategisk-situasjonsbilde-2025-2026.pdf"
+   },
+   {
+    "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+    "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+   }
+  ]
+ },
+ {
+  "id": "furuset",
+  "nombre": "Furuset y Haugerud (Alna)",
+  "cifra": "conflicto Furuset-Haugerud con armas de fuego",
+  "encuadre": [
+   10.844,
+   59.912,
+   10.911,
+   59.954
+  ],
+  "texto": "La red de Furuset, con la mayoría de sus miembros residentes en el barrio, vende droga y está implicada en violencia grave y porte de cuchillos y armas de fuego. La policía señala además un conflicto duradero entre Furuset y Haugerud, con ataques a plena luz del día; en 2026 la prensa recoge agresiones entre jóvenes de Furuset y Mortensrud en el metro.",
+  "fuentes": [
+   {
+    "titulo": "Policía de Oslo: Unidad Este, informe de situación estratégica 2025-2026 (oct 2025)",
+    "url": "https://www.politiet.no/globalassets/dokumenter-strategier-og-horinger/oslo/rapporter/ipo/enhet-ost-sitt-geografiske-ansvarsomrade-i-oslo-politidistrikt---rapport-basert-pa-strategisk-situasjonsbilde-2025-2026.pdf"
+   },
+   {
+    "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+    "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+   }
+  ]
+ },
+ {
+  "id": "vestli",
+  "nombre": "Vestli (Stovner)",
+  "cifra": "base de Comanches MC",
+  "encuadre": [
+   10.911,
+   59.961,
+   10.944,
+   59.982
+  ],
+  "texto": "Dagbladet sitúa en Vestli a Comanches MC, el antiguo Satudarah, con varios allegados condenados o acusados recientemente por violencia grave. La policía no ve una red con base territorial clara, pero sí actores residentes en conflicto con otro entorno criminal de Stovner, y describe el último año como más tranquilo.",
+  "fuentes": [
+   {
+    "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+    "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+   },
+   {
+    "titulo": "Policía de Oslo: Unidad Este, informe de situación estratégica 2025-2026 (oct 2025)",
+    "url": "https://www.politiet.no/globalassets/dokumenter-strategier-og-horinger/oslo/rapporter/ipo/enhet-ost-sitt-geografiske-ansvarsomrade-i-oslo-politidistrikt---rapport-basert-pa-strategisk-situasjonsbilde-2025-2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "okern",
+  "nombre": "Økern (Lørenbanen)",
+  "cifra": "1 asesinato por encargo (26 abr 2026)",
+  "encuadre": [
+   10.786,
+   59.919,
+   10.812,
+   59.935
+  ],
+  "texto": "Un hombre de unos 20 años, vinculado a Comanches MC según Dagbladet, murió tiroteado junto a una zona residencial donde jugaban niños. Dos adolescentes suecos reclutados a través de Foxtrot fueron condenados en Norrköping (sentencia no firme); la policía habla de «violencia como mercancía» y sigue investigando a posibles cómplices en Noruega.",
+  "fuentes": [
+   {
+    "titulo": "Policía de Oslo: Tiroteo en Økern (27 abr 2026, actualizado 17 dic 2026)",
+    "url": "https://www.politiet.no/nyheter-og-presse/oslo/nyhet/2026-04-27/skyting-pa-okern"
+   },
+   {
+    "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+    "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+   }
+  ]
+ }
+]

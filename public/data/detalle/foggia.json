@@ -1,0 +1,146 @@
+[
+ {
+  "id": "foggia-ciudad",
+  "nombre": "Foggia (ciudad)",
+  "cifra": "2 homicidios en la ciudad (ene y abr 2026)",
+  "encuadre": [
+   15.523,
+   41.445,
+   15.567,
+   41.48
+  ],
+  "texto": "Territorio de la Società foggiana, federación de batterie que se reparten extorsiones y el mercado de la cocaína. El 15 de enero de 2026 fue asesinado en via Sant'Antonio el sobrino del jefe Rocco Moretti, y la Fiscalía teme una guerra; a finales de abril otro hombre murió a tiros en las afueras por una disputa de droga. En mayo 18 personas fueron detenidas por extorsiones cuyo botín se repartían las batterie Moretti-Pellegrino y Sinesi-Francavilla, y en junio otras seis por la continuidad de esta última.",
+  "fuentes": [
+   {
+    "titulo": "Il Fatto Quotidiano: Foggia, asesinado en una emboscada el sobrino del jefe Moretti (16 ene 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/01/16/agguato-foggia-moretti-mafia-news/8258225/"
+   },
+   {
+    "titulo": "Il Fatto Quotidiano: Operación antimafia en Foggia, tres detenidos por homicidio y 18 medidas por extorsión (11 may 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/05/11/operazione-antimafia-foggia-omicidio-estorsione-notizie/8381676/"
+   },
+   {
+    "titulo": "AGI: Operación antimafia en Foggia contra la batteria Sinesi-Francavilla (24 jun 2026)",
+    "url": "https://www.agi.it/cronaca/news/2026-06-24/foggia-antimafia-fratelli-societ-37711927/"
+   }
+  ]
+ },
+ {
+  "id": "monte-sant-angelo",
+  "nombre": "Monte Sant'Angelo",
+  "cifra": "40 condenas, 381 años (sep 2026)",
+  "encuadre": [
+   15.943,
+   41.695,
+   15.975,
+   41.721
+  ],
+  "texto": "Feudo de los «montanari» del clan Li Bergolis-Miucci, protagonista de una guerra con los Romito que dura desde los años setenta. En julio de 2026 se dictaron nueve medidas por tres homicidios de esa guerra, y en septiembre el juicio Mari e Monti condenó a 40 miembros del clan a 381 años en total.",
+  "fuentes": [
+   {
+    "titulo": "FoggiaToday: Mafia del Gargano, 40 condenas y 381 años de cárcel para el clan Li Bergolis-Miucci (16 sep 2026)",
+    "url": "https://www.foggiatoday.it/cronaca/condanne-mafia-gargano-clan-li-bergolis-mari-monti.html"
+   },
+   {
+    "titulo": "StatoQuotidiano: Guerra de mafia en el Gargano, 9 medidas por tres homicidios (6 jul 2026)",
+    "url": "https://www.statoquotidiano.it/06/07/2026/guerra-di-mafia-sul-gargano-9-misure-cautelari-per-3-omicidi-riaperti-i-casi-li-bergolis-rosa-e-armiento-contestati-tre-omicidi-due-lupara-bianca-soppressione-di-cadaveri-armi-clandestine-e/1332937/"
+   },
+   {
+    "titulo": "StatoQuotidiano: «Gargano, la faida cambia de cara»: de los Li Bergolis a los Lombardi-Ricucci (7 dic 2026)",
+    "url": "https://www.statoquotidiano.it/07/12/2026/gargano-la-faida-cambia-volto-dai-li-bergolis-ai-lombardi-ricucci-le-fratture-che-hanno-ridisegnato-i-clan/1371597/"
+   }
+  ]
+ },
+ {
+  "id": "manfredonia",
+  "nombre": "Manfredonia",
+  "cifra": "sentencia firme (nov 2026)",
+  "encuadre": [
+   15.893,
+   41.612,
+   15.937,
+   41.646
+  ],
+  "texto": "Base del grupo Lombardi-Romito-Ricucci, cuya condición de asociación mafiosa activa en Manfredonia, Monte Sant'Angelo, Mattinata y Vieste quedó firme en noviembre de 2026 con el juicio Omnia Nostra. El grupo mantiene desde hace décadas la guerra con los Li Bergolis, que la Fiscalía de Bari sigue reconstruyendo con la ayuda de colaboradores de la justicia.",
+  "fuentes": [
+   {
+    "titulo": "StatoQuotidiano: «Gargano, la faida cambia de cara»: de los Li Bergolis a los Lombardi-Ricucci (7 dic 2026)",
+    "url": "https://www.statoquotidiano.it/07/12/2026/gargano-la-faida-cambia-volto-dai-li-bergolis-ai-lombardi-ricucci-le-fratture-che-hanno-ridisegnato-i-clan/1371597/"
+   },
+   {
+    "titulo": "StatoQuotidiano: Guerra de mafia en el Gargano, 9 medidas por tres homicidios (6 jul 2026)",
+    "url": "https://www.statoquotidiano.it/06/07/2026/guerra-di-mafia-sul-gargano-9-misure-cautelari-per-3-omicidi-riaperti-i-casi-li-bergolis-rosa-e-armiento-contestati-tre-omicidi-due-lupara-bianca-soppressione-di-cadaveri-armi-clandestine-e/1332937/"
+   }
+  ]
+ },
+ {
+  "id": "vieste",
+  "nombre": "Vieste",
+  "cifra": "1 asesinato (3 jul 2026)",
+  "encuadre": [
+   16.159,
+   41.868,
+   16.195,
+   41.897
+  ],
+  "texto": "Principal destino turístico del Gargano, disputado entre los grupos Perna-Iannoli y el que encabezaba Marco Raduano, hoy colaborador de la justicia, con presencia también de los Li Bergolis: según la Fiscalía, uno de los detenidos en junio de 2026 promovió en su favor un acuerdo de 10.000 euros al mes por el uso del punto de venta de droga del pueblo. El 3 de julio de 2026 fue asesinado a tiros un hombre condenado por ayudar a la fuga de un lugarteniente de Raduano.",
+  "fuentes": [
+   {
+    "titulo": "AGI: Emboscada mortal en Vieste, la investigación pasa a la Fiscalía Antimafia (4 jul 2026)",
+    "url": "https://www.agi.it/cronaca/news/2026-07-04/agguato-vieste-morto-37863703/"
+   },
+   {
+    "titulo": "StatoQuotidiano: «Gargano, la faida cambia de cara»: de los Li Bergolis a los Lombardi-Ricucci (7 dic 2026)",
+    "url": "https://www.statoquotidiano.it/07/12/2026/gargano-la-faida-cambia-volto-dai-li-bergolis-ai-lombardi-ricucci-le-fratture-che-hanno-ridisegnato-i-clan/1371597/"
+   },
+   {
+    "titulo": "AGI: Operación antimafia en Foggia contra la batteria Sinesi-Francavilla (24 jun 2026)",
+    "url": "https://www.agi.it/cronaca/news/2026-06-24/foggia-antimafia-fratelli-societ-37711927/"
+   }
+  ]
+ },
+ {
+  "id": "apricena",
+  "nombre": "Apricena",
+  "cifra": "2 detenidos por un doble asesinato (may 2026)",
+  "encuadre": [
+   15.428,
+   41.773,
+   15.46,
+   41.799
+  ],
+  "texto": "La DIA sitúa aquí al clan Cursio-Padula. La Fiscalía enmarca el doble asesinato de 2017 en Apricena, por el que fueron detenidos en mayo de 2026 dos destacados miembros de la mafia del Gargano (otros dos ya estaban en prisión desde septiembre de 2025), en la guerra por el control de Apricena y San Marco in Lamis.",
+  "fuentes": [
+   {
+    "titulo": "Il Fatto Quotidiano: Operación antimafia en Foggia, tres detenidos por homicidio y 18 medidas por extorsión (11 may 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/05/11/operazione-antimafia-foggia-omicidio-estorsione-notizie/8381676/"
+   },
+   {
+    "titulo": "StatoQuotidiano: «Gargano, la faida cambia de cara»: de los Li Bergolis a los Lombardi-Ricucci (7 dic 2026)",
+    "url": "https://www.statoquotidiano.it/07/12/2026/gargano-la-faida-cambia-volto-dai-li-bergolis-ai-lombardi-ricucci-le-fratture-che-hanno-ridisegnato-i-clan/1371597/"
+   }
+  ]
+ },
+ {
+  "id": "cerignola",
+  "nombre": "Cerignola",
+  "cifra": "7 detenidos (10 jul 2026)",
+  "encuadre": [
+   15.878,
+   41.248,
+   15.922,
+   41.282
+  ],
+  "texto": "Cuna de grupos especializados en asaltos a furgones blindados con kalashnikov y explosivos en toda Italia. En julio de 2026 los carabineros detuvieron a siete hombres de Cerignola por un asalto en la carretera 96 en 2024; por primera vez se les imputó el método mafioso, y un exalcalde figura entre los investigados por encubrimiento.",
+  "fuentes": [
+   {
+    "titulo": "Il Fatto Quotidiano: La banda de Cerignola de los asaltos a furgones blindados (10 jul 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/07/10/banda-cerignola-assalti-portavalori-notizie/8445082/"
+   },
+   {
+    "titulo": "AGI: Asalto a un furgón blindado cerca de Bari, siete detenidos (10 jul 2026)",
+    "url": "https://www.agi.it/cronaca/news/2026-07-10/assalto-portavalori-bari-arrestati-37958542/"
+   }
+  ]
+ }
+]

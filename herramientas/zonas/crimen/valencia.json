@@ -1,0 +1,178 @@
+{
+ "id": "valencia",
+ "nombre": "Narcotráfico en Valencia y la Costa Blanca",
+ "nuevo": true,
+ "paises": [
+  "España"
+ ],
+ "centro": [
+  -0.52,
+  38.794
+ ],
+ "encuadre": [
+  -0.794,
+  37.766,
+  -0.247,
+  39.823
+ ],
+ "region": "europa",
+ "intensidad": "media",
+ "terminos": "(Valencia OR València OR Torrevieja OR \"Orihuela Costa\" OR Sagunto OR Natzaret) (narcotráfico OR tiroteo OR cocaína OR estibadores OR clan OR shooting OR drugs)",
+ "resumen": "El puerto de Valencia, el de más tráfico de contenedores del Mediterráneo español, es una vía de entrada de cocaína donde las redes llegaron a controlar la contratación de estibadores: tras la operación Spider de 2025, en diciembre de 2026 la policía detuvo a 37 personas, entre ellas la cúpula del centro portuario de empleo. En la ciudad y su área, clanes familiares sostienen puntos de venta en barrios como Natzaret o Velluters. En la Vega Baja alicantina, bandas turcas y británicas han dejado asesinatos y tiroteos en Torrevieja y Orihuela Costa.",
+ "facciones": [
+  {
+   "id": "redes-puerto",
+   "nombre": "Redes del puerto de Valencia («la llave»)",
+   "color": "#d4a017"
+  },
+  {
+   "id": "clanes-locales",
+   "nombre": "Clanes familiares y puntos de venta locales",
+   "color": "#c0485a"
+  },
+  {
+   "id": "turcas",
+   "nombre": "Bandas turcas (Daltons, Casper y Çirkinler)",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "britanicas",
+   "nombre": "Redes británicas e irlandesas",
+   "color": "#e07b39"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "puerto-valencia",
+   "nombre": "Puerto de Valencia",
+   "faccion": "redes-puerto",
+   "estado": "control",
+   "geometria": "osm: Puerto de Valencia, España",
+   "cifra": "37 detenidos por la estiba (dic. 2026); 2.600 kg en nov. 2026",
+   "texto": "La red que se llamaba a sí misma «la llave» amañaba los exámenes de los aspirantes a estibador y los turnos para situar contenedores contaminados; la operación Spider (septiembre de 2025) detuvo a 81 personas, entre ellas tres miembros del «cártel de los Balcanes», con 4,5 toneladas de cocaína. En diciembre de 2026 cayeron 37 personas, entre ellas el presidente del Centro Portuario de Empleo, por colocar estibadores al servicio de dos organizaciones. En noviembre se interceptaron 2.600 kilos llegados de Ghana.",
+   "fuentes": [
+    {
+     "titulo": "elDiario.es: La red de narcos desmantelada en València controlaba personal y turnos de los estibadores (26 sep 2025)",
+     "url": "https://www.eldiario.es/comunitat-valenciana/red-narcos-desmantelada-valencia-controlaba-personal-turnos-estibadores_1_12634823.html"
+    },
+    {
+     "titulo": "RTVC: Corrupción en el puerto de Valencia para controlar la estiba (15 dic 2026)",
+     "url": "https://rtvc.es/corrupcion-en-el-puerto-de-valencia-para-controlar-la-estiba-15-diciembre-2026/"
+    },
+    {
+     "titulo": "Ministerio de Hacienda: Intervenidos 2.600 kilos de cocaína en el puerto de Valencia (11 nov 2026)",
+     "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20261111-NP-ANTIDROGA-PUERTO-VALENCIA.aspx"
+    }
+   ]
+  },
+  {
+   "id": "natzaret",
+   "nombre": "Natzaret (Poblats Marítims)",
+   "faccion": "clanes-locales",
+   "estado": "control",
+   "geometria": "osm: Natzaret, València",
+   "cifra": "40 detenidos y 13 kg de cocaína (mayo 2025)",
+   "texto": "Zona de influencia de un clan familiar asentado en el barrio, junto al puerto, que distribuía cocaína entre Valencia y Madrid. La Policía Nacional detuvo en mayo de 2025 a 40 personas y se incautó de cinco armas de fuego, unos 118.000 euros y 57 gallos de pelea.",
+   "fuentes": [
+    {
+     "titulo": "Vozpópuli: Cuarenta detenidos por tráfico de drogas y tenencia de armas, dinero, vehículos y gallos de pelea (19 may 2025)",
+     "url": "https://www.vozpopuli.com/sucesos/cuarenta-detenidos-por-trafico-de-drogas-y-tenencia-de-armas-dinero-vehiculos-y-gallos-de-pelea.html"
+    }
+   ]
+  },
+  {
+   "id": "velluters",
+   "nombre": "Velluters (Ciutat Vella)",
+   "faccion": "clanes-locales",
+   "estado": "control",
+   "geometria": "osm: Velluters, València",
+   "cifra": "3 puntos de venta cerrados y 9 detenidos (jul. 2026)",
+   "texto": "En julio de 2026 la Policía Nacional y la Policía Local desmantelaron tres puntos de venta de cocaína base, marihuana y tusi en el barrio y detuvieron a nueve personas, la mayoría con antecedentes.",
+   "fuentes": [
+    {
+     "titulo": "El Debate: Nueve detenidos tras desmantelar tres puntos de venta de droga en el barrio valenciano de Velluters (30 jul 2026)",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20260730/nueve-detenidos-desmantelar-tres-puntos-venta-droga-barrio-valenciano-velluters_445366.html"
+    }
+   ]
+  },
+  {
+   "id": "sagunto-clot-de-moro",
+   "nombre": "Sagunto: Clot de Moro",
+   "faccion": "clanes-locales",
+   "estado": "control",
+   "geometria": "punto: 39.6765,-0.2904,0.5",
+   "cifra": "22 detenidos (mar. 2025)",
+   "texto": "Un clan familiar asentado en el Clot de Moro vendía cocaína y blanqueaba unos 324.000 euros con coches de alta gama. La Policía Nacional lo desarticuló en marzo de 2025 con 22 detenidos y catorce registros.",
+   "fuentes": [
+    {
+     "titulo": "El Debate: Detenidas 22 personas en Valencia por tráfico de cocaína, blanqueo de capitales y peleas de gallos (11 mar 2025)",
+     "url": "https://www.eldebate.com/espana/comunidad-valenciana/20250311/detenidas-22-personas-valencia-trafico-cocaina-blanqueo-capitales-peleas-gallos_277641.html"
+    }
+   ]
+  },
+  {
+   "id": "carlet",
+   "nombre": "Carlet (Ribera Alta)",
+   "faccion": "clanes-locales",
+   "estado": "control",
+   "geometria": "punto: 39.2265,-0.5205,0.8",
+   "cifra": "20 detenidos y 1.114 plantas (mayo 2026)",
+   "texto": "La Guardia Civil desarticuló en mayo de 2026 un clan familiar muy jerarquizado, dirigido por dos parejas, que vendía cocaína y heroína y cultivaba marihuana en escondites bajo platos de ducha y falsos techos; cinco detenidos, entre ellos los cabecillas, entraron en prisión.",
+   "fuentes": [
+    {
+     "titulo": "El Español: La Guardia Civil deté 20 persones d'un clan familiar per presumpte tràfic de drogues a Carlet (2 jun 2026)",
+     "url": "https://www.elespanol.com/va/valencia/20260602/la-guardia-civil-dete-persones-dun-clan-familiar-per-presumpte-trafic-de-drogues-carlet-valencia/1003744270196_0.html"
+    }
+   ]
+  },
+  {
+   "id": "torrevieja",
+   "nombre": "Torrevieja (centro)",
+   "faccion": "turcas",
+   "estado": "disputada",
+   "geometria": "punto: 37.9780,-0.6830,1.0",
+   "cifra": "1 cabecilla de los Daltons asesinado (ago. 2025)",
+   "texto": "El 3 de agosto de 2025 un joven cabecilla de los Daltons fue asesinado a tiros a plena luz del día en el centro de Torrevieja; la prensa atribuye el ataque a miembros de los Casper y los Çirkinler y hubo tres detenidos turcos. La guerra entre bandas turcas se ha extendido desde entonces por la costa mediterránea española.",
+   "fuentes": [
+    {
+     "titulo": "El Español: El capo turco habría sido tiroteado en Torrevieja por el asesinato de dos hermanos de la mafia rival (7 ago 2025)",
+     "url": "https://www.elespanol.com/alacant/vega-baixa/20250807/capo-turco-tiroteado-torrevieja-asesinato-hermanos-mafia-rival-juramos-venganza/1003743874431_0.html"
+    },
+    {
+     "titulo": "El Español: La nueva Mafia Turca se asienta en España a tiros: Daltons y Caspers extienden su guerra por la costa (15 ago 2026)",
+     "url": "https://www.elespanol.com/malaga/20260815/nueva-mafia-turca-asienta-espana-tiros-daltons-caspers-extienden-guerra-costa/1003744353577_0.html"
+    }
+   ]
+  },
+  {
+   "id": "orihuela-costa",
+   "nombre": "Orihuela Costa: La Zenia y Lomas de Cabo Roig",
+   "faccion": "britanicas",
+   "estado": "disputada",
+   "geometria": "punto: 37.9220,-0.7380,1.6",
+   "cifra": "2 asesinados y 3 heridos graves en 2025",
+   "texto": "Ajustes de cuentas entre británicos e irlandeses ligados a redes criminales dejaron en 2025 dos asesinatos (uno de ellos un norirlandés hallado en Rojales) y varios intentos de homicidio en La Zenia y Lomas de Cabo Roig, entre ellos un hombre tiroteado en su coche en diciembre. La prensa local describe la zona como uno de los focos más activos de la provincia.",
+   "fuentes": [
+    {
+     "titulo": "El Español: La Costa del Crimen de la Vega Baja, la mafia británica deja dos asesinados, tiroteos y apuñalamientos en 2025 (9 ene 2026)",
+     "url": "https://www.elespanol.com/alacant/vega-baixa/20260109/costa-crimen-vega-baja-mafia-britanica-deja-asesinados-tiroteos-apunalamientos/1003744082635_0.html"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Barrios, municipios y recintos donde la prensa sitúa en 2025-2026 una red, un clan o un ataque atribuido a un grupo. Natzaret y Velluters (barrio administrativo de El Pilar) son barrios enteros; el Clot de Moro, Carlet, Torrevieja y Orihuela Costa son círculos aproximados. Los tiroteos entre familias sin vínculo probado con la droga (La Coma, Alzira) no se han incluido.",
+ "fuentes_zonas": [
+  {
+   "titulo": "elDiario.es: La red de narcos desmantelada en València controlaba personal y turnos de los estibadores (26 sep 2025)",
+   "url": "https://www.eldiario.es/comunitat-valenciana/red-narcos-desmantelada-valencia-controlaba-personal-turnos-estibadores_1_12634823.html"
+  },
+  {
+   "titulo": "RTVC: Corrupción en el puerto de Valencia para controlar la estiba (15 dic 2026)",
+   "url": "https://rtvc.es/corrupcion-en-el-puerto-de-valencia-para-controlar-la-estiba-15-diciembre-2026/"
+  },
+  {
+   "titulo": "El Español: La nueva Mafia Turca se asienta en España a tiros: Daltons y Caspers extienden su guerra por la costa (15 ago 2026)",
+   "url": "https://www.elespanol.com/malaga/20260815/nueva-mafia-turca-asienta-espana-tiros-daltons-caspers-extienden-guerra-costa/1003744353577_0.html"
+  }
+ ]
+}

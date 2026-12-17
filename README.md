@@ -111,15 +111,42 @@
 | | Foco | Qué muestra el mapa |
 |:-:|---|---|
 | 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida, la zona gris del frente y lo ocupado o recuperado en los últimos 30 días, recalculado en cada actualización con el último mapa de DeepState |
-| 🟠 | **Suecia** (crímenes) | Barrios de Estocolmo, Södertälje, Uppsala, Gotemburgo y Malmö |
+
+**Crimen organizado en Europa y el Mediterráneo**
+
+Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a cada grupo, con su cifra más reciente y sus fuentes. Son zonas de influencia, no territorios cerrados: la mayoría de sus vecinos no tiene nada que ver.
+
+| | Foco | Qué muestra el mapa |
+|:-:|---|---|
+| 🔴 | **Lyon** (crímenes) | Les Minguettes, Vaulx-en-Velin, Décines, Villeurbanne y los barrios del 7.º, el 8.º y el 9.º |
+| 🔴 | **Grenoble** (crímenes) | Mistral, La Villeneuve, el Village Olympique y Échirolles |
+| 🟠 | **Marsella** (crímenes) | Las cités de los distritos del norte |
+| 🟠 | **Nîmes, Alès y Aviñón** (crímenes) | Pissevin, Valdegour, Mas de Mingue, Chemin-Bas d'Avignon, Alès y Monclar |
+| 🟠 | **Barcelona** (crímenes) | El puerto, el aeropuerto, el Poblenou, La Marina, La Mina, Sant Roc y Ciutat Vella |
+| 🟠 | **Valencia y la Costa Blanca** (crímenes) | El puerto, Natzaret, Velluters, Sagunto, Carlet, Torrevieja y Orihuela Costa |
+| 🟠 | **Sur de España** (crímenes) | Costa del Sol, Campo de Gibraltar, Guadalquivir, Barbate y la costa de Huelva |
+| 🟠 | **Nápoles** (crímenes) | Barrios del norte, el este y el centro, y municipios de la provincia |
+| 🟠 | **Roma** (crímenes) | Tuscolano, Centocelle, Tor Bella Monaca, San Basilio, Ostia y Romanina |
+| 🟠 | **Bari** (crímenes) | Bari Vecchia, Libertà, San Paolo, Carrassi, Carbonara, Japigia y Bisceglie |
+| 🟠 | **Foggia y el Gargano** (crímenes) | Foggia, Monte Sant'Angelo, Manfredonia, Vieste, Apricena y Cerignola |
+| 🟠 | **Palermo** (crímenes) | Zen, Tommaso Natale, Brancaccio, Sperone, Noce y el centro histórico |
+| 🟠 | **Catania** (crímenes) | San Cristoforo, Librino, Monte Po, San Berillo y otros barrios |
 | 🟠 | **Bélgica** (crímenes) | Barrios de Bruselas, el puerto y el norte de Amberes |
 | 🟠 | **Países Bajos** (crímenes) | El puerto y el sur de Róterdam, barrios de Ámsterdam |
-| 🟠 | **Marsella** (crímenes) | Las cités de los distritos del norte |
-| 🟠 | **Nápoles** (crímenes) | Barrios del norte, el este y el centro, y municipios de la provincia |
-| 🟠 | **Sur de España** (crímenes) | Costa del Sol, Campo de Gibraltar, Guadalquivir, Barbate y la costa de Huelva |
+| 🟠 | **Suecia** (crímenes) | Barrios de Estocolmo, Södertälje, Uppsala, Gotemburgo y Malmö |
+| 🟠 | **Copenhague** (crímenes) | Nørrebro, Amager, Nordvest, Christiania, Tingbjerg y Østerbro |
+| 🟠 | **Estambul** (crímenes) | Yenibosna, Esenyurt, Bağcılar, Küçükçekmece y Kâğıthane |
+| 🟠 | **Rif** (crímenes) | Ketama, Issaguen, Bab Berred, Nador, Tánger Med y el Tarajal de Ceuta |
+| 🟡 | **Calabria** (crímenes) | San Luca, Platì, Africo, Siderno, Gioia Tauro, Rosarno, Reggio, Vibo y Crotone |
+| 🟡 | **Galicia** (crímenes) | A Guarda, Ribeira, A Pobra do Caramiñal, Muxía, Vilanova de Arousa y el puerto de Vigo |
 | 🟡 | **Balcanes** (crímenes) | Kotor, Budva, Cetinje y Podgorica |
+| 🟡 | **Albania** (crímenes) | Durrës, Elbasan y Vlorë |
+| 🟡 | **Atenas** (crímenes) | Zefyri, Ano Liosia, el puerto del Pireo, Agia Varvara y Patisia |
 | 🟡 | **Berlín** (crímenes) | Neukölln y Kreuzberg |
+| 🟡 | **Renania** (crímenes) | Colonia, Hürth, Engelskirchen, Duisburgo y Essen |
 | 🟡 | **Dublín** (crímenes) | El centro, el oeste y el norte de Dublín, y Drogheda |
+| 🟡 | **Londres y Liverpool** (crímenes) | Hackney, Newham, Kirkdale, Kirkby y Litherland |
+| 🟡 | **Oslo** (crímenes) | Grønland, Tøyen, Mortensrud, Holmlia, Furuset, Vestli y Økern |
 
 **África, Asia y América**
 

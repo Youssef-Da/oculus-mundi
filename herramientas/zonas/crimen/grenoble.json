@@ -1,0 +1,140 @@
+{
+ "id": "grenoble",
+ "nombre": "Narcotráfico en Grenoble",
+ "nuevo": true,
+ "paises": [
+  "Francia"
+ ],
+ "centro": [
+  5.72,
+  45.167
+ ],
+ "encuadre": [
+  5.685,
+  45.14,
+  5.76,
+  45.19
+ ],
+ "region": "europa",
+ "intensidad": "alta",
+ "terminos": "(Grenoble OR Échirolles OR Echirolles) (narcotrafic OR fusillade OR \"point de deal\" OR shooting OR tiroteo)",
+ "resumen": "Grenoble y su periferia sur viven una guerra de territorios entre redes de tráfico de los grandes barrios: diez hombres murieron tiroteados entre diciembre de 2025 y mayo de 2026, cinco en Grenoble y cuatro en Échirolles, y el fiscal habla de «guerras de territorios exacerbadas» en las que ya «se dispara para matar». El asesinato de un menor en Échirolles el 24 de mayo fue seguido dos días después de una represalia en Mistral. En julio de 2026 una operación con el RAID en siete barrios de Grenoble y Échirolles acabó con cerca de un centenar de detenidos. La prensa no atribuye estos hechos a grupos con nombre público.",
+ "facciones": [
+  {
+   "id": "red-mistral",
+   "nombre": "Red del punto de venta de Mistral",
+   "color": "#e76f51"
+  },
+  {
+   "id": "red-villeneuve",
+   "nombre": "Red de La Villeneuve",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "redes-locales",
+   "nombre": "Otras redes locales (sin nombre público)",
+   "color": "#e9c46a"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "mistral",
+   "nombre": "Cité Mistral (Grenoble)",
+   "faccion": "red-mistral",
+   "estado": "disputada",
+   "geometria": "punto: 45.1722,5.7046,0.35",
+   "cifra": "1 muerto y 3 heridos (26 may 2026)",
+   "texto": "La avenida Rhin-et-Danube es un punto de venta activo conocido por la policía. El 26 de mayo de 2026 unos tiradores dispararon contra un grupo y mataron a un hombre de 33 años; el fiscal lo consideró una represalia «evidente» por el asesinato de un menor en Échirolles dos días antes.",
+   "fuentes": [
+    {
+     "titulo": "AFP/France 24: Dix morts en six mois, Grenoble et sa banlieue vivent des « guerres de territoires exacerbées » (27 may 2026)",
+     "url": "https://www.france24.com/fr/info-en-continu/20260527-dix-morts-en-six-mois-grenoble-et-sa-banlieue-vivent-des-guerres-de-territoires-exacerb%C3%A9es"
+    },
+    {
+     "titulo": "Revue Conflits/AFP: Dix morts en six mois, Grenoble et sa banlieue au cœur des guerres de territoire du narcotrafic (27 may 2026)",
+     "url": "https://www.revueconflits.com/dix-morts-en-six-mois-grenoble-et-sa-banlieue-au-coeur-des-guerres-de-territoire-du-narcotrafic/"
+    }
+   ]
+  },
+  {
+   "id": "villeneuve",
+   "nombre": "La Villeneuve (Arlequin, Grenoble)",
+   "faccion": "red-villeneuve",
+   "estado": "control",
+   "geometria": "osm: Villeneuve, Grenoble",
+   "cifra": "8 detenidos de la red del barrio (jul 2026)",
+   "texto": "Uno de los barrios más expuestos al tráfico de la ciudad. En la operación de julio de 2026 la policía detuvo a ocho presuntos miembros de una red asentada en La Villeneuve, algunos sospechosos de torturas, dentro de un despliegue de cuatro días con cerca de cien detenidos.",
+   "fuentes": [
+    {
+     "titulo": "France 3 Auvergne-Rhône-Alpes: Une opération de police de « grande envergure » à Grenoble, une centaine de personnes interpellées (10 jul 2026)",
+     "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/une-operation-de-police-de-grande-envergure-a-grenoble-une-centaine-de-personnes-liees-au-narcotrafic-interpellees-en-une-semaine-3384601.html"
+    },
+    {
+     "titulo": "Place Gre'net: Très vaste opération contre le narcotrafic à Grenoble et Échirolles (10 jul 2026)",
+     "url": "https://www.placegrenet.fr/2026/07/10/operation-de-tres-grande-envergure-contre-le-narcotrafic-une-centaine-dinterpellations-a-grenoble-et-echirolles/685548"
+    }
+   ]
+  },
+  {
+   "id": "village-olympique",
+   "nombre": "Village Olympique (Grenoble)",
+   "faccion": "redes-locales",
+   "estado": "disputada",
+   "geometria": "osm: Village Olympique, Grenoble",
+   "cifra": "12-15 heridos por una granada (12 feb 2025)",
+   "texto": "El 12 de febrero de 2025 un hombre lanzó una granada en un bar asociativo del barrio y causó al menos doce heridos. La fiscalía descartó el terrorismo y la investigación, asumida por la JIRS de Lyon, examina la pista de un conflicto ligado al narcotráfico.",
+   "fuentes": [
+    {
+     "titulo": "VOA/AFP: 15 wounded in grenade attack in French bar (feb 2025)",
+     "url": "https://www.voanews.com/a/wounded-in-grenade-attack-in-french-bar/7973924.html"
+    },
+    {
+     "titulo": "Brussels Times: At least 12 people injured after grenade explosion at café in Grenoble (feb 2025)",
+     "url": "https://brusselstimes.com/1441926/france-some-12-people-injured-after-grenade-explosion-at-cafe-in-grenoble"
+    }
+   ]
+  },
+  {
+   "id": "essarts-surieux",
+   "nombre": "Les Essarts y Surieux (Échirolles)",
+   "faccion": "redes-locales",
+   "estado": "disputada",
+   "geometria": "punto: 45.1565,5.7255,0.6",
+   "cifra": "4 de los 10 muertos de dic 2025-may 2026 fueron en Échirolles",
+   "texto": "El 24 de mayo de 2026 apareció en un coche quemado de la allée de Champagne el cuerpo de un joven con heridas de bala, probablemente un menor de 16 años; circularon vídeos de su ejecución y la fiscalía abrió una causa por asesinato en banda organizada. Échirolles registró en 2024 el doble de delitos de tráfico que en 2023.",
+   "fuentes": [
+    {
+     "titulo": "AFP/France 24: Dix morts en six mois, Grenoble et sa banlieue vivent des « guerres de territoires exacerbées » (27 may 2026)",
+     "url": "https://www.france24.com/fr/info-en-continu/20260527-dix-morts-en-six-mois-grenoble-et-sa-banlieue-vivent-des-guerres-de-territoires-exacerb%C3%A9es"
+    },
+    {
+     "titulo": "Lyon Mag: Voiture incendiée, corps brûlé, vidéos glaçantes, la victime retrouvée à Échirolles serait un mineur (may 2026)",
+     "url": "https://www.lyonmag.com/article/152186/voiture-incendiee-corps-brule-videos-glacantes-la-victime-retrouvee-a-echirolles-serait-un-mineur-originaire-du-rhone"
+    },
+    {
+     "titulo": "franceinfo: « On ne sait plus quoi faire, on est coincés », vivre au quotidien face au narcotrafic (23 nov 2025)",
+     "url": "https://www.franceinfo.fr/france/echirolles/on-ne-sait-plus-quoi-faire-on-est-coinces-vivre-au-quotidien-face-au-narcotrafic_7635347.html"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Cada zona es un barrio donde la prensa sitúa puntos de venta o hechos violentos del tráfico; Mistral y Les Essarts-Surieux se dibujan como círculos aproximados. La prensa y la fiscalía no dan nombres a las redes enfrentadas, por lo que se las identifica por su barrio; la mayoría de los vecinos son ajenos al tráfico.",
+ "fuentes_zonas": [
+  {
+   "titulo": "AFP/France 24: Dix morts en six mois, Grenoble et sa banlieue vivent des « guerres de territoires exacerbées » (27 may 2026)",
+   "url": "https://www.france24.com/fr/info-en-continu/20260527-dix-morts-en-six-mois-grenoble-et-sa-banlieue-vivent-des-guerres-de-territoires-exacerb%C3%A9es"
+  },
+  {
+   "titulo": "France 3 Auvergne-Rhône-Alpes: Une opération de police de « grande envergure » à Grenoble, une centaine de personnes interpellées (10 jul 2026)",
+   "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/une-operation-de-police-de-grande-envergure-a-grenoble-une-centaine-de-personnes-liees-au-narcotrafic-interpellees-en-une-semaine-3384601.html"
+  },
+  {
+   "titulo": "CNews: Avec dix morts en six mois, le narcotrafic gangrène Grenoble (30 may 2026)",
+   "url": "https://www.cnews.fr/faits-divers/2026-05-30/avec-dix-morts-en-six-mois-le-narcotrafic-gangrene-grenoble-1869435"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

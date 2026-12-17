@@ -1,0 +1,168 @@
+[
+ {
+  "id": "kalk",
+  "nombre": "Colonia: Kalk",
+  "cifra": "origen de la banda; 90 sospechosos en la causa",
+  "encuadre": [
+   6.984,
+   50.924,
+   7.023,
+   50.953
+  ],
+  "texto": "El ministro del Interior regional atribuye la mayor parte de los ataques a una banda de traficantes de Kalk que compró 750 kilos de cannabis en Países Bajos. Uno de sus presuntos jefes fue detenido en París en octubre de 2024 y el presunto cabecilla, de 24 años, está siendo juzgado desde diciembre de 2025 por 35 delitos, con petición de custodia de seguridad.",
+  "fuentes": [
+   {
+    "titulo": "24RHEIN/Heidelberg24: La banda de Kalk contrató a delincuentes de Países Bajos (1 dic 2024)",
+    "url": "https://www.heidelberg24.de/politik-und-wirtschaft/kalk-bande-und-mocro-mafia-koelner-gangster-engagierten-schwerkriminelle-aus-holland-zr-93439486.html"
+   },
+   {
+    "titulo": "dpa/news.de: Juicio contra el presunto cabecilla de la guerra de la droga de Colonia (6 dic 2025)",
+    "url": "https://www.news.de/panorama/859169911/koelner-drogenkrieg-prozess-gegen-mutmasslichen-drahtzieher-prozess-gericht-news-der-dpa-aktuell-zu-prozess-gericht/1/"
+   }
+  ]
+ },
+ {
+  "id": "hurth",
+  "nombre": "Hürth (almacén del cannabis)",
+  "cifra": "unos 350 kg robados (jun 2024)",
+  "encuadre": [
+   6.855,
+   50.862,
+   6.897,
+   50.892
+  ],
+  "texto": "En un almacén de Hürth la banda guardaba unos 700 kilos de cannabis; el robo de la mitad en junio de 2024 desató la guerra. Tres jóvenes neerlandeses fueron juzgados por la toma de rehenes de los vigilantes, y en julio de 2026 la policía emitió dos nuevas órdenes de prisión contra presuntos participantes en el robo.",
+  "fuentes": [
+   {
+    "titulo": "ZDFheute: El robo de cannabis que desató la «guerra de la droga» de Colonia, a juicio (8 abr 2025)",
+    "url": "https://www.zdfheute.de/panorama/kriminalitaet/prozess-drogenkrieg-koeln-cannabis-100.html"
+   },
+   {
+    "titulo": "Policía de Colonia/news.de: Nuevas órdenes de prisión por el robo de drogas en Hürth (21 jul 2026)",
+    "url": "https://www.news.de/lokales/859841434/blaulicht-news-polizeiticker-koeln-21-07-26-verstoss-gegen-das-betaeubungsmittelgesetz-heute/1/"
+   }
+  ]
+ },
+ {
+  "id": "innenstadt",
+  "nombre": "Colonia: centro (Ehrenstraße y Ringe)",
+  "cifra": "11 ataques con explosivos y disparos en la serie",
+  "encuadre": [
+   6.929,
+   50.929,
+   6.955,
+   50.948
+  ],
+  "texto": "En septiembre de 2024 estallaron artefactos ante un club del Hohenzollernring y en una tienda de moda de la Ehrenstraße, parte de una serie de once ataques ligados a la guerra. La policía cree que la banda compró a los autores, jóvenes neerlandeses, en una plataforma de internet («violencia como servicio»); un neerlandés de 19 años fue condenado por el de la Ehrenstraße.",
+  "fuentes": [
+   {
+    "titulo": "Tagesspiegel/dpa: Serie de explosiones tras un robo de droga, 23 sospechosos en prisión (23 ene 2025)",
+    "url": "https://www.tagesspiegel.de/gesellschaft/panorama/explosionsserie-nach-drogenraub-kolner-polizei-meldet-23-verdachtige-in-haft-13074793.html"
+   },
+   {
+    "titulo": "Joyn/dpa: Más de dos años de prisión por un atentado con explosivos en Colonia",
+    "url": "https://newstime.joyn.de/themen/panorama/haftstrafe-nach-sprengstoffanschlag-in-koeln-ueber-zwei-jahre-gefaengnis-45296"
+   },
+   {
+    "titulo": "Euronews: Explosión en el centro de Colonia (16 sep 2024)",
+    "url": "https://de.euronews.com/2024/09/16/explosion-in-kolner-innenstadt-ursache-noch-unklar"
+   }
+  ]
+ },
+ {
+  "id": "rodenkirchen",
+  "nombre": "Colonia: Rodenkirchen",
+  "cifra": "secuestro con torturas (verano de 2024)",
+  "encuadre": [
+   6.964,
+   50.866,
+   7.036,
+   50.903
+  ],
+  "texto": "En una vivienda de Rodenkirchen dos personas fueron retenidas y torturadas durante horas para averiguar dónde estaba la droga robada. Jóvenes neerlandeses detenidos en Ámsterdam son sospechosos de participar; en abril de 2025 empezó el juicio contra uno de los implicados.",
+  "fuentes": [
+   {
+    "titulo": "Tagesspiegel/dpa: Serie de explosiones tras un robo de droga, 23 sospechosos en prisión (23 ene 2025)",
+    "url": "https://www.tagesspiegel.de/gesellschaft/panorama/explosionsserie-nach-drogenraub-kolner-polizei-meldet-23-verdachtige-in-haft-13074793.html"
+   },
+   {
+    "titulo": "ZDFheute: El robo de cannabis que desató la «guerra de la droga» de Colonia, a juicio (8 abr 2025)",
+    "url": "https://www.zdfheute.de/panorama/kriminalitaet/prozess-drogenkrieg-koeln-cannabis-100.html"
+   }
+  ]
+ },
+ {
+  "id": "loope",
+  "nombre": "Engelskirchen-Loope",
+  "cifra": "explosión encargada, según la acusación",
+  "encuadre": [
+   7.355,
+   50.966,
+   7.38,
+   50.984
+  ],
+  "texto": "Según la acusación, el presunto jefe de la banda encargó también una explosión en Loope, una de las cinco que se le imputan en Colonia, Engelskirchen y Duisburgo. La sentencia se esperaba para mediados de 2026.",
+  "fuentes": [
+   {
+    "titulo": "Radio Berg/dpa: Juicio contra el presunto jefe de la guerra de la droga de Colonia (8 dic 2025)",
+    "url": "https://www.radioberg.de/artikel/prozess-gegen-mutmasslichen-boss-im-koelner-drogenkrieg-2516731"
+   },
+   {
+    "titulo": "dpa/news.de: Juicio contra el presunto cabecilla de la guerra de la droga de Colonia (6 dic 2025)",
+    "url": "https://www.news.de/panorama/859169911/koelner-drogenkrieg-prozess-gegen-mutmasslichen-drahtzieher-prozess-gericht-news-der-dpa-aktuell-zu-prozess-gericht/1/"
+   }
+  ]
+ },
+ {
+  "id": "marxloh",
+  "nombre": "Duisburgo: Marxloh",
+  "cifra": "tres grandes familias, según un agente local",
+  "encuadre": [
+   6.742,
+   51.492,
+   6.776,
+   51.516
+  ],
+  "texto": "Uno de los barrios más pobres de Alemania y foco de los controles contra clanes; un agente local citado por la prensa afirma que tres grandes familias se reparten el barrio. La misma fuente subraya que la mayoría de sus miembros no delinque. En noviembre de 2026 aduanas revisó 35 negocios en Duisburgo y Essen y abrió más de 60 procedimientos.",
+  "fuentes": [
+   {
+    "titulo": "Aduanas/news.de: Operación contra la criminalidad de clanes en Duisburgo y Essen (10 nov 2026)",
+    "url": "https://www.news.de/lokales/860176267/blaulicht-news-polizei-einsatz-duisburg-essen-10-11-26-festnahme-heute/1/"
+   },
+   {
+    "titulo": "24RHEIN/Leinetal24: Una policía en Marxloh: «Los miembros de clanes esperan a los agentes ante la comisaría» (mar 2024)",
+    "url": "https://www.leinetal24.de/welt/brennpunkt-viertel-clankriminalitaet-duisburg-marxloh-polizei-polizistin-zr-92910493.html"
+   },
+   {
+    "titulo": "Heidelberg24: «Justicia paralela» en Renania del Norte-Westfalia (jun 2023)",
+    "url": "https://www.heidelberg24.de/deutschland/clan-gewalt-ruhrgebiet-eskaliert-polizei-castrop-rauxel-essen-nrw-herbert-reul-grossfamilien-streit-zr-92350960.html"
+   }
+  ]
+ },
+ {
+  "id": "altendorf",
+  "nombre": "Essen: Altendorf",
+  "cifra": "reyertas de cientos de personas (2022-2023)",
+  "encuadre": [
+   6.95,
+   51.449,
+   6.993,
+   51.475
+  ],
+  "texto": "En junio de 2022 una reyerta entre dos familias extensas reunió a cientos de personas en la Helenenstraße de Altendorf, y en junio de 2023 otra pelea masiva en el centro de Essen siguió a la de Castrop-Rauxel. En noviembre de 2026 un agente de aduanas resultó herido en una operación contra clanes en la ciudad.",
+  "fuentes": [
+   {
+    "titulo": "Berliner Zeitung/dpa: Reyerta masiva con cientos de participantes en Essen (26 jun 2022)",
+    "url": "https://www.berliner-zeitung.de/article/massenschlagerei-mit-hunderten-beteiligten-in-essen-240351"
+   },
+   {
+    "titulo": "Heidelberg24: «Justicia paralela» en Renania del Norte-Westfalia (jun 2023)",
+    "url": "https://www.heidelberg24.de/deutschland/clan-gewalt-ruhrgebiet-eskaliert-polizei-castrop-rauxel-essen-nrw-herbert-reul-grossfamilien-streit-zr-92350960.html"
+   },
+   {
+    "titulo": "Aduanas/news.de: Operación contra la criminalidad de clanes en Duisburgo y Essen (10 nov 2026)",
+    "url": "https://www.news.de/lokales/860176267/blaulicht-news-polizei-einsatz-duisburg-essen-10-11-26-festnahme-heute/1/"
+   }
+  ]
+ }
+]

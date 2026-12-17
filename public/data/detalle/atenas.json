@@ -1,0 +1,104 @@
+[
+ {
+  "id": "zefyri",
+  "nombre": "Zefyri (Fyli)",
+  "cifra": "36 detenidos y 12 viviendas (nov 2026)",
+  "encuadre": [
+   23.707,
+   38.057,
+   23.728,
+   38.084
+  ],
+  "texto": "Barrio donde la policía desmanteló el 7 de noviembre de 2026 una red que vendía heroína y cocaína desde 12 viviendas de una misma calle, protegidas con muros, concertinas, cámaras y vigías permanentes; se documentaron 396 ventas. Zefyri lleva años marcado por la venta de droga y los robos de vehículos, que sufren sobre todo sus propios vecinos.",
+  "fuentes": [
+   {
+    "titulo": "iefimerida: Behind razor wire and cameras, a family drug trade thrived near Athens (12 nov 2026)",
+    "url": "https://www.iefimerida.gr/english/behind-razor-wire-and-cameras-family-drug-trade-thrived-near-athens-police-say-they-have"
+   },
+   {
+    "titulo": "Greek City Times: Greek police dismantle major drug trafficking operation (12 nov 2026)",
+    "url": "https://greekcitytimes.com/2026/11/12/greek-police-dismantle-major-drug-trafficking-operation-video/"
+   }
+  ]
+ },
+ {
+  "id": "ano-liosia",
+  "nombre": "Ano Liosia (Fyli)",
+  "cifra": "atentado frustrado contra un capo (may 2025)",
+  "encuadre": [
+   23.682,
+   38.065,
+   23.718,
+   38.095
+  ],
+  "texto": "Escenario en mayo de 2025 de una emboscada contra un conocido miembro del hampa, que salvó la vida gracias a su coche blindado; la policía la atribuye a la guerra interna de la «mafia griega», como posible represalia por un tiroteo en Chalandri en abril. La policía vinculó ese ataque a un grupo de sicarios desarticulado en diciembre de 2025 en el Ática y Creta.",
+  "fuentes": [
+   {
+    "titulo": "iefimerida: Athens mafia-style ambush tied to underworld turf war (17 may 2025)",
+    "url": "https://www.iefimerida.gr/english/athens-mafia-style-ambush-tied-underworld-turf-war"
+   },
+   {
+    "titulo": "Greek City Times: Police dismantle contract killing gang, massive weapons arsenal (15 dic 2025)",
+    "url": "https://greekcitytimes.com/2025/12/15/police-dismantle-contract-killing-gang-massive-weapons-arsenal"
+   }
+  ]
+ },
+ {
+  "id": "pireo",
+  "nombre": "Terminal de contenedores del Pireo (Perama)",
+  "cifra": "6 estibadores encarcelados (jul 2025)",
+  "encuadre": [
+   23.575,
+   37.948,
+   23.609,
+   37.966
+  ],
+  "texto": "En julio de 2025 seis trabajadores portuarios fueron encarcelados por colaborar con una red dirigida por un grupo albanés que traía cocaína en contenedores refrigerados de plátanos desde Ecuador; es la tercera investigación de este tipo desde 2023. En mayo de 2024 ya se habían incautado 210 kg en un contenedor de gambas con destino a Albania.",
+  "fuentes": [
+   {
+    "titulo": "Reuters/Yahoo: Greek port workers jailed pending trial on drug smuggling charges (25 jul 2025)",
+    "url": "https://www.yahoo.com/news/articles/greek-port-workers-jailed-pending-223536280.html"
+   },
+   {
+    "titulo": "Proto Thema: Port of Piraeus, 300 kilos of cocaine found in a container of shrimps (23 may 2024)",
+    "url": "https://en.protothema.gr/2024/05/23/breaking-port-of-piraeus-300-kilos-of-cocaine-found-in-a-container-of-shrimps"
+   }
+  ]
+ },
+ {
+  "id": "agia-varvara",
+  "nombre": "Viviendas obreras de Agia Varvara",
+  "cifra": "redada de la unidad de crimen organizado (may 2025)",
+  "encuadre": [
+   23.643,
+   37.979,
+   23.672,
+   38.003
+  ],
+  "texto": "La unidad de crimen organizado, con fuerzas especiales, registró en mayo de 2025 varias viviendas del conjunto de viviendas obreras por información sobre una gran red de venta de droga que, según la policía, usaba el barrio como cobertura; hubo al menos diez detenidos.",
+  "fuentes": [
+   {
+    "titulo": "Proto Thema: Operation by the organized crime unit for drugs in the workers' housing of Agia Varvara (16 may 2025)",
+    "url": "https://en.protothema.gr/2025/05/16/operation-by-the-organized-crime-unit-for-drugs-in-the-workers-housing-of-agia-varvara/"
+   }
+  ]
+ },
+ {
+  "id": "ano-patisia",
+  "nombre": "Ano Patisia y Nea Filadelfia",
+  "cifra": "12 detenidos, 6 de ellos menores (dic 2025)",
+  "encuadre": [
+   23.722,
+   38.011,
+   23.75,
+   38.035
+  ],
+  "texto": "Red jerarquizada de jóvenes que vendía cannabis y cocaína a menores en torno a colegios de Nea Filadelfia, Nea Chalkidona y Ano Patisia, con un parque de Patisia como punto de encuentro; castigaba a sus miembros con multas y palizas difundidas en redes sociales. La policía identificó al menos 263 ventas.",
+  "fuentes": [
+   {
+    "titulo": "Proto Thema: Organized drug ring in Attica involved minors (22 dic 2025)",
+    "url": "https://en.protothema.gr/2025/12/22/organized-drug-ring-in-attica-involved-minors-kitsos-meeting-spot-social-media-humiliations-threats-and-recorded-conversations-reveal-operation"
+   }
+  ]
+ }
+]

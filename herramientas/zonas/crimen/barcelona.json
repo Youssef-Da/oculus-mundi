@@ -1,0 +1,213 @@
+{
+ "id": "barcelona",
+ "nombre": "Narcotráfico en Barcelona",
+ "nuevo": true,
+ "paises": [
+  "España"
+ ],
+ "centro": [
+  2.149,
+  41.362
+ ],
+ "encuadre": [
+  2.045,
+  41.264,
+  2.253,
+  41.459
+ ],
+ "region": "europa",
+ "intensidad": "media",
+ "terminos": "(Barcelona OR Badalona OR \"Sant Adrià\" OR \"La Mina\" OR Raval OR \"El Prat\") (tiroteo OR tiroteig OR narcopiso OR narcopís OR narcotráfico OR cocaína OR shooting OR drugs)",
+ "resumen": "Barcelona cerró el primer semestre de 2026 con nueve homicidios, cuatro de ellos a tiros y tres ligados al crimen organizado, en buena parte por la guerra entre los clanes montenegrinos Kavač y Škaljari, que ha llevado sicarios al Poblenou, a la calle Balmes y a la Zona Franca. En diciembre de 2026 la policía desarticuló cinco redes que sacaban cocaína del puerto con ayuda de estibadores (52 detenidos, unos 5.000 kilos). En el Besòs, clanes familiares se disputan a tiros el tráfico de marihuana en La Mina y Sant Roc, y en Ciutat Vella siguen reabriéndose narcopisos.",
+ "facciones": [
+  {
+   "id": "balcanicos",
+   "nombre": "Clanes montenegrinos (Kavač y Škaljari)",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "redes-puerto",
+   "nombre": "Redes de cocaína del puerto y el aeropuerto",
+   "color": "#d4a017"
+  },
+  {
+   "id": "clanes-besos",
+   "nombre": "Clanes familiares del Besòs (marihuana)",
+   "color": "#c0485a"
+  },
+  {
+   "id": "narcopisos",
+   "nombre": "Redes de narcopisos de Ciutat Vella",
+   "color": "#2e8b57"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "port-barcelona",
+   "nombre": "Puerto de Barcelona (terminales de contenedores)",
+   "faccion": "redes-puerto",
+   "estado": "control",
+   "geometria": "osm: Port de Barcelona",
+   "cifra": "52 detenidos y unos 5.000 kg de cocaína (dic. 2026)",
+   "texto": "En diciembre de 2026 Policía y Vigilancia Aduanera desarticularon cinco redes de origen español, albanés y sudamericano que compartían logística para sacar cocaína oculta en contenedores; dos de ellas contaban con estibadores, transportistas del puerto y «ninjas» que abrían los contenedores. La investigación nació del asesinato en Montgat, en noviembre de 2024, de un exestibador que había perdido un cargamento de 2.598 kilos. En abril de 2026 ya había caído otra red (operación Padaguan) con 1.254 kilos.",
+   "fuentes": [
+    {
+     "titulo": "Catalan News: 52 detenidos al desarticular cinco redes que controlaban el narcotráfico en el puerto de Barcelona (11 dic 2026)",
+     "url": "https://www.catalannews.com/society-science/item/52-arrests-as-five-criminal-networks-controlling-drug-trafficking-at-barcelona-port-dismantled"
+    },
+    {
+     "titulo": "Ara: Golpe al puerto de Barcelona: diversos detenidos del operativo antidroga son estibadores (dic 2026)",
+     "url": "https://es.ara.cat/sociedad/sucesos/golpe-puerto-barcelona-diversos-detenidos-operativo-antidroga-son-estibadores_1_5931689.html"
+    },
+    {
+     "titulo": "Agencia Tributaria: Desmantelada en Barcelona una organización criminal que introducía cocaína por vía marítima (17 abr 2026)",
+     "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/notas-prensa/notas-prensa/2026/abril/17/desmantelada-barcelona-organizacion-criminal-que-maritima.html"
+    }
+   ]
+  },
+  {
+   "id": "aeropuerto-el-prat",
+   "nombre": "Aeropuerto de Barcelona-El Prat",
+   "faccion": "redes-puerto",
+   "estado": "control",
+   "geometria": "punto: 41.2974,2.0833,1.5",
+   "cifra": "162 kg de cocaína en tres maletas",
+   "texto": "Tres trabajadores de handling con más de diez años de antigüedad sacaban maletas con cocaína llegadas de Brasil sin pasar los controles, a cambio de 3.000 a 10.000 euros por envío. La Policía Nacional detuvo en abril de 2026 al empresario del Baix Llobregat que coordinaba la red; hubo cinco detenidos en total, uno de ellos en Brasil.",
+   "fuentes": [
+    {
+     "titulo": "Ara: 3.000 euros por sacar cocaína desde el aeropuerto del Prat (17 abr 2026)",
+     "url": "https://es.ara.cat/sociedad/detenidos-tres-trabajadores-aeropuerto-prat-colaboraban-entrada-cocaina-brasil_1_5709948.html"
+    }
+   ]
+  },
+  {
+   "id": "poblenou",
+   "nombre": "El Poblenou: passeig del Taulat",
+   "faccion": "balcanicos",
+   "estado": "disputada",
+   "geometria": "osm: el Poblenou, Barcelona",
+   "cifra": "1 asesinado (abr. 2026)",
+   "texto": "El 14 de abril de 2026 dos sicarios dispararon por la espalda en la terraza de una cafetería del passeig del Taulat a un hombre vinculado al clan Škaljari, que murió días después. Los Mossos lo investigan como un episodio de la guerra entre los clanes montenegrinos de Kotor, que según la prensa suma al menos cinco muertos en Barcelona y su área desde el verano de 2025.",
+   "fuentes": [
+    {
+     "titulo": "Ara: El tiroteo de Sant Martí, vinculado a la guerra de clanes de Montenegro (abr 2026)",
+     "url": "https://es.ara.cat/sociedad/sucesos/tiroteo-sant-marti-vinculado-guerra-clanes-montenegro_1_5708617.html"
+    },
+    {
+     "titulo": "El Debate: Tiroteo a plena luz del día en Barcelona, nuevo capítulo de la guerra entre clanes (15 abr 2026)",
+     "url": "https://www.eldebate.com/espana/cataluna/barcelona/20260415/tiroteo-plena-luz-dia-barcelona-nuevo-capitulo-sangrienta-guerra-entre-clanes-serbios_407059.html"
+    },
+    {
+     "titulo": "VilaWeb: La guerra dels clans de Kotor: què hi ha darrere els assassinats de la màfia a Barcelona? (2026)",
+     "url": "https://www.vilaweb.cat/noticies/guerra-clans-koto-assassinats-mafia-barcelona/"
+    }
+   ]
+  },
+  {
+   "id": "marina-zona-franca",
+   "nombre": "La Marina y la Zona Franca (Sants-Montjuïc)",
+   "faccion": "balcanicos",
+   "estado": "disputada",
+   "geometria": "osm: la Marina de Port, Barcelona",
+   "cifra": "2 muertos a tiros en 23 días (mayo-jun. 2026)",
+   "texto": "En la calle de la Mineria murieron a tiros dos hombres el 16 de mayo y el 7 de junio de 2026; la Policía no vincula los dos casos y el segundo se investiga como una venganza entre mafias de la droga de Europa del Este. Fue el tercer episodio armado en el barrio en un mes; tres días después otro hombre fue asesinado en la calle Balmes.",
+   "fuentes": [
+    {
+     "titulo": "Ara: Los Mossos desvinculan los dos últimos tiroteos mortales de la Zona Franca (8 jun 2026)",
+     "url": "https://es.ara.cat/sociedad/sucesos/mossos-desvinculan-ultimos-tiroteos-mortales-zona-franca_1_5762400.html"
+    },
+    {
+     "titulo": "El Español: La guerra balcánica por la cocaína convierte Barcelona en su nuevo campo de batalla (13 jun 2026)",
+     "url": "https://www.elespanol.com/malaga/20260613/guerra-balcanica-cocaina-convierte-barcelona-nuevo-campo-batalla-mira-costa-sol-dl/1003744284521_0.html"
+    }
+   ]
+  },
+  {
+   "id": "la-mina",
+   "nombre": "La Mina (Sant Adrià de Besòs)",
+   "faccion": "clanes-besos",
+   "estado": "disputada",
+   "geometria": "osm: La Mina, Sant Adrià de Besòs",
+   "cifra": "6 armas incautadas tras el tiroteo de mayo de 2026",
+   "texto": "Dos clanes familiares, Los Cascabeles y los García Cortés según la policía, se disputan el control del barrio y del tráfico de marihuana: en enero de 2025 se dispararon hasta 150 balas en cinco minutos. El 12 de mayo de 2026 hubo otro tiroteo sin heridos, por el que los Mossos detuvieron a tres personas en julio en varios municipios.",
+   "fuentes": [
+    {
+     "titulo": "Ara: Hasta 150 disparos en cinco minutos en un tiroteo por el control de la Mina (8 ene 2025)",
+     "url": "https://es.ara.cat/sociedad/sucesos/150-disparos-minutos-tiroteo-control-mina_1_5249640.html"
+    },
+    {
+     "titulo": "Ara: Macrodispositivo de 350 mossos en la Mina vinculado al tiroteo de enero (mar 2025)",
+     "url": "https://es.ara.cat/sociedad/sucesos/macrodispositivo-350-mossos-mina-vinculado-tiroteo-enero_1_5318029.html"
+    },
+    {
+     "titulo": "Ara: Tres detenidos y seis armas incautadas por el tiroteo de mayo en la Mina (14 jul 2026)",
+     "url": "https://en.ara.cat/society/three-arrested-and-six-firearms-seized-in-mossos-operation-for-shooting-in-mina-in-may_25_5798360.html"
+    }
+   ]
+  },
+  {
+   "id": "sant-roc",
+   "nombre": "Sant Roc (Badalona)",
+   "faccion": "clanes-besos",
+   "estado": "disputada",
+   "geometria": "punto: 41.4347,2.2243,0.5",
+   "cifra": "8 disparos y una niña herida (31 mayo 2026)",
+   "texto": "El 31 de mayo de 2026 al menos ocho disparos en Sant Roc hirieron de rebote a una niña de diez años. Los Mossos apuntan a dos clanes familiares que se conocen y compiten por el territorio, sobre todo en el tráfico de marihuana, con un tiroteo relacionado en Tordera.",
+   "fuentes": [
+    {
+     "titulo": "Ara: El tiroteo de Badalona con una menor herida apunta a un conflicto de drogas entre clanes (1 jun 2026)",
+     "url": "https://es.ara.cat/sociedad/sucesos/tiroteo-badalona-menor-herida-apunta-conflicto-drogas-clanes_1_5754693.html"
+    }
+   ]
+  },
+  {
+   "id": "raval",
+   "nombre": "El Raval (Ciutat Vella)",
+   "faccion": "narcopisos",
+   "estado": "control",
+   "geometria": "osm: El Raval, Barcelona",
+   "cifra": "narcopiso de Vistalegre desmantelado (ene. 2026)",
+   "texto": "Zona de influencia de las redes que abren narcopisos y ponen a personas de confianza al frente de cada local. En enero de 2026 Mossos y Guardia Urbana cerraron uno en la calle Vistalegre, junto a la Rambla del Raval, con crack, cocaína y heroína; la misma red ya había perdido otro en la calle Rauric. Los vecinos denuncian un repunte de los narcopisos desde 2025.",
+   "fuentes": [
+    {
+     "titulo": "Ara: La Reina del Raval y el narcopís donde se podía pasar la noche (16 ene 2026)",
+     "url": "https://es.ara.cat/sociedad/sucesos/reina-raval-narcopis-podia-pasar-noche-golpe-policial-venta-drogas_1_5619346.html"
+    },
+    {
+     "titulo": "El Debate: Vecinos del Raval, impotentes ante el auge de los narcopisos (13 oct 2025)",
+     "url": "https://www.eldebate.com/espana/cataluna/barcelona/20251013/vecinos-raval-impotentes-ante-auge-narcopisos-alcalde-dado-perdido-barrio_343493.html"
+    }
+   ]
+  },
+  {
+   "id": "gotic",
+   "nombre": "Barri Gòtic: plaza de la Vila de Madrid",
+   "faccion": "narcopisos",
+   "estado": "control",
+   "geometria": "punto: 41.3847,2.1730,0.15",
+   "cifra": "15 consumidores identificados (ene. 2026)",
+   "texto": "En la esquina de la plaza de la Vila de Madrid con la calle Bot funcionaba en enero de 2026 un narcopiso reabierto, donde la policía identificó a quince consumidores y detuvo a dos personas en la misma operación que el de Vistalegre.",
+   "fuentes": [
+    {
+     "titulo": "Ara: La Reina del Raval y el narcopís donde se podía pasar la noche (16 ene 2026)",
+     "url": "https://es.ara.cat/sociedad/sucesos/reina-raval-narcopis-podia-pasar-noche-golpe-policial-venta-drogas_1_5619346.html"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Barrios y recintos donde la prensa sitúa en 2025-2026 un punto de venta, una red o un tiroteo atribuido a un grupo; La Mina, el Raval, el Poblenou y la Marina son los barrios administrativos enteros, y Sant Roc, el aeropuerto y la Vila de Madrid son círculos aproximados. Los clanes balcánicos no controlan territorio: sus zonas marcan dónde se han producido los ataques.",
+ "fuentes_zonas": [
+  {
+   "titulo": "El Debate: Barcelona reduce la delincuencia un 11,2 %, pero los homicidios se disparan por el crimen organizado (20 jul 2026)",
+   "url": "https://www.eldebate.com/espana/cataluna/20260720/barcelona-reduce-delincuencia-112-homicidios-disparan-crimen-organizado_441576.html"
+  },
+  {
+   "titulo": "Moncloa.com: Cataluña suma 24 tiroteos en 2026 (22 may 2026)",
+   "url": "https://www.moncloa.com/2026/05/22/tiroteos-catalunya-2026-24-incidentes-3378919/"
+  },
+  {
+   "titulo": "Ara: Cataluña registra seis muertos a tiros en tres meses (jun 2026)",
+   "url": "https://es.ara.cat/sociedad/sucesos/cataluna-registra-seis-muertos-tiros-tres-meses_1_5765184.html"
+  }
+ ]
+}

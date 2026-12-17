@@ -1,0 +1,179 @@
+{
+ "id": "copenhague",
+ "nombre": "Bandas en Copenhague",
+ "nuevo": true,
+ "paises": [
+  "Dinamarca"
+ ],
+ "centro": [
+  12.55,
+  55.69
+ ],
+ "encuadre": [
+  12.44,
+  55.62,
+  12.65,
+  55.76
+ ],
+ "region": "europa",
+ "intensidad": "media",
+ "terminos": "(Copenhagen OR Copenhague OR København OR Nørrebro OR Christiania OR Amager) (bande OR skud OR skyderi OR LTF OR gang OR shooting OR tiroteo)",
+ "resumen": "El conflicto entre la banda prohibida Loyal to Familia (LTF) y la red NNV (Nørrebro-Nordvest), con lazos en Suecia, llenó Nørrebro y Amager de tiroteos en 2024, en parte ejecutados por jóvenes suecos contratados; en 2026 nueve hombres de NNV fueron condenados a unos 100 años de prisión en total por tres intentos de asesinato contra miembros de LTF. Christiania cerró Pusher Street en abril de 2024 tras la guerra entre Hells Angels y LTF por el hachís, y en julio de 2025 un asesinato en Tingbjerg atribuido al entorno de bandas acabó con nueve detenidos. En octubre de 2025 un tribunal de Helsingør disolvió Bandidos MC en Dinamarca, una sentencia recurrida.",
+ "facciones": [
+  {
+   "id": "ltf",
+   "nombre": "Loyal to Familia (LTF, disuelta en 2021)",
+   "color": "#c0392b"
+  },
+  {
+   "id": "nnv",
+   "nombre": "NNV (Nørrebro-Nordvest)",
+   "color": "#e67e22"
+  },
+  {
+   "id": "hells-angels",
+   "nombre": "Hells Angels",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "otras",
+   "nombre": "Otras redes del entorno de bandas",
+   "color": "#16a085"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "blagards-plads",
+   "nombre": "Blågårds Plads (Nørrebro)",
+   "faccion": "ltf",
+   "estado": "disputada",
+   "geometria": "punto: 55.6863,12.5568,0.45",
+   "cifra": "descrita como bastión de LTF",
+   "texto": "Según el caso que juzga la fiscalía, la plaza es el bastión de LTF, banda disuelta por el Tribunal Supremo en 2021 que sigue operando. En el verano de 2024 se dispararon tiros allí contra un objetivo vinculado a LTF por encargo de la red rival; en agosto de 2024 un hombre de 43 años murió de un disparo en la cercana Hans Tavsens Gade y una transeúnte resultó herida.",
+   "fuentes": [
+    {
+     "titulo": "DR: Acusado un sueco de 16 años de ofrecer medio millón por asesinatos y explosiones contra miembros de LTF (8 ago 2025)",
+     "url": "https://www.dr.dk/nyheder/seneste/sigtelse-16-aarig-lovede-en-halv-million-drab-og-eksplosioner-mod-ltfere"
+    },
+    {
+     "titulo": "DR: Un robo de droga pudo ser el detonante del sangriento conflicto de bandas (17 ago 2024)",
+     "url": "https://www.dr.dk/nyheder/indland/narkotyveri-kan-have-vaeret-startskuddet-til-blodig-bandekonflikt"
+    }
+   ]
+  },
+  {
+   "id": "holmbladsgade",
+   "nombre": "Holmbladsgade (Amager)",
+   "faccion": "ltf",
+   "estado": "disputada",
+   "geometria": "punto: 55.6643,12.6026,0.45",
+   "cifra": "unos 100 años de prisión para 9 condenados (jul 2026)",
+   "texto": "Calle conocida como lugar de reunión de personas ligadas a LTF. En julio de 2024 se planeó aquí, con pistoleros suecos, el primero de tres intentos de asesinato contra miembros de LTF; en julio de 2026 nueve hombres de NNV fueron condenados y varios tienen prohibido durante diez años acudir a la zona. En septiembre de 2025 un joven de 22 años vinculado a LTF fue herido de bala en un patio de la calle.",
+   "fuentes": [
+    {
+     "titulo": "Ritzau/Se og Hør: Nueve hombres de NNV condenados por varios intentos de asesinato en el conflicto con LTF (3 jul 2026)",
+     "url": "https://www.seoghoer.dk/krimi/ni-maend-fra-nnv-doemt-flere-drabsforsoeg-i-konflikt-mod-ltf"
+    },
+    {
+     "titulo": "TV 2: Herido grave en un tiroteo en Amager (22 sep 2025)",
+     "url": "https://nyheder.tv2.dk/live/krimi/2025-09-22-person-alvorligt-tilskadekommen-efter-skyderi-paa-amager"
+    }
+   ]
+  },
+  {
+   "id": "nordvest",
+   "nombre": "Nordvest (Bispebjerg)",
+   "faccion": "nnv",
+   "estado": "control",
+   "geometria": "punto: 55.7050,12.5330,1.1",
+   "cifra": "origen de la red NNV",
+   "texto": "Zona de influencia de NNV, red que toma su nombre de Nørrebro y Nordvest, mayoritariamente danesa y con estrechos lazos con delincuentes suecos, según DR. Sus miembros condenados en 2026 por el conflicto con LTF recibieron prohibiciones de residencia de diez años en Nørrebro, Nordvest y Holmbladsgade, señal de que la justicia los sitúa en estos barrios.",
+   "fuentes": [
+    {
+     "titulo": "Ritzau/Se og Hør: Nueve hombres de NNV condenados por varios intentos de asesinato en el conflicto con LTF (3 jul 2026)",
+     "url": "https://www.seoghoer.dk/krimi/ni-maend-fra-nnv-doemt-flere-drabsforsoeg-i-konflikt-mod-ltf"
+    },
+    {
+     "titulo": "DR: Un robo de droga pudo ser el detonante del sangriento conflicto de bandas (17 ago 2024)",
+     "url": "https://www.dr.dk/nyheder/indland/narkotyveri-kan-have-vaeret-startskuddet-til-blodig-bandekonflikt"
+    }
+   ]
+  },
+  {
+   "id": "christiania",
+   "nombre": "Christiania (Pusher Street)",
+   "faccion": "hells-angels",
+   "estado": "disputada",
+   "geometria": "osm: Fristaden Christiania",
+   "cifra": "Pusher Street cerrada el 6 de abril de 2024",
+   "texto": "Según la policía, el mercado de hachís de Pusher Street, valorado en millones, lo controlaban Hells Angels y LTF. Tras el tiroteo de agosto de 2023 (cinco heridos de bala, uno de ellos mortalmente) en plena guerra entre ambos grupos, los vecinos levantaron la calle en abril de 2024. Un año después la policía mantenía presencia diaria y el ministro de Justicia admitía que el comercio no ha desaparecido, sino que se ha trasladado a redes sociales y al reparto a domicilio.",
+   "fuentes": [
+    {
+     "titulo": "AP/Boston Globe: Christiania quiere reconstruirse sin su mercado ilegal de hachís (6 abr 2024)",
+     "url": "https://www.bostonglobe.com/2024/04/06/world/christiania-copenhagens-hippie-oasis-wants-rebuild-without-its-illegal-hashish-market/"
+    },
+    {
+     "titulo": "TV 2 Kosmopol: Casi un año después del cierre de Pusher Street: «Ya no mandan los criminales» (2025)",
+     "url": "https://www.tv2kosmopol.dk/koebenhavn/det-er-ikke-laengere-de-kriminelle-der-bestemmer"
+    },
+    {
+     "titulo": "TV 2 Kosmopol: Lo que se sabe del conflicto de bandas en Copenhague (sep 2023)",
+     "url": "https://www.tv2kosmopol.dk/koebenhavn/faa-overblikket-det-ved-vi-om-bandekonflikten-i-koebenhavn"
+    }
+   ]
+  },
+  {
+   "id": "tingbjerg",
+   "nombre": "Tingbjerg (Brønshøj-Husum)",
+   "faccion": "otras",
+   "estado": "disputada",
+   "geometria": "punto: 55.7180,12.4880,0.7",
+   "cifra": "1 muerto y 2 heridos (20 jul 2025), 9 detenidos",
+   "texto": "En Ruten, calle que ha vivido varios episodios violentos ligados al entorno de bandas, un hombre de 32 años murió tiroteado y otros dos resultaron heridos el 20 de julio de 2025. Tres semanas después la policía detuvo a nueve hombres, en su mayoría miembros de bandas según la policía; seis quedaron en prisión preventiva acusados de complicidad en asesinato.",
+   "fuentes": [
+    {
+     "titulo": "DR: El juez envía a prisión a seis hombres por el presunto asesinato entre bandas de Tingbjerg (8 ago 2025)",
+     "url": "https://www.dr.dk/nyheder/indland/dommer-faengsler-seks-maend-i-formodet-banderelateret-drabssag-fra-tingbjerg"
+    },
+    {
+     "titulo": "TV 2: La policía informa tras el asesinato a tiros en Tingbjerg (21 jul 2025)",
+     "url": "https://nyheder.tv2.dk/live/krimi/2025-07-21-politiet-indkalder-til-orientering-efter-skuddrab-i-tingbjerg"
+    }
+   ]
+  },
+  {
+   "id": "hans-knudsens-plads",
+   "nombre": "Hans Knudsens Plads (Østerbro)",
+   "faccion": "ltf",
+   "estado": "disputada",
+   "geometria": "punto: 55.7130,12.5608,0.3",
+   "cifra": "ataque con granada contra LTF",
+   "texto": "Una granada de mano estalló en un quiosco de la plaza, uno de los ataques encargados contra LTF en el mismo conflicto; dos hombres fueron condenados por ello en 2025 y un menor sueco está acusado de haber reclutado a los autores con promesas de al menos 500.000 coronas.",
+   "fuentes": [
+    {
+     "titulo": "DR: Acusado un sueco de 16 años de ofrecer medio millón por asesinatos y explosiones contra miembros de LTF (8 ago 2025)",
+     "url": "https://www.dr.dk/nyheder/seneste/sigtelse-16-aarig-lovede-en-halv-million-drab-og-eksplosioner-mod-ltfere"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Plazas, calles y barrios donde la justicia y la prensa danesa sitúan la base o los ataques de cada grupo; son zonas de influencia, no territorios cerrados. Los círculos marcan lugares que OpenStreetMap solo tiene como punto o línea.",
+ "fuentes_zonas": [
+  {
+   "titulo": "DR: Un robo de droga pudo ser el detonante del sangriento conflicto de bandas (17 ago 2024)",
+   "url": "https://www.dr.dk/nyheder/indland/narkotyveri-kan-have-vaeret-startskuddet-til-blodig-bandekonflikt"
+  },
+  {
+   "titulo": "Ritzau/Se og Hør: Nueve hombres de NNV condenados por varios intentos de asesinato en el conflicto con LTF (3 jul 2026)",
+   "url": "https://www.seoghoer.dk/krimi/ni-maend-fra-nnv-doemt-flere-drabsforsoeg-i-konflikt-mod-ltf"
+  },
+  {
+   "titulo": "Fiscalía danesa (Lovguiden): Bandidos MC en Dinamarca, disuelta por sentencia (28 oct 2025)",
+   "url": "https://lovguiden.dk/det-offentlige/anklagemyndigheden/2025-10-28-bandidos-mc-i-danmark-oploeses-ved-dom"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

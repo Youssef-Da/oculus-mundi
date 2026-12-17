@@ -1,0 +1,138 @@
+[
+ {
+  "id": "pissevin",
+  "nombre": "Pissevin (ZUP Sud, Nîmes)",
+  "cifra": "≈40 000 € diarios (estimación policial)",
+  "encuadre": [
+   4.325,
+   43.815,
+   4.347,
+   43.833
+  ],
+  "texto": "Principal mercado de droga de Nîmes, en manos de una red local antes autónoma que, según la prensa, resiste la presión de los dos bandos marselleses. En agosto de 2023 un niño de 10 años murió aquí por una bala perdida en esa rivalidad. Según el Ministerio del Interior, la policía hizo 47 operaciones en el barrio en el primer semestre de 2026; en junio se anunció una comisaría nueva y 16 agentes más.",
+  "fuentes": [
+   {
+    "titulo": "L'Essentiel de l'Éco: Nîmes, ville traumatisée par le narcotrafic (30 oct 2025)",
+    "url": "https://lessentieldeleco.fr/4070-nimes-drogue/"
+   },
+   {
+    "titulo": "France 3 Occitanie: « Ce n'est pas suffisant », dans ce quartier gangrené par le trafic de drogue (5 jun 2026)",
+    "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/ce-n-est-pas-suffisant-dans-ce-quartier-gangrene-par-le-trafic-de-drogue-policiers-et-habitants-se-mefient-des-annonces-de-laurent-nunez-3363586.html"
+   }
+  ]
+ },
+ {
+  "id": "valdegour",
+  "nombre": "Valdegour (ZUP Nord, Nîmes)",
+  "cifra": "6 heridos, 4 de ellos menores (27 jun 2025)",
+  "encuadre": [
+   4.318,
+   43.822,
+   4.337,
+   43.838
+  ],
+  "texto": "Sector bajo la influencia de la DZ Mafia marsellesa, aliado con el Mas de Mingue, según la prensa regional. El 27 de junio de 2025 un tirador disparó contra un grupo reunido en un punto de venta de la plaza Avogadro y causó seis heridos; dos sospechosos fueron encarcelados en julio.",
+  "fuentes": [
+   {
+    "titulo": "L'Essentiel de l'Éco: Nîmes, ville traumatisée par le narcotrafic (30 oct 2025)",
+    "url": "https://lessentieldeleco.fr/4070-nimes-drogue/"
+   },
+   {
+    "titulo": "Ouest-France: Deux suspects incarcérés après une fusillade dans le quartier de Valdegour, à Nîmes (jul 2025)",
+    "url": "https://www.ouest-france.fr/faits-divers/fusillade/deux-suspects-incarceres-apres-une-fusillade-dans-le-quartier-de-valdegour-a-nimes-3a698596-6589-11f0-8d96-1f3c0ceaabc2"
+   },
+   {
+    "titulo": "AFP/La Gazette France: Narcotrafic, Nîmes instaure un couvre-feu provisoire pour les mineurs (18 jul 2025)",
+    "url": "https://www.lagazettefrance.fr/article/narcotrafic-nimes-instaure-un-couvre-feu-provisoire-pour-les-mineurs"
+   }
+  ]
+ },
+ {
+  "id": "mas-de-mingue",
+  "nombre": "Mas de Mingue (Nîmes)",
+  "cifra": "≈10 000 € diarios (estimación policial)",
+  "encuadre": [
+   4.388,
+   43.848,
+   4.407,
+   43.865
+  ],
+  "texto": "Barrio aliado del sector de Valdegour y, como él, en la órbita de la DZ Mafia, según la prensa regional. El 10 de julio de 2025 un hombre murió tiroteado y otro resultó herido aquí, uno de los hechos que llevaron al toque de queda para menores de 16 años.",
+  "fuentes": [
+   {
+    "titulo": "L'Essentiel de l'Éco: Nîmes, ville traumatisée par le narcotrafic (30 oct 2025)",
+    "url": "https://lessentieldeleco.fr/4070-nimes-drogue/"
+   },
+   {
+    "titulo": "AFP/La Gazette France: Narcotrafic, Nîmes instaure un couvre-feu provisoire pour les mineurs (18 jul 2025)",
+    "url": "https://www.lagazettefrance.fr/article/narcotrafic-nimes-instaure-un-couvre-feu-provisoire-pour-les-mineurs"
+   }
+  ]
+ },
+ {
+  "id": "chemin-bas-avignon",
+  "nombre": "Chemin-Bas d'Avignon (Nîmes)",
+  "cifra": "≈20 000 € diarios (estimación policial)",
+  "encuadre": [
+   4.378,
+   43.836,
+   4.398,
+   43.852
+  ],
+  "texto": "Controlado por una red rival de la DZ Mafia vinculada al clan Yoda, según la prensa regional. En abril de 2026 un tribunal de Nîmes condenó a penas de hasta 12 años a un presunto sicario de la DZ Mafia y a sus cómplices por planear en 2024 el asesinato de dos miembros de la red local; en junio de 2026 tres hombres fueron encarcelados por un tiroteo con cinco heridos en el barrio en abril de 2024.",
+  "fuentes": [
+   {
+    "titulo": "L'Essentiel de l'Éco: Nîmes, ville traumatisée par le narcotrafic (30 oct 2025)",
+    "url": "https://lessentieldeleco.fr/4070-nimes-drogue/"
+   },
+   {
+    "titulo": "Objectif Gard: Au palais, DZ Mafia et vengeance avortée, l'homme de main condamné à 12 ans (abr 2026)",
+    "url": "https://www.objectifgard.com/justice/au-palais-dz-mafia-et-vengeance-avortee-lhomme-de-main-condamne-a-12-ans-162276.php"
+   },
+   {
+    "titulo": "Objectif Gard: Nîmes, une fusillade avec 5 blessés dans la rue et 3 mis en examen (jun 2026)",
+    "url": "https://www.objectifgard.com/faits-divers/nimes-une-fusillade-avec-5-blesses-dans-la-rue-et-3-mis-en-examen-164882.php"
+   }
+  ]
+ },
+ {
+  "id": "ales",
+  "nombre": "Les Prés-Saint-Jean y Les Cévennes (Alès)",
+  "cifra": "43 detenidos y 2 kaláshnikovs incautados (ene 2026)",
+  "encuadre": [
+   4.069,
+   44.122,
+   4.096,
+   44.148
+  ],
+  "texto": "Según el comisario de Alès, la DZ Mafia llegó a la ciudad en el verano de 2025 como «organización criminal exterior» con su cortejo de violencia; el primer muerto ligado al tráfico se registró en octubre de 2025 y hubo tiroteos a plena luz del día en enero de 2026. Alès cuenta con cuatro puntos de venta, concentrados en estos dos barrios.",
+  "fuentes": [
+   {
+    "titulo": "Objectif Gard: Alès, fusillades, morts, blessés et interpellations, l'ombre de la DZ Mafia (abr 2026)",
+    "url": "https://www.objectifgard.com/faits-divers/ales-fusillades-morts-blesses-et-interpellations-lombre-de-la-dz-mafia-et-la-police-qui-pilonne-le-trafic-158980.php"
+   }
+  ]
+ },
+ {
+  "id": "monclar",
+  "nombre": "Monclar (Aviñón)",
+  "cifra": "2 asesinatos y 3 tiroteos entre marzo y mayo de 2026",
+  "encuadre": [
+   4.79,
+   43.923,
+   4.81,
+   43.939
+  ],
+  "texto": "El 4 de mayo de 2026 un joven de 17 años murió tiroteado en un portal de la calle Giuseppe-Verdi, cerca de un punto de venta; era el segundo asesinato del año en el barrio tras el de un hombre de 32 años en marzo. La fiscalía investiga un ajuste de cuentas del narcotráfico; la prensa no ha atribuido estos hechos a un grupo concreto.",
+  "fuentes": [
+   {
+    "titulo": "France 3 Provence-Alpes: Tué d'une balle dans la tête, lien avec le narcotrafic... la mort d'un homme près d'un point de deal (may 2026)",
+    "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/vaucluse/avignon/tue-d-une-balle-dans-la-tete-lien-avec-le-narcotrafic-commando-recherche-ce-que-l-on-sait-de-la-mort-d-un-homme-pres-d-un-point-de-deal-3345823.html"
+   },
+   {
+    "titulo": "Le Dauphiné libéré: Jeune homme de 17 ans exécuté à Monclar (5 may 2026)",
+    "url": "https://www.ledauphine.com/faits-divers-justice/2026/05/05/jeune-homme-de-17-ans-execute-a-monclar-une-sordide-video-publiee-sur-les-reseaux-sociaux-apres-le-meurtre"
+   }
+  ]
+ }
+]

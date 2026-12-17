@@ -1,0 +1,183 @@
+{
+ "id": "palermo",
+ "nombre": "Cosa Nostra en Palermo",
+ "nuevo": true,
+ "paises": [
+  "Italia"
+ ],
+ "centro": [
+  13.345,
+  38.14
+ ],
+ "encuadre": [
+  13.24,
+  38.07,
+  13.42,
+  38.22
+ ],
+ "region": "europa",
+ "intensidad": "media",
+ "terminos": "(Palermo) (mafia OR \"Cosa Nostra\" OR mandamento OR blitz OR pizzo)",
+ "resumen": "Cosa Nostra sigue organizada en Palermo por mandamentos que cobran el «pizzo» y, sobre todo, controlan el tráfico de droga, hoy su principal fuente de ingresos según la Fiscalía. Entre diciembre de 2025 y julio de 2026 la policía golpeó los mandamentos de la Noce, Brancaccio y San Lorenzo-Tommaso Natale, donde una banda ligada a la familia del Zen atacó comercios con fusiles de asalto. En 2026 llegaron además condenas por el macrooperativo de 181 detenidos de febrero de 2025.",
+ "facciones": [
+  {
+   "id": "san-lorenzo",
+   "nombre": "Mandamento de San Lorenzo-Tommaso Natale",
+   "color": "#c0392b"
+  },
+  {
+   "id": "brancaccio",
+   "nombre": "Mandamento de Brancaccio (familias de Brancaccio y Corso dei Mille)",
+   "color": "#d4a017"
+  },
+  {
+   "id": "noce",
+   "nombre": "Mandamento de la Noce",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "porta-nuova",
+   "nombre": "Mandamento de Porta Nuova",
+   "color": "#16a085"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "zen",
+   "nombre": "Zen (San Filippo Neri)",
+   "faccion": "san-lorenzo",
+   "estado": "control",
+   "geometria": "punto: 38.1806,13.3171,0.8",
+   "cifra": "22 detenidos (13 jul 2026)",
+   "texto": "Barrio de vivienda pública donde opera uno de los grupos del mandamento de San Lorenzo-Tommaso Natale. Según los carabineros, desde noviembre de 2025 este grupo y el de la Marinella llevaron a cabo intimidaciones con kalashnikov e incendios contra comercios; el 13 de julio de 2026 la Fiscalía Antimafia ordenó la detención de 22 personas. La investigación sigue abierta por el tráfico de droga en el barrio y por armas no halladas.",
+   "fuentes": [
+    {
+     "titulo": "La Sicilia: Golpe a la «banda de los kalashnikov», los carabineros detienen a 22 personas (13 jul 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3057456/mazzata-alla-banda-dei-kalashnikov-i-carabinieri-fermano-22-persone-per-9-l-aggravante-mafiosa.html"
+    },
+    {
+     "titulo": "La Sicilia: Tras las detenciones, la cadena de mando, la droga en el Zen y las armas escondidas (14 jul 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3057897/blitz-a-palermo-il-nuovo-fronte-dellinchiesta-dopo-gli-arresti-la-catena-di-comando-della-mafia-gli-affari-di-droga-allo-zen-e-le-armi-nascoste.html"
+    },
+    {
+     "titulo": "Quotidiano di Sicilia: Intimidaciones y kalashnikov, golpe al mandamento de San Lorenzo (13 jul 2026)",
+     "url": "https://qds.it/intimidazioni-e-kalashnikov-blitz-a-palermo-colpo-al-mandamento-san-lorenzo-15-fermi/"
+    }
+   ]
+  },
+  {
+   "id": "sferracavallo-tommaso-natale",
+   "nombre": "Sferracavallo y Tommaso Natale",
+   "faccion": "san-lorenzo",
+   "estado": "control",
+   "geometria": "punto: 38.1930,13.2820,0.9",
+   "cifra": "comercios atacados con fusiles de asalto",
+   "texto": "Zona costera del mismo mandamento donde la banda golpeó locales y empresas para imponer el pizzo, entre ellos un bar y un restaurante de Sferracavallo. Las asociaciones antiextorsión destacan que varios comerciantes colaboraron con la investigación y denunciaron a sus extorsionadores.",
+   "fuentes": [
+    {
+     "titulo": "La Sicilia: Golpe a la «banda de los kalashnikov», los carabineros detienen a 22 personas (13 jul 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3057456/mazzata-alla-banda-dei-kalashnikov-i-carabinieri-fermano-22-persone-per-9-l-aggravante-mafiosa.html"
+    },
+    {
+     "titulo": "Quotidiano di Sicilia: Intimidaciones y kalashnikov, golpe al mandamento de San Lorenzo (13 jul 2026)",
+     "url": "https://qds.it/intimidazioni-e-kalashnikov-blitz-a-palermo-colpo-al-mandamento-san-lorenzo-15-fermi/"
+    }
+   ]
+  },
+  {
+   "id": "brancaccio",
+   "nombre": "Brancaccio",
+   "faccion": "brancaccio",
+   "estado": "control",
+   "geometria": "punto: 38.0930,13.3800,0.6",
+   "cifra": "32 detenidos (20 abr 2026)",
+   "texto": "Sede de la familia que da nombre al mandamento. En abril de 2026 una operación conjunta de carabineros y policía detuvo a 32 personas por asociación mafiosa, extorsión y tráfico de droga. Según la Fiscalía, la familia de Brancaccio controla el territorio al otro lado del puente de via Giafar, mientras el lado del mar corresponde a la de Corso dei Mille.",
+   "fuentes": [
+    {
+     "titulo": "La Sicilia: Extorsiones en Brancaccio y Sperone, 32 detenidos (20 abr 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3033312/estorsioni-a-brancaccio-e-sperone-scattano-32-arresti-il-blitz-sorprende-cosa-nostra.html"
+    },
+    {
+     "titulo": "La Sicilia: El puente de via Giafar, frontera entre las familias de Brancaccio y Corso dei Mille (abr 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3033424/palermo-il-maxiblitz-con-32-fermi-il-confine-del-ponte-di-via-giafar-e-la-mappa-della-mafia-tra-brancaccio-e-sperone.html"
+    }
+   ]
+  },
+  {
+   "id": "corso-dei-mille-sperone",
+   "nombre": "Corso dei Mille y Sperone",
+   "faccion": "brancaccio",
+   "estado": "control",
+   "geometria": "punto: 38.1010,13.3930,0.6",
+   "cifra": "incendios intimidatorios en marzo de 2026",
+   "texto": "La familia de Corso dei Mille, dentro del mismo mandamento, gestiona el área entre el puente de via Giafar y el mar, incluido el Sperone, donde están algunos de los principales puntos de venta de droga de la ciudad. En marzo de 2026 hubo incendios de vehículos y de maquinaria de obra y un ataque a un estanco en via Messina Marine. Según la Fiscalía, cuatro organizaciones dominan el narcotráfico en Palermo, sobre todo en este mandamento.",
+   "fuentes": [
+    {
+     "titulo": "La Sicilia: El puente de via Giafar, frontera entre las familias de Brancaccio y Corso dei Mille (abr 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3033424/palermo-il-maxiblitz-con-32-fermi-il-confine-del-ponte-di-via-giafar-e-la-mappa-della-mafia-tra-brancaccio-e-sperone.html"
+    },
+    {
+     "titulo": "La Sicilia: Macrooperación con 50 medidas contra los clanes de la Noce y Brancaccio (11 dic 2025)",
+     "url": "https://www.lasicilia.it/news/cronaca/3009366/mafia-tutti-muti-gli-arrestati-dopo-il-blitz-con-50-arresti-ecco-i-limiti-territoriali-del-clan-a-palermo.html"
+    }
+   ]
+  },
+  {
+   "id": "noce",
+   "nombre": "Noce",
+   "faccion": "noce",
+   "estado": "control",
+   "geometria": "punto: 38.1235,13.3400,0.7",
+   "cifra": "23 condenas (oct 2026)",
+   "texto": "En diciembre de 2025 la policía ejecutó 50 medidas cautelares contra los clanes de la Noce y Brancaccio, reconstruyó el ascenso de nuevos jefes en el mandamento de la Noce y seis extorsiones sin ninguna denuncia. Se incautaron 250 kilos de hachís y cuatro de cocaína y se descubrió un canal de venta por Telegram. En octubre de 2026 fueron condenados 23 acusados en juicio abreviado.",
+   "fuentes": [
+    {
+     "titulo": "La Sicilia: Macrooperación con 50 medidas contra los clanes de la Noce y Brancaccio (11 dic 2025)",
+     "url": "https://www.lasicilia.it/news/cronaca/3009366/mafia-tutti-muti-gli-arrestati-dopo-il-blitz-con-50-arresti-ecco-i-limiti-territoriali-del-clan-a-palermo.html"
+    },
+    {
+     "titulo": "La Sicilia: Mafia y droga en la Noce, 23 condenas (9 oct 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3080122/mafia-e-droga-il-blitz-che-scoperchio-la-scalata-nel-clan-della-noce-arrivano-23-condanne.html"
+    }
+   ]
+  },
+  {
+   "id": "porta-nuova-centro",
+   "nombre": "Centro histórico: Capo, Ballarò y Vucciria (Porta Nuova)",
+   "faccion": "porta-nuova",
+   "estado": "control",
+   "geometria": "punto: 38.1150,13.3590,0.8",
+   "cifra": "181 detenidos en el operativo de 2025",
+   "texto": "El mandamento de Porta Nuova cubre los barrios del centro histórico, con mercados como Ballarò y la Vucciria. Tras el macrooperativo de febrero de 2025, con 181 detenidos, en marzo de 2026 llegaron las primeras condenas, de hasta casi 15 años. La policía sigue desmantelando puntos de venta de droga, incluido el crack, entre Ballarò y la Vucciria.",
+   "fuentes": [
+    {
+     "titulo": "La Sicilia: Primeras condenas del macrooperativo de 181 detenidos en el clan de Porta Nuova (19 mar 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3025061/blitz-con-181-arresti-dodici-condanne-nel-clan-di-porta-nuova.html"
+    },
+    {
+     "titulo": "La Sicilia: Siete detenidos por venta de droga entre Ballarò y la Vucciria (feb 2026)",
+     "url": "https://www.lasicilia.it/news/cronaca/3016816/palermo-lotta-allo-spaccio-sette-arresti-tra-ballaro-e-vucciria-sequestri-di-cocaina-crack-e-contanti.html"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Los círculos marcan el núcleo de cada barrio (OpenStreetMap no tiene sus límites) y no el territorio completo de cada mandamento, que abarca también otros barrios y municipios de la provincia.",
+ "fuentes_zonas": [
+  {
+   "titulo": "La Sicilia: Macrooperación con 50 medidas contra los clanes de la Noce y Brancaccio (11 dic 2025)",
+   "url": "https://www.lasicilia.it/news/cronaca/3009366/mafia-tutti-muti-gli-arrestati-dopo-il-blitz-con-50-arresti-ecco-i-limiti-territoriali-del-clan-a-palermo.html"
+  },
+  {
+   "titulo": "La Sicilia: Golpe a la «banda de los kalashnikov», los carabineros detienen a 22 personas (13 jul 2026)",
+   "url": "https://www.lasicilia.it/news/cronaca/3057456/mazzata-alla-banda-dei-kalashnikov-i-carabinieri-fermano-22-persone-per-9-l-aggravante-mafiosa.html"
+  },
+  {
+   "titulo": "La Sicilia: El puente de via Giafar, frontera entre las familias de Brancaccio y Corso dei Mille (abr 2026)",
+   "url": "https://www.lasicilia.it/news/cronaca/3033424/palermo-il-maxiblitz-con-32-fermi-il-confine-del-ponte-di-via-giafar-e-la-mappa-della-mafia-tra-brancaccio-e-sperone.html"
+  },
+  {
+   "titulo": "La Sicilia: Primeras condenas del macrooperativo de 181 detenidos en el clan de Porta Nuova (19 mar 2026)",
+   "url": "https://www.lasicilia.it/news/cronaca/3025061/blitz-con-181-arresti-dodici-condanne-nel-clan-di-porta-nuova.html"
+  }
+ ]
+}

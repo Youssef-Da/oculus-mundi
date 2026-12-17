@@ -1,0 +1,143 @@
+{
+ "id": "estambul",
+ "nombre": "Bandas de nueva generación en Estambul",
+ "nuevo": true,
+ "paises": [
+  "Turquía"
+ ],
+ "centro": [
+  28.803,
+  41.042
+ ],
+ "encuadre": [
+  28.591,
+  40.947,
+  29.015,
+  41.137
+ ],
+ "region": "mediterraneo",
+ "intensidad": "media",
+ "terminos": "(Istanbul OR İstanbul OR Estambul OR Esenyurt OR Bağcılar OR Bahçelievler) (Daltonlar OR Daltons OR Casperlar OR çete OR \"suç örgütü\" OR gang OR mafia)",
+ "resumen": "Las llamadas bandas de «nueva generación», como Daltonlar y Casperlar, reclutan a adolescentes por redes sociales para extorsiones, tiroteos contra comercios y asesinatos por encargo, sobre todo en los distritos occidentales de Estambul. Su rivalidad ha dejado muertos dentro y fuera de Turquía y sus redes llegan a Berlín. La fiscalía ha respondido con operaciones masivas: 165 detenidos contra Daltonlar en octubre de 2025 y otros 87 en 30 provincias en octubre de 2026, y cientos de procesados de Casperlar; varios líderes siguen en el extranjero.",
+ "facciones": [
+  {
+   "id": "daltonlar",
+   "nombre": "Daltonlar (Daltons)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "casperlar",
+   "nombre": "Casperlar",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "anucurlar",
+   "nombre": "Anucurlar",
+   "color": "#8e44ad"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "yenibosna",
+   "nombre": "Yenibosna (Bahçelievler)",
+   "faccion": "daltonlar",
+   "estado": "control",
+   "geometria": "osm: Yenibosna Merkez, Bahçelievler",
+   "cifra": "origen de la banda según la acusación de 2025 (105 procesados)",
+   "texto": "La fiscalía sitúa en Yenibosna el origen de Daltonlar, escindida en marzo de 2024 del grupo de Barış Boyun y dirigida desde el extranjero por Beratcan Gökdemir. La banda mantiene pisos francos en Bahçelievler, distrito que comparte con su rival Casperlar.",
+   "fuentes": [
+    {
+     "titulo": "Milli Gazete: Daltonlar çetesinin geçmişinde neler var, örgüt nerede kuruldu (31 oct 2026)",
+     "url": "https://www.milligazete.com.tr/daltonlar-cetesinin-gecmisinde-neler-var-can-dalton-kim-orgut-nerede-kuruldu-kocaeli-baglantisi-nasil-ortaya-cikti"
+    },
+    {
+     "titulo": "Türkiye Today: How Türkiye's new-generation mafia Daltonlar lures teens with TikTok luxury life (21 ago 2025)",
+     "url": "https://www.turkiyetoday.com/nation/how-turkiyes-new-generation-mafia-daltonlar-lures-teens-with-tiktok-luxury-life-3205724"
+    }
+   ]
+  },
+  {
+   "id": "esenyurt",
+   "nombre": "Esenyurt",
+   "faccion": "daltonlar",
+   "estado": "disputada",
+   "geometria": "osm: Esenyurt",
+   "cifra": "2 ataques a comercios en oct 2026",
+   "texto": "Distrito donde Daltonlar alquila pisos francos para armar a sus reclutas antes de cada encargo y donde Casperlar también tiene «casas célula»; fue uno de los focos de las redadas de octubre de 2025. En octubre de 2026 la policía atribuyó a Casperlar y a la banda Çirkinler dos ataques armados contra negocios de Esenyurt.",
+   "fuentes": [
+    {
+     "titulo": "Türkiye Today: How Türkiye's new-generation mafia Daltonlar lures teens with TikTok luxury life (21 ago 2025)",
+     "url": "https://www.turkiyetoday.com/nation/how-turkiyes-new-generation-mafia-daltonlar-lures-teens-with-tiktok-luxury-life-3205724"
+    },
+    {
+     "titulo": "Turkish Minute: Turkish authorities arrest dozens in operation against notorious Istanbul gang (23 oct 2025)",
+     "url": "https://turkishminute.com/2025/10/23/turkish-authorities-arrest-dozens-in-operation-against-notorious-istanbul-gang/"
+    },
+    {
+     "titulo": "Evrensel: İstanbul'da Çirkinler ve Casperlar suç örgütlerine operasyon (23 oct 2026)",
+     "url": "https://www.evrensel.net/haber/6006274/istanbulda-cirkinler-ve-casperlar-suc-orgutlerine-operasyon"
+    }
+   ]
+  },
+  {
+   "id": "istoc",
+   "nombre": "Centro comercial İSTOÇ (Bağcılar)",
+   "faccion": "casperlar",
+   "estado": "disputada",
+   "geometria": "osm: İSTOÇ, Bağcılar",
+   "cifra": "116 delitos atribuidos a la banda (jul 2025)",
+   "texto": "Casperlar tiroteó comercios y negocios de la zona de İSTOÇ para cobrarles «protección» y hacerse con el control frente a Daltonlar, según la fiscalía. En julio de 2025 una operación en 231 domicilios se saldó con 70 detenidos; su líder, conocido como «Hamuş», fue arrestado en Alemania.",
+   "fuentes": [
+    {
+     "titulo": "Sabah: Başsavcılıktan suç örgütüne 231 adreste büyük operasyon, 70 şüpheli gözaltına alındı (11 jul 2025)",
+     "url": "https://sabah.com.tr/yasam/bassavciliktan-suc-orgutune-231-adreste-buyuk-operasyon-70-supheli-gozaltina-alindi-7385213"
+    }
+   ]
+  },
+  {
+   "id": "kucukcekmece",
+   "nombre": "Küçükçekmece",
+   "faccion": "casperlar",
+   "estado": "control",
+   "geometria": "osm: Küçükçekmece",
+   "cifra": "zona de influencia de Casperlar",
+   "texto": "Junto con Bahçelievler y Bağcılar, uno de los tres distritos donde la fiscalía sitúa la actividad de Casperlar: robos, tiroteos contra negocios, venta de droga y asesinatos.",
+   "fuentes": [
+    {
+     "titulo": "Sabah: Başsavcılıktan suç örgütüne 231 adreste büyük operasyon, 70 şüpheli gözaltına alındı (11 jul 2025)",
+     "url": "https://sabah.com.tr/yasam/bassavciliktan-suc-orgutune-231-adreste-buyuk-operasyon-70-supheli-gozaltina-alindi-7385213"
+    }
+   ]
+  },
+  {
+   "id": "hamidiye-kagithane",
+   "nombre": "Hamidiye (Kâğıthane)",
+   "faccion": "anucurlar",
+   "estado": "control",
+   "geometria": "osm: Hamidiye, Kağıthane",
+   "cifra": "unos 3 millones de liras en droga incautados (oct 2024)",
+   "texto": "Anucurlar opera sobre todo en Kâğıthane, donde la policía atribuye a sus miembros la muerte de un agente durante una redada en agosto de 2023. En octubre de 2024 la policía desmanteló en Hamidiye un punto de almacenamiento y venta de cannabis sintético y metanfetamina de la banda.",
+   "fuentes": [
+    {
+     "titulo": "DHA: Kağıthane'de Anucur suç örgütüne operasyon, yaklaşık 3 milyon liralık uyuşturucu ele geçirildi (16 oct 2024)",
+     "url": "https://www.dha.com.tr/gundem/kagithanede-anucur-suc-orgutune-operasyon-yaklasik-3-milyon-liralik-uyusturucu-ele-gecirildi-video-2519441"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Las bandas de Estambul no controlan barrios de forma cerrada: las zonas marcan los distritos y barrios que la fiscalía y la prensa asocian a cada grupo; Esenyurt y Küçükçekmece se dibujan enteros. Muchas acciones se cometen en otros distritos por encargo.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Turkish Minute: Turkish authorities arrest dozens in operation against notorious Istanbul gang (23 oct 2025)",
+   "url": "https://turkishminute.com/2025/10/23/turkish-authorities-arrest-dozens-in-operation-against-notorious-istanbul-gang/"
+  },
+  {
+   "titulo": "Hürriyet Daily News: Police detain 87 in Türkiye raids targeting 'Daltons' gang (27 oct 2026)",
+   "url": "https://www.hurriyetdailynews.com/police-detain-87-in-turkiye-raids-targeting-daltons-gang-228655"
+  },
+  {
+   "titulo": "Hürriyet Daily News: German TV report triggers gang operation in Istanbul (27 nov 2026)",
+   "url": "https://www.hurriyetdailynews.com/amp/german-tv-report-triggers-gang-operation-in-istanbul-229886"
+  }
+ ]
+}

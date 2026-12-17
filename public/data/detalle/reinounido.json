@@ -1,0 +1,154 @@
+[
+ {
+  "id": "holly-street",
+  "nombre": "Holly Street (Dalston, Hackney)",
+  "cifra": "4 cadenas perpetuas (ene 2025)",
+  "encuadre": [
+   -0.081,
+   51.535,
+   -0.063,
+   51.55
+  ],
+  "texto": "Cuatro condenados admitieron su vínculo con las bandas E9 y Holly Street, cuyo vídeo de drill provocaba a la rival London Fields. En enero de 2025 recibieron cadenas perpetuas de 35 a 38 años mínimos por matar a tiros a un hombre a la salida de una fiesta infantil en Walthamstow.",
+  "fuentes": [
+   {
+    "titulo": "LBC: Aspirante a rapero de drill y tres miembros de banda que «glorificaron» un asesinato, a cadena perpetua (14 ene 2025)",
+    "url": "https://www.lbc.co.uk/article/aspiring-drill-rapper-three-gang-members-glorified-murder-video-5Hjcy6w_2/"
+   }
+  ]
+ },
+ {
+  "id": "pembury",
+  "nombre": "Pembury Estate (Hackney)",
+  "cifra": "rivalidad «ojo por ojo» con London Fields",
+  "encuadre": [
+   -0.065,
+   51.546,
+   -0.051,
+   51.557
+  ],
+  "texto": "El Tribunal de Apelación describe en octubre de 2025 una rivalidad continuada de represalias entre London Fields y la banda Pembury (E9). En diciembre de 2023 un adolescente disparó ocho veces en Vine Close, dirección de la banda rival, y mató a una vecina de 42 años ajena al conflicto; fue condenado a un mínimo de 28 años.",
+  "fuentes": [
+   {
+    "titulo": "Tribunal de Apelación (Inglaterra): R v Edokpolo y Alexander, rivalidad London Fields-Pembury (24 oct 2025)",
+    "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2025/1534"
+   }
+  ]
+ },
+ {
+  "id": "london-fields",
+  "nombre": "London Fields (Hackney)",
+  "cifra": "rival de E9 y Pembury",
+  "encuadre": [
+   -0.071,
+   51.534,
+   -0.05,
+   51.55
+  ],
+  "texto": "La banda London Fields mantiene con E9 y Pembury la rivalidad más documentada de Hackney: un ataque en la estación de Hackney Central en 2023, tiroteos en diciembre de ese año y vídeos de drill con provocaciones. Las condenas llegaron en 2024 y 2025.",
+  "fuentes": [
+   {
+    "titulo": "Tribunal de Apelación (Inglaterra): R v Edokpolo y Alexander, rivalidad London Fields-Pembury (24 oct 2025)",
+    "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2025/1534"
+   },
+   {
+    "titulo": "LBC: Aspirante a rapero de drill y tres miembros de banda que «glorificaron» un asesinato, a cadena perpetua (14 ene 2025)",
+    "url": "https://www.lbc.co.uk/article/aspiring-drill-rapper-three-gang-members-glorified-murder-video-5Hjcy6w_2/"
+   }
+  ]
+ },
+ {
+  "id": "custom-house",
+  "nombre": "Custom House (Newham)",
+  "cifra": "perpetua con mínimo de 28 años (oct 2025)",
+  "encuadre": [
+   0.013,
+   51.501,
+   0.039,
+   51.519
+  ],
+  "texto": "Un miembro de la banda de Custom House fue perseguido y apuñalado en 2017 en una licorería junto a la estación, a 130 metros de su casa, en la rivalidad con la banda de Woodgrange. En octubre de 2025 el Old Bailey condenó a dos hombres de Forest Gate gracias a pruebas de ADN.",
+  "fuentes": [
+   {
+    "titulo": "LBC: Un rapero de drill y su cómplice, condenados por el asesinato de un rival en 2017 (24 oct 2025)",
+    "url": "https://www.lbc.co.uk/article/drill-rapper-jailed-murder-dna-5HjdFrR_2/"
+   }
+  ]
+ },
+ {
+  "id": "forest-gate",
+  "nombre": "Forest Gate (Newham)",
+  "cifra": "barrio de la banda de Woodgrange",
+  "encuadre": [
+   0.011,
+   51.539,
+   0.039,
+   51.56
+  ],
+  "texto": "Los dos condenados en 2025 por el asesinato de Custom House son de Forest Gate y uno admitió pertenecer a la banda de Woodgrange; el tribunal enmarcó el crimen en la violencia callejera entre las dos bandas del este de Londres.",
+  "fuentes": [
+   {
+    "titulo": "LBC: Un rapero de drill y su cómplice, condenados por el asesinato de un rival en 2017 (24 oct 2025)",
+    "url": "https://www.lbc.co.uk/article/drill-rapper-jailed-murder-dna-5HjdFrR_2/"
+   }
+  ]
+ },
+ {
+  "id": "kirkdale",
+  "nombre": "Kirkdale (Liverpool)",
+  "cifra": "4 condenados a más de 34 años (jul 2026)",
+  "encuadre": [
+   -2.996,
+   53.422,
+   -2.967,
+   53.443
+  ],
+  "texto": "Un grupo de crimen organizado disparó tres veces desde un BMW robado contra la entrada de una casa de Wulstan Street donde había dos hombres, el 26 de julio de 2025. La policía halló una Glock, un revólver y heroína y crack por valor de unas 50.000 libras escondidos junto a la casa de uno de ellos; los cuatro fueron condenados en julio de 2026.",
+  "fuentes": [
+   {
+    "titulo": "CPS: Banda de crimen organizado condenada tras disparar en una calle residencial (29 jul 2026)",
+    "url": "https://www.cps.gov.uk/mersey-cheshire/news/organised-crime-gang-jailed-after-shots-fired-residential-street"
+   }
+  ]
+ },
+ {
+  "id": "kirkby",
+  "nombre": "Kirkby (Knowsley)",
+  "cifra": "4 condenados por asesinato (2025-2026)",
+  "encuadre": [
+   -2.887,
+   53.475,
+   -2.86,
+   53.494
+  ],
+  "texto": "Un pistolero en bicicleta eléctrica, escoltado por un coche, mató a tiros a un hombre de 36 años en Quarryside Drive en julio de 2024. Tres hombres fueron condenados en febrero de 2025 y un cuarto, vecino de Kirkby, en febrero de 2026. Las bicicletas eléctricas ilegales se usaron en casi la mitad de los tiroteos de Merseyside en 2025.",
+  "fuentes": [
+   {
+    "titulo": "CPS: Cuarto hombre condenado por el tiroteo desde un vehículo en Merseyside (13 feb 2026)",
+    "url": "https://www.cps.gov.uk/node/28442"
+   },
+   {
+    "titulo": "ITV: Bicicletas eléctricas ilegales, en casi la mitad de los tiroteos de Merseyside en 2025 (29 jul 2026)",
+    "url": "https://www.itv.com/news/granada/2026-07-29/illegal-e-bikes-used-in-nearly-half-of-shootings"
+   }
+  ]
+ },
+ {
+  "id": "litherland",
+  "nombre": "Litherland (Sefton)",
+  "cifra": "4 condenados a 41 años (nov 2026)",
+  "encuadre": [
+   -3.005,
+   53.48,
+   -2.981,
+   53.496
+  ],
+  "texto": "El 23 de marzo de 2026 un tiroteo en el Pendle Estate terminó en una persecución policial hasta Aintree. En noviembre cuatro de los hombres que huyeron fueron condenados a 41 años de prisión en total.",
+  "fuentes": [
+   {
+    "titulo": "Liverpool Standard: Cuatro condenados tras la persecución policial por el tiroteo de Litherland (nov 2026)",
+    "url": "https://liverpoolstandard.co.uk/police/litherland-shooting-four-jailed-after-police-pursuit/"
+   }
+  ]
+ }
+]

@@ -68,7 +68,7 @@ for fichero in sorted((AQUI / 'crimen').glob('*.json')):
     if c is None:
         if not foco.get('nuevo'): raise SystemExit(f'{cid}: no existe en conflicts.json y no está marcado como nuevo')
         c = {'id': cid, 'nombre': foco['nombre'], 'paises': foco['paises'], 'centro': foco['centro'], 'encuadre': foco['encuadre'],
-             'intensidad': foco['intensidad'], 'region': 'europa', 'tipo': 'crimen', 'terminos': foco['terminos']}
+             'intensidad': foco['intensidad'], 'region': foco.get('region', 'europa'), 'tipo': 'crimen', 'terminos': foco['terminos']}
         conflictos.append(c)
     for clave in ('resumen', 'facciones', 'nota_zonas', 'fuentes_zonas', 'encuadre', 'centro', 'intensidad'):
         if foco.get(clave): c[clave] = foco[clave]

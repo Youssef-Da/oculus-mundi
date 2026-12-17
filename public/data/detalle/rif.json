@@ -1,0 +1,94 @@
+[
+ {
+  "id": "ketama-issaguen",
+  "nombre": "Ketama–Issaguen y Bab Berred (Al Hoceima y Chefchaouen)",
+  "cifra": "27.100 ha de cultivo ilegal en el Rif (2025)",
+  "encuadre": [
+   -5.036,
+   34.835,
+   -4.481,
+   35.071
+  ],
+  "texto": "Corazón histórico del cultivo de cannabis, en manos de miles de pequeños agricultores que venden la cosecha a intermediarios; es zona de influencia de las redes de exportación, no un territorio armado. Desde la ley de 2021 crece el cultivo legal (unas 5.800 ha en 2025), pero en Issaguen muchos campesinos siguen en el circuito ilícito porque el trámite legal es «demasiado complicado» y la resina se paga mucho más cara.",
+  "fuentes": [
+   {
+    "titulo": "Reuters/The Star: Legal cannabis blooms in Morocco but black market still beckons (29 jul 2025)",
+    "url": "https://www.thestar.com.my/news/world/2025/07/29/legal-cannabis-blooms-in-morocco-but-black-market-still-beckons"
+   },
+   {
+    "titulo": "AP/Arab News: Morocco aims to boost legal cannabis farming and tap a global boom (14 dic 2025)",
+    "url": "https://www.arabnews.pk/node/2626199/middle-east"
+   }
+  ]
+ },
+ {
+  "id": "tanger-med",
+  "nombre": "Puerto de Tánger Med",
+  "cifra": "8,2 t de chira en un solo camión (dic 2025)",
+  "encuadre": [
+   -5.533,
+   35.863,
+   -5.491,
+   35.897
+  ],
+  "texto": "Principal puerto de salida de camiones hacia Europa y punto de los mayores decomisos: más de 7 t en junio de 2025, 4,4 t ocultas entre fruta en julio y 8,196 t en barras de plástico en diciembre de 2025, todas en camiones de transporte internacional. La policía marroquí investiga en cada caso las ramificaciones nacionales e internacionales de las redes.",
+  "fuentes": [
+   {
+    "titulo": "Hespress FR: Port Tanger-Med, mise en échec d'une tentative de trafic de plus de 8,1 tonnes de chira (26 dic 2025)",
+    "url": "https://fr.hespress.com/455746-port-tanger-med-mise-en-echec-dune-tentative-de-trafic-de-plus-de-81-tonnes-de-chira.html"
+   },
+   {
+    "titulo": "Médias24: Saisie de plus de 7 tonnes de chira à Tanger Med (17 jun 2025)",
+    "url": "https://medias24.com/2025/06/17/saisie-de-plus-de-7-tonnes-de-chira-a-tanger-med/"
+   },
+   {
+    "titulo": "Médias24: Tanger Med, saisie de plus de 4 tonnes de chira (28 jul 2025)",
+    "url": "https://medias24.com/2025/07/28/tanger-med-saisie-de-plus-de-4-tonnes-de-chira/"
+   }
+  ]
+ },
+ {
+  "id": "nador-selouane",
+  "nombre": "Nador y Selouane",
+  "cifra": "15 t en un tráiler procedente de Nador",
+  "encuadre": [
+   -3.048,
+   34.982,
+   -2.878,
+   35.228
+  ],
+  "texto": "Salida oriental del hachís del Rif, por carretera y por el puerto de Nador. Entre los mayores decomisos ligados a la red desarticulada en Ceuta en marzo de 2026, la Policía Nacional cita 15 toneladas halladas en Almería en un tráiler procedente de Nador; en junio de 2026 la policía decomisó 1,28 t en una furgoneta con matrículas falsas en la zona rural de Selouane.",
+  "fuentes": [
+   {
+    "titulo": "Le360: Trafic de drogue, saisie d'1,8 tonne de chira à Nador et Souk El Arbaa du Gharb (11 jun 2026)",
+    "url": "https://fr.le360.ma/societe/trafic-de-drogue-saisie-d18-tonne-de-chira-a-nador-et-souk-el-arbaa-du-gharb_WT22FGQ2XJDQ3B5BA7F2Q7J3IU/"
+   },
+   {
+    "titulo": "RTVC/Europa Press: Localizan un narcotúnel y desarticulan una gran red de distribución de hachís (31 mar 2026)",
+    "url": "https://rtvc.es/localizan-un-narcotunel-y-desarticulan-una-gran-red-de-distribucion-de-hachis-31-marzo-2026/"
+   }
+  ]
+ },
+ {
+  "id": "tarajal",
+  "nombre": "Polígono del Tarajal (Ceuta)",
+  "cifra": "17 t intervenidas y 27 detenidos (mar 2026)",
+  "encuadre": [
+   -5.353,
+   35.866,
+   -5.336,
+   35.882
+  ],
+  "texto": "Naves junto a la valla fronteriza usadas para pasar hachís desde Marruecos por túneles. En febrero de 2025 la Guardia Civil halló un primer túnel de 50 m (operación Hades, con agentes detenidos); en marzo de 2026 la Policía Nacional descubrió otro de tres niveles y 19 m de profundidad y desarticuló la red que lo usaba, con 27 detenidos en Ceuta, Andalucía y Galicia y conexiones con narcolanchas de La Línea.",
+  "fuentes": [
+   {
+    "titulo": "RTVC/Europa Press: Localizan un narcotúnel y desarticulan una gran red de distribución de hachís (31 mar 2026)",
+    "url": "https://rtvc.es/localizan-un-narcotunel-y-desarticulan-una-gran-red-de-distribucion-de-hachis-31-marzo-2026/"
+   },
+   {
+    "titulo": "EFE/Infobae: Así se descubrió el narcotúnel de Ceuta (30 may 2025)",
+    "url": "https://www.infobae.com/espana/agencias/2025/05/30/asi-se-descubrio-el-narcotunel-de-ceuta/"
+   }
+  ]
+ }
+]

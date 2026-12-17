@@ -2,12 +2,13 @@ import type { Conflicto } from "../types";
 import { el } from "./dom";
 import { svgUI } from "./iconos";
 
-const NOMBRES_REGION: Record<Conflicto["region"], string> = {
+const NOMBRES_REGION: Record<Conflicto["region"] | "crimen", string> = {
   mediterraneo: "Mediterráneo y Oriente Medio",
   europa: "Europa",
   africa: "África",
   asia: "Asia",
   america: "América",
+  crimen: "Crimen organizado",
 };
 
 export const HORAS = [
@@ -45,16 +46,20 @@ export function renderChips(
   nodo.replaceChildren(...botones, mas);
 
   const grupos = new Map<string, Conflicto[]>();
-  for (const c of conflictos) grupos.set(c.region, [...(grupos.get(c.region) ?? []), c]);
+  // Las guerras por región y el crimen organizado aparte, al final y por orden alfabético.
+  const guerras = conflictos.filter((c) => c.tipo !== "crimen");
+  const crimen = conflictos.filter((c) => c.tipo === "crimen").sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
+  for (const c of guerras) grupos.set(c.region, [...(grupos.get(c.region) ?? []), c]);
+  if (crimen.length) grupos.set("crimen", crimen);
   menu.replaceChildren(
     ...[...grupos].map(([region, cs]) => {
       const g = el("div", "menu-grupo");
-      g.append(el("p", "menu-titulo", NOMBRES_REGION[region as Conflicto["region"]]));
+      g.append(el("p", "menu-titulo", NOMBRES_REGION[region as keyof typeof NOMBRES_REGION]));
       for (const c of cs) {
         const b = el("button", `menu-item intensidad-${c.intensidad}`);
         b.type = "button";
         b.dataset.id = c.id;
-        b.append(el("span", "menu-punto"), el("span", "", c.nombre), c.tipo === "crimen" ? el("span", "menu-etiqueta", "crimen organizado") : "");
+        b.append(el("span", "menu-punto"), el("span", "", c.nombre));
         b.addEventListener("click", () => {
           menu.hidden = true;
           mas.setAttribute("aria-expanded", "false");

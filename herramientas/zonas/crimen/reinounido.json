@@ -1,0 +1,198 @@
+{
+ "id": "reinounido",
+ "nombre": "Bandas en Londres y Liverpool",
+ "nuevo": true,
+ "paises": [
+  "Reino Unido"
+ ],
+ "centro": [
+  -1.48,
+  52.5
+ ],
+ "encuadre": [
+  -3.04,
+  51.46,
+  0.08,
+  53.53
+ ],
+ "region": "europa",
+ "intensidad": "baja",
+ "terminos": "(London OR Londres OR Liverpool OR Merseyside OR Hackney OR Newham OR Kirkby) (gang OR shooting OR \"county lines\" OR stabbing OR tiroteo)",
+ "resumen": "La violencia de bandas está en mínimos de una década: Londres registró 97 homicidios en 2025, la cifra más baja desde 2014, con ocho víctimas adolescentes, y Merseyside contó 16 tiroteos, su nivel más bajo en muchos años. Las rivalidades de barrio (E9/Pembury contra London Fields en Hackney, Custom House contra Woodgrange en Newham) siguen llegando a los tribunales, y los equipos especiales de Londres, Merseyside, West Midlands y Gran Mánchester cerraron 4.556 «county lines», redes que exportan droga a otras ciudades, entre julio de 2024 y marzo de 2026. En Liverpool, grupos armados sin nombre público protagonizaron tiroteos en Kirkdale, Kirkby y Litherland juzgados en 2026.",
+ "facciones": [
+  {
+   "id": "e9-pembury",
+   "nombre": "E9 / Pembury / Holly Street (Hackney)",
+   "color": "#c0392b"
+  },
+  {
+   "id": "london-fields",
+   "nombre": "London Fields (Hackney)",
+   "color": "#e67e22"
+  },
+  {
+   "id": "custom-house",
+   "nombre": "Custom House (Newham)",
+   "color": "#8e44ad"
+  },
+  {
+   "id": "woodgrange",
+   "nombre": "Woodgrange (Forest Gate)",
+   "color": "#16a085"
+  },
+  {
+   "id": "merseyside",
+   "nombre": "Grupos de crimen organizado de Merseyside",
+   "color": "#d4a017"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "holly-street",
+   "nombre": "Holly Street (Dalston, Hackney)",
+   "faccion": "e9-pembury",
+   "estado": "control",
+   "geometria": "punto: 51.5425,-0.0717,0.35",
+   "cifra": "4 cadenas perpetuas (ene 2025)",
+   "texto": "Cuatro condenados admitieron su vínculo con las bandas E9 y Holly Street, cuyo vídeo de drill provocaba a la rival London Fields. En enero de 2025 recibieron cadenas perpetuas de 35 a 38 años mínimos por matar a tiros a un hombre a la salida de una fiesta infantil en Walthamstow.",
+   "fuentes": [
+    {
+     "titulo": "LBC: Aspirante a rapero de drill y tres miembros de banda que «glorificaron» un asesinato, a cadena perpetua (14 ene 2025)",
+     "url": "https://www.lbc.co.uk/article/aspiring-drill-rapper-three-gang-members-glorified-murder-video-5Hjcy6w_2/"
+    }
+   ]
+  },
+  {
+   "id": "pembury",
+   "nombre": "Pembury Estate (Hackney)",
+   "faccion": "e9-pembury",
+   "estado": "disputada",
+   "geometria": "osm: Pembury Estate, Hackney",
+   "cifra": "rivalidad «ojo por ojo» con London Fields",
+   "texto": "El Tribunal de Apelación describe en octubre de 2025 una rivalidad continuada de represalias entre London Fields y la banda Pembury (E9). En diciembre de 2023 un adolescente disparó ocho veces en Vine Close, dirección de la banda rival, y mató a una vecina de 42 años ajena al conflicto; fue condenado a un mínimo de 28 años.",
+   "fuentes": [
+    {
+     "titulo": "Tribunal de Apelación (Inglaterra): R v Edokpolo y Alexander, rivalidad London Fields-Pembury (24 oct 2025)",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2025/1534"
+    }
+   ]
+  },
+  {
+   "id": "london-fields",
+   "nombre": "London Fields (Hackney)",
+   "faccion": "london-fields",
+   "estado": "disputada",
+   "geometria": "punto: 51.5420,-0.0605,0.45",
+   "cifra": "rival de E9 y Pembury",
+   "texto": "La banda London Fields mantiene con E9 y Pembury la rivalidad más documentada de Hackney: un ataque en la estación de Hackney Central en 2023, tiroteos en diciembre de ese año y vídeos de drill con provocaciones. Las condenas llegaron en 2024 y 2025.",
+   "fuentes": [
+    {
+     "titulo": "Tribunal de Apelación (Inglaterra): R v Edokpolo y Alexander, rivalidad London Fields-Pembury (24 oct 2025)",
+     "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2025/1534"
+    },
+    {
+     "titulo": "LBC: Aspirante a rapero de drill y tres miembros de banda que «glorificaron» un asesinato, a cadena perpetua (14 ene 2025)",
+     "url": "https://www.lbc.co.uk/article/aspiring-drill-rapper-three-gang-members-glorified-murder-video-5Hjcy6w_2/"
+    }
+   ]
+  },
+  {
+   "id": "custom-house",
+   "nombre": "Custom House (Newham)",
+   "faccion": "custom-house",
+   "estado": "disputada",
+   "geometria": "punto: 51.5100,0.0260,0.6",
+   "cifra": "perpetua con mínimo de 28 años (oct 2025)",
+   "texto": "Un miembro de la banda de Custom House fue perseguido y apuñalado en 2017 en una licorería junto a la estación, a 130 metros de su casa, en la rivalidad con la banda de Woodgrange. En octubre de 2025 el Old Bailey condenó a dos hombres de Forest Gate gracias a pruebas de ADN.",
+   "fuentes": [
+    {
+     "titulo": "LBC: Un rapero de drill y su cómplice, condenados por el asesinato de un rival en 2017 (24 oct 2025)",
+     "url": "https://www.lbc.co.uk/article/drill-rapper-jailed-murder-dna-5HjdFrR_2/"
+    }
+   ]
+  },
+  {
+   "id": "forest-gate",
+   "nombre": "Forest Gate (Newham)",
+   "faccion": "woodgrange",
+   "estado": "control",
+   "geometria": "punto: 51.5495,0.0249,0.7",
+   "cifra": "barrio de la banda de Woodgrange",
+   "texto": "Los dos condenados en 2025 por el asesinato de Custom House son de Forest Gate y uno admitió pertenecer a la banda de Woodgrange; el tribunal enmarcó el crimen en la violencia callejera entre las dos bandas del este de Londres.",
+   "fuentes": [
+    {
+     "titulo": "LBC: Un rapero de drill y su cómplice, condenados por el asesinato de un rival en 2017 (24 oct 2025)",
+     "url": "https://www.lbc.co.uk/article/drill-rapper-jailed-murder-dna-5HjdFrR_2/"
+    }
+   ]
+  },
+  {
+   "id": "kirkdale",
+   "nombre": "Kirkdale (Liverpool)",
+   "faccion": "merseyside",
+   "estado": "disputada",
+   "geometria": "punto: 53.4325,-2.9815,0.7",
+   "cifra": "4 condenados a más de 34 años (jul 2026)",
+   "texto": "Un grupo de crimen organizado disparó tres veces desde un BMW robado contra la entrada de una casa de Wulstan Street donde había dos hombres, el 26 de julio de 2025. La policía halló una Glock, un revólver y heroína y crack por valor de unas 50.000 libras escondidos junto a la casa de uno de ellos; los cuatro fueron condenados en julio de 2026.",
+   "fuentes": [
+    {
+     "titulo": "CPS: Banda de crimen organizado condenada tras disparar en una calle residencial (29 jul 2026)",
+     "url": "https://www.cps.gov.uk/mersey-cheshire/news/organised-crime-gang-jailed-after-shots-fired-residential-street"
+    }
+   ]
+  },
+  {
+   "id": "kirkby",
+   "nombre": "Kirkby (Knowsley)",
+   "faccion": "merseyside",
+   "estado": "disputada",
+   "geometria": "punto: 53.4847,-2.8735,0.6",
+   "cifra": "4 condenados por asesinato (2025-2026)",
+   "texto": "Un pistolero en bicicleta eléctrica, escoltado por un coche, mató a tiros a un hombre de 36 años en Quarryside Drive en julio de 2024. Tres hombres fueron condenados en febrero de 2025 y un cuarto, vecino de Kirkby, en febrero de 2026. Las bicicletas eléctricas ilegales se usaron en casi la mitad de los tiroteos de Merseyside en 2025.",
+   "fuentes": [
+    {
+     "titulo": "CPS: Cuarto hombre condenado por el tiroteo desde un vehículo en Merseyside (13 feb 2026)",
+     "url": "https://www.cps.gov.uk/node/28442"
+    },
+    {
+     "titulo": "ITV: Bicicletas eléctricas ilegales, en casi la mitad de los tiroteos de Merseyside en 2025 (29 jul 2026)",
+     "url": "https://www.itv.com/news/granada/2026-07-29/illegal-e-bikes-used-in-nearly-half-of-shootings"
+    }
+   ]
+  },
+  {
+   "id": "litherland",
+   "nombre": "Litherland (Sefton)",
+   "faccion": "merseyside",
+   "estado": "disputada",
+   "geometria": "punto: 53.4880,-2.9930,0.5",
+   "cifra": "4 condenados a 41 años (nov 2026)",
+   "texto": "El 23 de marzo de 2026 un tiroteo en el Pendle Estate terminó en una persecución policial hasta Aintree. En noviembre cuatro de los hombres que huyeron fueron condenados a 41 años de prisión en total.",
+   "fuentes": [
+    {
+     "titulo": "Liverpool Standard: Cuatro condenados tras la persecución policial por el tiroteo de Litherland (nov 2026)",
+     "url": "https://liverpoolstandard.co.uk/police/litherland-shooting-four-jailed-after-police-pursuit/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Barrios y fincas donde sentencias de 2025-2026 sitúan a cada banda o sus ataques. Las bandas de barrio de Londres reivindican códigos postales pero no controlan territorios cerrados, y los grupos de Liverpool juzgados no tienen nombre público. Los círculos marcan lugares que OpenStreetMap solo tiene como punto.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Met Police: La lucha contra la violencia lleva la tasa de homicidios de Londres a mínimos (12 ene 2026)",
+   "url": "https://news.met.police.uk/news/violence-crackdown-drives-londons-homicide-rate-to-record-low-504990"
+  },
+  {
+   "titulo": "Home Office: Datos del programa contra las county lines (actualizado 10 jul 2026)",
+   "url": "https://www.gov.uk/government/publications/home-offices-county-lines-programme-data/county-lines-programme-data"
+  },
+  {
+   "titulo": "ITV: Bicicletas eléctricas ilegales, en casi la mitad de los tiroteos de Merseyside en 2025 (29 jul 2026)",
+   "url": "https://www.itv.com/news/granada/2026-07-29/illegal-e-bikes-used-in-nearly-half-of-shootings"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

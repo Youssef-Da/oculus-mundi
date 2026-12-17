@@ -313,12 +313,6 @@ body.acercado .borde-globo {
   background: var(--ambar);
 }
 
-.menu-etiqueta {
-  margin-left: auto;
-  font-size: 11px;
-  color: var(--tenue);
-}
-
 /* Botones redondos laterales */
 .herramientas {
   position: fixed;

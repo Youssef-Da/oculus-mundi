@@ -1,0 +1,64 @@
+[
+ {
+  "id": "durres",
+  "nombre": "Durrës y su puerto",
+  "cifra": "52 órdenes de detención y ≥1.800 kg de droga traficada (may 2025)",
+  "encuadre": [
+   19.433,
+   41.298,
+   19.477,
+   41.337
+  ],
+  "texto": "Base del grupo Troplini, red de cocaína y heroína que, según la investigación conjunta de la fiscalía de Bari y la SPAK (operación «Ura»/Bridge, mayo de 2025), operaba desde Durrës hacia Apulia, Alemania y Países Bajos y movió cerca de 5 millones de euros. El puerto es una de las principales entradas de contenedores desde Sudamérica; un presunto cabecilla escapó a la detención.",
+  "fuentes": [
+   {
+    "titulo": "Eurojust: Major strike against Italian-Albanian drug trafficking network, 52 suspects targeted (21 may 2025)",
+    "url": "https://www.eurojust.europa.eu/news/major-strike-against-italian-albanian-drug-trafficking-network-52-suspects-targeted"
+   },
+   {
+    "titulo": "Tirana Times: Crime crackdown exposes Albania's deep state organized crime links (22 may 2025)",
+    "url": "https://www.tiranatimes.com/crime-crackdown-exposes-albanias-deep-state-organized-crime-links/"
+   }
+  ]
+ },
+ {
+  "id": "elbasan",
+  "nombre": "Elbasan",
+  "cifra": "28 t de cocaína traficadas, 17 t incautadas (SPAK, ago 2025)",
+  "encuadre": [
+   20.04,
+   41.083,
+   20.124,
+   41.139
+  ],
+  "texto": "Ciudad de origen del grupo de los hermanos Çopja, que según la SPAK traficó 28 toneladas de cocaína a Europa en dos envíos (17 t fueron interceptadas). En agosto de 2025 se dictaron 16 órdenes de detención en Elbasan, Lushnjë, Durrës y Tirana; Franc Çopja estaba detenido en Bélgica y su socio Ervis Çela fue arrestado en Albania.",
+  "fuentes": [
+   {
+    "titulo": "Shqiptarja: SPAK operacion në disa qytete, lëshohen 15 masa sigurie (8 ago 2025)",
+    "url": "https://shqiptarja.com/lajm/spak-opeacion-ne-disa-qytete-leshohen-15-masa-sigurie"
+   },
+   {
+    "titulo": "GI-TOC: How have Albanian networks come to dominate cocaine trafficking to Europe? (11 oct 2025)",
+    "url": "https://globalinitiative.net/analysis/how-have-albanian-networks-come-to-dominate-cocaine-trafficking-to-europe/"
+   }
+  ]
+ },
+ {
+  "id": "vlore-uji-ftohte",
+  "nombre": "Uji i Ftohtë (Vlorë)",
+  "cifra": "8 órdenes de detención (mar 2026)",
+  "encuadre": [
+   19.477,
+   40.408,
+   19.508,
+   40.434
+  ],
+  "texto": "Barrio de Vlorë donde operaba el grupo atribuido a Ines Hajrulla, al que la SPAK vincula, con mensajes de SkyECC, con dos asesinatos y varios episodios de narcotráfico, con la complicidad de un antiguo mando policial local. En la operación de marzo de 2026 el presunto líder no fue localizado.",
+  "fuentes": [
+   {
+    "titulo": "Albanian Daily News: SPAK targets suspected criminal group in Vlora (7 mar 2026)",
+    "url": "https://albaniandailynews.com/news/spak-targets-suspected-criminal-group-in-vlora"
+   }
+  ]
+ }
+]

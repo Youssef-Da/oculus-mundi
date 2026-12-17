@@ -1,0 +1,130 @@
+[
+ {
+  "id": "a-guarda",
+  "nombre": "A Guarda (desembocadura del Miño)",
+  "cifra": "5.581 kg de cocaína y 15 detenidos (dic. 2026)",
+  "encuadre": [
+   -8.892,
+   41.86,
+   -8.824,
+   41.946
+  ],
+  "texto": "El 6 de diciembre de 2026 Vigilancia Aduanera y la Policía Nacional, con apoyo de la DEA, sorprendieron a la organización de José Ramón Prado Bugallo, Sito Miñanco, descargando 167 fardos en un astillero con rampa al Miño, donde escondía una planeadora de 1.800 caballos. El juzgado de Cambados envió a prisión a Miñanco y a doce detenidos más.",
+  "fuentes": [
+   {
+    "titulo": "Ministerio de Hacienda: Nueva detención de Sito Miñanco cuando su organización descargaba 5.500 kilos de cocaína en un astillero de A Guarda (10 dic 2026)",
+    "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20261210-OPERACION-NEMINA.aspx"
+   }
+  ]
+ },
+ {
+  "id": "ribeira",
+  "nombre": "Ribeira (Barbanza)",
+  "cifra": "unos 15 detenidos en la segunda fase (dic. 2026)",
+  "encuadre": [
+   -9.095,
+   42.459,
+   -8.947,
+   42.642
+  ],
+  "texto": "La segunda fase de la operación Nemiña empezó el 15 de diciembre de 2026 con un registro en Ribeira y la detención de un concejal del PP del municipio, suspendido de militancia, y de David Pérez Lago, señalado como hombre de confianza de Miñanco. Los investigadores registraron naves y propiedades en varios puntos de Galicia.",
+  "fuentes": [
+   {
+    "titulo": "El Salto: Detenidos un concejal del PP de Ribeira y el hijastro de Oubiña en la operación contra Sito Miñanco (15 dic 2026)",
+    "url": "https://elsaltodiario.com/galicia/detenidos-un-concejal-del-pp-ribeira-hijastro-oubina-segunda-fase-operacion-sito-minanco"
+   }
+  ]
+ },
+ {
+  "id": "pobra-do-caraminal",
+  "nombre": "A Pobra do Caramiñal y O Freixo (Barbanza)",
+  "cifra": "3.650 kg de cocaína y 14 detenidos (sept. 2025)",
+  "encuadre": [
+   -8.987,
+   42.577,
+   -8.903,
+   42.68
+  ],
+  "texto": "La operación Saona desarticuló en septiembre de 2025 una red con talleres náuticos pantalla que recogía en lanchas, desde el puerto de O Freixo, la cocaína llegada en un semisumergible. La droga se interceptó en una playa de la ría de Arousa y los registros se hicieron en el Barbanza y O Salnés; doce detenidos quedaron en prisión.",
+  "fuentes": [
+   {
+    "titulo": "El Debate: Desarticulada en Galicia una red de narcotráfico vinculada al alijo de 3,6 toneladas de cocaína (29 sep 2025)",
+    "url": "https://www.eldebate.com/espana/galicia/20250929/desarticulada-galicia-red-narcotrafico-vinculada-alijo-36-toneladas-cocaina_339192.html"
+   },
+   {
+    "titulo": "El Debate: La intrahistoria del alijo de 3.650 kilos de cocaína (30 sep 2025)",
+    "url": "https://www.eldebate.com/espana/galicia/20250930/intrahistoria-alijo-3650-kilos-cocaina-tres-tripulantes-fingiendo-peregrinos-empresas-pantalla_339591.html"
+   }
+  ]
+ },
+ {
+  "id": "muxia",
+  "nombre": "Muxía: playa de Arnela (Costa da Morte)",
+  "cifra": "más de 1.500 kg y 20 detenidos (ago. 2026)",
+  "encuadre": [
+   -9.26,
+   43.071,
+   -9.227,
+   43.097
+  ],
+  "texto": "La UCO de la Guardia Civil, con la Policía Nacional y Vigilancia Aduanera, sorprendió en agosto de 2026 a una organización descargando cocaína en la playa de Arnela; entre los veinte detenidos hay un guardia civil. La investigación empezó con el semisumergible hallado en Muxía en enero de 2025.",
+  "fuentes": [
+   {
+    "titulo": "Ministerio del Interior: Intervenidas más de 1,5 toneladas de cocaína en una macrooperación contra el narcotráfico en Galicia (12 ago 2026)",
+    "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Intervenidas-mas-de-15-toneladas-de-cocaina-en-una-macrooperacion-contra-el-narcotrafico-en-Galicia/"
+   },
+   {
+    "titulo": "El Español: Aparece un narcosubmarino en la Costa da Morte (22 ene 2025)",
+    "url": "https://elespanol.com/quincemil/actualidad/provincia-a-coruna/20250122/aparece-narcosubmarino-costa-da-morte-coruna/918408238_0.html"
+   }
+  ]
+ },
+ {
+  "id": "vilanova-de-arousa",
+  "nombre": "Vilanova de Arousa (ría de Arousa)",
+  "cifra": "1.100 kg y 8 detenidos (ene. 2025)",
+  "encuadre": [
+   -8.846,
+   42.52,
+   -8.683,
+   42.588
+  ],
+  "texto": "En enero de 2025 la Guardia Civil detuvo a siete albaneses mientras descargaban unos 1.100 kilos de cocaína de una planeadora en Vilanova, y después a un vecino que les ayudaba. El municipio fue la base del clan de Los Piturros, desarticulado en 2023, y en 2024 se hallaron allí moldes para fabricar narcolanchas.",
+  "fuentes": [
+   {
+    "titulo": "El Debate: Un gallego y siete albaneses detenidos en Arousa en la operación Baroña (16 ene 2025)",
+    "url": "https://www.eldebate.com/espana/galicia/pontevedra/20250116/gallego-siete-albaneses-detenidos-arousa-operacion-barona-ultimo-golpe-narcotrafico_261521.html"
+   },
+   {
+    "titulo": "Ministerio del Interior: Desarticulado el «Clan de Los Piturros» (dic 2023)",
+    "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Desarticulado-el-Clan-de-Los-Piturros-responsable-de-la-descarga-de-2-toneladas-de-cocaina-en-aguas-lusas/"
+   },
+   {
+    "titulo": "Vigo-E: Diez implicados en un operativo en el que se incautaron moldes para construir narcolanchas (3 abr 2024)",
+    "url": "https://vigoe.es/actualidad/diez-detenidos-e-investigados-en-un-operativo-contra-el-narcotrafico-en-el-que-se-incautaron-moldes-para-construir-narcolanchas"
+   }
+  ]
+ },
+ {
+  "id": "puerto-vigo",
+  "nombre": "Puerto de Vigo (terminales de Guixar y Bouzas)",
+  "cifra": "200 kg en un contenedor y 8 detenidos (ene. 2026)",
+  "encuadre": [
+   -8.756,
+   42.22,
+   -8.694,
+   42.255
+  ],
+  "texto": "La operación Monterrey desarticuló en enero de 2026 una red de origen albanés que sacaba cocaína de contenedores de fruta de Ecuador con el método del «gancho ciego», con tres gallegos como enlace local. En febrero de 2026 otros dos albaneses fueron detenidos al intentar sacar más de 80 kilos ocultos en el sistema de refrigeración de un contenedor.",
+  "fuentes": [
+   {
+    "titulo": "El Debate: Tres gallegos detenidos en el golpe al narco albanés que introdujo 200 kilos de cocaína por el puerto de Vigo (23 ene 2026)",
+    "url": "https://www.eldebate.com/espana/galicia/20260123/tres-gallegos-detenidos-golpe-narco-albanes-introdujo-200-kilos-cocaina-puerto-vigo_377585.html"
+   },
+   {
+    "titulo": "Agencia Tributaria: Dos detenidos tras intentar introducir cocaína por el puerto de Vigo (18 feb 2026)",
+    "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/informacion-institucional/puede-interesar/sobre-agencia-tributaria/2026/febrero/18/dos-detenidos-tras-intentar-introducir-vigo.html"
+   }
+  ]
+ }
+]

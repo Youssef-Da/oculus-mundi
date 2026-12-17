@@ -923,7 +923,7 @@
         "color": "#8e44ad"
       }
     ],
-    "terminos": "(Sweden OR Suecia) (shooting OR explosion OR gang OR tiroteo OR bandas)",
+    "terminos": "(Sweden OR Suecia OR Swedish OR sueco OR sueca OR Stockholm OR Estocolmo OR Gothenburg OR Gotemburgo OR Malmö OR Uppsala OR Södertälje OR Foxtrot) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -992,7 +992,7 @@
         "color": "#d4a017"
       }
     ],
-    "terminos": "(Brussels OR Bruselas OR Antwerp OR Amberes) (shooting OR tiroteo OR drugs OR narcotráfico)",
+    "terminos": "(Brussels OR Bruselas OR Antwerp OR Amberes OR Belgium OR Bélgica OR Belgian OR belga) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1061,7 +1061,7 @@
         "color": "#d4a017"
       }
     ],
-    "terminos": "(Netherlands OR Holanda OR Amsterdam OR Rotterdam) (explosion OR shooting OR gang OR explosión)",
+    "terminos": "(Netherlands OR Holanda OR \"Países Bajos\" OR Dutch OR neerlandés OR neerlandesa OR Amsterdam OR Ámsterdam OR Rotterdam OR Róterdam) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1115,7 +1115,7 @@
         "color": "#e09f3e"
       }
     ],
-    "terminos": "(Marseille OR Marsella) (shooting OR narcotrafic OR drug OR tiroteo)",
+    "terminos": "(Marseille OR Marsella OR \"DZ Mafia\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1184,7 +1184,7 @@
         "color": "#e67e22"
       }
     ],
-    "terminos": "(Naples OR Nápoles OR Napoli) (Camorra OR shooting OR clan OR agguato)",
+    "terminos": "(Naples OR Nápoles OR Napoli OR Neapolitan OR napolitano OR Camorra OR Scampia OR Secondigliano) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1235,7 +1235,7 @@
         "color": "#9b3fb5"
       }
     ],
-    "terminos": "(Montenegro OR Serbia OR Belgrade) (clan OR Kavac OR Skaljari OR mafia)",
+    "terminos": "(Montenegro OR Montenegrin OR montenegrino OR Kotor OR Budva OR Podgorica OR Škaljari OR Kavač) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1304,7 +1304,7 @@
         "color": "#2e8b57"
       }
     ],
-    "terminos": "(\"Costa del Sol\" OR Marbella OR \"Campo de Gibraltar\" OR narcolancha) (tiroteo OR shooting OR narco)",
+    "terminos": "(\"Costa del Sol\" OR Marbella OR Estepona OR Fuengirola OR Málaga OR Mijas OR Benalmádena OR Torremolinos OR \"La Línea\" OR Algeciras OR \"Campo de Gibraltar\" OR Sanlúcar OR Barbate OR Huelva OR Guadalquivir OR Cádiz) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1359,7 +1359,7 @@
         "color": "#8e44ad"
       }
     ],
-    "terminos": "(Berlin OR Berlín) (shooting OR clan OR Schüsse OR tiroteo)",
+    "terminos": "(Berlin OR Berlín OR Neukölln OR Kreuzberg) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1414,7 +1414,7 @@
         "color": "#e07b39"
       }
     ],
-    "terminos": "(Dublin OR Dublín) (Kinahan OR Hutch OR gangland OR shooting)",
+    "terminos": "(Dublin OR Dublín OR Kinahan OR Hutch OR Drogheda OR Finglas OR Crumlin OR Ballyfermot OR Blanchardstown) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
     "zonas_actualizadas": "2026-12-17",
     "fuentes_zonas": [
       {
@@ -1431,5 +1431,1225 @@
       }
     ],
     "nota_zonas": "Barrios de origen de los Kinahan y los Hutch y zonas de los feudos locales activos según la Garda y la prensa irlandesa; son zonas de influencia, no territorios controlados. Drogheda queda a 45 km al norte de Dublín."
+  },
+  {
+    "id": "barcelona",
+    "nombre": "Narcotráfico en Barcelona",
+    "paises": [
+      "España"
+    ],
+    "centro": [
+      2.149,
+      41.362
+    ],
+    "encuadre": [
+      2.045,
+      41.264,
+      2.253,
+      41.459
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Barcelona OR Badalona OR \"Sant Adrià\" OR \"La Mina\" OR Raval OR \"El Prat\") (tiroteo OR tiroteig OR narcopiso OR narcopís OR narcotráfico OR cocaína OR shooting OR drugs OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopisos)",
+    "resumen": "Barcelona cerró el primer semestre de 2026 con nueve homicidios, cuatro de ellos a tiros y tres ligados al crimen organizado, en buena parte por la guerra entre los clanes montenegrinos Kavač y Škaljari, que ha llevado sicarios al Poblenou, a la calle Balmes y a la Zona Franca. En diciembre de 2026 la policía desarticuló cinco redes que sacaban cocaína del puerto con ayuda de estibadores (52 detenidos, unos 5.000 kilos). En el Besòs, clanes familiares se disputan a tiros el tráfico de marihuana en La Mina y Sant Roc, y en Ciutat Vella siguen reabriéndose narcopisos.",
+    "facciones": [
+      {
+        "id": "balcanicos",
+        "nombre": "Clanes montenegrinos (Kavač y Škaljari)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "redes-puerto",
+        "nombre": "Redes de cocaína del puerto y el aeropuerto",
+        "color": "#d4a017"
+      },
+      {
+        "id": "clanes-besos",
+        "nombre": "Clanes familiares del Besòs (marihuana)",
+        "color": "#c0485a"
+      },
+      {
+        "id": "narcopisos",
+        "nombre": "Redes de narcopisos de Ciutat Vella",
+        "color": "#2e8b57"
+      }
+    ],
+    "nota_zonas": "Barrios y recintos donde la prensa sitúa en 2025-2026 un punto de venta, una red o un tiroteo atribuido a un grupo; La Mina, el Raval, el Poblenou y la Marina son los barrios administrativos enteros, y Sant Roc, el aeropuerto y la Vila de Madrid son círculos aproximados. Los clanes balcánicos no controlan territorio: sus zonas marcan dónde se han producido los ataques.",
+    "fuentes_zonas": [
+      {
+        "titulo": "El Debate: Barcelona reduce la delincuencia un 11,2 %, pero los homicidios se disparan por el crimen organizado (20 jul 2026)",
+        "url": "https://www.eldebate.com/espana/cataluna/20260720/barcelona-reduce-delincuencia-112-homicidios-disparan-crimen-organizado_441576.html"
+      },
+      {
+        "titulo": "Moncloa.com: Cataluña suma 24 tiroteos en 2026 (22 may 2026)",
+        "url": "https://www.moncloa.com/2026/05/22/tiroteos-catalunya-2026-24-incidentes-3378919/"
+      },
+      {
+        "titulo": "Ara: Cataluña registra seis muertos a tiros en tres meses (jun 2026)",
+        "url": "https://es.ara.cat/sociedad/sucesos/cataluna-registra-seis-muertos-tiros-tres-meses_1_5765184.html"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "galicia",
+    "nombre": "Narcotráfico en Galicia",
+    "paises": [
+      "España"
+    ],
+    "centro": [
+      -8.971,
+      42.479
+    ],
+    "encuadre": [
+      -9.301,
+      41.766,
+      -8.642,
+      43.191
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Galicia OR Arousa OR Vigo OR Pontevedra OR Ribeira OR Muxía OR \"Sito Miñanco\" OR gallego OR gallega OR Galician) (narcotráfico OR narcolancha OR cocaína OR semisumergible OR alijo OR cocaine OR narco OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cannabis OR hashish OR heroin OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotraficante OR narcotraficantes OR narcos OR droga OR hachís OR marihuana OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "Las rías gallegas siguen siendo una de las grandes puertas de entrada de la cocaína en Europa, con poca violencia en la calle pero alijos de toneladas. En diciembre de 2026 la operación Nemiña detuvo a Sito Miñanco mientras su organización descargaba 5.581 kilos en un astillero de A Guarda y, en una segunda fase, a otras quince personas, entre ellas un concejal de Ribeira. En agosto cayó una red de la Costa da Morte que alijaba en Muxía, y redes albanesas usan el puerto de Vigo y la ría de Arousa.",
+    "facciones": [
+      {
+        "id": "minanco",
+        "nombre": "Organización de Sito Miñanco",
+        "color": "#c0485a"
+      },
+      {
+        "id": "alijos-gallegos",
+        "nombre": "Redes gallegas de alijo (Barbanza y Costa da Morte)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "albanesas",
+        "nombre": "Redes albanesas y de los Balcanes",
+        "color": "#8e44ad"
+      }
+    ],
+    "nota_zonas": "Municipios y puertos donde se han producido en 2025-2026 los alijos o las detenciones atribuidos a cada red; en Galicia no hay disputas armadas por barrios, así que las zonas marcan puntos de descarga y bases logísticas, no control territorial. El puerto de Vigo y la playa de Arnela son círculos aproximados.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Ministerio de Hacienda: Operación Nemiña (10 dic 2026)",
+        "url": "https://www.hacienda.gob.es/es-ES/Prensa/Noticias/Paginas/2026/20261210-OPERACION-NEMINA.aspx"
+      },
+      {
+        "titulo": "Euronews: Caen cinco narcos con dos toneladas de cocaína en un velero a 400 millas de Galicia (21 sep 2026)",
+        "url": "https://es.euronews.com/2026/09/21/caen-5-narcos-4-latinoamericanos-2-toneladas-cocaina-narcovelero-400-millas-galicia"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "valencia",
+    "nombre": "Narcotráfico en Valencia y la Costa Blanca",
+    "paises": [
+      "España"
+    ],
+    "centro": [
+      -0.52,
+      38.794
+    ],
+    "encuadre": [
+      -0.794,
+      37.766,
+      -0.247,
+      39.823
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Valencia OR València OR Torrevieja OR \"Orihuela Costa\" OR Sagunto OR Natzaret) (narcotráfico OR tiroteo OR cocaína OR estibadores OR clan OR shooting OR drugs OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "El puerto de Valencia, el de más tráfico de contenedores del Mediterráneo español, es una vía de entrada de cocaína donde las redes llegaron a controlar la contratación de estibadores: tras la operación Spider de 2025, en diciembre de 2026 la policía detuvo a 37 personas, entre ellas la cúpula del centro portuario de empleo. En la ciudad y su área, clanes familiares sostienen puntos de venta en barrios como Natzaret o Velluters. En la Vega Baja alicantina, bandas turcas y británicas han dejado asesinatos y tiroteos en Torrevieja y Orihuela Costa.",
+    "facciones": [
+      {
+        "id": "redes-puerto",
+        "nombre": "Redes del puerto de Valencia («la llave»)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "clanes-locales",
+        "nombre": "Clanes familiares y puntos de venta locales",
+        "color": "#c0485a"
+      },
+      {
+        "id": "turcas",
+        "nombre": "Bandas turcas (Daltons, Casper y Çirkinler)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "britanicas",
+        "nombre": "Redes británicas e irlandesas",
+        "color": "#e07b39"
+      }
+    ],
+    "nota_zonas": "Barrios, municipios y recintos donde la prensa sitúa en 2025-2026 una red, un clan o un ataque atribuido a un grupo. Natzaret y Velluters (barrio administrativo de El Pilar) son barrios enteros; el Clot de Moro, Carlet, Torrevieja y Orihuela Costa son círculos aproximados. Los tiroteos entre familias sin vínculo probado con la droga (La Coma, Alzira) no se han incluido.",
+    "fuentes_zonas": [
+      {
+        "titulo": "elDiario.es: La red de narcos desmantelada en València controlaba personal y turnos de los estibadores (26 sep 2025)",
+        "url": "https://www.eldiario.es/comunitat-valenciana/red-narcos-desmantelada-valencia-controlaba-personal-turnos-estibadores_1_12634823.html"
+      },
+      {
+        "titulo": "RTVC: Corrupción en el puerto de Valencia para controlar la estiba (15 dic 2026)",
+        "url": "https://rtvc.es/corrupcion-en-el-puerto-de-valencia-para-controlar-la-estiba-15-diciembre-2026/"
+      },
+      {
+        "titulo": "El Español: La nueva Mafia Turca se asienta en España a tiros: Daltons y Caspers extienden su guerra por la costa (15 ago 2026)",
+        "url": "https://www.elespanol.com/malaga/20260815/nueva-mafia-turca-asienta-espana-tiros-daltons-caspers-extienden-guerra-costa/1003744353577_0.html"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "albania",
+    "nombre": "Clanes criminales en Albania",
+    "paises": [
+      "Albania"
+    ],
+    "centro": [
+      19.779,
+      40.873
+    ],
+    "encuadre": [
+      19.382,
+      40.338,
+      20.175,
+      41.407
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Albania OR Albanian OR Durrës OR Durres OR Elbasan OR Vlorë OR Vlora) (SPAK OR cocaine OR \"criminal group\" OR kokainë OR drogë OR narcotráfico OR clan OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "Los grupos albaneses se han convertido en actores centrales del tráfico de cocaína hacia Europa, con bases familiares en ciudades como Durrës o Elbasan y operaciones en Bélgica, Países Bajos, Italia o Sudamérica; el cannabis, cuyo símbolo fue el asalto policial a Lazarat en 2014, ha pasado a un segundo plano. La fiscalía anticorrupción y contra el crimen organizado (SPAK) ha golpeado en 2025-2026 al grupo Troplini de Durrës, al clan Çopja-Çela de Elbasan y a un grupo de Vlorë vinculado a asesinatos; en diciembre de 2026 una operación contra siete grupos se saldó con 44 medidas cautelares y 16 millones de euros en bienes incautados. La violencia interna es baja comparada con la de la década anterior, pero persisten los ajustes de cuentas.",
+    "facciones": [
+      {
+        "id": "troplini",
+        "nombre": "Grupo Troplini",
+        "color": "#d1495b"
+      },
+      {
+        "id": "copja-cela",
+        "nombre": "Clan Çopja-Çela",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "hajrulla",
+        "nombre": "Grupo de Ines Hajrulla",
+        "color": "#2a9d8f"
+      }
+    ],
+    "nota_zonas": "Los grupos albaneses no ejercen un control territorial visible por barrios: las zonas marcan la ciudad o el barrio que la fiscalía señala como base de cada grupo. Durrës se dibuja con el puerto y un círculo sobre el centro urbano.",
+    "fuentes_zonas": [
+      {
+        "titulo": "GI-TOC: How have Albanian networks come to dominate cocaine trafficking to Europe? (11 oct 2025)",
+        "url": "https://globalinitiative.net/analysis/how-have-albanian-networks-come-to-dominate-cocaine-trafficking-to-europe/"
+      },
+      {
+        "titulo": "Eurojust: Major strike against Italian-Albanian drug trafficking network, 52 suspects targeted (21 may 2025)",
+        "url": "https://www.eurojust.europa.eu/news/major-strike-against-italian-albanian-drug-trafficking-network-52-suspects-targeted"
+      },
+      {
+        "titulo": "Albanian Daily News: SPAK targets seven criminal groups in major operation, assets worth €16 million seized (14 dic 2026)",
+        "url": "https://albaniandailynews.com/news/spak-targets-seven-criminal-groups-in-major-operation-44-security-measures-issued-assets-worth-16-million-seized"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "atenas",
+    "nombre": "Crimen organizado en Atenas",
+    "paises": [
+      "Grecia"
+    ],
+    "centro": [
+      23.663,
+      38.021
+    ],
+    "encuadre": [
+      23.549,
+      37.922,
+      23.776,
+      38.121
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Athens OR Atenas OR Αθήνα OR Zefyri OR Ζεφύρι OR Piraeus OR Πειραιάς OR \"Ano Liosia\" OR Greece OR Grecia OR Greek) (shooting OR gang OR mafia OR drugs OR ναρκωτικά OR κύκλωμα OR tiroteo OR shootings OR shot OR gunman OR gunmen OR gangland OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "El crimen organizado en el Ática combina una guerra soterrada dentro del hampa ateniense, la llamada «mafia griega», hecha de emboscadas y sicarios a sueldo, con redes de venta de droga asentadas en barrios marginados del oeste de la ciudad. La policía ha intensificado en 2025-2026 las redadas en Zefyri, Ano Liosia, Acharnes o Aspropyrgos, y en noviembre de 2026 desmanteló una red familiar que vendía desde 12 viviendas fortificadas de Zefyri. El puerto del Pireo es, además, puerta de entrada de cocaína sudamericana para redes albanesas que reclutan a estibadores.",
+    "facciones": [
+      {
+        "id": "redes-locales",
+        "nombre": "Redes locales de venta al por menor",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "hampa",
+        "nombre": "Hampa ateniense («mafia griega»)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "red-albanesa",
+        "nombre": "Redes albanesas de la cocaína",
+        "color": "#2a9d8f"
+      },
+      {
+        "id": "red-patisia",
+        "nombre": "Red juvenil de Patisia",
+        "color": "#8e44ad"
+      }
+    ],
+    "nota_zonas": "Zefyri, Agia Varvara y la terminal del Pireo se dibujan con sus límites de OpenStreetMap (Agia Varvara con todo el municipio, porque el conjunto de viviendas no tiene polígono); Ano Liosia y Patisia, con círculos aproximados. El hampa ateniense no controla barrios: la zona marca dónde estalló su guerra.",
+    "fuentes_zonas": [
+      {
+        "titulo": "To Vima: Greek police sweep West Attica settlements, seize drugs, weapons (29 mar 2026)",
+        "url": "https://www.tovima.com/society/greek-police-sweep-west-attica-settlements-seize-drugs-weapons"
+      },
+      {
+        "titulo": "To Vima: Major police operation targets alleged drug and weapons trafficking network in Athens (10 jun 2026)",
+        "url": "https://www.tovima.com/society/major-police-operation-targets-alleged-drug-and-weapons-trafficking-network-in-athens/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "estambul",
+    "nombre": "Bandas de nueva generación en Estambul",
+    "paises": [
+      "Turquía"
+    ],
+    "centro": [
+      28.803,
+      41.042
+    ],
+    "encuadre": [
+      28.591,
+      40.947,
+      29.015,
+      41.137
+    ],
+    "intensidad": "media",
+    "region": "mediterraneo",
+    "tipo": "crimen",
+    "terminos": "(Istanbul OR İstanbul OR Estambul OR Esenyurt OR Bağcılar OR Bahçelievler) (Daltonlar OR Daltons OR Casperlar OR çete OR \"suç örgütü\" OR gang OR mafia OR shooting OR shootings OR shot OR gunman OR gunmen OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "Las llamadas bandas de «nueva generación», como Daltonlar y Casperlar, reclutan a adolescentes por redes sociales para extorsiones, tiroteos contra comercios y asesinatos por encargo, sobre todo en los distritos occidentales de Estambul. Su rivalidad ha dejado muertos dentro y fuera de Turquía y sus redes llegan a Berlín. La fiscalía ha respondido con operaciones masivas: 165 detenidos contra Daltonlar en octubre de 2025 y otros 87 en 30 provincias en octubre de 2026, y cientos de procesados de Casperlar; varios líderes siguen en el extranjero.",
+    "facciones": [
+      {
+        "id": "daltonlar",
+        "nombre": "Daltonlar (Daltons)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "casperlar",
+        "nombre": "Casperlar",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "anucurlar",
+        "nombre": "Anucurlar",
+        "color": "#8e44ad"
+      }
+    ],
+    "nota_zonas": "Las bandas de Estambul no controlan barrios de forma cerrada: las zonas marcan los distritos y barrios que la fiscalía y la prensa asocian a cada grupo; Esenyurt y Küçükçekmece se dibujan enteros. Muchas acciones se cometen en otros distritos por encargo.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Turkish Minute: Turkish authorities arrest dozens in operation against notorious Istanbul gang (23 oct 2025)",
+        "url": "https://turkishminute.com/2025/10/23/turkish-authorities-arrest-dozens-in-operation-against-notorious-istanbul-gang/"
+      },
+      {
+        "titulo": "Hürriyet Daily News: Police detain 87 in Türkiye raids targeting 'Daltons' gang (27 oct 2026)",
+        "url": "https://www.hurriyetdailynews.com/police-detain-87-in-turkiye-raids-targeting-daltons-gang-228655"
+      },
+      {
+        "titulo": "Hürriyet Daily News: German TV report triggers gang operation in Istanbul (27 nov 2026)",
+        "url": "https://www.hurriyetdailynews.com/amp/german-tv-report-triggers-gang-operation-in-istanbul-229886"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "rif",
+    "nombre": "Narcotráfico de hachís en el Rif",
+    "paises": [
+      "Marruecos",
+      "España"
+    ],
+    "centro": [
+      -4.206,
+      35.366
+    ],
+    "encuadre": [
+      -5.74,
+      34.755,
+      -2.671,
+      35.978
+    ],
+    "intensidad": "media",
+    "region": "mediterraneo",
+    "tipo": "crimen",
+    "terminos": "(Rif OR Nador OR \"Tanger Med\" OR \"Tánger Med\" OR Ketama OR Issaguen OR \"Al Hoceima\" OR Tarajal OR Morocco OR Marruecos OR Moroccan OR marroquí) (hachís OR chira OR hashish OR haschich OR cannabis OR narcotúnel OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "El Rif sigue siendo la principal fuente del hachís que llega a Europa: según datos del Ministerio del Interior marroquí citados por Reuters, el cultivo ilegal ocupa más de 27.100 hectáreas frente a unas 5.800 legales (2025). La ley de 2021 que legalizó el cannabis para usos médicos e industriales ha atraído a miles de agricultores, pero la resina ilícita se paga hasta 2.500 dírhams el kilo y las redes de exportación siguen comprando la mayor parte de la cosecha. Los alijos salen por los puertos de Tánger Med y Nador ocultos en camiones, y por la frontera de Ceuta, donde en 2025 y 2026 se descubrieron dos narcotúneles bajo naves del polígono del Tarajal.",
+    "facciones": [
+      {
+        "id": "redes-hachis",
+        "nombre": "Redes de exportación de hachís",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "red-tarajal",
+        "nombre": "Red del narcotúnel del Tarajal",
+        "color": "#d1495b"
+      }
+    ],
+    "nota_zonas": "La zona de cultivo se dibuja con los límites administrativos de Issaguen (círculo de Ketama) y Bab Berred, como referencia del núcleo productor; los puertos y el polígono del Tarajal se marcan con círculos aproximados. Las redes de exportación no controlan barrios: el mapa indica sus puntos de producción y salida documentados.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Reuters/The Star: Legal cannabis blooms in Morocco but black market still beckons (29 jul 2025)",
+        "url": "https://www.thestar.com.my/news/world/2025/07/29/legal-cannabis-blooms-in-morocco-but-black-market-still-beckons"
+      },
+      {
+        "titulo": "AP/Arab News: Morocco aims to boost legal cannabis farming and tap a global boom (14 dic 2025)",
+        "url": "https://www.arabnews.pk/node/2626199/middle-east"
+      },
+      {
+        "titulo": "TelQuel: Cannabis, retrait de 111 licences et hausse du nombre d'agriculteurs à 7 052 en 2025 (16 oct 2025)",
+        "url": "https://telquel.ma/instant-t/2025/10/16/cannabis-retrait-de-111-licences-et-hausse-du-nombre-dagriculteurs-a-7-052-en-2025_1956070/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "grenoble",
+    "nombre": "Narcotráfico en Grenoble",
+    "paises": [
+      "Francia"
+    ],
+    "centro": [
+      5.72,
+      45.167
+    ],
+    "encuadre": [
+      5.685,
+      45.14,
+      5.76,
+      45.19
+    ],
+    "intensidad": "alta",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Grenoble OR Échirolles OR Echirolles) (narcotrafic OR fusillade OR \"point de deal\" OR shooting OR tiroteo OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "Grenoble y su periferia sur viven una guerra de territorios entre redes de tráfico de los grandes barrios: diez hombres murieron tiroteados entre diciembre de 2025 y mayo de 2026, cinco en Grenoble y cuatro en Échirolles, y el fiscal habla de «guerras de territorios exacerbadas» en las que ya «se dispara para matar». El asesinato de un menor en Échirolles el 24 de mayo fue seguido dos días después de una represalia en Mistral. En julio de 2026 una operación con el RAID en siete barrios de Grenoble y Échirolles acabó con cerca de un centenar de detenidos. La prensa no atribuye estos hechos a grupos con nombre público.",
+    "facciones": [
+      {
+        "id": "red-mistral",
+        "nombre": "Red del punto de venta de Mistral",
+        "color": "#e76f51"
+      },
+      {
+        "id": "red-villeneuve",
+        "nombre": "Red de La Villeneuve",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "redes-locales",
+        "nombre": "Otras redes locales (sin nombre público)",
+        "color": "#e9c46a"
+      }
+    ],
+    "nota_zonas": "Cada zona es un barrio donde la prensa sitúa puntos de venta o hechos violentos del tráfico; Mistral y Les Essarts-Surieux se dibujan como círculos aproximados. La prensa y la fiscalía no dan nombres a las redes enfrentadas, por lo que se las identifica por su barrio; la mayoría de los vecinos son ajenos al tráfico.",
+    "fuentes_zonas": [
+      {
+        "titulo": "AFP/France 24: Dix morts en six mois, Grenoble et sa banlieue vivent des « guerres de territoires exacerbées » (27 may 2026)",
+        "url": "https://www.france24.com/fr/info-en-continu/20260527-dix-morts-en-six-mois-grenoble-et-sa-banlieue-vivent-des-guerres-de-territoires-exacerb%C3%A9es"
+      },
+      {
+        "titulo": "France 3 Auvergne-Rhône-Alpes: Une opération de police de « grande envergure » à Grenoble, une centaine de personnes interpellées (10 jul 2026)",
+        "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/isere/grenoble/une-operation-de-police-de-grande-envergure-a-grenoble-une-centaine-de-personnes-liees-au-narcotrafic-interpellees-en-une-semaine-3384601.html"
+      },
+      {
+        "titulo": "CNews: Avec dix morts en six mois, le narcotrafic gangrène Grenoble (30 may 2026)",
+        "url": "https://www.cnews.fr/faits-divers/2026-05-30/avec-dix-morts-en-six-mois-le-narcotrafic-gangrene-grenoble-1869435"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "lyon",
+    "nombre": "Narcotráfico en Lyon",
+    "paises": [
+      "Francia"
+    ],
+    "centro": [
+      4.87,
+      45.75
+    ],
+    "encuadre": [
+      4.77,
+      45.68,
+      5.0,
+      45.8
+    ],
+    "intensidad": "alta",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Lyon OR Vénissieux OR Vaulx-en-Velin OR Villeurbanne OR Décines) (narcotrafic OR fusillade OR \"point de deal\" OR shooting OR tiroteo OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "La metrópoli de Lyon vive en 2026 su peor ola de violencia del narcotráfico: según el fiscal, los homicidios subieron cerca de un 50 % respecto al año anterior. Los tiroteos se concentran en los puntos de venta de Vénissieux, Vaulx-en-Velin, Villeurbanne, Décines y el 8.º distrito, disputados por redes locales sin nombre público; el grupo más mediático, la «Jefe Mafia», que atacaba a vendedores rivales, quedó descabezado con el asesinato de su presunto jefe en marzo. En mayo un incendio provocado en Décines mató a tres vecinos, y en noviembre se abrió el juicio por la guerra de La Duchère de 2022.",
+    "facciones": [
+      {
+        "id": "redes-locales",
+        "nombre": "Redes locales de puntos de venta",
+        "color": "#e9c46a"
+      },
+      {
+        "id": "jefe-mafia",
+        "nombre": "Jefe Mafia",
+        "color": "#c0392b"
+      },
+      {
+        "id": "red-fiston",
+        "nombre": "Red atribuida a «Fiston» (La Duchère)",
+        "color": "#8e44ad"
+      }
+    ],
+    "nota_zonas": "Cada zona es un barrio donde la prensa sitúa puntos de venta y tiroteos de 2025-2026; casi todas se dibujan como círculos aproximados porque OpenStreetMap solo las da como punto. Las redes de Lyon son pequeñas y cambiantes y la prensa rara vez les da nombre; la mayoría de los vecinos son ajenos al tráfico.",
+    "fuentes_zonas": [
+      {
+        "titulo": "France 3 Auvergne-Rhône-Alpes: « Une augmentation assez inquiétante des violences liées au narcotrafic », explique le procureur de Lyon (1 jun 2026)",
+        "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/la-region-fait-face-a-une-augmentation-assez-inquietante-des-violences-liees-au-narcotrafic-explique-le-procureur-de-la-republique-de-lyon-3360841.html"
+      },
+      {
+        "titulo": "Lyon Mag: La Jefe Mafia, une simple comète après l'exécution de son chef présumé ? (5 mar 2026)",
+        "url": "https://www.lyonmag.com/article/150591/lyon-la-jefe-mafia-une-simple-comete-apres-l-execution-de-son-chef-presume"
+      },
+      {
+        "titulo": "Revue Conflits/AFP: Décines-Charpieu, un incendie criminel, trois morts et la guerre des narcotrafiquants (12 may 2026)",
+        "url": "https://www.revueconflits.com/decines-charpieu-un-incendie-criminel-trois-morts-et-la-guerre-des-narcotrafiquants-au-coeur-de-la-banlieue-lyonnaise/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "nimes",
+    "nombre": "Narcotráfico en Nîmes, Alès y Aviñón",
+    "paises": [
+      "Francia"
+    ],
+    "centro": [
+      4.45,
+      43.9
+    ],
+    "encuadre": [
+      4.03,
+      43.79,
+      4.84,
+      44.17
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Nîmes OR Nimes OR Avignon OR Aviñón OR Alès OR Pissevin OR Valdegour) (narcotrafic OR fusillade OR \"point de deal\" OR shooting OR tiroteo OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "Nîmes es desde 2023 una extensión de la guerra marsellesa: según la prensa regional, la DZ Mafia domina la influencia en Valdegour y el Mas de Mingue, una red ligada al clan Yoda controla el Chemin-Bas d'Avignon y la red de Pissevin, el mayor punto de venta (unos 40 000 € diarios según la policía), resiste entre ambos. Tras los tiroteos del verano de 2025 la ciudad impuso un toque de queda para menores, y en junio de 2026 el ministro del Interior anunció una nueva comisaría en Pissevin, donde el tráfico persiste. La DZ Mafia se ha extendido también a Alès y al Vaucluse, y el barrio de Monclar, en Aviñón, suma en 2026 al menos dos asesinatos vinculados al tráfico.",
+    "facciones": [
+      {
+        "id": "dz-mafia",
+        "nombre": "DZ Mafia",
+        "color": "#d1495b"
+      },
+      {
+        "id": "yoda",
+        "nombre": "Red vinculada al clan Yoda",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "red-pissevin",
+        "nombre": "Red local de Pissevin",
+        "color": "#2a9d8f"
+      },
+      {
+        "id": "redes-avinon",
+        "nombre": "Redes locales de Aviñón",
+        "color": "#e9a03b"
+      }
+    ],
+    "nota_zonas": "Los barrios de Nîmes, Alès y Monclar solo existen como punto en OpenStreetMap, por lo que se dibujan como círculos aproximados; marcan zonas de influencia de una red, no territorios cerrados, y la mayoría de sus vecinos son ajenos al tráfico. El reparto entre DZ Mafia y Yoda procede de la prensa regional y puede haber cambiado.",
+    "fuentes_zonas": [
+      {
+        "titulo": "L'Essentiel de l'Éco: Nîmes, ville traumatisée par le narcotrafic (30 oct 2025)",
+        "url": "https://lessentieldeleco.fr/4070-nimes-drogue/"
+      },
+      {
+        "titulo": "AFP/La Gazette France: Narcotrafic, Nîmes instaure un couvre-feu provisoire pour les mineurs (18 jul 2025)",
+        "url": "https://www.lagazettefrance.fr/article/narcotrafic-nimes-instaure-un-couvre-feu-provisoire-pour-les-mineurs"
+      },
+      {
+        "titulo": "France 3 Occitanie: « Ce n'est pas suffisant », dans ce quartier gangrené par le trafic de drogue (5 jun 2026)",
+        "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/ce-n-est-pas-suffisant-dans-ce-quartier-gangrene-par-le-trafic-de-drogue-policiers-et-habitants-se-mefient-des-annonces-de-laurent-nunez-3363586.html"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "bari",
+    "nombre": "Clanes de Bari",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      16.75,
+      41.12
+    ],
+    "encuadre": [
+      16.4,
+      41.04,
+      16.95,
+      41.29
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Bari OR Bisceglie) (clan OR mafia OR Strisciuglio OR Capriati OR Parisi OR agguato OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafioso OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "La mafia barese se reparte la ciudad por barrios: los Strisciuglio dominan Libertà, San Paolo y Carbonara, los Capriati Bari Vecchia y los Parisi-Palermiti Japigia. En abril de 2026 el asesinato de un hombre de los Strisciuglio en una discoteca de Bisceglie, presunta venganza por la muerte de Lello Capriati en 2024, reabrió una guerra entre ambos clanes que según la Fiscalía viene de 1997; el 5 de mayo la policía detuvo a 14 personas. Durante 2026 hubo además tensiones internas en los Strisciuglio y detenciones de jóvenes herederos del clan de Japigia.",
+    "facciones": [
+      {
+        "id": "strisciuglio",
+        "nombre": "Clan Strisciuglio",
+        "color": "#c0392b"
+      },
+      {
+        "id": "capriati",
+        "nombre": "Clan Capriati",
+        "color": "#d4a017"
+      },
+      {
+        "id": "parisi",
+        "nombre": "Clan Parisi-Palermiti",
+        "color": "#16a085"
+      }
+    ],
+    "nota_zonas": "Los barrios con límites en OpenStreetMap usan su polígono; el resto, un círculo sobre su núcleo. Los clanes no controlan barrios enteros: el color indica el grupo que la prensa sitúa como dominante en sus puntos de venta.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Quotidiano di Puglia: Guerra de mafia en Bari, 11 detenidos y tres retenidos (5 may 2026)",
+        "url": "https://www.quotidianodipuglia.it/bari/bari_guerra_clan_mafia_arresti_oggi_5_maggio_2026-9512557.html"
+      },
+      {
+        "titulo": "Gazzetta del Mezzogiorno: Dos detenidos por los tiroteos en Carrassi y Libertà (27 jul 2026)",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2069693/dda-bari-la-polizia-di-stato-esegue-due-arresti-per-le-sparatorie-nei-quartieri-carrassi-e-liberta.html"
+      },
+      {
+        "titulo": "Gazzetta del Mezzogiorno: Quiénes son los herederos del clan de Japigia detenidos en Bari (4 nov 2026)",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2197939/chi-sono-i-rampolli-del-clan-di-japigia-arrestati-a-bari-i-fratelli-di-sangue-tra-sparatorie-e-minacce.html"
+      },
+      {
+        "titulo": "Il Fatto Quotidiano: Bisceglie, «tierra de en medio» bajo el dominio de los Capriati (6 may 2026)",
+        "url": "https://www.ilfattoquotidiano.it/2026/05/06/mafia-bisceglie-clan-omicidi-notizie/8376188/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "calabria",
+    "nombre": "’Ndrangheta en Calabria",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      16.25,
+      38.4
+    ],
+    "encuadre": [
+      15.55,
+      37.85,
+      17.25,
+      39.05
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Calabria OR \"Reggio Calabria\" OR \"Gioia Tauro\" OR Crotone OR Vibo) (’Ndrangheta OR Ndrangheta OR cosca OR clan OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "La ’Ndrangheta, la mafia más poderosa de Italia en el tráfico internacional de cocaína, se organiza en «locali» de base familiar agrupados en la provincia de Reggio Calabria en tres «mandamentos» (jónico, tirrénico y centro), además de las cosche de Vibo Valentia y Crotone. Usa poca violencia visible: su fuerza está en el control de pueblos enteros, del puerto de Gioia Tauro y de redes en el norte de Italia y en el extranjero. En 2026 hubo grandes operaciones contra las cosche de Reggio (79 detenidos en julio), los Alvaro de Sinopoli (35), los Commisso de Siderno y las cosche de Isola di Capo Rizzuto.",
+    "facciones": [
+      {
+        "id": "jonico",
+        "nombre": "Mandamento jónico (Locride: San Luca, Platì, Africo, Siderno)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "tirrenico",
+        "nombre": "Mandamento tirrénico (Piana de Gioia Tauro)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "centro",
+        "nombre": "Mandamento centro (Reggio Calabria: De Stefano, Tegano, Condello)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "vibonese",
+        "nombre": "Cosche del Vibonese (Mancuso)",
+        "color": "#16a085"
+      },
+      {
+        "id": "crotonese",
+        "nombre": "Cosche del Crotonese (Arena, Nicoscia-Manfredi)",
+        "color": "#e67e22"
+      }
+    ],
+    "nota_zonas": "Las zonas son los términos municipales de los pueblos sede de cada locale (en Reggio, un círculo sobre el barrio de Archi). La ’Ndrangheta no controla esos municipios en exclusiva ni de forma visible; su poder se ejerce también fuera de Calabria.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Gazzetta del Sud: De San Luca y Platì a Locri y Siderno, la DIA dibuja el mapa de las ’ndrine (10 dic 2026)",
+        "url": "https://reggio.gazzettadelsud.it/articoli/cronaca/2026/12/10/da-san-luca-e-plati-a-locri-e-siderno-la-dia-disegna-la-mappa-delle-ndrine-9fcbd81d-0f0b-49ad-8756-82e3db265725/"
+      },
+      {
+        "titulo": "Corriere della Calabria: Así se mueve la ’ndrangheta en Roma y el Lacio (13 dic 2026)",
+        "url": "https://www.corrieredellacalabria.it/2026/12/13/snodo-strategico-per-traffici-riciclaggio-e-pressioni-sulleconomia-legale-cosi-la-ndrangheta-si-muove-a-roma-e-nel-lazio/"
+      },
+      {
+        "titulo": "Il Fatto Quotidiano: Macrooperación en Reggio Calabria contra los De Stefano, Tegano y Condello, 79 detenidos (14 jul 2026)",
+        "url": "https://www.ilfattoquotidiano.it/2026/07/14/ndrangheta-arresti-reggio-calabria-cosche-notizie/8448022/"
+      },
+      {
+        "titulo": "Corriere della Calabria: Narcotráfico, 35 detenidos: la red de los Alvaro entre Sinopoli y el puerto de Gioia Tauro (22 jul 2026)",
+        "url": "https://www.corrieredellacalabria.it/2026/07/22/ndrangheta-e-narcotraffico-35-arresti-la-rete-degli-alvaro-tra-sinopoli-e-il-porto-di-gioia-tauro/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "catania",
+    "nombre": "Clanes mafiosos en Catania",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      15.06,
+      37.505
+    ],
+    "encuadre": [
+      15.02,
+      37.47,
+      15.1,
+      37.545
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Catania OR Catanese OR Librino) (mafia OR clan OR sparatoria OR Santapaola OR Cappello OR Cursoti OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafioso OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "En Catania conviven la familia de Cosa Nostra Santapaola-Ercolano y clanes rivales como los Cappello-Bonaccorsi y los Cursoti Milanesi, que se reparten los puntos de venta de droga de los barrios populares. En 2026 la ciudad vivió una cadena de tiroteos, a menudo protagonizados por jóvenes: en junio fueron heridos tres menores en Trappeto Nord, en agosto y septiembre el grupo de Monte Po se enfrentó a los Cursoti Milanesi, y en septiembre hubo 35 disparos de kalashnikov en San Cristoforo. La Fiscalía respondió con detenciones en julio y septiembre.",
+    "facciones": [
+      {
+        "id": "cappello",
+        "nombre": "Clan Cappello-Bonaccorsi («carateddi»)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "santapaola",
+        "nombre": "Santapaola-Ercolano (Cosa Nostra)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "cursoti",
+        "nombre": "Cursoti Milanesi",
+        "color": "#16a085"
+      },
+      {
+        "id": "monte-po",
+        "nombre": "Grupo de Monte Po (Strano)",
+        "color": "#8e44ad"
+      }
+    ],
+    "nota_zonas": "Los círculos marcan el núcleo de cada barrio, porque OpenStreetMap no tiene sus límites. En muchos barrios conviven puntos de venta de varios clanes; el color indica el grupo citado por la prensa como dominante.",
+    "fuentes_zonas": [
+      {
+        "titulo": "La Sicilia: Los tiroteos de Catania y la tensión entre los grupos de Monte Po y del Passareddu (3 jun 2026)",
+        "url": "https://www.lasicilia.it/news/cronaca/3045364/le-sparatorie-a-catania-le-tensioni-criminali-fra-le-squadre-di-monte-po-e-de-u-passareddu.html"
+      },
+      {
+        "titulo": "La Sicilia: La «migración mafiosa» que desata la guerra entre Monte Po y los Cursoti Milanesi (5 sep 2026)",
+        "url": "https://www.lasicilia.it/news/cronaca/3070931/la-migrazione-mafiosa-che-scatena-la-guerra-fra-i-carusi-di-monte-po-e-i-cursoti-milanesi.html"
+      },
+      {
+        "titulo": "CataniaToday: Droga y móviles en la cárcel con drones, 22 detenidos de las nuevas generaciones del clan Cappello (15 jul 2026)",
+        "url": "https://www.cataniatoday.it/cronaca/blitz-catania-arresti-clan-cappello-droni-carcere-droga.html"
+      },
+      {
+        "titulo": "La Sicilia: Operación antimafia entre Catania y Siracusa, 25 detenidos (24 sep 2026)",
+        "url": "https://www.lasicilia.it/news/home/3076071/vasta-operazione-antimafia-tra-catania-e-siracusa-25-arresti-fra-gli-indagati-i-nipoti-di-un-boss-dei-santapaola.html"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "foggia",
+    "nombre": "Mafia foggiana y del Gargano",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      15.85,
+      41.58
+    ],
+    "encuadre": [
+      15.38,
+      41.22,
+      16.22,
+      41.93
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Foggia OR Gargano OR Vieste OR Manfredonia OR Cerignola) (mafia OR clan OR agguato OR \"Società foggiana\" OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafioso OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "La provincia de Foggia alberga varias mafias autónomas: la Società foggiana en la capital, dividida en «batterie» rivales; la mafia del Gargano, enfrentada desde hace décadas entre los «montanari» de Monte Sant'Angelo y el grupo Lombardi-Romito-Ricucci; y la criminalidad de Cerignola, especializada en asaltos a furgones blindados. En 2026 hubo asesinatos en Foggia (el primero, en enero, del sobrino del jefe Rocco Moretti) y en Vieste, y el fiscal nacional antimafia calificó la situación de más grave que en Sicilia occidental o Calabria. La justicia condenó en septiembre a 40 miembros del clan Li Bergolis-Miucci.",
+    "facciones": [
+      {
+        "id": "societa",
+        "nombre": "Società foggiana (batterie Moretti-Pellegrino-Lanza y Sinesi-Francavilla)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "li-bergolis",
+        "nombre": "Clan Li Bergolis-Miucci («montanari»)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "lombardi-romito",
+        "nombre": "Clan Lombardi-Romito-Ricucci",
+        "color": "#16a085"
+      },
+      {
+        "id": "cerignola",
+        "nombre": "Criminalidad de Cerignola",
+        "color": "#e67e22"
+      },
+      {
+        "id": "cursio-padula",
+        "nombre": "Clan Cursio-Padula",
+        "color": "#d4a017"
+      }
+    ],
+    "nota_zonas": "Los círculos marcan el casco urbano de cada ciudad, no su término municipal, que en la provincia de Foggia es muy extenso. La mafia del Gargano actúa en todo el promontorio y sus alianzas cambian a menudo.",
+    "fuentes_zonas": [
+      {
+        "titulo": "StatoQuotidiano: «Gargano, la faida cambia de cara»: de los Li Bergolis a los Lombardi-Ricucci (7 dic 2026)",
+        "url": "https://www.statoquotidiano.it/07/12/2026/gargano-la-faida-cambia-volto-dai-li-bergolis-ai-lombardi-ricucci-le-fratture-che-hanno-ridisegnato-i-clan/1371597/"
+      },
+      {
+        "titulo": "Il Fatto Quotidiano: Operación antimafia en Foggia, tres detenidos por homicidio y 18 medidas por extorsión (11 may 2026)",
+        "url": "https://www.ilfattoquotidiano.it/2026/05/11/operazione-antimafia-foggia-omicidio-estorsione-notizie/8381676/"
+      },
+      {
+        "titulo": "AGI: Operación antimafia en Foggia contra la batteria Sinesi-Francavilla (24 jun 2026)",
+        "url": "https://www.agi.it/cronaca/news/2026-06-24/foggia-antimafia-fratelli-societ-37711927/"
+      },
+      {
+        "titulo": "FoggiaToday: Mafia del Gargano, 40 condenas y 381 años de cárcel para el clan Li Bergolis-Miucci (16 sep 2026)",
+        "url": "https://www.foggiatoday.it/cronaca/condanne-mafia-gargano-clan-li-bergolis-mari-monti.html"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "palermo",
+    "nombre": "Cosa Nostra en Palermo",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      13.345,
+      38.14
+    ],
+    "encuadre": [
+      13.24,
+      38.07,
+      13.42,
+      38.22
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Palermo OR Palermitano OR Brancaccio) (mafia OR \"Cosa Nostra\" OR mandamento OR blitz OR pizzo OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "Cosa Nostra sigue organizada en Palermo por mandamentos que cobran el «pizzo» y, sobre todo, controlan el tráfico de droga, hoy su principal fuente de ingresos según la Fiscalía. Entre diciembre de 2025 y julio de 2026 la policía golpeó los mandamentos de la Noce, Brancaccio y San Lorenzo-Tommaso Natale, donde una banda ligada a la familia del Zen atacó comercios con fusiles de asalto. En 2026 llegaron además condenas por el macrooperativo de 181 detenidos de febrero de 2025.",
+    "facciones": [
+      {
+        "id": "san-lorenzo",
+        "nombre": "Mandamento de San Lorenzo-Tommaso Natale",
+        "color": "#c0392b"
+      },
+      {
+        "id": "brancaccio",
+        "nombre": "Mandamento de Brancaccio (familias de Brancaccio y Corso dei Mille)",
+        "color": "#d4a017"
+      },
+      {
+        "id": "noce",
+        "nombre": "Mandamento de la Noce",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "porta-nuova",
+        "nombre": "Mandamento de Porta Nuova",
+        "color": "#16a085"
+      }
+    ],
+    "nota_zonas": "Los círculos marcan el núcleo de cada barrio (OpenStreetMap no tiene sus límites) y no el territorio completo de cada mandamento, que abarca también otros barrios y municipios de la provincia.",
+    "fuentes_zonas": [
+      {
+        "titulo": "La Sicilia: Macrooperación con 50 medidas contra los clanes de la Noce y Brancaccio (11 dic 2025)",
+        "url": "https://www.lasicilia.it/news/cronaca/3009366/mafia-tutti-muti-gli-arrestati-dopo-il-blitz-con-50-arresti-ecco-i-limiti-territoriali-del-clan-a-palermo.html"
+      },
+      {
+        "titulo": "La Sicilia: Golpe a la «banda de los kalashnikov», los carabineros detienen a 22 personas (13 jul 2026)",
+        "url": "https://www.lasicilia.it/news/cronaca/3057456/mazzata-alla-banda-dei-kalashnikov-i-carabinieri-fermano-22-persone-per-9-l-aggravante-mafiosa.html"
+      },
+      {
+        "titulo": "La Sicilia: El puente de via Giafar, frontera entre las familias de Brancaccio y Corso dei Mille (abr 2026)",
+        "url": "https://www.lasicilia.it/news/cronaca/3033424/palermo-il-maxiblitz-con-32-fermi-il-confine-del-ponte-di-via-giafar-e-la-mappa-della-mafia-tra-brancaccio-e-sperone.html"
+      },
+      {
+        "titulo": "La Sicilia: Primeras condenas del macrooperativo de 181 detenidos en el clan de Porta Nuova (19 mar 2026)",
+        "url": "https://www.lasicilia.it/news/cronaca/3025061/blitz-con-181-arresti-dodici-condanne-nel-clan-di-porta-nuova.html"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "roma",
+    "nombre": "Clanes en Roma",
+    "paises": [
+      "Italia"
+    ],
+    "centro": [
+      12.48,
+      41.85
+    ],
+    "encuadre": [
+      12.22,
+      41.7,
+      12.7,
+      41.96
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Roma OR Rome OR Ostia) (clan OR mafia OR Senese OR Spada OR Casamonica OR \"piazza di spaccio\" OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafioso OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "En Roma conviven clanes autóctonos (Senese, Casamonica, Spada, Fasciani) con la ’Ndrangheta y la Camorra, que importan la cocaína mientras grupos locales gestionan los puntos de venta, según la DIA. El clan de Michele Senese, declarado mafia en firme en febrero de 2026, organizaba unas 28 plazas de venta en el este de la ciudad; tras sucesivas operaciones se abrió un vacío de poder y entre julio y noviembre de 2026 estallaron 17 a 19 artefactos explosivos, sobre todo en el sureste, que la Fiscalía Antimafia investiga como lucha por esas plazas.",
+    "facciones": [
+      {
+        "id": "senese",
+        "nombre": "Clan Senese y grupos de su órbita",
+        "color": "#c0392b"
+      },
+      {
+        "id": "casamonica",
+        "nombre": "Clan Casamonica",
+        "color": "#d4a017"
+      },
+      {
+        "id": "spada",
+        "nombre": "Clan Spada",
+        "color": "#16a085"
+      },
+      {
+        "id": "ndrangheta",
+        "nombre": "Grupos ligados a la ’Ndrangheta (Marando-Trimboli de Platì)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "moccia",
+        "nombre": "Grupos ligados a la Camorra (clan Moccia)",
+        "color": "#e67e22"
+      }
+    ],
+    "nota_zonas": "Los círculos marcan el núcleo de cada barrio. En Roma los grandes clanes suministran la droga y los puntos de venta los gestionan grupos locales con cierta autonomía, por lo que el color indica la organización de referencia que señalan la DIA y la prensa, no un control exclusivo.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Affaritaliani: La ciudad rehén de los clanes, el mapa de la DIA de las familias mafiosas en Roma (29 nov 2026)",
+        "url": "https://www.affaritaliani.it/roma/la-citta-ostaggio-dei-clan-la-mappa-della-dia-tutti-i-nomi-delle-famiglie-mafiose-che-operano-nella-capitale.html"
+      },
+      {
+        "titulo": "Corriere della Calabria: Así se mueve la ’ndrangheta en Roma y el Lacio, según la DIA (13 dic 2026)",
+        "url": "https://www.corrieredellacalabria.it/2026/12/13/snodo-strategico-per-traffici-riciclaggio-e-pressioni-sulleconomia-legale-cosi-la-ndrangheta-si-muove-a-roma-e-nel-lazio/"
+      },
+      {
+        "titulo": "Internazionale: Las bombas de Roma y el vacío de poder en el mercado de la droga (12 nov 2026)",
+        "url": "https://www.internazionale.it/notizie/annalisa-camilli/2026/11/12/criminalita-organizzata-roma-bombe"
+      },
+      {
+        "titulo": "Il Fatto Quotidiano: 18 detenidos en Roma, la cúpula estaba vinculada al clan Senese (6 may 2026)",
+        "url": "https://www.ilfattoquotidiano.it/2026/05/06/clan-senese-roma-arresti-notizie/8376733/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "copenhague",
+    "nombre": "Bandas en Copenhague",
+    "paises": [
+      "Dinamarca"
+    ],
+    "centro": [
+      12.55,
+      55.69
+    ],
+    "encuadre": [
+      12.44,
+      55.62,
+      12.65,
+      55.76
+    ],
+    "intensidad": "media",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Copenhagen OR Copenhague OR København OR Nørrebro OR Christiania OR Amager OR Denmark OR Dinamarca OR Danish) (bande OR skud OR skyderi OR LTF OR gang OR shooting OR tiroteo OR shootings OR shot OR gunman OR gunmen OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "El conflicto entre la banda prohibida Loyal to Familia (LTF) y la red NNV (Nørrebro-Nordvest), con lazos en Suecia, llenó Nørrebro y Amager de tiroteos en 2024, en parte ejecutados por jóvenes suecos contratados; en 2026 nueve hombres de NNV fueron condenados a unos 100 años de prisión en total por tres intentos de asesinato contra miembros de LTF. Christiania cerró Pusher Street en abril de 2024 tras la guerra entre Hells Angels y LTF por el hachís, y en julio de 2025 un asesinato en Tingbjerg atribuido al entorno de bandas acabó con nueve detenidos. En octubre de 2025 un tribunal de Helsingør disolvió Bandidos MC en Dinamarca, una sentencia recurrida.",
+    "facciones": [
+      {
+        "id": "ltf",
+        "nombre": "Loyal to Familia (LTF, disuelta en 2021)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "nnv",
+        "nombre": "NNV (Nørrebro-Nordvest)",
+        "color": "#e67e22"
+      },
+      {
+        "id": "hells-angels",
+        "nombre": "Hells Angels",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "otras",
+        "nombre": "Otras redes del entorno de bandas",
+        "color": "#16a085"
+      }
+    ],
+    "nota_zonas": "Plazas, calles y barrios donde la justicia y la prensa danesa sitúan la base o los ataques de cada grupo; son zonas de influencia, no territorios cerrados. Los círculos marcan lugares que OpenStreetMap solo tiene como punto o línea.",
+    "fuentes_zonas": [
+      {
+        "titulo": "DR: Un robo de droga pudo ser el detonante del sangriento conflicto de bandas (17 ago 2024)",
+        "url": "https://www.dr.dk/nyheder/indland/narkotyveri-kan-have-vaeret-startskuddet-til-blodig-bandekonflikt"
+      },
+      {
+        "titulo": "Ritzau/Se og Hør: Nueve hombres de NNV condenados por varios intentos de asesinato en el conflicto con LTF (3 jul 2026)",
+        "url": "https://www.seoghoer.dk/krimi/ni-maend-fra-nnv-doemt-flere-drabsforsoeg-i-konflikt-mod-ltf"
+      },
+      {
+        "titulo": "Fiscalía danesa (Lovguiden): Bandidos MC en Dinamarca, disuelta por sentencia (28 oct 2025)",
+        "url": "https://lovguiden.dk/det-offentlige/anklagemyndigheden/2025-10-28-bandidos-mc-i-danmark-oploeses-ved-dom"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "oslo",
+    "nombre": "Bandas en Oslo",
+    "paises": [
+      "Noruega"
+    ],
+    "centro": [
+      10.84,
+      59.9
+    ],
+    "encuadre": [
+      10.71,
+      59.79,
+      10.98,
+      60.02
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Oslo OR Grønland OR Holmlia OR Furuset OR Mortensrud OR Økern) (skyting OR gjeng OR \"kriminelle nettverk\" OR shooting OR gang OR tiroteo OR shootings OR shot OR gunman OR gunmen OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "La policía calcula que en Oslo operan 120 redes criminales, 50 de ellas dedicadas a drogas, violencia y armas, en un panorama más fragmentado que el de las viejas bandas (Young Guns, B-gjengen): en octubre de 2026 Kripos detuvo a dos figuras centrales de Young Guns por una orden sueca. En abril de 2026 dos adolescentes suecos reclutados a través de Foxtrot mataron a un hombre en Økern, el primer asesinato en Noruega cometido por menores reclutados por esa red, según la policía. Los informes policiales de 2025-2026 sitúan redes visibles en Grønland y Tøyen, Furuset, Mortensrud y Holmlia.",
+    "facciones": [
+      {
+        "id": "red-313",
+        "nombre": "«313» y redes de Grønland y Tøyen",
+        "color": "#d35400"
+      },
+      {
+        "id": "young-bloods",
+        "nombre": "Young Bloods (dos facciones)",
+        "color": "#e0a800"
+      },
+      {
+        "id": "comanches",
+        "nombre": "Comanches MC (antes Satudarah)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "red-furuset",
+        "nombre": "Red de Furuset",
+        "color": "#16a085"
+      },
+      {
+        "id": "foxtrot",
+        "nombre": "Foxtrot (red sueca)",
+        "color": "#c0485a"
+      }
+    ],
+    "nota_zonas": "Barrios que la policía de Oslo (informes de áreas prioritarias de 2025 y 2026) y la prensa describen con redes visibles; son zonas de influencia, no territorios cerrados. OpenStreetMap solo tiene estos barrios como punto, por eso se dibujan como círculos aproximados.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Dagbladet: Redes criminales en Oslo, «el panorama ha cambiado: caótico» (19 may 2026)",
+        "url": "https://www.dagbladet.no/nyheter/bildet-er-endret-kaotisk/84611875"
+      },
+      {
+        "titulo": "Policía de Oslo: Unidad Este, informe de situación estratégica 2025-2026 (oct 2025)",
+        "url": "https://www.politiet.no/globalassets/dokumenter-strategier-og-horinger/oslo/rapporter/ipo/enhet-ost-sitt-geografiske-ansvarsomrade-i-oslo-politidistrikt---rapport-basert-pa-strategisk-situasjonsbilde-2025-2026.pdf"
+      },
+      {
+        "titulo": "TV 2: Detenido en una operación de Kripos un dirigente buscado de Young Guns (oct 2026)",
+        "url": "https://www.tv2.no/nyheter/etterlyst-young-guns-topp-pagrepet-i-kripos-aksjon/19326097/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "reinounido",
+    "nombre": "Bandas en Londres y Liverpool",
+    "paises": [
+      "Reino Unido"
+    ],
+    "centro": [
+      -1.48,
+      52.5
+    ],
+    "encuadre": [
+      -3.04,
+      51.46,
+      0.08,
+      53.53
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(London OR Londres OR Liverpool OR Merseyside OR Hackney OR Newham OR Kirkby) (gang OR shooting OR \"county lines\" OR stabbing OR tiroteo OR shootings OR shot OR gunman OR gunmen OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "La violencia de bandas está en mínimos de una década: Londres registró 97 homicidios en 2025, la cifra más baja desde 2014, con ocho víctimas adolescentes, y Merseyside contó 16 tiroteos, su nivel más bajo en muchos años. Las rivalidades de barrio (E9/Pembury contra London Fields en Hackney, Custom House contra Woodgrange en Newham) siguen llegando a los tribunales, y los equipos especiales de Londres, Merseyside, West Midlands y Gran Mánchester cerraron 4.556 «county lines», redes que exportan droga a otras ciudades, entre julio de 2024 y marzo de 2026. En Liverpool, grupos armados sin nombre público protagonizaron tiroteos en Kirkdale, Kirkby y Litherland juzgados en 2026.",
+    "facciones": [
+      {
+        "id": "e9-pembury",
+        "nombre": "E9 / Pembury / Holly Street (Hackney)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "london-fields",
+        "nombre": "London Fields (Hackney)",
+        "color": "#e67e22"
+      },
+      {
+        "id": "custom-house",
+        "nombre": "Custom House (Newham)",
+        "color": "#8e44ad"
+      },
+      {
+        "id": "woodgrange",
+        "nombre": "Woodgrange (Forest Gate)",
+        "color": "#16a085"
+      },
+      {
+        "id": "merseyside",
+        "nombre": "Grupos de crimen organizado de Merseyside",
+        "color": "#d4a017"
+      }
+    ],
+    "nota_zonas": "Barrios y fincas donde sentencias de 2025-2026 sitúan a cada banda o sus ataques. Las bandas de barrio de Londres reivindican códigos postales pero no controlan territorios cerrados, y los grupos de Liverpool juzgados no tienen nombre público. Los círculos marcan lugares que OpenStreetMap solo tiene como punto.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Met Police: La lucha contra la violencia lleva la tasa de homicidios de Londres a mínimos (12 ene 2026)",
+        "url": "https://news.met.police.uk/news/violence-crackdown-drives-londons-homicide-rate-to-record-low-504990"
+      },
+      {
+        "titulo": "Home Office: Datos del programa contra las county lines (actualizado 10 jul 2026)",
+        "url": "https://www.gov.uk/government/publications/home-offices-county-lines-programme-data/county-lines-programme-data"
+      },
+      {
+        "titulo": "ITV: Bicicletas eléctricas ilegales, en casi la mitad de los tiroteos de Merseyside en 2025 (29 jul 2026)",
+        "url": "https://www.itv.com/news/granada/2026-07-29/illegal-e-bikes-used-in-nearly-half-of-shootings"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
+  },
+  {
+    "id": "renania",
+    "nombre": "Clanes y bandas en Renania",
+    "paises": [
+      "Alemania"
+    ],
+    "centro": [
+      7.06,
+      51.19
+    ],
+    "encuadre": [
+      6.71,
+      50.83,
+      7.42,
+      51.55
+    ],
+    "intensidad": "baja",
+    "region": "europa",
+    "tipo": "crimen",
+    "terminos": "(Köln OR Colonia OR Cologne OR Duisburg OR Duisburgo OR Essen) (Drogenkrieg OR Clan OR Explosion OR Schüsse OR \"drug war\" OR clanes OR shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR cartel OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR Camorra OR Ndrangheta OR \"Cosa Nostra\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcolancha OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR granadas OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos)",
+    "resumen": "La «guerra de la droga» de Colonia estalló en 2024 cuando a una banda de Kalk le robaron unos 350 kilos de marihuana en Hürth: siguieron secuestros con torturas y once ataques con explosivos y disparos, varios ejecutados por jóvenes contratados en Países Bajos. La policía tiene identificados a 90 sospechosos y en diciembre de 2025 empezó el juicio contra el presunto jefe, de 24 años; en julio de 2026 hubo nuevas detenciones. En el Ruhr, el informe regional registró unos 6.700 delitos de miembros de clanes en 2024 y en noviembre de 2026 aduanas y policía hicieron una operación contra clanes en Duisburgo y Essen.",
+    "facciones": [
+      {
+        "id": "banda-kalk",
+        "nombre": "Banda de Kalk y sicarios contratados en Países Bajos",
+        "color": "#c0392b"
+      },
+      {
+        "id": "clanes",
+        "nombre": "Clanes de familias extensas (Ruhr)",
+        "color": "#8e44ad"
+      }
+    ],
+    "nota_zonas": "Barrios donde juicios, policía y prensa sitúan la base de la banda de Kalk, sus ataques y los focos de la criminalidad de clanes; los clanes no controlan territorios cerrados y la mayoría de sus miembros no delinque. Las autoridades descartan que la «Mocro Mafia» neerlandesa dirigiera los ataques de Colonia. Los círculos marcan lugares sin polígono en OpenStreetMap.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Tagesspiegel/dpa: Serie de explosiones tras un robo de droga, 23 sospechosos en prisión (23 ene 2025)",
+        "url": "https://www.tagesspiegel.de/gesellschaft/panorama/explosionsserie-nach-drogenraub-kolner-polizei-meldet-23-verdachtige-in-haft-13074793.html"
+      },
+      {
+        "titulo": "dpa/news.de: Juicio contra el presunto cabecilla de la guerra de la droga de Colonia (6 dic 2025)",
+        "url": "https://www.news.de/panorama/859169911/koelner-drogenkrieg-prozess-gegen-mutmasslichen-drahtzieher-prozess-gericht-news-der-dpa-aktuell-zu-prozess-gericht/1/"
+      },
+      {
+        "titulo": "Gobierno de Renania del Norte-Westfalia: Séptimo informe de criminalidad de clanes (10 dic 2025)",
+        "url": "https://www.land.nrw/pressemitteilung/kampf-gegen-clankriminalitaet-weniger-tumultlagen-mehr-razzien-mehr-vermoegen"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-17"
   }
 ]

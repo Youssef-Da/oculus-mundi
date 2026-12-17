@@ -1,0 +1,132 @@
+{
+ "id": "rif",
+ "nombre": "Narcotráfico de hachís en el Rif",
+ "nuevo": true,
+ "paises": [
+  "Marruecos",
+  "España"
+ ],
+ "centro": [
+  -4.206,
+  35.366
+ ],
+ "encuadre": [
+  -5.74,
+  34.755,
+  -2.671,
+  35.978
+ ],
+ "region": "mediterraneo",
+ "intensidad": "media",
+ "terminos": "(Rif OR Nador OR \"Tanger Med\" OR \"Tánger Med\" OR Ketama OR Issaguen OR \"Al Hoceima\" OR Tarajal) (hachís OR chira OR hashish OR haschich OR cannabis OR narcotúnel)",
+ "resumen": "El Rif sigue siendo la principal fuente del hachís que llega a Europa: según datos del Ministerio del Interior marroquí citados por Reuters, el cultivo ilegal ocupa más de 27.100 hectáreas frente a unas 5.800 legales (2025). La ley de 2021 que legalizó el cannabis para usos médicos e industriales ha atraído a miles de agricultores, pero la resina ilícita se paga hasta 2.500 dírhams el kilo y las redes de exportación siguen comprando la mayor parte de la cosecha. Los alijos salen por los puertos de Tánger Med y Nador ocultos en camiones, y por la frontera de Ceuta, donde en 2025 y 2026 se descubrieron dos narcotúneles bajo naves del polígono del Tarajal.",
+ "facciones": [
+  {
+   "id": "redes-hachis",
+   "nombre": "Redes de exportación de hachís",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "red-tarajal",
+   "nombre": "Red del narcotúnel del Tarajal",
+   "color": "#d1495b"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "ketama-issaguen",
+   "nombre": "Ketama–Issaguen y Bab Berred (Al Hoceima y Chefchaouen)",
+   "faccion": "redes-hachis",
+   "estado": "control",
+   "geometria": "osm: Issaguen; osm: Bab Berred",
+   "cifra": "27.100 ha de cultivo ilegal en el Rif (2025)",
+   "texto": "Corazón histórico del cultivo de cannabis, en manos de miles de pequeños agricultores que venden la cosecha a intermediarios; es zona de influencia de las redes de exportación, no un territorio armado. Desde la ley de 2021 crece el cultivo legal (unas 5.800 ha en 2025), pero en Issaguen muchos campesinos siguen en el circuito ilícito porque el trámite legal es «demasiado complicado» y la resina se paga mucho más cara.",
+   "fuentes": [
+    {
+     "titulo": "Reuters/The Star: Legal cannabis blooms in Morocco but black market still beckons (29 jul 2025)",
+     "url": "https://www.thestar.com.my/news/world/2025/07/29/legal-cannabis-blooms-in-morocco-but-black-market-still-beckons"
+    },
+    {
+     "titulo": "AP/Arab News: Morocco aims to boost legal cannabis farming and tap a global boom (14 dic 2025)",
+     "url": "https://www.arabnews.pk/node/2626199/middle-east"
+    }
+   ]
+  },
+  {
+   "id": "tanger-med",
+   "nombre": "Puerto de Tánger Med",
+   "faccion": "redes-hachis",
+   "estado": "control",
+   "geometria": "punto: 35.8800,-5.5120,1.5",
+   "cifra": "8,2 t de chira en un solo camión (dic 2025)",
+   "texto": "Principal puerto de salida de camiones hacia Europa y punto de los mayores decomisos: más de 7 t en junio de 2025, 4,4 t ocultas entre fruta en julio y 8,196 t en barras de plástico en diciembre de 2025, todas en camiones de transporte internacional. La policía marroquí investiga en cada caso las ramificaciones nacionales e internacionales de las redes.",
+   "fuentes": [
+    {
+     "titulo": "Hespress FR: Port Tanger-Med, mise en échec d'une tentative de trafic de plus de 8,1 tonnes de chira (26 dic 2025)",
+     "url": "https://fr.hespress.com/455746-port-tanger-med-mise-en-echec-dune-tentative-de-trafic-de-plus-de-81-tonnes-de-chira.html"
+    },
+    {
+     "titulo": "Médias24: Saisie de plus de 7 tonnes de chira à Tanger Med (17 jun 2025)",
+     "url": "https://medias24.com/2025/06/17/saisie-de-plus-de-7-tonnes-de-chira-a-tanger-med/"
+    },
+    {
+     "titulo": "Médias24: Tanger Med, saisie de plus de 4 tonnes de chira (28 jul 2025)",
+     "url": "https://medias24.com/2025/07/28/tanger-med-saisie-de-plus-de-4-tonnes-de-chira/"
+    }
+   ]
+  },
+  {
+   "id": "nador-selouane",
+   "nombre": "Nador y Selouane",
+   "faccion": "redes-hachis",
+   "estado": "control",
+   "geometria": "osm: Nador; osm: Selouane",
+   "cifra": "15 t en un tráiler procedente de Nador",
+   "texto": "Salida oriental del hachís del Rif, por carretera y por el puerto de Nador. Entre los mayores decomisos ligados a la red desarticulada en Ceuta en marzo de 2026, la Policía Nacional cita 15 toneladas halladas en Almería en un tráiler procedente de Nador; en junio de 2026 la policía decomisó 1,28 t en una furgoneta con matrículas falsas en la zona rural de Selouane.",
+   "fuentes": [
+    {
+     "titulo": "Le360: Trafic de drogue, saisie d'1,8 tonne de chira à Nador et Souk El Arbaa du Gharb (11 jun 2026)",
+     "url": "https://fr.le360.ma/societe/trafic-de-drogue-saisie-d18-tonne-de-chira-a-nador-et-souk-el-arbaa-du-gharb_WT22FGQ2XJDQ3B5BA7F2Q7J3IU/"
+    },
+    {
+     "titulo": "RTVC/Europa Press: Localizan un narcotúnel y desarticulan una gran red de distribución de hachís (31 mar 2026)",
+     "url": "https://rtvc.es/localizan-un-narcotunel-y-desarticulan-una-gran-red-de-distribucion-de-hachis-31-marzo-2026/"
+    }
+   ]
+  },
+  {
+   "id": "tarajal",
+   "nombre": "Polígono del Tarajal (Ceuta)",
+   "faccion": "red-tarajal",
+   "estado": "control",
+   "geometria": "punto: 35.8740,-5.3445,0.4",
+   "cifra": "17 t intervenidas y 27 detenidos (mar 2026)",
+   "texto": "Naves junto a la valla fronteriza usadas para pasar hachís desde Marruecos por túneles. En febrero de 2025 la Guardia Civil halló un primer túnel de 50 m (operación Hades, con agentes detenidos); en marzo de 2026 la Policía Nacional descubrió otro de tres niveles y 19 m de profundidad y desarticuló la red que lo usaba, con 27 detenidos en Ceuta, Andalucía y Galicia y conexiones con narcolanchas de La Línea.",
+   "fuentes": [
+    {
+     "titulo": "RTVC/Europa Press: Localizan un narcotúnel y desarticulan una gran red de distribución de hachís (31 mar 2026)",
+     "url": "https://rtvc.es/localizan-un-narcotunel-y-desarticulan-una-gran-red-de-distribucion-de-hachis-31-marzo-2026/"
+    },
+    {
+     "titulo": "EFE/Infobae: Así se descubrió el narcotúnel de Ceuta (30 may 2025)",
+     "url": "https://www.infobae.com/espana/agencias/2025/05/30/asi-se-descubrio-el-narcotunel-de-ceuta/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "La zona de cultivo se dibuja con los límites administrativos de Issaguen (círculo de Ketama) y Bab Berred, como referencia del núcleo productor; los puertos y el polígono del Tarajal se marcan con círculos aproximados. Las redes de exportación no controlan barrios: el mapa indica sus puntos de producción y salida documentados.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Reuters/The Star: Legal cannabis blooms in Morocco but black market still beckons (29 jul 2025)",
+   "url": "https://www.thestar.com.my/news/world/2025/07/29/legal-cannabis-blooms-in-morocco-but-black-market-still-beckons"
+  },
+  {
+   "titulo": "AP/Arab News: Morocco aims to boost legal cannabis farming and tap a global boom (14 dic 2025)",
+   "url": "https://www.arabnews.pk/node/2626199/middle-east"
+  },
+  {
+   "titulo": "TelQuel: Cannabis, retrait de 111 licences et hausse du nombre d'agriculteurs à 7 052 en 2025 (16 oct 2025)",
+   "url": "https://telquel.ma/instant-t/2025/10/16/cannabis-retrait-de-111-licences-et-hausse-du-nombre-dagriculteurs-a-7-052-en-2025_1956070/"
+  }
+ ]
+}
