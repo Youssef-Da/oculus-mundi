@@ -5,7 +5,6 @@
 <h3 align="center">Radar mundial de guerras y crímenes, actualizado cada hora.</h3>
 
 <p align="center">
-  <a href="https://youssef-da.github.io/oculus-mundi/"><img src="https://img.shields.io/badge/Abrir_el_radar-ff3b2f?style=for-the-badge&logo=googleearth&logoColor=white" alt="Abrir el radar"></a>
   <a href="#cómo-se-mantiene-al-día"><img src="https://img.shields.io/badge/Cómo_funciona-0b0f14?style=for-the-badge&logo=githubactions&logoColor=white" alt="Cómo funciona"></a>
   <a href="#ejecutar-en-local"><img src="https://img.shields.io/badge/Ejecutar_en_local-0b0f14?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Ejecutar en local"></a>
 </p>
