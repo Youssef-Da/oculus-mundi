@@ -8461,5 +8461,2990 @@
    ],
    "actualizado": "2026-12-17"
   }
+ },
+ {
+  "iso": "sd",
+  "nombre": "Sudán",
+  "encuadre": [
+   21.809,
+   8.682,
+   38.604,
+   22.227
+  ],
+  "regiones": [
+   {
+    "id": "zona-rsf",
+    "nombre": "Darfur y oeste de Kordofán (zona de las RSF)",
+    "tipo": "de-facto",
+    "controla": "Fuerzas de Apoyo Rápido (RSF) y gobierno paralelo de la alianza Tasis («Gobierno de Paz y Unidad», con sede en Nyala)",
+    "reclama": "Gobierno de Jartum/Puerto Sudán (Consejo de Soberanía de al-Burhan), reconocido internacionalmente",
+    "desde": "2023",
+    "resumen": "Desde la guerra iniciada en abril de 2023, las RSF de Mohamed Hamdan Dagalo («Hemedti») dominan los cinco estados de Darfur, tras tomar El Fasher en octubre de 2025, y la mayor parte de Kordofán Occidental. En agosto de 2025 juraron en Nyala un gobierno paralelo que la ONU, la Unión Africana y la Liga Árabe no reconocen. En 2026 los combates se concentran en Kordofán, con Kadugli y Dilling asediadas, y en el Nilo Azul.",
+    "fuentes": [
+     {
+      "titulo": "CFR Global Conflict Tracker: Civil War in Sudan",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+     },
+     {
+      "titulo": "Al Jazeera: RSF paramilitary-led coalition forms parallel government in war-torn Sudan (26/07/2025)",
+      "url": "https://www.aljazeera.com/news/2025/7/26/rsf-paramilitary-led-coalition-forms-parallel-government-in-war-torn-sudan"
+     },
+     {
+      "titulo": "Wikipedia: Government of Peace and Unity",
+      "url": "https://en.wikipedia.org/wiki/Government_of_Peace_and_Unity"
+     }
+    ],
+    "encuadre": [
+     21.814,
+     8.684,
+     32.429,
+     20.02
+    ],
+    "centro": [
+     26.395,
+     14.344
+    ]
+   },
+   {
+    "id": "splm-n-nuba-nilo-azul",
+    "nombre": "Montes Nuba y sur del Nilo Azul (SPLM-N)",
+    "tipo": "grupos-armados",
+    "controla": "Movimiento de Liberación del Pueblo de Sudán-Norte (SPLM-N, facción de Abdelaziz al-Hilu), aliado de las RSF",
+    "reclama": "Gobierno de Jartum/Puerto Sudán",
+    "desde": "2011",
+    "resumen": "El SPLM-N de Abdelaziz al-Hilu controla desde 2011 parte de los montes Nuba (Kordofán del Sur), con Kauda como centro. En 2025 se alió con las RSF en la coalición Tasis y al-Hilu es vicepresidente de su consejo presidencial. En 2026 combate también en el sur del Nilo Azul, en torno a Kurmuk y Geissan.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Sudan People's Liberation Movement–North",
+      "url": "https://en.wikipedia.org/wiki/Sudan_People%27s_Liberation_Movement%E2%80%93North"
+     },
+     {
+      "titulo": "Wikipedia: 2026 Blue Nile campaign",
+      "url": "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+     },
+     {
+      "titulo": "Radio Tamazuj: Sudan – RSF-led coalition announces parallel government",
+      "url": "https://www.radiotamazuj.org/en/news/article/sudan-rsf-led-coalition-announces-parallel-government"
+     }
+    ],
+    "encuadre": [
+     29.592,
+     9.499,
+     34.984,
+     11.776
+    ],
+    "centro": [
+     30.295,
+     10.948
+    ]
+   },
+   {
+    "id": "abyei",
+    "nombre": "Abyei",
+    "tipo": "disputada",
+    "controla": "Fuerza Provisional de Seguridad de la ONU para Abyei (UNISFA); administración de facto de Sudán del Sur",
+    "reclama": "Sudán y Sudán del Sur",
+    "desde": "2011",
+    "resumen": "Zona fronteriza rica en petróleo que reclaman Sudán y Sudán del Sur; el referéndum de autodeterminación previsto en el acuerdo de paz de 2005 nunca se celebró. Desde 2011 la vigila la misión de cascos azules UNISFA. La comunidad ngok dinka y los misseriya nómadas se la disputan, con brotes de violencia recurrentes.",
+    "fuentes": [
+     {
+      "titulo": "ONU: UNISFA – United Nations Interim Security Force for Abyei",
+      "url": "https://peacekeeping.un.org/en/mission/unisfa"
+     },
+     {
+      "titulo": "Wikipedia: Abyei",
+      "url": "https://en.wikipedia.org/wiki/Abyei"
+     }
+    ],
+    "encuadre": [
+     27.825,
+     9.325,
+     28.989,
+     10.16
+    ],
+    "centro": [
+     28.425,
+     9.67
+    ]
+   },
+   {
+    "id": "triangulo-de-halaib",
+    "nombre": "Triángulo de Halaib",
+    "tipo": "disputada",
+    "controla": "Egipto",
+    "reclama": "Sudán",
+    "desde": "1995",
+    "resumen": "Territorio a orillas del mar Rojo que Sudán reclama y Egipto administra y ocupa militarmente desde mediados de los años noventa. Jartum renueva cada año su queja ante el Consejo de Seguridad de la ONU, aunque Egipto es hoy uno de los principales apoyos del Ejército sudanés en la guerra.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Halaib Triangle",
+      "url": "https://en.wikipedia.org/wiki/Hala%27ib_Triangle"
+     },
+     {
+      "titulo": "Africanews: Sudan protests to UN over Egypt voting in disputed Halayeb triangle (19/04/2018)",
+      "url": "https://www.africanews.com/2018/04/19/sudan-protests-to-un-over-egypt-voting-in-disputed-halayeb-triangle"
+     }
+    ],
+    "encuadre": [
+     34.084,
+     21.995,
+     36.899,
+     23.139
+    ],
+    "centro": [
+     35.546,
+     22.545
+    ]
+   },
+   {
+    "id": "al-fashaga",
+    "nombre": "Al-Fashaga",
+    "tipo": "disputada",
+    "controla": "Sudán (Ejército)",
+    "reclama": "Etiopía",
+    "desde": "2020",
+    "resumen": "Tierras agrícolas fértiles de Gedaref, en la frontera con la región etíope de Amhara, que cultivaban agricultores etíopes bajo un arreglo informal. El Ejército sudanés las recuperó a finales de 2020, aprovechando la guerra de Tigray, y Etiopía no lo acepta. En diciembre de 2026 la tensión volvió a subir cuando mandos sudaneses denunciaron preparativos de ataque contra Gedaref desde territorio etíope. El polígono es la localidad de Al Fashaga, más amplia que la zona disputada.",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Containing the Volatile Sudan-Ethiopia Border Dispute (jun. 2021)",
+      "url": "https://www.crisisgroup.org/sites/default/files/b173-ethiopia-sudan-border.pdf"
+     },
+     {
+      "titulo": "Al Jazeera: Could regional rivalries widen Sudan's war? (16/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+     }
+    ],
+    "encuadre": [
+     35.539,
+     13.82,
+     36.547,
+     14.874
+    ],
+    "centro": [
+     35.736,
+     14.346
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "Transición bajo control militar; guerra civil con un gobierno paralelo de las RSF",
+   "resumen": "Sudán está en guerra desde abril de 2023 entre el Ejército de Abdelfatah al Burhan y las Fuerzas de Apoyo Rápido (RSF) de Mohamed Hamdan Dagalo («Hemedti»). Al Burhan, que dirige el Consejo de Soberanía desde 2019 y dio un golpe de Estado en 2021, gobierna con el primer ministro civil Kamil Idris, nombrado en 2025; tras recuperar Jartum, las instituciones vuelven en 2026 a la capital desde Puerto Sudán. Las RSF y sus aliados de la alianza Tasis juraron en agosto de 2025 un gobierno paralelo en Nyala que ningún Estado ni la ONU reconocen. A diciembre de 2026 no hay alto el fuego.",
+   "lideres": [
+    {
+     "cargo": "Presidente del Consejo de Soberanía de Transición y comandante del Ejército (jefe del Estado de facto)",
+     "nombre": "Abdelfatah al Burhan",
+     "partido": "Sin partido (Fuerzas Armadas)",
+     "ideologia": "Militar",
+     "desde": "2019-08-21",
+     "info": "Disolvió el gobierno civil en el golpe de Estado del 25 de octubre de 2021. Su gobierno es el reconocido internacionalmente.",
+     "wiki": "es:Abdelfatah al Burhan",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Abdel_Fattah_al-Burhan%2C_2019_%28cropped%29.jpg/250px-Abdel_Fattah_al-Burhan%2C_2019_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro (gobierno reconocido)",
+     "nombre": "Kamil Idris",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata",
+     "desde": "2025-05-31",
+     "info": "Exdirector general de la OMPI. Nombrado por al Burhan el 19 de mayo de 2025; encabeza el llamado «gobierno de la esperanza».",
+     "wiki": "es:Kamil Idris",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kamil_Idris_%28WIPO%29.png/250px-Kamil_Idris_%28WIPO%29.png"
+    },
+    {
+     "cargo": "Presidente del Consejo Presidencial del «Gobierno de Paz y Unidad» (RSF y alianza Tasis, no reconocido)",
+     "nombre": "Mohamed Hamdan Dagalo («Hemedti»)",
+     "partido": "Fuerzas de Apoyo Rápido (RSF)",
+     "ideologia": "Paramilitar",
+     "desde": "2025-08-30",
+     "info": "Comandante de las RSF. Juró el cargo en Nyala (Darfur del Sur); la ONU, la Unión Africana y la Liga Árabe rechazan este gobierno.",
+     "wiki": "es:Mohamed Hamdan Dagalo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mohamed_Hamdan_Dagalo_2022_%28cropped%29.jpg/250px-Mohamed_Hamdan_Dagalo_2022_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro del gobierno paralelo (Tasis, no reconocido)",
+     "nombre": "Mohamed Hassan al-Taishi",
+     "partido": "Alianza Tasis",
+     "ideologia": "Civil aliado de las RSF",
+     "desde": "2025-08-30",
+     "info": "Exmiembro civil del Consejo de Soberanía (2019-2021). Nombrado el 26 de julio de 2025 y juramentado en Nyala.",
+     "wiki": "en:Mohammed Hassan al-Ta'ishi",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Mohammed_Hassan_Taishi_2020.png/250px-Mohammed_Hassan_Taishi_2020.png"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Vicepresidente del Consejo de Soberanía",
+     "nombre": "Malik Agar",
+     "partido": "SPLM-N (facción de Agar)",
+     "ideologia": "Antiguo rebelde, aliado del Ejército",
+     "desde": "2023-05",
+     "info": "Sustituyó a Hemedti como número dos del Consejo tras el inicio de la guerra.",
+     "wiki": "es:Malik Agar",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Malik_Agar_governor_2009-08-19.jpg/250px-Malik_Agar_governor_2009-08-19.jpg"
+    },
+    {
+     "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+     "nombre": "Mohieldin Salim",
+     "partido": "Independiente",
+     "ideologia": "Diplomático de carrera",
+     "desde": "2025-09-12"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Hassan Daoud Kabroun",
+     "partido": "Sin partido (Fuerzas Armadas)",
+     "ideologia": "Militar (teniente general)",
+     "desde": "2025-06"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Babiker Samra Mustafa",
+     "partido": "Sin partido",
+     "ideologia": "Militar (teniente general)",
+     "desde": "2025-06"
+    },
+    {
+     "cargo": "Ministro de Finanzas y Planificación Económica",
+     "nombre": "Jibril Ibrahim",
+     "partido": "Movimiento Justicia e Igualdad (JEM)",
+     "ideologia": "Islamismo; antiguo movimiento rebelde de Darfur aliado del Ejército",
+     "desde": "2025-07",
+     "info": "Ya ocupó la cartera desde 2021; renombrado en el gobierno de Kamil Idris.",
+     "wiki": "en:Gibril Ibrahim",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gibril_Ibrahim.jpg/250px-Gibril_Ibrahim.jpg"
+    },
+    {
+     "cargo": "Vicepresidente del Consejo Presidencial del gobierno paralelo (Tasis)",
+     "nombre": "Abdelaziz al-Hilu",
+     "partido": "SPLM-N (facción de al-Hilu)",
+     "ideologia": "Secularismo, autodeterminación de los montes Nuba",
+     "desde": "2025-08-30",
+     "info": "Líder rebelde que controla parte de los montes Nuba, aliado de las RSF.",
+     "wiki": "en:Abdelaziz al-Hilu"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Al Jazeera: Sudan's army leader al-Burhan appoints former UN official as prime minister (19/05/2025)",
+     "url": "https://www.aljazeera.com/news/2025/5/19/sudans-army-leader-al-burhan-appoints-former-un-official-as-prime-minister"
+    },
+    {
+     "titulo": "Al Jazeera: RSF paramilitary-led coalition forms parallel government in war-torn Sudan (26/07/2025)",
+     "url": "https://www.aljazeera.com/news/2025/7/26/rsf-paramilitary-led-coalition-forms-parallel-government-in-war-torn-sudan"
+    },
+    {
+     "titulo": "Asharq: Sudán nombra a Mohieldin Salim ministro de Exteriores (12/09/2025)",
+     "url": "https://asharq.com/politics/152303/السودان-تعيين-محي-الدين-سالم-وزيرا-للخارجية/"
+    },
+    {
+     "titulo": "Wikipedia: Kamil Idris government",
+     "url": "https://en.wikipedia.org/wiki/Kamil_Idris_government"
+    },
+    {
+     "titulo": "Al Jazeera: Could regional rivalries widen Sudan's war? (16/12/2026)",
+     "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "ml",
+  "nombre": "Malí",
+  "encuadre": [
+   -12.264,
+   10.14,
+   4.236,
+   24.995
+  ],
+  "regiones": [
+   {
+    "id": "zonas-jnim",
+    "nombre": "Centro y norte de Malí (JNIM y FLA)",
+    "tipo": "grupos-armados",
+    "controla": "Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda) y, en Kidal, el Frente de Liberación del Azawad (FLA)",
+    "reclama": "Gobierno de Malí (junta militar)",
+    "desde": "2012",
+    "resumen": "El JNIM domina el campo en el centro (Mopti, delta interior del Níger, Niono) y gran parte del norte, donde cobra impuestos e impone su orden, aunque las capitales siguen en manos del Ejército. Desde septiembre de 2025 bloquea el combustible hacia Bamako y en abril de 2026 lanzó con el FLA ataques coordinados en todo el país en los que murió el ministro de Defensa. No hay frentes fijos: la zona marca presencia y control rural, no control exclusivo.",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Al Jazeera: Tuareg rebels withdraw from strategic town of Kidal in northern Mali (06/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+     },
+     {
+      "titulo": "Real Instituto Elcano: Asedio sin batalla, el bloqueo económico de JNIM pone en jaque a Bamako",
+      "url": "https://www.realinstitutoelcano.org/comentarios/asedio-sin-batalla-el-bloqueo-economico-de-jnim-pone-en-jaque-a-bamako/"
+     }
+    ],
+    "encuadre": [
+     -6.545,
+     13.166,
+     4.232,
+     21.869
+    ],
+    "centro": [
+     -3.577,
+     15.098
+    ]
+   },
+   {
+    "id": "estado-islamico-menaka",
+    "nombre": "Ménaka y Ansongo (Estado Islámico en el Sahel)",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico en el Sahel",
+    "reclama": "Gobierno de Malí (junta militar)",
+    "desde": "2022",
+    "resumen": "La rama saheliana del Estado Islámico controla gran parte del campo de las regiones de Ménaka y del sur de Gao (Ansongo), en la frontera con Níger, desde su ofensiva de 2022. El Ejército y el Africa Corps ruso mantienen la ciudad de Ménaka.",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Wikipedia: Islamic State – Sahel Province",
+      "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_Sahel_Province"
+     }
+    ],
+    "encuadre": [
+     -0.242,
+     14.941,
+     4.236,
+     18.061
+    ],
+    "centro": [
+     2.63,
+     16.494
+    ]
+   },
+   {
+    "id": "azawad",
+    "nombre": "Azawad (norte de Malí)",
+    "tipo": "independentista",
+    "controla": "Disputado: Ejército de Malí y Africa Corps ruso en las ciudades; FLA, JNIM y Estado Islámico en el campo",
+    "reclama": "Frente de Liberación del Azawad (FLA), que reclama la independencia",
+    "desde": "2012",
+    "resumen": "Los movimientos tuaregs proclamaron la independencia del Azawad en 2012. Tras la ruptura del acuerdo de Argel por la junta en 2024, el FLA retomó la lucha separatista, tomó Kidal en abril de 2026 y se retiró de la ciudad el 6 de octubre de 2026 ante la ofensiva del Ejército y el Africa Corps, aunque sigue activo en el norte.",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Tuareg rebels withdraw from strategic town of Kidal in northern Mali (06/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+     },
+     {
+      "titulo": "Wikipedia: Azawad Liberation Front",
+      "url": "https://en.wikipedia.org/wiki/Azawad_Liberation_Front"
+     }
+    ],
+    "encuadre": [
+     -6.572,
+     14.941,
+     4.245,
+     25.0
+    ],
+    "centro": [
+     -1.538,
+     19.97
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "Junta militar (transición)",
+   "resumen": "Malí está gobernado por la junta del general Assimi Goïta, surgida de los golpes de Estado de 2020 y 2021. En 2025 disolvió los partidos políticos y se concedió un mandato presidencial de cinco años renovable sin elecciones; forma con Burkina Faso y Níger la Alianza de Estados del Sahel y se apoya en el Africa Corps ruso. En abril de 2026 una ofensiva coordinada del JNIM y los separatistas del FLA mató al ministro de Defensa, Sadio Camara, y Goïta asumió también la cartera; el bloqueo yihadista del combustible asfixia Bamako. El Ejército recuperó Kidal en octubre de 2026.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la Transición (jefe de la junta militar); también ministro de Defensa",
+     "nombre": "Assimi Goïta",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Junta militar; soberanismo, alineado con Rusia",
+     "desde": "2021-05-24",
+     "info": "Tomó el poder en el golpe de mayo de 2021, tras el de 2020. En julio de 2025 recibió un mandato de cinco años renovable sin elecciones. Ministro de Defensa desde el 4 de mayo de 2026.",
+     "wiki": "es:Assimi Goïta",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Assimi_Go%C3%AFta_in_July_2023.jpg/250px-Assimi_Go%C3%AFta_in_July_2023.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Abdoulaye Maïga",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Junta militar",
+     "desde": "2024-11-21",
+     "info": "General de división; sustituyó al civil Choguel Kokalla Maïga, destituido por criticar a la junta.",
+     "wiki": "es:Abdoulaye Maïga",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Deputy_PM_Abdoulaye_Ma%C3%AFga_in_2024_%28cropped%29.png/250px-Deputy_PM_Abdoulaye_Ma%C3%AFga_in_2024_%28cropped%29.png"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+     "nombre": "Abdoulaye Diop",
+     "partido": "Independiente",
+     "ideologia": "Soberanismo"
+    },
+    {
+     "cargo": "Ministro de Economía y Finanzas",
+     "nombre": "Alousséni Sanou",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata"
+    },
+    {
+     "cargo": "Ministro de Seguridad y Protección Civil",
+     "nombre": "Daoud Aly Mohammedine",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Militar (coronel mayor)"
+    },
+    {
+     "cargo": "Ministro de Administración Territorial y Descentralización",
+     "nombre": "Issa Ousmane Coulibaly",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Militar (general)"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "CIA World Leaders: Mali (ago. 2026)",
+     "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mali"
+    },
+    {
+     "titulo": "Wikipedia: 2026 in Mali",
+     "url": "https://en.wikipedia.org/wiki/2026_in_Mali"
+    },
+    {
+     "titulo": "Al Jazeera: Tuareg rebels withdraw from strategic town of Kidal in northern Mali (06/10/2026)",
+     "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+    },
+    {
+     "titulo": "Africanews: Mali's junta appoints military general as new prime minister (21/11/2024)",
+     "url": "https://www.africanews.com/2024/11/21/malis-junta-appoints-military-general-as-new-prime-minister/"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "bf",
+  "nombre": "Burkina Faso",
+  "encuadre": [
+   -5.523,
+   9.392,
+   2.39,
+   15.08
+  ],
+  "regiones": [
+   {
+    "id": "zonas-jnim",
+    "nombre": "Norte, este y oeste de Burkina Faso (JNIM)",
+    "tipo": "grupos-armados",
+    "controla": "Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda)",
+    "reclama": "Gobierno de Burkina Faso (junta militar)",
+    "desde": "2016",
+    "resumen": "El JNIM controla o disputa grandes zonas rurales del norte (Sahel, Soum), el este y el oeste, asedia ciudades como Djibo y en 2025 llegó a ocupar brevemente las capitales provinciales de Djibo y Diapaga. El Estado Islámico actúa además en la frontera con Níger. La junta reivindica avances y en 2026 se redujeron las muertes, pero la amenaza sigue siendo alta. La zona marca presencia y control rural, no control exclusivo.",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "ADF: Terror deaths drop in Burkina Faso but threat remains high (dic. 2026)",
+      "url": "https://adf-magazine.com/2026/12/terror-deaths-drop-in-burkina-faso-but-threat-remains-high/"
+     }
+    ],
+    "encuadre": [
+     -4.65,
+     10.936,
+     2.39,
+     15.08
+    ],
+    "centro": [
+     -1.64,
+     13.005
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "Junta militar (transición)",
+   "resumen": "Burkina Faso está gobernado por el capitán Ibrahim Traoré, que tomó el poder en un golpe de Estado en septiembre de 2022, el segundo de ese año. La junta prorrogó la transición hasta 2029, disolvió la comisión electoral en 2025 y todos los partidos políticos en enero de 2026 y Traoré ha declarado que «la democracia no está hecha» para el país. Forma con Malí y Níger la Alianza de Estados del Sahel, que preside en 2026, y se ha acercado a Rusia. El JNIM controla o disputa amplias zonas rurales; la junta denunció en enero de 2026 un complot para asesinar a Traoré.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la Transición (jefe de la junta militar)",
+     "nombre": "Ibrahim Traoré",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Junta militar; soberanismo, panafricanismo, alineado con Rusia",
+     "desde": "2022-09-30",
+     "info": "Capitán; derrocó a Paul-Henri Damiba. Investido presidente de la Transición el 21 de octubre de 2022.",
+     "wiki": "es:Ibrahim Traoré",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ibrahim_Traor%C3%A9_portrait.jpg/250px-Ibrahim_Traor%C3%A9_portrait.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Rimtalba Jean Emmanuel Ouédraogo",
+     "partido": "Independiente",
+     "ideologia": "Alineado con la junta",
+     "desde": "2024-12-07",
+     "info": "Exministro de Comunicación y periodista; remodeló su gobierno el 12 de enero de 2026.",
+     "wiki": "en:Jean Emmanuel Ouédraogo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jean-Emmanuel_Ou%C3%A9draogo.jpg/250px-Jean-Emmanuel_Ou%C3%A9draogo.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Estado, ministro de la Guerra y la Defensa Patriótica",
+     "nombre": "Célestin Simporé",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Militar (general de brigada)",
+     "desde": "2024-12",
+     "info": "Antiguo jefe del Estado Mayor General.",
+     "wiki": "en:Célestin Simpore",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/General_de_Division_C%C3%A9lestin_Simpor%C3%A9.jpg/250px-General_de_Division_C%C3%A9lestin_Simpor%C3%A9.jpg"
+    },
+    {
+     "cargo": "Ministro de Asuntos Exteriores",
+     "nombre": "Karamoko Jean-Marie Traoré",
+     "partido": "Independiente",
+     "ideologia": "Diplomático",
+     "wiki": "en:Karamoko Jean-Marie Traoré",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Karamoko_Jean-Marie_Traor%C3%A9.jpg/250px-Karamoko_Jean-Marie_Traor%C3%A9.jpg"
+    },
+    {
+     "cargo": "Ministro de Seguridad",
+     "nombre": "Mahamadou Sana",
+     "partido": "Sin partido",
+     "ideologia": "Policía",
+     "wiki": "en:Mahamadou Sana",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Commissaire_divisionnaire_de_police_Mahamadou_Sana.jpg/250px-Commissaire_divisionnaire_de_police_Mahamadou_Sana.jpg"
+    },
+    {
+     "cargo": "Ministro de Economía y Finanzas",
+     "nombre": "Aboubakar Nacanabo",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata"
+    },
+    {
+     "cargo": "Ministro de Administración Territorial y Movilidad",
+     "nombre": "Émile Zerbo",
+     "partido": "Independiente",
+     "ideologia": "Alineado con la junta"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "CIA World Leaders: Burkina Faso (may. 2026)",
+     "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burkina-faso"
+    },
+    {
+     "titulo": "Burkina24: Le Burkina Faso dispose d'un nouveau gouvernement (12/01/2026)",
+     "url": "https://burkina24.com/2026/01/12/le-burkina-faso-dispose-dun-nouveau-gouvernement/"
+    },
+    {
+     "titulo": "Al Jazeera: Burkina Faso's military government dissolves political parties (29/01/2026)",
+     "url": "https://www.aljazeera.com/news/2026/1/29/burkina-faso-military-government-dissolves-political-parties"
+    },
+    {
+     "titulo": "Africanews: Traoré marks four years in power (28/09/2026)",
+     "url": "https://www.africanews.com/2026/09/28/traore-marks-four-years-in-power-following-sankaras-legacy/"
+    },
+    {
+     "titulo": "AllAfrica: Burkina Faso says it foiled coup attempt against President Traoré (ene. 2026)",
+     "url": "https://allafrica.com/stories/202601080408.html"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "ne",
+  "nombre": "Níger",
+  "encuadre": [
+   0.153,
+   11.696,
+   15.97,
+   23.517
+  ],
+  "regiones": [
+   {
+    "id": "estado-islamico-tillaberi",
+    "nombre": "Norte de Tillabéri y Tahoua (Estado Islámico en el Sahel)",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico en el Sahel",
+    "reclama": "Gobierno de Níger (junta militar)",
+    "desde": "2017",
+    "resumen": "La rama saheliana del Estado Islámico domina el campo en el norte de Tillabéri, junto a la frontera con Malí, y extiende sus ataques a Tahoua y Dosso, incluido el oleoducto Níger-Benín. En enero de 2026 atacó el aeropuerto de Niamey. La zona marca presencia y control rural, no control exclusivo.",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Semafor: Niger leader blames France, Benin, Côte d'Ivoire for airport attack (30/01/2026)",
+      "url": "https://www.semafor.com/article/01/30/2026/niger-leader-blames-france-benin-cte-divoire-for-airport-attack"
+     }
+    ],
+    "encuadre": [
+     0.685,
+     13.84,
+     4.28,
+     16.986
+    ],
+    "centro": [
+     3.782,
+     15.413
+    ]
+   },
+   {
+    "id": "jnim-oeste-tillaberi",
+    "nombre": "Oeste de Tillabéri (JNIM)",
+    "tipo": "grupos-armados",
+    "controla": "Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda)",
+    "reclama": "Gobierno de Níger (junta militar)",
+    "desde": "2020",
+    "resumen": "El JNIM opera en el oeste de Tillabéri, en la triple frontera con Burkina Faso y cerca de Benín, con ataques a puestos militares y bloqueos de carreteras. En 2025 la violencia se extendió hacia Dosso y el sur del país.",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Wikipedia: Jama'at Nasr al-Islam wal-Muslimin",
+      "url": "https://en.wikipedia.org/wiki/Jama%27at_Nasr_al-Islam_wal-Muslimin"
+     }
+    ],
+    "encuadre": [
+     0.153,
+     12.604,
+     1.966,
+     14.99
+    ],
+    "centro": [
+     1.077,
+     13.803
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "Junta militar (transición)",
+   "resumen": "Níger está gobernado por el general Abdourahamane Tchiani (Tiani), que derrocó al presidente electo Mohamed Bazoum en el golpe de Estado del 26 de julio de 2023; Bazoum sigue detenido. En marzo de 2025 la junta disolvió los partidos y Tchiani juró como presidente para una transición de cinco años «flexible». Forma con Malí y Burkina Faso la Alianza de Estados del Sahel y expulsó a las tropas francesas y estadounidenses. En 2026 sufrió el ataque del Estado Islámico al aeropuerto de Niamey (enero) y un motín sofocado en la capital a finales de agosto, tras el que cambió la cúpula militar y cuatro ministros.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República (jefe de la junta militar, Consejo Nacional para la Salvaguarda de la Patria)",
+     "nombre": "Abdourahamane Tchiani",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Junta militar; soberanismo, alineado con Rusia",
+     "desde": "2023-07-26",
+     "info": "Tomó el poder en el golpe de Estado de 2023; juró como presidente de la transición el 26 de marzo de 2025.",
+     "wiki": "es:Abdourahamane Tchiani",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Abdourahamane_Tchiani_in_2025_%28cropped%29.jpg/250px-Abdourahamane_Tchiani_in_2025_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Ali Mahaman Lamine Zeine",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata, alineado con la junta",
+     "desde": "2023-08-08",
+     "info": "Exministro de Finanzas; perdió la cartera de Economía y Finanzas que también ocupaba en enero de 2026.",
+     "wiki": "es:Ali Lamine Zeine",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ali_Lamine_Zeine_%282024%29_%28cropped%29.jpg/250px-Ali_Lamine_Zeine_%282024%29_%28cropped%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Estado, ministro de Defensa Nacional",
+     "nombre": "Salifou Mody",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Militar (general)",
+     "desde": "2023-08-10",
+     "wiki": "en:Salifou Modi",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Salifou_Modi_2023.png/250px-Salifou_Modi_2023.png"
+    },
+    {
+     "cargo": "Ministro de Estado, ministro del Interior, Seguridad Pública y Administración Territorial",
+     "nombre": "Mohamed Toumba",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Militar (general)",
+     "desde": "2023-08-10",
+     "wiki": "en:Mohamed Toumba",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mohamed_Toumba_2018_%28cropped%29.jpg/250px-Mohamed_Toumba_2018_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Asuntos Exteriores, Cooperación y Nigerinos en el Exterior",
+     "nombre": "Bakary Yaou Sangaré",
+     "partido": "Independiente",
+     "ideologia": "Diplomático",
+     "desde": "2023-08-10",
+     "wiki": "en:Yaou Sangaré Bakary"
+    },
+    {
+     "cargo": "Ministro de Economía y Finanzas",
+     "nombre": "Mamane Laouali Abdou Rafa",
+     "partido": "Independiente",
+     "ideologia": "Economista",
+     "desde": "2026-01-26"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "AP: Niger's junta leader sworn in as president for a five-year transition (26/03/2025)",
+     "url": "https://www.yahoo.com/news/niger-junta-leader-sworn-president-100623438.html"
+    },
+    {
+     "titulo": "AllAfrica: Niger – Le Premier ministre Ali Mahamane Lamine Zeine perd le portefeuille des Finances (ene. 2026)",
+     "url": "https://fr.allafrica.com/stories/202601280150.html"
+    },
+    {
+     "titulo": "La Nouvelle Tribune: Niger, Tiani remanie quatre postes ministériels (sep. 2026)",
+     "url": "https://lanouvelletribune.info/2026/09/niger-apres-le-haut-commandement-militaire-tiani-remanie-quatre-postes-ministeriels/"
+    },
+    {
+     "titulo": "ABC News / AP: Niger's junta leader appoints new head of military following mutiny (sep. 2026)",
+     "url": "https://abcnews.com/International/wireStory/nigers-junta-leader-appoints-new-head-military-mutiny-136386285"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "ng",
+  "nombre": "Nigeria",
+  "encuadre": [
+   2.671,
+   4.272,
+   14.67,
+   13.88
+  ],
+  "regiones": [
+   {
+    "id": "iswap-lago-chad",
+    "nombre": "Lago Chad y norte de Borno (ISWAP)",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico en África Occidental (ISWAP)",
+    "reclama": "Gobierno federal de Nigeria",
+    "desde": "2016",
+    "resumen": "ISWAP, escindido de Boko Haram en 2016, domina las islas del lago Chad y zonas rurales del norte de Borno, donde cobra impuestos, y en 2025-2026 atacó bases militares con drones. ACLED sitúa a Nigeria como el segundo conflicto más grave de 2026.",
+    "fuentes": [
+     {
+      "titulo": "CTC Sentinel: Barnett y Musa, enero de 2026",
+      "url": "https://ctc.westpoint.edu/wp-content/uploads/2025/12/CTC-SENTINEL-012026_Barnett-Musa.pdf"
+     },
+     {
+      "titulo": "UPI: ACLED Conflict Index 2026 (14/12/2026)",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/14/acled-conflict-index-report-myanmar-nigeria-yemen-palestine/3641797280922"
+     }
+    ],
+    "encuadre": [
+     12.395,
+     12.112,
+     14.152,
+     13.713
+    ],
+    "centro": [
+     13.494,
+     12.908
+    ]
+   },
+   {
+    "id": "boko-haram-sambisa",
+    "nombre": "Bosque de Sambisa y montes Mandara (Boko Haram)",
+    "tipo": "grupos-armados",
+    "controla": "Jama'atu Ahlis Sunna Lidda'awati wal-Jihad (JAS, Boko Haram)",
+    "reclama": "Gobierno federal de Nigeria",
+    "desde": "2009",
+    "resumen": "La facción original de Boko Haram (JAS), enfrentada con ISWAP, mantiene bastiones en el bosque de Sambisa y los montes Mandara, en la frontera con Camerún, desde donde lanza secuestros y ataques contra civiles.",
+    "fuentes": [
+     {
+      "titulo": "CTC Sentinel: Barnett y Musa, enero de 2026",
+      "url": "https://ctc.westpoint.edu/wp-content/uploads/2025/12/CTC-SENTINEL-012026_Barnett-Musa.pdf"
+     },
+     {
+      "titulo": "Wikipedia: Boko Haram",
+      "url": "https://en.wikipedia.org/wiki/Boko_Haram"
+     }
+    ],
+    "encuadre": [
+     12.103,
+     10.738,
+     14.492,
+     12.068
+    ],
+    "centro": [
+     13.605,
+     11.401
+    ]
+   },
+   {
+    "id": "bandidos-noroeste",
+    "nombre": "Noroeste (bandas armadas)",
+    "tipo": "grupos-armados",
+    "controla": "Bandas armadas («bandidos»), con decenas de miles de miembros, y grupos yihadistas como Lakurawa",
+    "reclama": "Gobierno federal de Nigeria",
+    "desde": "2011",
+    "resumen": "En Zamfara y partes de Katsina, Sokoto, Kaduna y Níger, bandas armadas de origen sobre todo pastoral controlan pueblos y bosques, cobran impuestos y secuestran a gran escala. En diciembre de 2025 EE. UU. bombardeó posiciones yihadistas en Sokoto. La zona marca presencia armada sostenida, no control exclusivo.",
+    "fuentes": [
+     {
+      "titulo": "ADF: Nigeria's banditry crisis worsens (jul. 2026)",
+      "url": "https://adf-magazine.com/2026/07/nigerias-banditry-crisis-worsens/"
+     },
+     {
+      "titulo": "Crisis Group: Violence in Nigeria's North West – Rolling Back the Mayhem (2020)",
+      "url": "https://www.crisisgroup.org/sites/default/files/288-violence-in-nigerias-north-west_0.pdf"
+     }
+    ],
+    "encuadre": [
+     4.126,
+     9.355,
+     8.128,
+     13.774
+    ],
+    "centro": [
+     6.619,
+     11.531
+    ]
+   },
+   {
+    "id": "biafra",
+    "nombre": "Biafra (sudeste)",
+    "tipo": "independentista",
+    "controla": "Gobierno federal de Nigeria",
+    "desde": "2012",
+    "resumen": "En el sudeste igbo, el movimiento IPOB reclama la independencia de Biafra, que ya se proclamó entre 1967 y 1970. Su brazo armado y grupos afines atacan a fuerzas de seguridad e imponen jornadas de «quedarse en casa». Su líder, Nnamdi Kanu, fue condenado a cadena perpetua por terrorismo en noviembre de 2025.",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Nigeria jails separatist leader Nnamdi Kanu for life on ‘terrorism’ charges (20/11/2025)",
+      "url": "https://www.aljazeera.com/news/2025/11/20/nigeria-convicts-separatist-leader-nnamdi-kanu-on-terrorism-charges"
+     },
+     {
+      "titulo": "Wikipedia: Indigenous People of Biafra",
+      "url": "https://en.wikipedia.org/wiki/Indigenous_People_of_Biafra"
+     }
+    ],
+    "encuadre": [
+     6.601,
+     4.822,
+     8.457,
+     7.102
+    ],
+    "centro": [
+     7.346,
+     5.963
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República federal presidencialista",
+   "resumen": "Bola Tinubu (Congreso de Todos los Progresistas, APC) gobierna desde mayo de 2023 y aspira a la reelección en las elecciones presidenciales y legislativas del 16 de enero de 2027, adelantadas por la comisión electoral; sus principales rivales son Atiku Abubakar (ADC) y Peter Obi (NDC). En 2026 remodeló el gabinete: Taiwo Oyedele asumió Finanzas y Bianca Odumegwu-Ojukwu, Exteriores. El país afronta la insurgencia yihadista del noreste, el bandidaje en el noroeste y la violencia separatista en el sudeste.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+     "nombre": "Bola Tinubu",
+     "partido": "Congreso de Todos los Progresistas (APC)",
+     "ideologia": "Centroderecha, liberalismo económico",
+     "desde": "2023-05-29",
+     "info": "Candidato del APC a la reelección en enero de 2027.",
+     "wiki": "es:Bola Tinubu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/250px-Bola_Tinubu_portrait.jpg"
+    },
+    {
+     "cargo": "Vicepresidente",
+     "nombre": "Kashim Shettima",
+     "partido": "Congreso de Todos los Progresistas (APC)",
+     "ideologia": "Centroderecha",
+     "desde": "2023-05-29",
+     "info": "Exgobernador de Borno.",
+     "wiki": "es:Kashim Shettima",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kashim_Shettima_office_portrait.jpg/250px-Kashim_Shettima_office_portrait.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Christopher Musa",
+     "partido": "Sin partido",
+     "ideologia": "General retirado",
+     "desde": "2025-12-04",
+     "info": "Exjefe del Estado Mayor de la Defensa; sustituyó a Mohammed Badaru, que dimitió por motivos de salud.",
+     "wiki": "en:Christopher Gwabin Musa",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/240119-A-UH083-1010_Christopher_Musa.jpg/250px-240119-A-UH083-1010_Christopher_Musa.jpg"
+    },
+    {
+     "cargo": "Ministra de Asuntos Exteriores",
+     "nombre": "Bianca Odumegwu-Ojukwu",
+     "partido": "Gran Alianza de Todos los Progresistas (APGA)",
+     "ideologia": "Centro",
+     "desde": "2026",
+     "info": "Era ministra de Estado de Exteriores; ascendió tras la dimisión de Yusuf Tuggar para presentarse a las elecciones de 2027.",
+     "wiki": "es:Bianca Odumegwu-Ojukwu",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Beauty_Queen_Bianca.jpg/250px-Beauty_Queen_Bianca.jpg"
+    },
+    {
+     "cargo": "Ministro de Finanzas y coordinador de la Economía",
+     "nombre": "Taiwo Oyedele",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata, reformista fiscal",
+     "desde": "2026-04",
+     "info": "Sustituyó a Wale Edun; antes era ministro de Estado de Finanzas.",
+     "wiki": "en:Taiwo Oyedele",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Taiwo_Oyedele_in_2026.jpg/250px-Taiwo_Oyedele_in_2026.jpg"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Olubunmi Tunji-Ojo",
+     "partido": "Congreso de Todos los Progresistas (APC)",
+     "ideologia": "Centroderecha",
+     "desde": "2023-08-21",
+     "wiki": "en:Olubunmi Tunji-Ojo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Olubunmi_Tunji-Ojo_%282024%29_%28cropped%29.jpg/250px-Olubunmi_Tunji-Ojo_%282024%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Consejero de Seguridad Nacional",
+     "nombre": "Nuhu Ribadu",
+     "partido": "Congreso de Todos los Progresistas (APC)",
+     "ideologia": "Centroderecha",
+     "desde": "2023-06-19",
+     "wiki": "en:Nuhu Ribadu"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "CIA World Leaders: Nigeria (may. 2026)",
+     "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nigeria"
+    },
+    {
+     "titulo": "Presidencia de Nigeria: Tinubu names Bianca Odumegwu-Ojukwu as Minister of Foreign Affairs",
+     "url": "https://statehouse.gov.ng/president-tinubu-names-bianca-odumegwu-ojukwu-as-minister-of-foreign-affairs-nominates-amb-sola-enikanolaiye-as-minister-of-state/"
+    },
+    {
+     "titulo": "Ministerio de Información: Tinubu approves minor cabinet reshuffle as Edun, Dangiwa leave FEC (21/04/2026)",
+     "url": "https://fmino.gov.ng/tinubu-approves-minor-cabinet-reshuffle-as-edun-dangiwa-leave-fec/"
+    },
+    {
+     "titulo": "Pulse: INEC announces new dates for 2027 general elections (26/02/2026)",
+     "url": "https://www.pulse.ng/story/inec-announces-new-dates-for-2027-general-elections-2026022709475914622"
+    },
+    {
+     "titulo": "Channels TV: Tinubu swears in General Christopher Musa as defence minister (04/12/2025)",
+     "url": "https://www.channelstv.com/2025/12/04/just-in-tinubu-swears-in-general-christopher-musa-as-defence-minister"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "cd",
+  "nombre": "República Democrática del Congo",
+  "encuadre": [
+   12.211,
+   -13.458,
+   31.28,
+   5.375
+  ],
+  "regiones": [
+   {
+    "id": "kivu-frn-m23",
+    "nombre": "Zonas del FRN (antes AFC/M23) en los Kivus",
+    "tipo": "grupos-armados",
+    "controla": "Frente para la Refundación de la Nación (FRN), heredero de la Alianza del Río Congo (AFC/M23), con apoyo de Ruanda según la ONU",
+    "reclama": "República Democrática del Congo",
+    "desde": "2022",
+    "resumen": "El M23, apoyado por Ruanda según los expertos de la ONU, tomó Goma en enero de 2025 y Bukavu en febrero de 2025 y administra amplias zonas de Kivu del Norte y Kivu del Sur, incluidas las minas de coltán de Rubaya. Pese a los Acuerdos de Washington entre la RDC y Ruanda y al marco de Doha firmado con Kinshasa en noviembre de 2025, los combates siguen. El 12 de octubre de 2026 la AFC/M23 se refundó en Goma como Frente para la Refundación de la Nación, presidido por el expresidente Joseph Kabila; a finales de noviembre avanzó hacia Uvira y tomó Luvungi, mientras el ejército y las milicias wazalendo mantienen una línea en Sange.",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Former DR Congo President Kabila joins M23 rebels in a new coalition (13/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition"
+     },
+     {
+      "titulo": "AP/ABC News: Congo's ex-President Kabila launches an anti-government front including M23 rebels (10/2026)",
+      "url": "https://abcnews.com/International/wireStory/congos-ex-president-kabila-launches-anti-government-front-137208186"
+     },
+     {
+      "titulo": "Wikipedia: M23 offensive (2022–present)",
+      "url": "https://en.wikipedia.org/wiki/M23_offensive_(2022%E2%80%93present)"
+     }
+    ],
+    "encuadre": [
+     27.697,
+     -3.998,
+     29.653,
+     -0.483
+    ],
+    "centro": [
+     28.69,
+     -2.245
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República semipresidencialista",
+   "resumen": "Félix Tshisekedi gobierna desde 2019 y fue reelegido en diciembre de 2023; Judith Suminwa es primera ministra desde 2024 y encabeza desde agosto de 2025 un gobierno ampliado con dos opositores moderados. El este sigue en guerra: el M23, apoyado por Ruanda según la ONU, controla Goma y Bukavu, y en octubre de 2026 se refundó como Frente para la Refundación de la Nación bajo el expresidente Joseph Kabila, condenado a muerte en rebeldía en 2025. Los Acuerdos de Washington con Ruanda y el proceso de Doha con los rebeldes no han detenido los combates, que a finales de 2026 se acercan a Uvira.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República",
+     "nombre": "Félix Tshisekedi",
+     "partido": "Unión por la Democracia y el Progreso Social (UDPS)",
+     "ideologia": "Socialdemocracia",
+     "desde": "2019-01-24",
+     "info": "Reelegido en diciembre de 2023 con el 73 % de los votos; la oposición denunció irregularidades.",
+     "wiki": "es:Félix Tshisekedi",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Felix_Tshisekedi%2C_President_of_the_Democratic_Republic_of_the_Congo_%2855078564106%29_%28cropped%29.jpg/250px-Felix_Tshisekedi%2C_President_of_the_Democratic_Republic_of_the_Congo_%2855078564106%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primera ministra",
+     "nombre": "Judith Suminwa",
+     "partido": "Unión por la Democracia y el Progreso Social (UDPS)",
+     "ideologia": "Socialdemocracia",
+     "desde": "2024-06-12",
+     "info": "Primera mujer en el cargo; renovada al frente del gobierno Suminwa II el 8 de agosto de 2025.",
+     "wiki": "es:Judith Suminwa",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Prime_Minister_of_DRC_Judith_Suminwa_Tuluka_%282025%29_%28cropped%29.jpg/250px-Prime_Minister_of_DRC_Judith_Suminwa_Tuluka_%282025%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Presidente del Frente para la Refundación de la Nación (FRN, rebelde; controla Goma y Bukavu, no reconocido)",
+     "nombre": "Joseph Kabila",
+     "partido": "Frente para la Refundación de la Nación (FRN)",
+     "ideologia": "Coalición político-militar antigubernamental",
+     "desde": "2026-10-12",
+     "info": "Presidente de la RDC de 2001 a 2019. Un tribunal militar lo condenó a muerte en rebeldía en 2025 por complicidad con el M23. El FRN sustituyó a la AFC/M23; Corneille Nangaa, Bertrand Bisimwa y Sultani Makenga son sus adjuntos.",
+     "wiki": "es:Joseph Kabila",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Joseph_Kabila_April_2016.jpg/250px-Joseph_Kabila_April_2016.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministra de Estado de Asuntos Exteriores, Cooperación Internacional y Francofonía",
+     "nombre": "Thérèse Kayikwamba Wagner",
+     "partido": "Independiente",
+     "ideologia": "Independiente (diplomática)",
+     "desde": "2024-05-29",
+     "wiki": "en:Thérèse Kayikwamba Wagner",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Th%C3%A9r%C3%A8se_Kayikwamba_Wagner_Democratic_Republic_of_the_Congo-Rwanda_Peace_Agreement_%28sq_cropped%29.jpg/250px-Th%C3%A9r%C3%A8se_Kayikwamba_Wagner_Democratic_Republic_of_the_Congo-Rwanda_Peace_Agreement_%28sq_cropped%29.jpg"
+    },
+    {
+     "cargo": "Viceprimer ministro de Defensa Nacional y Antiguos Combatientes",
+     "nombre": "Guy Kabombo Muadiamvita",
+     "partido": "Unión Sagrada de la Nación",
+     "ideologia": "Oficialismo (Unión Sagrada)",
+     "desde": "2024-05-29",
+     "wiki": "en:Guy Kabombo Muadiamvita"
+    },
+    {
+     "cargo": "Viceprimer ministro del Interior, Seguridad y Asuntos Consuetudinarios",
+     "nombre": "Jacquemain Shabani",
+     "partido": "Unión por la Democracia y el Progreso Social (UDPS)",
+     "ideologia": "Socialdemocracia",
+     "desde": "2024-05-29"
+    },
+    {
+     "cargo": "Ministro de Finanzas",
+     "nombre": "Doudou Fwamba",
+     "partido": "Unión Sagrada de la Nación",
+     "ideologia": "Oficialismo (Unión Sagrada)",
+     "desde": "2024-05-29"
+    },
+    {
+     "cargo": "Viceprimer ministro del Presupuesto",
+     "nombre": "Adolphe Muzito",
+     "partido": "Nuevo Impulso (Nouvel Élan)",
+     "ideologia": "Oposición moderada, izquierda",
+     "desde": "2025-08-08",
+     "info": "Ex primer ministro (2008-2012); entró en el gobierno como opositor en el remaniement de agosto de 2025.",
+     "wiki": "es:Adolphe Muzito",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Adolphe_Muzito_-_2009.jpg/250px-Adolphe_Muzito_-_2009.jpg"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Mediacongo: Voici la composition du gouvernement Suminwa II (08/2025)",
+     "url": "https://www.mediacongo.net/article-actualite-153763_voici_la_composition_du_gouvernement_suminwa_ii.html"
+    },
+    {
+     "titulo": "Al Jazeera: Former DR Congo President Kabila joins M23 rebels in a new coalition (13/10/2026)",
+     "url": "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition"
+    },
+    {
+     "titulo": "actualite.cd: FARDC – le VPM de la Défense insiste auprès des nouveaux chefs d'état-major adjoints (15/12/2026)",
+     "url": "https://actualite.cd/2026/12/15/fardc-le-vpm-de-la-defense-insiste-aupres-des-nouveaux-chefs-detat-major-adjoints-sur-le"
+    },
+    {
+     "titulo": "France Diplomatie: Entretien de Jean-Noël Barrot avec Thérèse Wagner (03/11/2026)",
+     "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/entretien-de-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-avec-therese-wagner"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "so",
+  "nombre": "Somalia",
+  "encuadre": [
+   40.965,
+   -1.696,
+   51.417,
+   11.989
+  ],
+  "regiones": [
+   {
+    "id": "somalilandia",
+    "nombre": "Somalilandia",
+    "tipo": "de-facto",
+    "controla": "República de Somalilandia (no reconocida salvo por Israel)",
+    "reclama": "Somalia",
+    "desde": "1991",
+    "resumen": "Declaró su independencia en 1991 sobre el antiguo protectorado británico y funciona con instituciones propias; desde diciembre de 2024 la preside Abdirahman Irro. Israel la reconoció el 26 de diciembre de 2025, primer Estado de la ONU en hacerlo, lo que Somalia, la Unión Africana y la Liga Árabe condenaron; en noviembre de 2026 el primer embajador israelí presentó credenciales en Hargeisa. Su control real excluye el este de Sool y Buuhoodle (Estado del Nordeste) y la zona de Badhan, en manos de milicias locales unionistas; en Sanaag hay choques esporádicos con Puntlandia.",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Israel becomes first country to recognise Somaliland (26/12/2025)",
+      "url": "https://www.aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland"
+     },
+     {
+      "titulo": "Al Jazeera: Israel's first ambassador to Somaliland presents credentials in Hargeisa (01/11/2026)",
+      "url": "https://www.aljazeera.com/news/2026/11/1/israels-first-ambassador-to-somaliland-presents-credentials-in-hargeisa"
+     },
+     {
+      "titulo": "EUAA: Somalia – Security situation, 2.8 Somaliland (06/2026)",
+      "url": "https://www.euaa.europa.eu/somalia-security-situation/28-somaliland"
+     }
+    ],
+    "encuadre": [
+     42.647,
+     8.326,
+     48.788,
+     11.499
+    ],
+    "centro": [
+     45.471,
+     9.915
+    ]
+   },
+   {
+    "id": "estado-del-nordeste",
+    "nombre": "Estado del Nordeste (Las Anod)",
+    "tipo": "disputada",
+    "controla": "Estado del Nordeste (antes SSC-Khatumo), Estado miembro de la federación somalí",
+    "reclama": "Somalilandia",
+    "desde": "2023",
+    "resumen": "Las milicias de los clanes dhulbahante expulsaron a las fuerzas de Somalilandia de Las Anod en 2023 y crearon la administración SSC-Khatumo, que en julio de 2025 Mogadiscio reconoció como sexto Estado federado con el nombre de Estado del Nordeste. Su presidente, Abdikadir Ahmed Aw-Ali «Firdhiye», tomó posesión en enero de 2026 en presencia de Hassan Sheikh Mohamud. Somalilandia sigue reclamando la zona y la línea de contacto en Sool y el sur de Togdheer se mantiene tensa.",
+    "fuentes": [
+     {
+      "titulo": "EUAA: Somalia – Security situation, 2.7 Sool, Sanaag, Cayn and North-Eastern State (06/2026)",
+      "url": "https://www.euaa.europa.eu/somalia-security-situation/27-sool-sanaag-cayn-and-north-eastern-state-nes"
+     },
+     {
+      "titulo": "African Arguments: How Las Anod changed Somaliland's case for recognition (08/2026)",
+      "url": "https://africanarguments.org/2026/08/how-las-anod-changed-somalilands-case-for-recognition/"
+     }
+    ],
+    "encuadre": [
+     45.993,
+     8.0,
+     49.024,
+     9.806
+    ],
+    "centro": [
+     47.732,
+     8.899
+    ]
+   },
+   {
+    "id": "al-shabaab",
+    "nombre": "Zonas de Al Shabab",
+    "tipo": "grupos-armados",
+    "controla": "Harakat al Shabab al Muyahidín (filial de Al Qaeda)",
+    "reclama": "Gobierno Federal de Somalia",
+    "desde": "2006",
+    "resumen": "Al Shabab domina buena parte del campo del centro y sur de Somalia, sobre todo en el valle del Juba, Bay, Bakool y zonas de Shabelle Medio e Hiran. Su ofensiva de 2025 le devolvió localidades que el ejército había tomado en 2022-23 y en 2026 siguió alternando avances y retrocesos frente al ejército, la misión de la UA (AUSSOM) y los ataques aéreos de EE. UU. Las disputas entre Mogadiscio y los Estados federados por las elecciones debilitan la respuesta.",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Somalia says it will hold elections in 2027 (15/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027"
+     },
+     {
+      "titulo": "EUAA: Somalia – Security situation, 1.3 Conflict layers (06/2026)",
+      "url": "https://www.euaa.europa.eu/somalia-security-situation/13-conflict-layers"
+     },
+     {
+      "titulo": "Crisis Group: Al-Shabaab recaptures key town, while Mogadishu struggles to regain the upper hand (07/2025)",
+      "url": "https://www.ecoi.net/en/document/2129847.html"
+     }
+    ],
+    "encuadre": [
+     40.991,
+     -1.662,
+     47.824,
+     5.528
+    ],
+    "centro": [
+     43.392,
+     1.936
+    ]
+   },
+   {
+    "id": "puntlandia",
+    "nombre": "Puntlandia",
+    "tipo": "autonoma",
+    "controla": "Estado de Puntlandia (presidente Said Abdullahi Deni)",
+    "desde": "1998",
+    "resumen": "Estado federado autónomo desde 1998, con fuerzas propias que combaten al Estado Islámico en las montañas de Cal Miskaad. Desde 2024 no reconoce la autoridad del gobierno de Hassan Sheikh Mohamud por la reforma constitucional y electoral; en 2026 sus fuerzas tomaron un campamento federal en el norte de Galkayo y, junto con Jubalandia, exigieron en diciembre al presidente que anuncie el traspaso de poder.",
+    "fuentes": [
+     {
+      "titulo": "EUAA: Somalia – Security situation, 2.6 Puntland (06/2026)",
+      "url": "https://www.euaa.europa.eu/somalia-security-situation/26-puntland"
+     },
+     {
+      "titulo": "Wikipedia: Puntland",
+      "url": "https://en.wikipedia.org/wiki/Puntland"
+     }
+    ],
+    "encuadre": [
+     46.73,
+     6.455,
+     51.416,
+     11.988
+    ],
+    "centro": [
+     49.869,
+     9.214
+    ]
+   },
+   {
+    "id": "jubalandia",
+    "nombre": "Jubalandia",
+    "tipo": "autonoma",
+    "controla": "Estado de Jubalandia (presidente Ahmed Madobe); gran parte del campo en manos de Al Shabab",
+    "desde": "2013",
+    "resumen": "Estado federado del sur con capital en Kismayo. Rompió con Mogadiscio tras la reelección de Ahmed Madobe en noviembre de 2024, que el gobierno federal no reconoce, y desde entonces sus fuerzas se enfrentan a tropas federales en la región de Gedo, sobre todo en torno a Beled Hawo. Al Shabab controla buena parte del Juba Medio.",
+    "fuentes": [
+     {
+      "titulo": "Garowe Online: Fighting between Somali federal troops and Jubaland forces kills at least 10 near Kenya border",
+      "url": "https://garoweonline.com/index.php/en/news/somalia/fighting-between-somali-federal-troops-and-jubaland-forces-kill-at-least-10-near-kenya-border"
+     },
+     {
+      "titulo": "EUAA: Somalia – Security situation, 1.3 Conflict layers (06/2026)",
+      "url": "https://www.euaa.europa.eu/somalia-security-situation/13-conflict-layers"
+     },
+     {
+      "titulo": "Wikipedia: Jubaland",
+      "url": "https://en.wikipedia.org/wiki/Jubaland"
+     }
+    ],
+    "encuadre": [
+     40.989,
+     -1.662,
+     43.518,
+     4.307
+    ],
+    "centro": [
+     42.025,
+     1.345
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República federal parlamentaria (mandato disputado)",
+   "resumen": "El mandato de Hassan Sheikh Mohamud venció el 15 de mayo de 2026, pero sigue en el cargo amparándose en una reforma constitucional que fija mandatos de cinco años y que la oposición boicoteó. La comisión electoral convocó legislativas para el 15 de abril de 2027 y presidenciales para el 15 de mayo de 2027, por sufragio directo; la oposición y los Estados de Puntlandia y Jubalandia, que no reconocen al gobierno federal, rechazan el calendario y le dieron hasta finales de diciembre de 2026 para anunciar un traspaso de poder. Al Shabab controla buena parte del campo del centro y el sur, y Somalilandia, independiente de facto, fue reconocida por Israel en diciembre de 2025.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República (mandato vencido el 15/05/2026, prorrogado y disputado)",
+     "nombre": "Hassan Sheikh Mohamud",
+     "partido": "Partido de la Justicia y la Solidaridad (JSP; antes UPD)",
+     "ideologia": "Islamismo moderado, federalismo centralizador",
+     "desde": "2022-05-23",
+     "info": "Ya fue presidente entre 2012 y 2017. La oposición lo considera expresidente desde mayo de 2026.",
+     "wiki": "es:Hassan Sheikh Mohamud",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Somali_President_Hassan_Sheikh_Mohamud_at_Djiboutian_presidential_palace_in_Djibouti%2C_Djibouti%2C_September_24%2C_2023_-_%28cropped%29.jpg/250px-Somali_President_Hassan_Sheikh_Mohamud_at_Djiboutian_presidential_palace_in_Djibouti%2C_Djibouti%2C_September_24%2C_2023_-_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Hamza Abdi Barre",
+     "partido": "Partido de la Justicia y la Solidaridad (JSP; antes UPD)",
+     "ideologia": "Islamismo moderado",
+     "desde": "2022-06-25",
+     "wiki": "es:Hamza Abdi Barre",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Hamza_Abdi_Barre_2025_official_portrait.jpg/250px-Hamza_Abdi_Barre_2025_official_portrait.jpg"
+    },
+    {
+     "cargo": "Presidente de Somalilandia (Estado de facto; solo reconocido por Israel)",
+     "nombre": "Abdirahman Mohamed Abdullahi «Irro»",
+     "partido": "Partido Nacional Waddani",
+     "ideologia": "Independentismo somalilandés, socialdemocracia",
+     "desde": "2024-12-12",
+     "info": "Ganó las elecciones de noviembre de 2024 al presidente Muse Bihi Abdi.",
+     "wiki": "es:Abdirahman Mohamed Abdullahi",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Abdirahaamn_Abdullahi_cirro_%28cropped%29.jpg/250px-Abdirahaamn_Abdullahi_cirro_%28cropped%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+     "nombre": "Abdisalam Abdi Ali",
+     "partido": "Independiente",
+     "ideologia": "Independiente",
+     "desde": "2025-04-27",
+     "wiki": "en:Abdisalam Abdi Ali",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Abdisalam_Abdi_Dhaay_Minister_of_Foreign_Affairs_Somalia_1.jpg/250px-Abdisalam_Abdi_Dhaay_Minister_of_Foreign_Affairs_Somalia_1.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Saadaq Omar Mohamed Hassan",
+     "partido": "Independiente",
+     "ideologia": "Independiente",
+     "desde": "2026-11-23",
+     "info": "Sustituyó a Ahmed Moallim Fiqi, destituido horas después de acusar a los EAU de mantener bases militares ilegales en Somalia."
+    },
+    {
+     "cargo": "Ministro del Interior, Asuntos Federales y Reconciliación",
+     "nombre": "Ali Yusuf Ali «Hoosh»",
+     "partido": "Independiente",
+     "ideologia": "Independiente",
+     "desde": "2024"
+    },
+    {
+     "cargo": "Ministro de Finanzas",
+     "nombre": "Bihi Iman Egeh",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata",
+     "desde": "2023"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Al Jazeera: Somalia says it will hold elections in 2027 (15/10/2026)",
+     "url": "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027"
+    },
+    {
+     "titulo": "Africa Center for Strategic Studies: Somalia – Electoral process under construction amid a security crisis (2026)",
+     "url": "https://africacenter.org/spotlight/en-elections-2026/somalia/"
+    },
+    {
+     "titulo": "Dawan Africa: Somalia replaces defence minister Fiqi with Saadaq Omar (23/11/2026)",
+     "url": "https://www.dawan.africa/news/somalia-replaces-defence-minister-fiqi-with-saadaq-omar-hours-after-uae-accusations"
+    },
+    {
+     "titulo": "Wikipedia: Cabinet of Somalia",
+     "url": "https://en.wikipedia.org/wiki/Cabinet_of_Somalia"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "mm",
+  "nombre": "Myanmar",
+  "encuadre": [
+   92.173,
+   9.987,
+   101.174,
+   28.546
+  ],
+  "regiones": [
+   {
+    "id": "rakain-aa",
+    "nombre": "Rakáin (Arakan Army)",
+    "tipo": "grupos-armados",
+    "controla": "Ejército de Arakán (AA) y su brazo político, la Liga Unida de Arakán (ULA)",
+    "reclama": "Junta militar de Myanmar (gobierno de Naipyidó)",
+    "desde": "2023-11",
+    "resumen": "Desde la ofensiva lanzada en noviembre de 2023, el Ejército de Arakán ha tomado 14 de los 17 municipios del estado de Rakáin y el municipio chin de Paletwa; el régimen solo conserva Sittwe, Kyaukphyu y Manaung. En 2026 el AA estrecha el cerco sobre la capital, Sittwe, y combate en Kyaukphyu, sede de grandes proyectos chinos, mientras la población rohinyá sigue atrapada entre ambos bandos.",
+    "fuentes": [
+     {
+      "titulo": "The Irrawaddy: AA tightens noose in battle for Rakhine capital Sittwe",
+      "url": "https://www.irrawaddy.com/news/war-against-the-junta/aa-tightens-noose-in-battle-for-rakhine-capital-sittwe.html"
+     },
+     {
+      "titulo": "Al Jazeera: China, India watch as Arakan Army advances on key western frontier (23/08/2025)",
+      "url": "https://www.aljazeera.com/features/2025/8/23/china-india-watch-as-myanmar-rebels-advance-on-strategic-western-frontier"
+     },
+     {
+      "titulo": "Wikipedia: Arakan Army",
+      "url": "https://en.wikipedia.org/wiki/Arakan_Army"
+     }
+    ],
+    "encuadre": [
+     92.173,
+     17.34,
+     94.902,
+     22.154
+    ],
+    "centro": [
+     94.015,
+     19.743
+    ]
+   },
+   {
+    "id": "resistencia",
+    "nombre": "Zonas de la resistencia (Kachin, Sagaing, Chin, Karen y Karenni)",
+    "tipo": "grupos-armados",
+    "controla": "Organizaciones armadas étnicas (KIA, KNU, fuerzas chin y karenni) y Fuerzas de Defensa del Pueblo vinculadas al Gobierno de Unidad Nacional",
+    "reclama": "Junta militar de Myanmar (gobierno de Naipyidó)",
+    "desde": "2021",
+    "resumen": "Tras el golpe de Estado de 2021, la resistencia armada controla o disputa amplias zonas rurales del norte, el oeste y el este del país. El Ejército de Independencia Kachin domina buena parte de Kachin, y las Fuerzas de Defensa del Pueblo, gran parte de Sagaing; en 2025-2026 el ejército recuperó algunas ciudades con ayuda de las treguas impuestas por China en el norte del estado Shan. El control es cambiante y está muy disputado.",
+    "fuentes": [
+     {
+      "titulo": "East Asia Forum: Myanmar's regime and resistance compete for legitimacy (12/11/2026)",
+      "url": "https://eastasiaforum.org/2026/11/12/myanmars-regime-and-resistance-compete-for-legitimacy/"
+     },
+     {
+      "titulo": "Wikipedia: Myanmar civil war (2021–present)",
+      "url": "https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021–present)"
+     }
+    ],
+    "encuadre": [
+     93.015,
+     15.221,
+     98.922,
+     28.546
+    ],
+    "centro": [
+     96.025,
+     24.582
+    ]
+   },
+   {
+    "id": "wa",
+    "nombre": "Estado Wa (región especial 2)",
+    "tipo": "de-facto",
+    "controla": "Ejército del Estado Unido Wa (UWSA)",
+    "reclama": "Myanmar (división autoadministrada Wa según la Constitución de 2008)",
+    "desde": "1989",
+    "resumen": "Desde el alto el fuego de 1989 el UWSA, el mayor grupo armado no estatal del país y estrechamente ligado a China, administra su territorio como un Estado de facto con ejército, moneda y leyes propias. Se ha mantenido neutral en la guerra civil y en 2026 fue el primer grupo armado étnico en felicitar a Min Aung Hlaing por su presidencia.",
+    "fuentes": [
+     {
+      "titulo": "The Irrawaddy: Wa become first ethnic force to congratulate Min Aung Hlaing on presidency",
+      "url": "https://irrawaddy.com/news/burma/wa-become-first-ethnic-force-to-congratulate-min-aung-hlaing-on-presidency.html"
+     },
+     {
+      "titulo": "The Irrawaddy: Protected by China, Wa is now a de facto independent state",
+      "url": "https://www.irrawaddy.com/opinion/guest-column/protected-by-china-wa-is-now-a-de-facto-independent-state.html"
+     },
+     {
+      "titulo": "Wikipedia: United Wa State Army",
+      "url": "https://en.wikipedia.org/wiki/United_Wa_State_Army"
+     }
+    ],
+    "encuadre": [
+     98.431,
+     21.483,
+     99.566,
+     23.488
+    ],
+    "centro": [
+     99.001,
+     22.487
+    ]
+   },
+   {
+    "id": "kokang",
+    "nombre": "Kokang",
+    "tipo": "grupos-armados",
+    "controla": "Ejército de la Alianza Democrática Nacional de Myanmar (MNDAA)",
+    "reclama": "Junta militar de Myanmar (gobierno de Naipyidó)",
+    "desde": "2024-01",
+    "resumen": "El MNDAA tomó Laukkaing, capital de la zona autoadministrada de Kokang, en enero de 2024 durante la Operación 1027. Bajo presión de China firmó una tregua con el régimen en enero de 2025 y devolvió Lashio, pero conserva Kokang y rechaza entregar el resto de sus conquistas; el alto el fuego depende de la mediación china.",
+    "fuentes": [
+     {
+      "titulo": "The Irrawaddy: Why Myanmar's regime left the MNDAA out of its peace plan",
+      "url": "https://www.irrawaddy.com/opinion/analysis/why-myanmars-regime-left-the-mndaa-out-of-its-peace-plan.html"
+     },
+     {
+      "titulo": "RFA: Myanmar junta and insurgents sign ceasefire brokered by China (21/01/2025)",
+      "url": "https://rfa.org/english/myanmar/2025/01/21/kokang-mndaa-ceasefire-china/"
+     },
+     {
+      "titulo": "Wikipedia: Kokang",
+      "url": "https://en.wikipedia.org/wiki/Kokang"
+     }
+    ],
+    "encuadre": [
+     98.4,
+     23.459,
+     98.899,
+     24.156
+    ],
+    "centro": [
+     98.565,
+     23.807
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "Régimen militar con fachada civil; gobierno en el exilio rival",
+   "resumen": "Cinco años después del golpe de Estado de febrero de 2021, la junta celebró entre diciembre de 2025 y enero de 2026 unas elecciones excluyentes, sin la Liga Nacional para la Democracia y sin votación en buena parte del país, que ganó el USDP afín al ejército; gobiernos occidentales y la ONU las consideraron una farsa. El nuevo Parlamento eligió presidente al jefe golpista Min Aung Hlaing, que juró el 10 de abril de 2026 tras ceder la jefatura militar a su aliado Ye Win Oo. El Gobierno de Unidad Nacional (NUG), formado por diputados depuestos, no reconoce al régimen y coordina parte de la resistencia armada, mientras la guerra civil continúa en Rakáin, Kachin, Sagaing y otras regiones. Aung San Suu Kyi sigue presa.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República (régimen surgido del golpe de 2021, no reconocido por el NUG)",
+     "nombre": "Min Aung Hlaing",
+     "partido": "Sin partido (militar); apoyado por el USDP",
+     "ideologia": "Militarismo, nacionalismo birmano",
+     "desde": "2026-04-10",
+     "info": "Encabezó el golpe de Estado de 2021 y gobernó como jefe de la junta (Consejo de Administración del Estado y luego Comisión de Seguridad y Paz del Estado). Fue elegido por el nuevo Parlamento el 3 de abril de 2026 tras unas elecciones calificadas de farsa por críticos y gobiernos occidentales.",
+     "wiki": "es:Min Aung Hlaing",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Min_Aung_Hlaing_at_the_Kremlin_on_March_4%2C_2025_%28cropped%29%28b%29.jpg/250px-Min_Aung_Hlaing_at_the_Kremlin_on_March_4%2C_2025_%28cropped%29%28b%29.jpg"
+    },
+    {
+     "cargo": "Vicepresidente primero",
+     "nombre": "Nyo Saw",
+     "partido": "Sin partido (militar) (general retirado)",
+     "ideologia": "Militarismo",
+     "desde": "2026-04-10",
+     "info": "Antiguo general y asesor cercano de Min Aung Hlaing; fue primer ministro del gobierno de la junta entre julio de 2025 y abril de 2026.",
+     "wiki": "en:Nyo Saw",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Nyo_Saw_%282%29.png/250px-Nyo_Saw_%282%29.png"
+    },
+    {
+     "cargo": "Comandante en jefe de los Servicios de Defensa (Tatmadaw)",
+     "nombre": "Ye Win Oo",
+     "partido": "Sin partido (militar)",
+     "ideologia": "Militarismo",
+     "desde": "2026-03-30",
+     "info": "Exjefe de la inteligencia militar y hombre de confianza de Min Aung Hlaing, que le cedió el mando del ejército al optar a la presidencia.",
+     "wiki": "en:Ye Win Oo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Commander_in_Chief_of_the_Myanmar_Army%2C_General_Ye_Win_Oo.png/250px-Commander_in_Chief_of_the_Myanmar_Army%2C_General_Ye_Win_Oo.png"
+    },
+    {
+     "cargo": "Presidente en funciones del Gobierno de Unidad Nacional (en el exilio y la clandestinidad, no reconocido por el régimen)",
+     "nombre": "Duwa Lashi La",
+     "partido": "Independiente (vinculado a la NLD)",
+     "ideologia": "Federalismo democrático",
+     "desde": "2021-04-16",
+     "info": "Ejerce la presidencia en funciones en nombre de Win Myint, presidente depuesto y encarcelado. En marzo de 2026 el NUG creó un consejo para impulsar una unión federal democrática.",
+     "wiki": "en:Duwa Lashi La",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Duwa_Lashi_La_%28December_2023%29_%28cropped%29.png/250px-Duwa_Lashi_La_%28December_2023%29_%28cropped%29.png"
+    },
+    {
+     "cargo": "Primer ministro del Gobierno de Unidad Nacional",
+     "nombre": "Mahn Winn Khaing Thann",
+     "partido": "Liga Nacional para la Democracia (NLD)",
+     "ideologia": "Democracia liberal, federalismo",
+     "desde": "2021-04-16",
+     "info": "Expresidente de la Cámara de las Nacionalidades, de etnia karen.",
+     "wiki": "en:Mahn Winn Khaing Thann",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/The_Prime_Minister_Mahn_Win_Khaing_Than.jpg/250px-The_Prime_Minister_Mahn_Win_Khaing_Than.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Yar Pyae",
+     "partido": "Sin partido (militar) (teniente general)",
+     "ideologia": "Militarismo",
+     "desde": "2026-10-14",
+     "info": "Sustituyó a Tun Aung en una remodelación de octubre de 2026; antes fue ministro del Interior y de Asuntos Fronterizos.",
+     "wiki": "en:Yar Pyae",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/General_Yar_Pyae.png/250px-General_Yar_Pyae.png"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Ko Ko Oo",
+     "partido": "Sin partido (militar) (general)",
+     "ideologia": "Militarismo",
+     "desde": "2026-09-17",
+     "info": "Era jefe del Estado Mayor; analistas vieron el cambio como un apartamiento tras los fracasos militares en Kachin y Rakáin.",
+     "wiki": "en:Ko Ko Oo (general)"
+    },
+    {
+     "cargo": "Ministro de Asuntos Exteriores",
+     "nombre": "Tin Maung Swe",
+     "partido": "Independiente (diplomático)",
+     "ideologia": "Alineado con el régimen",
+     "desde": "2026-04-10"
+    },
+    {
+     "cargo": "Ministro de Finanzas e Ingresos",
+     "nombre": "Kan Zaw",
+     "partido": "Independiente (tecnócrata)",
+     "ideologia": "Alineado con el régimen",
+     "wiki": "en:Kan Zaw",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Trade_and_Development_Board_%28Item_9%29_%289816399094%29_%28cropped%29.jpg/250px-Trade_and_Development_Board_%28Item_9%29_%289816399094%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Asuntos Fronterizos",
+     "nombre": "Phone Myat",
+     "partido": "Sin partido (militar) (teniente general)",
+     "ideologia": "Militarismo",
+     "desde": "2026-04-10",
+     "wiki": "en:Phone Myat",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lieutenant_General_Phone_Myat.jpg/250px-Lieutenant_General_Phone_Myat.jpg"
+    },
+    {
+     "cargo": "Ministra de Asuntos Exteriores del Gobierno de Unidad Nacional",
+     "nombre": "Zin Mar Aung",
+     "partido": "Liga Nacional para la Democracia (NLD)",
+     "ideologia": "Democracia liberal",
+     "desde": "2021-04-16",
+     "wiki": "es:Zin Mar Aung",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Zin_Mar_Aung_%28cropped%29.jpg/250px-Zin_Mar_Aung_%28cropped%29.jpg"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Al Jazeera: Myanmar's coup leader Min Aung Hlaing sworn in as president (10/04/2026)",
+     "url": "https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president"
+    },
+    {
+     "titulo": "The Star: Myanmar announces changes to ministerial appointments in three ministries (15/10/2026)",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/15/myanmar-announces-changes-to-ministerial-appointments-and-duties-in-three-ministries"
+    },
+    {
+     "titulo": "The Irrawaddy: Home Affairs reshuffle sidelines top general after battlefield setbacks (18/09/2026)",
+     "url": "https://www.irrawaddy.com/news/politics/home-affairs-reshuffle-sidelines-top-general-after-battlefield-setbacks.html"
+    },
+    {
+     "titulo": "CIA World Leaders: Burma (oct. 2026)",
+     "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burma"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "ht",
+  "nombre": "Haití",
+  "encuadre": [
+   -74.489,
+   18.026,
+   -71.639,
+   19.946
+  ],
+  "regiones": [
+   {
+    "id": "zonas-de-bandas",
+    "nombre": "Puerto Príncipe, Artibonito y Centro (zonas de bandas)",
+    "tipo": "grupos-armados",
+    "controla": "Bandas armadas (coalición Viv Ansanm, Gran Grif y otras)",
+    "reclama": "Gobierno de Haití",
+    "desde": "2024",
+    "resumen": "Desde la ofensiva de febrero de 2024, la coalición Viv Ansanm y otras bandas controlan hasta el 90 % de Puerto Príncipe según la ONU, además de rutas viales y marítimas clave, y se han extendido al Bajo Artibonito y al departamento del Centro (Mirebalais, Saut-d'Eau). La violencia ha causado unos 1,4 millones de desplazados. La Fuerza de Represión de Bandas (GSF), autorizada por la ONU en septiembre de 2025, empezó a desplegarse en abril de 2026 y la policía afirma haber recuperado algunos barrios, pero las bandas siguen dominando gran parte de la capital.",
+    "fuentes": [
+     {
+      "titulo": "Noticias ONU: Haitian gangs expand reach as police are accused of 'summary executions' (24/03/2026)",
+      "url": "https://news.un.org/en/story/2026/03/1167188"
+     },
+     {
+      "titulo": "Al Jazeera: First troops from UN-backed Gang Suppression Force arrive in Haiti (01/04/2026)",
+      "url": "https://www.aljazeera.com/news/2026/4/1/first-troops-from-un-backed-gang-suppression-force-arrive-in-haiti"
+     },
+     {
+      "titulo": "CFR: On the ground in Haiti, the growing war zone",
+      "url": "https://www.cfr.org/articles/on-the-ground-in-haiti-the-growing-war-zone-facing-u-s-deportees"
+     }
+    ],
+    "encuadre": [
+     -72.71,
+     18.312,
+     -71.878,
+     19.224
+    ],
+    "centro": [
+     -72.239,
+     18.768
+    ]
+   },
+   {
+    "id": "navaza",
+    "nombre": "Isla de Navaza",
+    "tipo": "disputada",
+    "controla": "Estados Unidos (territorio no incorporado, deshabitado)",
+    "reclama": "Haití",
+    "desde": "1857",
+    "resumen": "Pequeña isla deshabitada a unos 55 km al oeste de la península de Tiburón. Estados Unidos la reclama desde 1857 en virtud de la Ley de Islas Guaneras y la administra como refugio de vida silvestre; Haití la reivindica en sus constituciones como parte de su territorio.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla de Navaza",
+      "url": "https://es.wikipedia.org/wiki/Isla_de_Navaza"
+     },
+     {
+      "titulo": "Wikipedia: Navassa Island",
+      "url": "https://en.wikipedia.org/wiki/Navassa_Island"
+     }
+    ],
+    "encuadre": [
+     -75.08,
+     18.33,
+     -74.94,
+     18.47
+    ],
+    "centro": [
+     -75.01,
+     18.403
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "Transición; sin presidente ni Parlamento electos",
+   "resumen": "Haití no tiene presidente desde el asesinato de Jovenel Moïse en 2021 ni Parlamento en funciones desde 2023. El 7 de febrero de 2026 expiró el mandato del Consejo Presidencial de Transición, que en enero había intentado destituir al primer ministro; el poder pasó en solitario a Alix Didier Fils-Aimé, respaldado por EE. UU., que remodeló el gobierno en marzo. Las bandas armadas controlan la mayor parte de la capital y las elecciones, previstas primero para agosto y luego para diciembre de 2026, se han aplazado al 18 de julio de 2027.",
+   "lideres": [
+    {
+     "cargo": "Primer ministro (único titular del poder ejecutivo desde el 7 de febrero de 2026; no electo)",
+     "nombre": "Alix Didier Fils-Aimé",
+     "partido": "Independiente",
+     "ideologia": "Empresario, independiente",
+     "desde": "2024-11-11",
+     "info": "Nombrado por el Consejo Presidencial de Transición en noviembre de 2024; la jefatura del Estado está vacante y él ejerce el ejecutivo en solitario hasta las elecciones.",
+     "wiki": "es:Alix Didier Fils-Aimé",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2026_Alix_Didier_Fils-Aim%C3%A9_%28cropped%29.jpg/250px-2026_Alix_Didier_Fils-Aim%C3%A9_%28cropped%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministra de Asuntos Exteriores y Culto",
+     "nombre": "Raina Forbin",
+     "partido": "Independiente",
+     "ideologia": "Independiente",
+     "desde": "2026-03",
+     "info": "Fue jefa de gabinete del coordinador del Consejo Presidencial, Laurent Saint-Cyr.",
+     "wiki": "en:Raina Forbin",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Raina_Forbin%2C_femme_d%27affaires%2C_Ministre.jpg/250px-Raina_Forbin%2C_femme_d%27affaires%2C_Ministre.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Mario Andrésol",
+     "partido": "Independiente",
+     "ideologia": "Expolicía (ex director general de la Policía Nacional)",
+     "desde": "2026-03",
+     "wiki": "en:Mario Andrésol"
+    },
+    {
+     "cargo": "Ministro de Justicia y Seguridad Pública",
+     "nombre": "Patrick Pélissier",
+     "partido": "Independiente",
+     "ideologia": "Independiente",
+     "desde": "2024-11"
+    },
+    {
+     "cargo": "Ministro del Interior y de las Colectividades Territoriales",
+     "nombre": "Paul Antoine Bien-Aimé",
+     "partido": "Independiente",
+     "ideologia": "Independiente",
+     "wiki": "en:Paul Antoine Bien-Aimé"
+    },
+    {
+     "cargo": "Ministro de Economía y Finanzas",
+     "nombre": "Serge Gabriel Colin",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata",
+     "desde": "2026-02-24",
+     "info": "Ex director general del Fondo de Asistencia Económica y Social (FAES)."
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Al Jazeera: Haiti's transitional council hands power to US-backed PM (07/02/2026)",
+     "url": "https://www.aljazeera.com/news/2026/2/7/haitis-transitional-council-hands-power-to-us-backed-pm"
+    },
+    {
+     "titulo": "CIA World Leaders: Haiti (marzo de 2026)",
+     "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/haiti"
+    },
+    {
+     "titulo": "The Star (Reuters): Haiti postpones first presidential election in a decade to July 2027 (29/10/2026)",
+     "url": "https://www.thestar.com.my/news/world/2026/10/29/haiti-postpones-first-presidential-election-in-a-decade-to-july-2027"
+    },
+    {
+     "titulo": "Caribbean National Weekly: Haiti announces cabinet reshuffle (marzo de 2026)",
+     "url": "https://www.caribbeannationalweekly.com/news/haiti-announces-cabinet-reshuffle-11-new-ministers-appointed/"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "am",
+  "nombre": "Armenia",
+  "encuadre": [
+   43.436,
+   38.864,
+   46.603,
+   41.29
+  ],
+  "regiones": [
+   {
+    "id": "territorio-ocupado-azerbaiyan",
+    "nombre": "Territorio armenio ocupado por Azerbaiyán (2021-2022)",
+    "tipo": "ocupada",
+    "controla": "Fuerzas armadas de Azerbaiyán",
+    "reclama": "Armenia",
+    "desde": "2021-05",
+    "resumen": "En mayo de 2021 y en la ofensiva de septiembre de 2022, Azerbaiyán ocupó alturas y franjas fronterizas dentro de Armenia en Gegharkunik (Sotk, Kut, Verin Shorzha), Vayots Dzor (alturas de Jermuk) y Syunik (lago Sev, Nerkin Hand); las estimaciones van de unos 50 a 215 km². La delimitación fronteriza sigue pendiente y el tratado de paz, rubricado en Washington en agosto de 2025, no se ha firmado porque Bakú exige antes cambiar la Constitución armenia. Los puntos del mapa son aproximados.",
+    "fuentes": [
+     {
+      "titulo": "Eurasia Review / Hudson Institute: Armenia-Azerbaijan Peace Agreement – The Constitutional Challenge (11/12/2026)",
+      "url": "https://www.eurasiareview.com/11122026-armenia-azerbaijan-peace-agreement-the-constitutional-challenge-analysis/"
+     },
+     {
+      "titulo": "Wikipedia: Armenia–Azerbaijan border crisis",
+      "url": "https://en.wikipedia.org/wiki/Armenia–Azerbaijan_border_crisis_(2021–present)"
+     }
+    ],
+    "encuadre": [
+     45.725,
+     39.013,
+     46.585,
+     40.207
+    ],
+    "centro": [
+     45.96,
+     40.181
+    ]
+   },
+   {
+    "id": "artsvashen",
+    "nombre": "Artsvashen",
+    "tipo": "ocupada",
+    "controla": "Azerbaiyán (lo llama Başkənd)",
+    "reclama": "Armenia",
+    "desde": "1992-08",
+    "resumen": "Exclave armenio de unos 40 km² rodeado por territorio azerbaiyano, ocupado por Azerbaiyán desde la primera guerra de Karabaj y despoblado de armenios. Yereván lo incluye en su territorio y vincula su suerte a la delimitación fronteriza, junto con los enclaves azerbaiyanos en Armenia.",
+    "fuentes": [
+     {
+      "titulo": "JAMnews: 'Enclave issue to be discussed only after border delimitation' — comment from Yerevan",
+      "url": "https://jam-news.net/enclave-issue-to-be-discussed-only-after-border-delimitation-comment-from-yerevan/"
+     },
+     {
+      "titulo": "Wikipedia: Artsvashen",
+      "url": "https://en.wikipedia.org/wiki/Artsvashen"
+     }
+    ],
+    "encuadre": [
+     45.49,
+     40.628,
+     45.55,
+     40.672
+    ],
+    "centro": [
+     45.52,
+     40.651
+    ]
+   },
+   {
+    "id": "enclaves-azerbaiyanos",
+    "nombre": "Enclaves azerbaiyanos de época soviética (Karki, Yujarí Askipara, Barjudarli)",
+    "tipo": "ocupa",
+    "controla": "Armenia",
+    "reclama": "Azerbaiyán",
+    "desde": "1992",
+    "resumen": "Pequeños enclaves de la RSS de Azerbaiyán dentro de Armenia, bajo control armenio desde la guerra de principios de los noventa (Karki corresponde a la zona de Tigranashen, en Ararat; los demás están en Tavush). Pashinyán ha reconocido que no forman parte de los 29.743 km² de Armenia; su devolución, o un canje por Artsvashen, se negociará con la delimitación de la frontera. Los puntos del mapa son aproximados.",
+    "fuentes": [
+     {
+      "titulo": "JAMnews: 'Enclave issue to be discussed only after border delimitation' — comment from Yerevan",
+      "url": "https://jam-news.net/enclave-issue-to-be-discussed-only-after-border-delimitation-comment-from-yerevan/"
+     },
+     {
+      "titulo": "Wikipedia: Artsvashen",
+      "url": "https://en.wikipedia.org/wiki/Artsvashen"
+     }
+    ],
+    "encuadre": [
+     44.917,
+     39.772,
+     45.244,
+     41.088
+    ],
+    "centro": [
+     45.02,
+     41.07
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República parlamentaria",
+   "resumen": "Nikol Pashinián gobierna desde la revolución de 2018. Su partido, Contrato Civil, ganó las elecciones del 7 de junio de 2026 con cerca del 50 % de los votos y 64 de los 105 escaños, y el 2 de agosto fue reelegido primer ministro, con un gabinete casi sin cambios; entraron en el Parlamento la oposición prorrusa de Robert Kocharián y Armenia Fuerte. El Gobierno se aleja de Rusia y se acerca a la UE y a EE. UU. El tratado de paz con Azerbaiyán, rubricado en agosto de 2025, sigue sin firmarse: Bakú exige suprimir de la Constitución la referencia a Karabaj, y el 23 de noviembre de 2026 Pashinián presentó un borrador de nueva Constitución que necesita 70 votos para ir a referéndum.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República",
+     "nombre": "Vahagn Jachaturián",
+     "partido": "Independiente (elegido con apoyo de Contrato Civil)",
+     "ideologia": "Independiente",
+     "desde": "2022-03-13",
+     "info": "Jefe del Estado con funciones sobre todo ceremoniales, elegido por la Asamblea Nacional.",
+     "wiki": "es:Vahagn Jachaturián",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Vahagn_Khachaturyan_2022_%28%D5%8E%D5%A1%D5%B0%D5%A1%D5%A3%D5%B6_%D4%B3%D5%A1%D5%BC%D5%B6%D5%AB%D5%AF%D5%AB_%D4%BD%D5%A1%D5%B9%D5%A1%D5%BF%D5%B8%D6%82%D6%80%D5%B5%D5%A1%D5%B6%29_%28cropped%29.jpg/250px-Vahagn_Khachaturyan_2022_%28%D5%8E%D5%A1%D5%B0%D5%A1%D5%A3%D5%B6_%D4%B3%D5%A1%D5%BC%D5%B6%D5%AB%D5%AF%D5%AB_%D4%BD%D5%A1%D5%B9%D5%A1%D5%BF%D5%B8%D6%82%D6%80%D5%B5%D5%A1%D5%B6%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Nikol Pashinián",
+     "partido": "Contrato Civil",
+     "ideologia": "Liberalismo, proeuropeísmo",
+     "desde": "2018-05-08",
+     "info": "Llegó al poder con la Revolución de Terciopelo de 2018 y fue reelegido por el Parlamento el 2 de agosto de 2026 tras ganar las elecciones de junio. Firmó con Aliyev y Trump la declaración de Washington de agosto de 2025.",
+     "wiki": "es:Nikol Pashinián",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Nikol_Pashinyan_at_the_2025_SCO_Summit.jpg/250px-Nikol_Pashinyan_at_the_2025_SCO_Summit.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Asuntos Exteriores y Comercio Internacional",
+     "nombre": "Ararat Mirzoyan",
+     "partido": "Contrato Civil",
+     "ideologia": "Liberalismo, proeuropeísmo",
+     "desde": "2021-08-19",
+     "wiki": "es:Ararat Mirzoyan",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Armenian_Speaker_Ararat_Mirzoyan%2C_Yerevan%2C_25_November_2019_%28cropped%29.jpg/250px-Armenian_Speaker_Ararat_Mirzoyan%2C_Yerevan%2C_25_November_2019_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Suren Papikyan",
+     "partido": "Contrato Civil",
+     "ideologia": "Liberalismo",
+     "desde": "2021-11-15",
+     "wiki": "es:Suren Papikyan",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/El_Ministro_de_defensa_de_Armenia%2C_Sur%C3%A9n_Papiki%C3%A1n%2C_en_una_reuni%C3%B3n_en_Mosc%C3%BA_%28cropped%29.png/250px-El_Ministro_de_defensa_de_Armenia%2C_Sur%C3%A9n_Papiki%C3%A1n%2C_en_una_reuni%C3%B3n_en_Mosc%C3%BA_%28cropped%29.png"
+    },
+    {
+     "cargo": "Ministra del Interior",
+     "nombre": "Arpine Sargsyan",
+     "partido": "Independiente",
+     "ideologia": "Independiente",
+     "desde": "2024-11-20",
+     "info": "Primera mujer al frente del Ministerio del Interior.",
+     "wiki": "en:Arpine Sargsyan",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Visit_of_Arpine_Sargsyan%2C_Armenian_Minister_for_Internal_Affairs%2C_to_the_EC_-_2025_%28cropped%29.jpg/250px-Visit_of_Arpine_Sargsyan%2C_Armenian_Minister_for_Internal_Affairs%2C_to_the_EC_-_2025_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Finanzas",
+     "nombre": "Vahe Hovhannisyan",
+     "partido": "Contrato Civil",
+     "ideologia": "Liberalismo",
+     "desde": "2022-12-20",
+     "wiki": "en:Vahe Hovhannisyan",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Vahe_Hovhannisyan_2.jpg/250px-Vahe_Hovhannisyan_2.jpg"
+    },
+    {
+     "cargo": "Viceprimer ministro",
+     "nombre": "Mher Grigoryan",
+     "partido": "Contrato Civil",
+     "ideologia": "Liberalismo",
+     "info": "Encabeza por parte armenia la comisión de delimitación de la frontera con Azerbaiyán.",
+     "wiki": "en:Mher Grigoryan",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mher-Grigoryan-.jpg/250px-Mher-Grigoryan-.jpg"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Irish Times: Armenia's pro-Europe party wins election and confirms move away from Russia (08/06/2026)",
+     "url": "https://www.irishtimes.com/world/europe/2026/06/08/armenias-pro-europe-party-wins-election-and-confirms-move-away-from-russia/"
+    },
+    {
+     "titulo": "JAMnews: Armenia approves new government as Pashinyan promises appointments based on merit (ago. 2026)",
+     "url": "https://jam-news.net/armenia-approves-new-government-as-pashinyan-promises-appointments-based-on-merit/"
+    },
+    {
+     "titulo": "Eurasia Review / Hudson Institute: Armenia-Azerbaijan Peace Agreement – The Constitutional Challenge (11/12/2026)",
+     "url": "https://www.eurasiareview.com/11122026-armenia-azerbaijan-peace-agreement-the-constitutional-challenge-analysis/"
+    },
+    {
+     "titulo": "CIA World Leaders: Armenia (sep. 2026)",
+     "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/armenia"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "az",
+  "nombre": "Azerbaiyán",
+  "encuadre": [
+   44.775,
+   38.393,
+   50.391,
+   41.89
+  ],
+  "regiones": [
+   {
+    "id": "najichevan",
+    "nombre": "República Autónoma de Najicheván",
+    "tipo": "autonoma",
+    "controla": "Azerbaiyán (república autónoma)",
+    "desde": "1924",
+    "resumen": "Exclave azerbaiyano separado del resto del país por la provincia armenia de Syunik, con su propio parlamento. La Ruta Trump para la Paz y la Prosperidad Internacional (TRIPP), pactada en agosto de 2025 y gestionada por una empresa armenio-estadounidense, debe unirlo con el resto de Azerbaiyán a través de territorio armenio; la carta de asociación estratégica firmada con EE. UU. el 1 de diciembre de 2026 la respalda.",
+    "fuentes": [
+     {
+      "titulo": "Euronews: Trump and Aliyev sign strategic charter as US ends 34-year restrictions on Azerbaijan (01/12/2026)",
+      "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan"
+     },
+     {
+      "titulo": "Wikipedia: Nakhchivan Autonomous Republic",
+      "url": "https://en.wikipedia.org/wiki/Nakhchivan_Autonomous_Republic"
+     }
+    ],
+    "encuadre": [
+     44.763,
+     38.842,
+     46.15,
+     39.794
+    ],
+    "centro": [
+     45.52,
+     39.319
+    ]
+   },
+   {
+    "id": "posiciones-en-armenia",
+    "nombre": "Posiciones azerbaiyanas en territorio armenio",
+    "tipo": "ocupa",
+    "controla": "Fuerzas armadas de Azerbaiyán",
+    "reclama": "Armenia",
+    "desde": "2021-05",
+    "resumen": "Azerbaiyán mantiene desde 2021-2022 tropas en alturas y franjas fronterizas que Armenia considera suyas, en Gegharkunik, Vayots Dzor y Syunik; Bakú sostiene que la frontera no está delimitada. El tratado de paz rubricado en agosto de 2025 sigue sin firmarse a diciembre de 2026. Los puntos del mapa son aproximados.",
+    "fuentes": [
+     {
+      "titulo": "Eurasia Review / Hudson Institute: Armenia-Azerbaijan Peace Agreement – The Constitutional Challenge (11/12/2026)",
+      "url": "https://www.eurasiareview.com/11122026-armenia-azerbaijan-peace-agreement-the-constitutional-challenge-analysis/"
+     },
+     {
+      "titulo": "Wikipedia: Armenia–Azerbaijan border crisis",
+      "url": "https://en.wikipedia.org/wiki/Armenia–Azerbaijan_border_crisis_(2021–present)"
+     }
+    ],
+    "encuadre": [
+     45.725,
+     39.013,
+     46.585,
+     40.207
+    ],
+    "centro": [
+     45.96,
+     40.181
+    ]
+   },
+   {
+    "id": "artsvashen",
+    "nombre": "Artsvashen (Başkənd)",
+    "tipo": "ocupa",
+    "controla": "Azerbaiyán",
+    "reclama": "Armenia",
+    "desde": "1992-08",
+    "resumen": "Exclave armenio dentro de Azerbaiyán, en manos azerbaiyanas desde 1992. Su futuro se negociará con la delimitación de la frontera, junto con los enclaves azerbaiyanos que controla Armenia.",
+    "fuentes": [
+     {
+      "titulo": "JAMnews: 'Enclave issue to be discussed only after border delimitation' — comment from Yerevan",
+      "url": "https://jam-news.net/enclave-issue-to-be-discussed-only-after-border-delimitation-comment-from-yerevan/"
+     },
+     {
+      "titulo": "Wikipedia: Artsvashen",
+      "url": "https://en.wikipedia.org/wiki/Artsvashen"
+     }
+    ],
+    "encuadre": [
+     45.49,
+     40.628,
+     45.55,
+     40.672
+    ],
+    "centro": [
+     45.52,
+     40.651
+    ]
+   },
+   {
+    "id": "enclaves-en-armenia",
+    "nombre": "Enclaves en Armenia (Karki, Yujarí Askipara, Barjudarli)",
+    "tipo": "ocupada",
+    "controla": "Armenia",
+    "reclama": "Azerbaiyán",
+    "desde": "1992",
+    "resumen": "Enclaves de época soviética dentro de Armenia, bajo control armenio desde principios de los noventa. Bakú reclama su devolución; según la prensa azerbaiyana, el principio de Almá-Atá acordado para la delimitación los reconoce como azerbaiyanos, aunque Yereván afirma que aún no hay un acuerdo concreto. Los puntos del mapa son aproximados.",
+    "fuentes": [
+     {
+      "titulo": "JAMnews: 'Enclave issue to be discussed only after border delimitation' — comment from Yerevan",
+      "url": "https://jam-news.net/enclave-issue-to-be-discussed-only-after-border-delimitation-comment-from-yerevan/"
+     },
+     {
+      "titulo": "Wikipedia: Artsvashen",
+      "url": "https://en.wikipedia.org/wiki/Artsvashen"
+     }
+    ],
+    "encuadre": [
+     44.917,
+     39.772,
+     45.244,
+     41.088
+    ],
+    "centro": [
+     45.02,
+     41.07
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República presidencialista (régimen autoritario)",
+   "resumen": "Ilham Alíyev gobierna desde 2003, cuando sucedió a su padre, Heydar Alíyev; su esposa, Mehriban Alíyeva, es vicepresidenta primera. El régimen reprime a la oposición y a la prensa independiente, con decenas de periodistas encarcelados. Tras recuperar Nagorno Karabaj en septiembre de 2023, lo que provocó la huida de casi toda su población armenia, Bakú negocia la paz con Armenia: el tratado rubricado en agosto de 2025 sigue sin firmarse a la espera de que Armenia cambie su Constitución. El 1 de diciembre de 2026 Alíyev y Trump firmaron una carta de asociación estratégica integral, mientras la relación con Rusia sigue tensa.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República",
+     "nombre": "Ilham Alíyev",
+     "partido": "Partido Nuevo Azerbaiyán (YAP)",
+     "ideologia": "Nacionalismo, autoritarismo",
+     "desde": "2003-10-31",
+     "info": "Reelegido en febrero de 2024 en unas elecciones anticipadas sin competencia real, según los observadores de la OSCE.",
+     "wiki": "es:Ilham Alíyev",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Ilham_Aliyev%2C_December_2025_%28cropped%29.jpg/250px-Ilham_Aliyev%2C_December_2025_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Vicepresidenta primera",
+     "nombre": "Mehriban Alíyeva",
+     "partido": "Partido Nuevo Azerbaiyán (YAP)",
+     "ideologia": "Nacionalismo",
+     "desde": "2017-02-21",
+     "info": "Esposa del presidente; cargo creado en la reforma constitucional de 2016.",
+     "wiki": "es:Mehriban Aliyeva",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mehriban_Aliyeva_-_2025_%28cropped%29.jpg/250px-Mehriban_Aliyeva_-_2025_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Ali Asadov",
+     "partido": "Partido Nuevo Azerbaiyán (YAP)",
+     "ideologia": "Tecnócrata",
+     "desde": "2019-10-08",
+     "wiki": "es:Ali Asadov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%D0%90%D0%BB%D0%B8_%D0%90%D1%81%D0%B0%D0%B4%D0%BE%D0%B2_%2825-08-2022%29.jpg/250px-%D0%90%D0%BB%D0%B8_%D0%90%D1%81%D0%B0%D0%B4%D0%BE%D0%B2_%2825-08-2022%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Asuntos Exteriores",
+     "nombre": "Jeyhun Bayramov",
+     "partido": "Independiente",
+     "ideologia": "Tecnócrata",
+     "desde": "2020-07-16",
+     "wiki": "en:Jeyhun Bayramov",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/e/ee/2026_Jeyhun_Bayramov_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Zakir Hasanov",
+     "partido": "Sin partido (militar, coronel general)",
+     "ideologia": "Militar",
+     "desde": "2013-10-22",
+     "wiki": "es:Zakir Hasanov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Zakir_Hasanov_%282018%29.jpg/250px-Zakir_Hasanov_%282018%29.jpg"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Vilayat Eyvazov",
+     "partido": "Sin partido (coronel general de policía)",
+     "ideologia": "Seguridad",
+     "desde": "2019-06-20",
+     "wiki": "es:Vilayat Eyvazov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Vilayat_Eyvazov_%282024%29.jpg/250px-Vilayat_Eyvazov_%282024%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Finanzas",
+     "nombre": "Sahil Babayev",
+     "partido": "Partido Nuevo Azerbaiyán (YAP)",
+     "ideologia": "Tecnócrata",
+     "desde": "2025-02-06",
+     "wiki": "es:Sahil Babayev",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Sahil_Babayev_-_Maliyy%C9%99_Naziri.jpg/250px-Sahil_Babayev_-_Maliyy%C9%99_Naziri.jpg"
+    },
+    {
+     "cargo": "Ministro de Economía",
+     "nombre": "Mikayil Jabbarov",
+     "partido": "Partido Nuevo Azerbaiyán (YAP)",
+     "ideologia": "Tecnócrata",
+     "wiki": "es:Mikayil Jabbarov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mikayil_Jabbarov_new.jpg/250px-Mikayil_Jabbarov_new.jpg"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Euronews: Trump and Aliyev sign strategic charter as US ends 34-year restrictions on Azerbaijan (01/12/2026)",
+     "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan"
+    },
+    {
+     "titulo": "CIA World Leaders: Azerbaijan (may. 2026)",
+     "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/azerbaijan"
+    },
+    {
+     "titulo": "Eurasia Review / Hudson Institute: Armenia-Azerbaijan Peace Agreement – The Constitutional Challenge (11/12/2026)",
+     "url": "https://www.eurasiareview.com/11122026-armenia-azerbaijan-peace-agreement-the-constitutional-challenge-analysis/"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "kz",
+  "nombre": "Kazajistán",
+  "encuadre": [
+   46.478,
+   40.585,
+   87.324,
+   55.435
+  ],
+  "regiones": [
+   {
+    "id": "baikonur",
+    "nombre": "Baikonur (arrendado a Rusia)",
+    "tipo": "autonoma",
+    "controla": "Rusia, que administra la ciudad y el cosmódromo en virtud de un arrendamiento",
+    "desde": "1994",
+    "resumen": "La ciudad de Baikonur y el cosmódromo, en la región de Kyzylorda, están arrendados a Rusia hasta 2050 por unos 115 millones de dólares anuales. La soberanía es kazaja, pero la ciudad se rige por leyes y administración rusas, con un jefe de la administración nombrado de común acuerdo. Kazajistán ha ido recuperando instalaciones y terrenos no utilizados y desarrolla su propio programa en el complejo Baiterek con Rusia.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Baikonur",
+      "url": "https://en.wikipedia.org/wiki/Baikonur"
+     },
+     {
+      "titulo": "Wikipedia: Baikonur Cosmodrome",
+      "url": "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+     }
+    ],
+    "encuadre": [
+     62.801,
+     45.566,
+     63.967,
+     46.391
+    ],
+    "centro": [
+     63.384,
+     45.957
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República presidencialista",
+   "resumen": "Kasim-Yomart Tokáyev impulsó una nueva Constitución, aprobada en referéndum el 15 de marzo de 2026 con un 87 % y en vigor desde el 1 de julio, que sustituye el Parlamento bicameral por un Kurultái unicameral de 145 escaños y recupera la vicepresidencia. En las elecciones del 23 de agosto de 2026 el partido oficialista Ädilet, en el que se integró Amanat, obtuvo 110 escaños; la OSCE señaló falta de pluralismo. El Tribunal Constitucional entendió que los mandatos anteriores no cuentan con la nueva Carta, lo que permitiría a Tokáyev volver a presentarse.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República",
+     "nombre": "Kasim-Yomart Tokáyev",
+     "partido": "Independiente (apoyado por Ädilet)",
+     "ideologia": "Autoritarismo tecnocrático, multivectorialismo",
+     "desde": "2019-03-20",
+     "info": "Sucedió a Nursultán Nazarbáyev en 2019 y desplazó a su clan tras los disturbios de enero de 2022, reprimidos con ayuda de tropas de la OTSC. Reelegido en 2022 para un mandato único de siete años, ha reformado la Constitución en 2026.",
+     "wiki": "es:Kasim-Yomart Tokáev",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2025_Tokayev_Address_to_the_Nation_%28cropped%29.jpg/250px-2025_Tokayev_Address_to_the_Nation_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Olzhas Bektenov",
+     "partido": "Ädilet (antes Amanat)",
+     "ideologia": "Oficialismo, tecnocracia",
+     "desde": "2024-02-06",
+     "info": "Exjefe de la Agencia Anticorrupción y de la Administración Presidencial. El Kurultái aprobó su continuidad el 31 de agosto de 2026 por 137 votos.",
+     "wiki": "es:Olzhas Bektenov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Olzhas_Bektenov_%28cropped%29.jpg/250px-Olzhas_Bektenov_%28cropped%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Vicepresidente",
+     "nombre": "Erlan Karin",
+     "partido": "Independiente",
+     "ideologia": "Oficialismo",
+     "desde": "2026-08-31",
+     "info": "Primer titular de la vicepresidencia restablecida por la Constitución de 2026, primer puesto en la línea de sucesión. Politólogo y estrecho asesor de Tokáyev, fue consejero de Estado entre 2022 y 2026.",
+     "wiki": "en:Erlan Karin",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%D0%95%D1%80%D0%BB%D0%B0%D0%BD_%D0%9A%D0%B0%D1%80%D0%B8%D0%BD_kremlin.ru_2017_%28cropped%29.jpg/250px-%D0%95%D1%80%D0%BB%D0%B0%D0%BD_%D0%9A%D0%B0%D1%80%D0%B8%D0%BD_kremlin.ru_2017_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Asuntos Exteriores",
+     "nombre": "Mujtar Tleuberdí",
+     "partido": "Independiente",
+     "ideologia": "Diplomacia multivectorial",
+     "desde": "2026-09-02",
+     "info": "Vuelve al cargo, que ya ocupó entre 2019 y 2023; sustituyó a Yermek Kosherbáyev al formarse el nuevo Gobierno tras las elecciones de 2026.",
+     "wiki": "en:Mukhtar Tileuberdi",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Muhtar_Tleuberdi%2C_Gumar_Sergazin%2C_and_Almassadam_Satkaliyev_meet_Rafael_Mariano_Grossi%2C_September_2025%2C_2_%28cropped%29.jpg/250px-Muhtar_Tleuberdi%2C_Gumar_Sergazin%2C_and_Almassadam_Satkaliyev_meet_Rafael_Mariano_Grossi%2C_September_2025%2C_2_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Dauren Kosánov",
+     "partido": "Independiente",
+     "ideologia": "Militar de carrera",
+     "desde": "2025-06",
+     "info": "General; confirmado en el Gobierno formado en septiembre de 2026.",
+     "wiki": "en:Däuren Qosanov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B_%D2%9A%D0%BE%D1%80%D2%93%D0%B0%D0%BD%D1%8B%D1%81_%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%BB%D1%96%D0%B3%D1%96_%D0%94%D3%99%D1%83%D1%80%D0%B5%D0%BD_%D0%96%D2%B1%D0%BC%D0%B0%D1%82%D0%B0%D0%B9%D2%B1%D0%BB%D1%8B_%D2%9A%D0%BE%D1%81%D0%B0%D0%BD%D0%BE%D0%B2.jpg/250px-%D2%9A%D0%B0%D0%B7%D0%B0%D2%9B%D1%81%D1%82%D0%B0%D0%BD_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%81%D1%8B_%D2%9A%D0%BE%D1%80%D2%93%D0%B0%D0%BD%D1%8B%D1%81_%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%BB%D1%96%D0%B3%D1%96_%D0%94%D3%99%D1%83%D1%80%D0%B5%D0%BD_%D0%96%D2%B1%D0%BC%D0%B0%D1%82%D0%B0%D0%B9%D2%B1%D0%BB%D1%8B_%D2%9A%D0%BE%D1%81%D0%B0%D0%BD%D0%BE%D0%B2.jpg"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Yerzhán Sadénov",
+     "partido": "Independiente",
+     "ideologia": "Policía de carrera",
+     "desde": "2023-09-02",
+     "info": "Exjefe de la policía de Astaná; confirmado en septiembre de 2026.",
+     "wiki": "en:Erjan Sädenov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Erjan_S%C3%A4denov_%282027-01-27%29_%28cropped%29.jpg/250px-Erjan_S%C3%A4denov_%282027-01-27%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Finanzas",
+     "nombre": "Madí Takíyev",
+     "partido": "Independiente",
+     "ideologia": "Tecnocracia",
+     "desde": "2024-02-06",
+     "info": "Confirmado en el Gobierno de septiembre de 2026.",
+     "wiki": "en:Mädi Takiev",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Government_of_Kazakhstan_and_Supreme_Audit_Chamber_approved_reports_on_budget_implementation_%2856248%29_%28cropped%29.jpg/250px-Government_of_Kazakhstan_and_Supreme_Audit_Chamber_approved_reports_on_budget_implementation_%2856248%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Viceprimer ministro y ministro de Economía Nacional",
+     "nombre": "Serik Zhumangarin",
+     "partido": "Independiente",
+     "ideologia": "Tecnocracia",
+     "desde": "2026-09",
+     "info": "Viceprimer ministro desde 2022; dirige de nuevo la Economía Nacional en el Gobierno formado en septiembre de 2026.",
+     "wiki": "en:Serik Jumanğarin",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Serik_Juman%C4%9Farin_%282026-01-26%29_%28cropped_1%29.jpg/250px-Serik_Juman%C4%9Farin_%282026-01-26%29_%28cropped_1%29.jpg"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Eurasianet: Snap referendum in Kazakhstan approves new constitution",
+     "url": "https://eurasianet.org/snap-referendum-in-kazakhstan-approves-new-constitution"
+    },
+    {
+     "titulo": "The Times of Central Asia: Kazakhstan Vice President and Prime Minister Approved by Parliament",
+     "url": "https://timesca.com/kazakhstan-vice-president-prime-minister-approved/"
+    },
+    {
+     "titulo": "The Astana Times: Kazakhstan forms new government with majority of ministers retaining posts (09/2026)",
+     "url": "https://astanatimes.com/2026/09/kazakhstan-forms-new-government-with-majority-of-ministers-retaining-posts/"
+    },
+    {
+     "titulo": "Wikipedia: 2026 Kazakh legislative election",
+     "url": "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "uz",
+  "nombre": "Uzbekistán",
+  "encuadre": [
+   55.976,
+   37.185,
+   73.149,
+   45.559
+  ],
+  "regiones": [
+   {
+    "id": "karakalpakistan",
+    "nombre": "Karakalpakistán",
+    "tipo": "autonoma",
+    "controla": "República de Karakalpakistán (república soberana dentro de Uzbekistán, según la Constitución)",
+    "desde": "1993",
+    "resumen": "República autónoma del noroeste, en la cuenca del desaparecido mar de Aral, con derecho constitucional a separarse por referéndum. En julio de 2022 el proyecto de reforma constitucional que suprimía ese derecho provocó protestas en Nukus reprimidas con al menos 21 muertos; el presidente Mirziyóyev retiró los cambios y la Constitución de 2023 mantuvo el estatus. Varios activistas, entre ellos el periodista Dauletmurat Tazhimuratov, condenado a 16 años, siguen presos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Karakalpakstan",
+      "url": "https://en.wikipedia.org/wiki/Karakalpakstan"
+     },
+     {
+      "titulo": "Wikipedia: 2022 Karakalpak protests",
+      "url": "https://en.wikipedia.org/wiki/2022_Karakalpak_protests"
+     },
+     {
+      "titulo": "Human Rights Watch: World Report 2025 – Uzbekistan",
+      "url": "https://www.hrw.org/world-report/2025/country-chapters/uzbekistan"
+     }
+    ],
+    "encuadre": [
+     55.999,
+     40.98,
+     62.483,
+     45.59
+    ],
+    "centro": [
+     59.158,
+     43.288
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República presidencialista",
+   "resumen": "Shavkat Mirziyóyev gobierna desde 2016 con una apertura económica y diplomática sin pluralismo político: no hay partidos de oposición registrados. La Constitución aprobada en referéndum en 2023 amplió el mandato presidencial a siete años y reinició el cómputo, lo que le permite seguir hasta 2037; fue reelegido en julio de 2023. Su hija Saida Mirziyóyeva, jefa de la Administración Presidencial, ganó poder ejecutivo con la ley constitucional de agosto de 2026 y el 4 de diciembre de 2026 fue elegida líder del partido gobernante, rebautizado Nuevo Uzbekistán, lo que la sitúa como número dos de facto.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República",
+     "nombre": "Shavkat Mirziyóyev",
+     "partido": "Independiente (apoyado por Nuevo Uzbekistán, antes UzLiDeP)",
+     "ideologia": "Autoritarismo reformista, apertura económica",
+     "desde": "2016-12-14",
+     "info": "Primer ministro desde 2003, asumió la presidencia interina tras la muerte de Islam Karímov en septiembre de 2016. Reelegido en 2021 y, con la nueva Constitución, en 2023.",
+     "wiki": "es:Shavkat Mirziyoyev",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vladimir_Putin_and_Shavkat_Mirziyoyev_%282025-05-09%29_%28Shavkat_Mirziyoyev_1%29.jpg/250px-Vladimir_Putin_and_Shavkat_Mirziyoyev_%282025-05-09%29_%28Shavkat_Mirziyoyev_1%29.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Abdulla Aripov",
+     "partido": "Independiente",
+     "ideologia": "Tecnocracia",
+     "desde": "2016-12-14",
+     "info": "Ya fue viceprimer ministro con Karímov; renovado en el cargo tras las elecciones legislativas de 2024.",
+     "wiki": "es:Abdulla Aripov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Abdulla_Aripov_%282019-05-30%29.jpg/250px-Abdulla_Aripov_%282019-05-30%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Jefa de la Administración Presidencial",
+     "nombre": "Saida Mirziyóyeva",
+     "partido": "Nuevo Uzbekistán (antes UzLiDeP)",
+     "ideologia": "Oficialismo",
+     "desde": "2025-06-24",
+     "info": "Hija mayor del presidente. Vicepresidenta del Consejo de Seguridad Nacional desde agosto de 2026 y líder del partido Nuevo Uzbekistán desde el 4 de diciembre de 2026.",
+     "wiki": "en:Saida Mirziyoyeva",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mirziyoyeva_Putin_visit_2026_02_%28cropped%29.jpg/250px-Mirziyoyeva_Putin_visit_2026_02_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Asuntos Exteriores",
+     "nombre": "Bajtiyor Saídov",
+     "partido": "Independiente",
+     "ideologia": "Diplomacia multivectorial",
+     "desde": "2022",
+     "info": "Exministro de Educación y exembajador en China; dirige la diplomacia desde 2022.",
+     "wiki": "en:Bakhtiyor Saidov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%D0%91%D0%B0%D1%85%D1%82%D0%B8%D1%91%D1%80_%D0%A1%D0%B0%D0%B8%D0%B4%D0%BE%D0%B2_%28cropped%29.jpg/250px-%D0%91%D0%B0%D1%85%D1%82%D0%B8%D1%91%D1%80_%D0%A1%D0%B0%D0%B8%D0%B4%D0%BE%D0%B2_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Botir Qudratjo'jáyev",
+     "partido": "Independiente",
+     "ideologia": "Fuerzas de seguridad",
+     "desde": "2026-10-12",
+     "info": "Jurista; fue ministro de Situaciones de Emergencia y primer viceministro del Interior. Sustituyó a Shujrat Jolmujamédov.",
+     "wiki": "en:Botir Kudratkhodjaev",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/0/04/Botir_Qudratxo%CA%BBjayev.webp"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Aziz Toshpulátov",
+     "partido": "Independiente",
+     "ideologia": "Policía de carrera",
+     "desde": "2025-03-03",
+     "info": "Exjefe de la policía de Taskent; sustituyó a Pulat Bobojónov, que llevaba más de seis años en el cargo."
+    },
+    {
+     "cargo": "Viceprimer ministro y ministro de Economía y Finanzas",
+     "nombre": "Jamshid Kuchkárov",
+     "partido": "Independiente",
+     "ideologia": "Tecnocracia",
+     "desde": "2022-12",
+     "info": "Viceprimer ministro desde 2017; dirige el ministerio unificado de Economía y Finanzas."
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Kun.uz: Botir Kudratkhojayev replaces Shuhrat Kholmukhamedov as defense minister (12/10/2026)",
+     "url": "https://kun.uz/en/news/2026/10/12/botir-kudratkhojayev-replaces-shuhrat-kholmukhamedov-as-defense-minister"
+    },
+    {
+     "titulo": "Kun.uz: Aziz Toshpulatov replaces Polat Bobojonov as Minister of Internal Affairs (03/03/2025)",
+     "url": "https://kun.uz/en/news/2025/03/03/aziz-toshpulatov-replaces-polat-bobojonov-as-minister-of-internal-affairs"
+    },
+    {
+     "titulo": "Al Jazeera: Daughter of Uzbekistan's president elected governing party leader (04/12/2026)",
+     "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader"
+    },
+    {
+     "titulo": "Wikipedia: 2023 Uzbek constitutional referendum",
+     "url": "https://en.wikipedia.org/wiki/2023_Uzbek_constitutional_referendum"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "tm",
+  "nombre": "Turkmenistán",
+  "encuadre": [
+   52.438,
+   35.141,
+   66.646,
+   42.791
+  ],
+  "regiones": [],
+  "gobierno": {
+   "sistema": "República presidencialista (régimen totalitario)",
+   "resumen": "Uno de los regímenes más cerrados del mundo, gobernado por la familia Berdimujamédov: Serdar es presidente desde 2022 y su padre, Gurbangulí, preside el Halk Maslahaty (Consejo del Pueblo), máximo órgano del Estado, con el título de «Líder Nacional». En febrero de 2026 Serdar destituyó a tres viceprimeros ministros y al ministro de Seguridad Nacional, una purga que algunos analistas leen como tensión entre padre e hijo. No hay oposición ni prensa libre.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República y presidente del Gabinete de Ministros",
+     "nombre": "Serdar Berdimujamédov",
+     "partido": "Partido Democrático de Turkmenistán",
+     "ideologia": "Autoritarismo personalista, neutralidad permanente",
+     "desde": "2022-03-19",
+     "info": "Hijo de Gurbangulí; ganó unas elecciones anticipadas sin competencia real en marzo de 2022. Como presidente encabeza también el Gobierno.",
+     "wiki": "es:Serdar Berdimuhamedow",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Serdar_Berdimuhamedov_on_December_20%2C_2025_%28cropped%29.jpg/250px-Serdar_Berdimuhamedov_on_December_20%2C_2025_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Presidente del Halk Maslahaty y «Líder Nacional del pueblo turcomano» (poder real compartido)",
+     "nombre": "Gurbangulí Berdimujamédov",
+     "partido": "Partido Democrático de Turkmenistán",
+     "ideologia": "Autoritarismo personalista, culto a la personalidad",
+     "desde": "2023-01-21",
+     "info": "Presidente entre 2006 y 2022. La reforma de 2023 convirtió el Halk Maslahaty en el órgano supremo del Estado, lo que le permite seguir decidiendo junto a su hijo.",
+     "wiki": "es:Gurbanguly Berdimuhamedow",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/%D0%93%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%B3%D1%83%D0%BB%D1%8B_%D0%91%D0%B5%D1%80%D0%B4%D1%8B%D0%BC%D1%83%D1%85%D0%B0%D0%BC%D0%BC%D0%B5%D0%B4%D0%BE%D0%B2_-_02_%2827-09-2025%29.jpg/250px-%D0%93%D1%83%D1%80%D0%B1%D0%B0%D0%BD%D0%B3%D1%83%D0%BB%D1%8B_%D0%91%D0%B5%D1%80%D0%B4%D1%8B%D0%BC%D1%83%D1%85%D0%B0%D0%BC%D0%BC%D0%B5%D0%B4%D0%BE%D0%B2_-_02_%2827-09-2025%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Vicepresidente primero del Gabinete y ministro de Asuntos Exteriores",
+     "nombre": "Raşit Meredow",
+     "partido": "Partido Democrático de Turkmenistán",
+     "ideologia": "Neutralidad permanente",
+     "desde": "2001",
+     "info": "Jefe de la diplomacia desde 2001 con tres presidentes distintos.",
+     "wiki": "es:Raşit Meredow",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Rashid_Meredov_2025_%28cropped%29.jpg/250px-Rashid_Meredov_2025_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Begench Gündogdýyew",
+     "partido": "Independiente",
+     "ideologia": "Militar de carrera",
+     "desde": "2018-06-14",
+     "info": "Teniente general; ya ocupó el cargo entre 2011 y 2015.",
+     "wiki": "en:Begenç Gündogdyýew",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Begench_Gundogdyev_%28cropped%29.jpg/250px-Begench_Gundogdyev_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Muhammet Hydyrow",
+     "partido": "Independiente",
+     "ideologia": "Policía de carrera",
+     "desde": "2022-04-06",
+     "info": "No se vio afectado por la purga de 2026."
+    },
+    {
+     "cargo": "Ministro de Seguridad Nacional",
+     "nombre": "Döwletgeldi Meredow",
+     "partido": "Independiente",
+     "ideologia": "Servicios de seguridad",
+     "desde": "2026-02-14",
+     "info": "Exjefe de la escolta personal de Serdar Berdimujamédov; sustituyó a Nazar Atagaráyev, destituido oficialmente por corrupción."
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Fergana: Turkmenistan's President Replaces Three Deputy Prime Ministers and the Head of the National Security Ministry (02/2026)",
+     "url": "https://en.fergana.ru/news/145802/"
+    },
+    {
+     "titulo": "Carnegie Politika: Turkmenistan, father and son power (10/2026)",
+     "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/turkmenistan-father-son-power"
+    },
+    {
+     "titulo": "bne IntelliNews: Battle of the Berdimuhamedovs (09/10/2026)",
+     "url": "https://www.intellinews.com/battle-of-the-berdimuhamedovs-is-turkmenistan-s-ruling-regime-at-risk-from-a-father-and-son-feud-474829/"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "kg",
+  "nombre": "Kirguistán",
+  "encuadre": [
+   69.226,
+   39.189,
+   80.258,
+   43.262
+  ],
+  "regiones": [],
+  "gobierno": {
+   "sistema": "República presidencialista",
+   "resumen": "Sadyr Zhapárov concentró el poder con la Constitución de 2021 y en febrero de 2026 destituyó a Kamchybek Tashíyev, jefe del Comité de Seguridad Nacional y número dos del régimen, detenido en mayo por presunta conspiración golpista y condenado en septiembre, lo que le impide ser candidato. Las elecciones presidenciales, en las que Zhapárov opta a un segundo mandato, se celebrarán el 27 de enero de 2027. Organizaciones de derechos humanos denuncian el cierre de medios independientes y la persecución de críticos.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República",
+     "nombre": "Sadyr Zhapárov",
+     "partido": "Independiente (fundador de Mekenchil)",
+     "ideologia": "Populismo nacionalista, autoritarismo",
+     "desde": "2021-01-28",
+     "info": "Liberado de prisión durante las protestas de octubre de 2020, fue nombrado primer ministro y ganó las presidenciales de enero de 2021. El Tribunal Constitucional avaló en febrero de 2026 que opte a otro mandato.",
+     "wiki": "es:Sadyr Zhaparov",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Official_Photo_of_the_President_of_the_Kyrgyz_Republic_H.E._Mr._Sadyr_Zhaparov.jpg/250px-Official_Photo_of_the_President_of_the_Kyrgyz_Republic_H.E._Mr._Sadyr_Zhaparov.jpg"
+    },
+    {
+     "cargo": "Presidente del Gabinete de Ministros y jefe de la Administración Presidencial",
+     "nombre": "Adylbek Kasymáliyev",
+     "partido": "Independiente",
+     "ideologia": "Tecnocracia",
+     "desde": "2024-12-16",
+     "info": "Economista; sustituyó a Akylbek Zhapárov tras haber sido vicepresidente primero del Gabinete desde 2022.",
+     "wiki": "es:Adylbek Kasymaliev",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Adylbek_Kasymaliev_%282024-14-05%29.jpg/250px-Adylbek_Kasymaliev_%282024-14-05%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Ministro de Asuntos Exteriores",
+     "nombre": "Zheenbek Kulubáyev",
+     "partido": "Independiente",
+     "ideologia": "Diplomacia multivectorial",
+     "desde": "2022-05",
+     "info": "Diplomático de carrera, en el cargo desde 2022.",
+     "wiki": "en:Jeenbek Kulubayev",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Foreign_Secretary_David_Cameron_visits_Kyrgyzstan_on_22_April_2024_-_8_%28Kulubaev_cropped%29.jpg/250px-Foreign_Secretary_David_Cameron_visits_Kyrgyzstan_on_22_April_2024_-_8_%28Kulubaev_cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Ruslan Mukambétov",
+     "partido": "Independiente",
+     "ideologia": "Militar de carrera",
+     "desde": "2025-05",
+     "info": "Exjefe del Estado Mayor; nombrado primero ministro interino en mayo de 2025.",
+     "wiki": "en:Ruslan Mukambetov"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Ulan Niyazbékov",
+     "partido": "Independiente",
+     "ideologia": "Policía de carrera",
+     "desde": "2020-10-14",
+     "info": "El ministro con más tiempo en el cargo del Gabinete."
+    },
+    {
+     "cargo": "Ministro de Finanzas",
+     "nombre": "Ruslan Suyunáliyev",
+     "partido": "Independiente",
+     "ideologia": "Tecnocracia",
+     "desde": "2026-03",
+     "info": "El Parlamento aprobó su nombramiento el 18 de marzo de 2026."
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "OSW: Tashiev's dismissal – a political earthquake in Kyrgyzstan (13/02/2026)",
+     "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-02-13/tashievs-dismissal-a-political-earthquake-kyrgyzstan"
+    },
+    {
+     "titulo": "The Diplomat: Kyrgyz Presidential Election Set for January 2027 (09/2026)",
+     "url": "https://thediplomat.com/2026/09/kyrgyz-presidential-election-set-for-january-2027-candidates-start-to-step-forward/"
+    },
+    {
+     "titulo": "The Diplomat: Former Kyrgyz Security Chief Charged With Coup-plotting (05/2026)",
+     "url": "https://thediplomat.com/2026/05/former-kyrgyz-security-chief-charged-with-coup-plotting-and-abuse-of-office/"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "tj",
+  "nombre": "Tayikistán",
+  "encuadre": [
+   67.343,
+   36.679,
+   75.164,
+   41.04
+  ],
+  "regiones": [
+   {
+    "id": "alto-badajshan",
+    "nombre": "Alto Badajshán (Gorno-Badajshán)",
+    "tipo": "autonoma",
+    "controla": "Región Autónoma de Gorno-Badajshán, bajo un gobernador nombrado por el presidente",
+    "desde": "1925",
+    "resumen": "Región montañosa del Pamir, habitada sobre todo por pamiríes ismaelíes, con autonomía formal pero sin autogobierno real. En mayo de 2022 las fuerzas de seguridad aplastaron protestas en Jorog y Rushan, mataron a decenas de personas y encarcelaron a líderes informales locales. El gobernador Alisher Mirzonabot murió en un accidente en junio de 2026 y fue sustituido por Sharifjon Safarzoda; la frontera con Afganistán sufrió a finales de 2025 ataques desde territorio afgano que mataron a trabajadores chinos.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Gorno-Badakhshan Autonomous Region",
+      "url": "https://en.wikipedia.org/wiki/Gorno-Badakhshan_Autonomous_Region"
+     },
+     {
+      "titulo": "Al Jazeera: Tajikistan-Taliban border clashes – what's behind them (26/12/2025)",
+      "url": "https://www.aljazeera.com/news/2025/12/26/tajikistan-taliban-border-clashes-whats-behind-them-why-it-affects-china"
+     },
+     {
+      "titulo": "Pamir Inside, número 2 de 2026",
+      "url": "https://pamirinside.org/wp-content/uploads/2026/08/Pamir_Inside_Issue_2_2026_EN.pdf"
+     }
+    ],
+    "encuadre": [
+     70.285,
+     36.671,
+     75.154,
+     39.475
+    ],
+    "centro": [
+     73.077,
+     38.073
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República presidencialista (régimen autoritario)",
+   "resumen": "Emomali Rahmon gobierna desde 1992, el mandato más largo de la antigua URSS, sin oposición legal desde la ilegalización del Partido del Renacimiento Islámico en 2015. Su hijo Rustam Emomali, presidente de la Asamblea Nacional, es el sucesor constitucional y se le prepara para relevarle; las próximas presidenciales están previstas para 2027. En marzo de 2025 firmó con Kirguistán el tratado que cerró la disputa fronteriza tras los choques de 2021 y 2022, y la frontera afgana sufre tensiones tras los ataques de finales de 2025.",
+   "lideres": [
+    {
+     "cargo": "Presidente de la República",
+     "nombre": "Emomali Rahmon",
+     "partido": "Partido Democrático Popular de Tayikistán",
+     "ideologia": "Autoritarismo personalista, nacionalismo",
+     "desde": "1992-11-19",
+     "info": "Jefe del Estado desde noviembre de 1992, en plena guerra civil, y presidente desde 1994. Desde 2015 ostenta por ley el título de «Líder de la Nación», y el referéndum de 2016 le permite presentarse sin límite de mandatos.",
+     "wiki": "es:Emomali Rahmon",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Emomali_Rahmon_in_2026.jpg/250px-Emomali_Rahmon_in_2026.jpg"
+    },
+    {
+     "cargo": "Primer ministro",
+     "nombre": "Kohir Rasulzoda",
+     "partido": "Partido Democrático Popular de Tayikistán",
+     "ideologia": "Oficialismo",
+     "desde": "2013-11-23",
+     "info": "Exgobernador de la región de Sughd.",
+     "wiki": "es:Kokhir Rasulzoda",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/%D0%9A%D0%BE%D1%85%D0%B8%D1%80_%D0%A0%D0%B0%D1%81%D1%83%D0%BB%D0%B7%D0%B0%D0%B4%D0%B0_%2817-05-2023%29.jpg/250px-%D0%9A%D0%BE%D1%85%D0%B8%D1%80_%D0%A0%D0%B0%D1%81%D1%83%D0%BB%D0%B7%D0%B0%D0%B4%D0%B0_%2817-05-2023%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Presidente de la Asamblea Nacional y alcalde de Dusambé",
+     "nombre": "Rustam Emomali",
+     "partido": "Partido Democrático Popular de Tayikistán",
+     "ideologia": "Oficialismo",
+     "desde": "2020-04-17",
+     "info": "Hijo mayor del presidente y primero en la línea de sucesión constitucional.",
+     "wiki": "es:Rustam Emomali",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BC%D0%B8_%D0%AD%D0%BC%D0%BE%D0%BC%D0%B0%D0%BB%D0%B8_%28cropped%29.jpg/250px-%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%BC%D0%B8_%D0%AD%D0%BC%D0%BE%D0%BC%D0%B0%D0%BB%D0%B8_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Asuntos Exteriores",
+     "nombre": "Sirojiddin Muhriddin",
+     "partido": "Independiente",
+     "ideologia": "Diplomacia",
+     "desde": "2013-11",
+     "info": "Exrepresentante permanente ante la ONU (2006-2013).",
+     "wiki": "en:Sirojiddin Muhriddin",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026_Sirodjidin_Aslov_%28Sirojiddin_Muhriddinovich_Aslov%29_%28cropped%29.jpg/250px-2026_Sirodjidin_Aslov_%28Sirojiddin_Muhriddinovich_Aslov%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro de Defensa",
+     "nombre": "Emomali Sobirzoda",
+     "partido": "Independiente",
+     "ideologia": "Militar de carrera",
+     "desde": "2025-01",
+     "info": "Teniente general; jefe del Estado Mayor entre 2015 y 2025, sustituyó a Sherali Mirzo.",
+     "wiki": "en:Emomali Sobirzoda",
+     "foto": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Emomali_Sobirzoda_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Ministro del Interior",
+     "nombre": "Ramazon Rahimzoda",
+     "partido": "Independiente",
+     "ideologia": "Policía de carrera",
+     "desde": "2012",
+     "info": "Coronel general; uno de los ministros más veteranos del Gobierno.",
+     "wiki": "en:Ramazon Rahimzoda"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Al Jazeera: Tajikistan-Taliban border clashes – what's behind them (26/12/2025)",
+     "url": "https://www.aljazeera.com/news/2025/12/26/tajikistan-taliban-border-clashes-whats-behind-them-why-it-affects-china"
+    },
+    {
+     "titulo": "Wikipedia: Emomali Rahmon",
+     "url": "https://en.wikipedia.org/wiki/Emomali_Rahmon"
+    },
+    {
+     "titulo": "Wikipedia: Kyrgyzstan–Tajikistan border",
+     "url": "https://en.wikipedia.org/wiki/Kyrgyzstan%E2%80%93Tajikistan_border"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
+ },
+ {
+  "iso": "mx",
+  "nombre": "México",
+  "encuadre": [
+   -117.125,
+   14.546,
+   -86.742,
+   32.713
+  ],
+  "regiones": [
+   {
+    "id": "sinaloa-guerra-cartel",
+    "nombre": "Sinaloa: guerra interna del Cártel de Sinaloa",
+    "tipo": "crimen-organizado",
+    "controla": "Facciones del Cártel de Sinaloa (Los Chapitos, Los Mayos y otras células), con fuerte despliegue federal",
+    "reclama": "Gobierno de México",
+    "desde": "2024-09",
+    "resumen": "Tras la captura de Ismael «el Mayo» Zambada en julio de 2024, la guerra entre Los Chapitos y Los Mayos estalló en septiembre de 2024 en Culiacán y su entorno. Según Crisis Group (julio de 2026), el cártel se ha fragmentado en cuatro grandes facciones y más de 20 células; el despliegue federal redujo bloqueos y enfrentamientos visibles en Culiacán, pero la violencia se desplazó a zonas rurales. Se contabilizan unas 2600 víctimas de homicidio entre septiembre de 2024 y marzo de 2026, y en diciembre de 2026 seguían los enfrentamientos.",
+    "fuentes": [
+     {
+      "titulo": "AP (WTOP): Batalla por el Cártel de Sinaloa, así es la confrontación entre grupos (julio de 2026)",
+      "url": "https://wtop.com/news/2026/07/batalla-por-el-cartel-de-sinaloa-asi-es-la-confrontacion-entre-grupos-que-ha-disparado-la-violencia-en-ese-estado-de-mexico/"
+     },
+     {
+      "titulo": "La Razón: informe de Crisis Group sobre Sinaloa (08/07/2026)",
+      "url": "https://www.razon.com.mx/mexico/2026/07/08/pese-a-ofensiva-federal-sinaloa-es-firme-epicentro-del-fentanilo/"
+     },
+     {
+      "titulo": "Wikipedia: Guerra interna del Cártel de Sinaloa",
+      "url": "https://es.wikipedia.org/wiki/Guerra_interna_del_C%C3%A1rtel_de_Sinaloa"
+     }
+    ],
+    "encuadre": [
+     -108.072,
+     23.774,
+     -106.463,
+     26.143
+    ],
+    "centro": [
+     -107.337,
+     24.959
+    ]
+   },
+   {
+    "id": "tierra-caliente-michoacan",
+    "nombre": "Tierra Caliente de Michoacán",
+    "tipo": "crimen-organizado",
+    "controla": "Disputada entre el Cártel Jalisco Nueva Generación (CJNG) y Cárteles Unidos (alianza de grupos locales)",
+    "reclama": "Gobierno de México",
+    "desde": "2019",
+    "resumen": "El CJNG y la alianza Cárteles Unidos (restos de los Caballeros Templarios, Los Viagras y otros grupos) se disputan Apatzingán, Aguililla, Tepalcatepec, Coalcomán y Buenavista con minas terrestres, drones con explosivos y coches bomba; la Sedena ha localizado más de 600 artefactos desde noviembre de 2025 y cientos de personas han sido desplazadas. El Plan Michoacán, lanzado en noviembre de 2025 tras el asesinato del alcalde de Uruapan Carlos Manzo, ha aumentado detenciones, pero partes de la región siguen fuera del alcance del Estado. El líder del CJNG, Nemesio Oseguera «el Mencho», murió en una operación militar en Jalisco el 22 de febrero de 2026, sin que el grupo se fracturara.",
+    "fuentes": [
+     {
+      "titulo": "N+: Minas en Michoacán por pelea con el CJNG, Defensa dice cuáles son las zonas en conflicto",
+      "url": "https://www.nmas.com.mx/michoacan/seguridad/minas-en-michoacan-por-pelea-con-el-cjng-defensa-dice-cuales-son-las-zonas-en-conflicto/"
+     },
+     {
+      "titulo": "Expansión: Plan Michoacán, 57.000 millones contra los cárteles (19/08/2026)",
+      "url": "https://politica.expansion.mx/mexico/2026/08/19/plan-michoacan-57-mil-mdp-carteles"
+     },
+     {
+      "titulo": "CTC Sentinel (West Point), septiembre de 2026",
+      "url": "https://ctc.westpoint.edu/wp-content/uploads/2026/09/CTC-SENTINEL-092026_article-4.pdf"
+     }
+    ],
+    "encuadre": [
+     -103.579,
+     18.311,
+     -102.081,
+     19.435
+    ],
+    "centro": [
+     -102.875,
+     18.873
+    ]
+   },
+   {
+    "id": "tierra-caliente-guerrero-edomex",
+    "nombre": "Tierra Caliente de Guerrero y sur del Estado de México",
+    "tipo": "crimen-organizado",
+    "controla": "La Nueva Familia Michoacana",
+    "reclama": "Gobierno de México",
+    "desde": "2014",
+    "resumen": "La Nueva Familia Michoacana, dirigida según las autoridades por los hermanos Hurtado Olascoaga, domina la Tierra Caliente guerrerense y el sur mexiquense, donde cobra cuotas a agricultores, comerciantes y transportistas y ha usado drones con explosivos. EE. UU. la designó organización terrorista en febrero de 2025 y en noviembre de 2026 acusó a 21 presuntos miembros; los operativos federales y estatales (como el Operativo Bastión) no han desmantelado su control.",
+    "fuentes": [
+     {
+      "titulo": "InSight Crime: Familia Michoacana (perfil)",
+      "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/familia-michoacana-perfil/"
+     },
+     {
+      "titulo": "Expansión: La Nueva Familia Michoacana, en la mira de EE. UU. (30/11/2026)",
+      "url": "https://politica.expansion.mx/mexico/2026/11/30/nueva-familia-michoacana-en-mira-estados-unidos"
+     },
+     {
+      "titulo": "Expansión: Operativo Bastión en Edomex contra la Familia Michoacana (28/03/2025)",
+      "url": "https://politica.expansion.mx/estados/2025/03/28/autoridades-lanzan-operativo-bastion-en-edomex-contra-la-familia-michoacana"
+     }
+    ],
+    "encuadre": [
+     -101.369,
+     17.491,
+     -99.991,
+     19.077
+    ],
+    "centro": [
+     -100.795,
+     18.284
+    ]
+   }
+  ],
+  "gobierno": {
+   "sistema": "República federal presidencialista",
+   "resumen": "Claudia Sheinbaum (Morena), primera mujer presidenta, gobierna desde octubre de 2024 con mayoría cualificada en el Congreso, que le ha permitido aprobar reformas como la elección popular de los jueces (celebrada en junio de 2025). La seguridad domina la agenda: la guerra interna del Cártel de Sinaloa, la muerte del líder del CJNG «el Mencho» en febrero de 2026 y el Plan Michoacán. La relación con EE. UU. está marcada por aranceles, la revisión del T-MEC y la presión de Trump, que designó a varios cárteles como organizaciones terroristas y ha amenazado con ataques, rechazados por Sheinbaum. En abril de 2026 Roberto Velasco sustituyó en Exteriores a Juan Ramón de la Fuente, que dimitió por motivos de salud.",
+   "lideres": [
+    {
+     "cargo": "Presidenta de la República (jefa de Estado y de Gobierno)",
+     "nombre": "Claudia Sheinbaum",
+     "partido": "Morena",
+     "ideologia": "Izquierda, «humanismo mexicano»",
+     "desde": "2024-10-01",
+     "info": "Elegida en junio de 2024 con cerca del 60 % de los votos; mandato de seis años hasta 2030.",
+     "wiki": "es:Claudia Sheinbaum",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg/250px-Claudia_Sheinbaum_Argentina_v_Spain_19_July_2026-281_%283x4_close_up_cropped%29.jpg"
+    }
+   ],
+   "ministros": [
+    {
+     "cargo": "Secretaria de Gobernación",
+     "nombre": "Rosa Icela Rodríguez",
+     "partido": "Morena",
+     "ideologia": "Izquierda",
+     "desde": "2024-10-01",
+     "wiki": "es:Rosa Icela Rodríguez",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Rosa_Icela_en_la_conferencia_ma%C3%B1anera_del_25_de_marzo_2025_%28cropped%29.jpg/250px-Rosa_Icela_en_la_conferencia_ma%C3%B1anera_del_25_de_marzo_2025_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Secretario de Relaciones Exteriores",
+     "nombre": "Roberto Velasco Álvarez",
+     "partido": "Independiente",
+     "ideologia": "Diplomático de carrera",
+     "desde": "2026-04-01",
+     "info": "Antes subsecretario para América del Norte; ratificado por el Senado en abril de 2026.",
+     "wiki": "es:Roberto Velasco Álvarez",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Roberto_Velasco_%C3%81lvarez_in_Mexico_City_-_2026_%28P-069792_00-19%29_%28cropped%29.jpg/250px-Roberto_Velasco_%C3%81lvarez_in_Mexico_City_-_2026_%28P-069792_00-19%29_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Secretario de la Defensa Nacional",
+     "nombre": "Ricardo Trevilla Trejo",
+     "partido": "Sin partido",
+     "ideologia": "Militar (general de división)",
+     "desde": "2024-10-01",
+     "wiki": "es:Ricardo Trevilla Trejo",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/General_Ricardo_Trevilla.jpg/250px-General_Ricardo_Trevilla.jpg"
+    },
+    {
+     "cargo": "Secretario de Marina",
+     "nombre": "Raymundo Pedro Morales Ángeles",
+     "partido": "Sin partido",
+     "ideologia": "Militar (almirante)",
+     "desde": "2024-10-01",
+     "wiki": "es:Raymundo Pedro Morales Ángeles",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Raymundo_Morales_%C3%81ngeles_%28cropped%29.jpg/250px-Raymundo_Morales_%C3%81ngeles_%28cropped%29.jpg"
+    },
+    {
+     "cargo": "Secretario de Seguridad y Protección Ciudadana",
+     "nombre": "Omar García Harfuch",
+     "partido": "Independiente",
+     "ideologia": "Cercano a Morena",
+     "desde": "2024-10-01",
+     "info": "Coordina la estrategia federal contra los cárteles.",
+     "wiki": "es:Omar García Harfuch",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Garc%C3%ADa_Harfuch_%28cropped_3%29.jpg/250px-Garc%C3%ADa_Harfuch_%28cropped_3%29.jpg"
+    },
+    {
+     "cargo": "Secretario de Hacienda y Crédito Público",
+     "nombre": "Edgar Amador Zamora",
+     "partido": "Independiente",
+     "ideologia": "Economista",
+     "desde": "2025-03-08",
+     "wiki": "es:Edgar Amador Zamora"
+    }
+   ],
+   "fuentes": [
+    {
+     "titulo": "Wikipedia: Gabinete de Claudia Sheinbaum",
+     "url": "https://es.wikipedia.org/wiki/Gabinete_de_Claudia_Sheinbaum"
+    },
+    {
+     "titulo": "Bloomberg Línea: Roberto Velasco es nombrado canciller de México (01/04/2026)",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/roberto-velasco-cercano-a-ebrard-es-nombrado-canciller-de-mexico-en-medio-de-revision-de-t-mec/"
+    },
+    {
+     "titulo": "Al Jazeera: 'Not going to happen': Sheinbaum dismisses Trump threat of Mexico strikes",
+     "url": "https://www.aljazeera.com/news/2025/11/18/not-going-to-happen-sheinbaum-dismisses-trump-threat-of-mexico-strikes"
+    }
+   ],
+   "actualizado": "2026-12-17"
+  }
  }
 ]

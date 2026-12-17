@@ -1,0 +1,180 @@
+[
+ {
+  "iso": "cd",
+  "nombre": "República Democrática del Congo",
+  "sistema": "República semipresidencialista",
+  "resumen": "Félix Tshisekedi gobierna desde 2019 y fue reelegido en diciembre de 2023; Judith Suminwa es primera ministra desde 2024 y encabeza desde agosto de 2025 un gobierno ampliado con dos opositores moderados. El este sigue en guerra: el M23, apoyado por Ruanda según la ONU, controla Goma y Bukavu, y en octubre de 2026 se refundó como Frente para la Refundación de la Nación bajo el expresidente Joseph Kabila, condenado a muerte en rebeldía en 2025. Los Acuerdos de Washington con Ruanda y el proceso de Doha con los rebeldes no han detenido los combates, que a finales de 2026 se acercan a Uvira.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Félix Tshisekedi",
+    "partido": "Unión por la Democracia y el Progreso Social (UDPS)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2019-01-24",
+    "wiki": "es:Félix Tshisekedi",
+    "info": "Reelegido en diciembre de 2023 con el 73 % de los votos; la oposición denunció irregularidades."
+   },
+   {
+    "cargo": "Primera ministra",
+    "nombre": "Judith Suminwa",
+    "partido": "Unión por la Democracia y el Progreso Social (UDPS)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2024-06-12",
+    "wiki": "es:Judith Suminwa",
+    "info": "Primera mujer en el cargo; renovada al frente del gobierno Suminwa II el 8 de agosto de 2025."
+   },
+   {
+    "cargo": "Presidente del Frente para la Refundación de la Nación (FRN, rebelde; controla Goma y Bukavu, no reconocido)",
+    "nombre": "Joseph Kabila",
+    "partido": "Frente para la Refundación de la Nación (FRN)",
+    "ideologia": "Coalición político-militar antigubernamental",
+    "desde": "2026-10-12",
+    "wiki": "es:Joseph Kabila",
+    "info": "Presidente de la RDC de 2001 a 2019. Un tribunal militar lo condenó a muerte en rebeldía en 2025 por complicidad con el M23. El FRN sustituyó a la AFC/M23; Corneille Nangaa, Bertrand Bisimwa y Sultani Makenga son sus adjuntos."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Estado de Asuntos Exteriores, Cooperación Internacional y Francofonía",
+    "nombre": "Thérèse Kayikwamba Wagner",
+    "partido": "Independiente",
+    "ideologia": "Independiente (diplomática)",
+    "desde": "2024-05-29",
+    "wiki": "en:Thérèse Kayikwamba Wagner"
+   },
+   {
+    "cargo": "Viceprimer ministro de Defensa Nacional y Antiguos Combatientes",
+    "nombre": "Guy Kabombo Muadiamvita",
+    "partido": "Unión Sagrada de la Nación",
+    "ideologia": "Oficialismo (Unión Sagrada)",
+    "desde": "2024-05-29",
+    "wiki": "en:Guy Kabombo Muadiamvita"
+   },
+   {
+    "cargo": "Viceprimer ministro del Interior, Seguridad y Asuntos Consuetudinarios",
+    "nombre": "Jacquemain Shabani",
+    "partido": "Unión por la Democracia y el Progreso Social (UDPS)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2024-05-29"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Doudou Fwamba",
+    "partido": "Unión Sagrada de la Nación",
+    "ideologia": "Oficialismo (Unión Sagrada)",
+    "desde": "2024-05-29"
+   },
+   {
+    "cargo": "Viceprimer ministro del Presupuesto",
+    "nombre": "Adolphe Muzito",
+    "partido": "Nuevo Impulso (Nouvel Élan)",
+    "ideologia": "Oposición moderada, izquierda",
+    "desde": "2025-08-08",
+    "wiki": "es:Adolphe Muzito",
+    "info": "Ex primer ministro (2008-2012); entró en el gobierno como opositor en el remaniement de agosto de 2025."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Mediacongo: Voici la composition du gouvernement Suminwa II (08/2025)",
+    "url": "https://www.mediacongo.net/article-actualite-153763_voici_la_composition_du_gouvernement_suminwa_ii.html"
+   },
+   {
+    "titulo": "Al Jazeera: Former DR Congo President Kabila joins M23 rebels in a new coalition (13/10/2026)",
+    "url": "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition"
+   },
+   {
+    "titulo": "actualite.cd: FARDC – le VPM de la Défense insiste auprès des nouveaux chefs d'état-major adjoints (15/12/2026)",
+    "url": "https://actualite.cd/2026/12/15/fardc-le-vpm-de-la-defense-insiste-aupres-des-nouveaux-chefs-detat-major-adjoints-sur-le"
+   },
+   {
+    "titulo": "France Diplomatie: Entretien de Jean-Noël Barrot avec Thérèse Wagner (03/11/2026)",
+    "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/entretien-de-jean-noel-barrot-ministre-de-l-europe-et-des-affaires-etrangeres-avec-therese-wagner"
+   }
+  ]
+ },
+ {
+  "iso": "so",
+  "nombre": "Somalia",
+  "sistema": "República federal parlamentaria (mandato disputado)",
+  "resumen": "El mandato de Hassan Sheikh Mohamud venció el 15 de mayo de 2026, pero sigue en el cargo amparándose en una reforma constitucional que fija mandatos de cinco años y que la oposición boicoteó. La comisión electoral convocó legislativas para el 15 de abril de 2027 y presidenciales para el 15 de mayo de 2027, por sufragio directo; la oposición y los Estados de Puntlandia y Jubalandia, que no reconocen al gobierno federal, rechazan el calendario y le dieron hasta finales de diciembre de 2026 para anunciar un traspaso de poder. Al Shabab controla buena parte del campo del centro y el sur, y Somalilandia, independiente de facto, fue reconocida por Israel en diciembre de 2025.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (mandato vencido el 15/05/2026, prorrogado y disputado)",
+    "nombre": "Hassan Sheikh Mohamud",
+    "partido": "Partido de la Justicia y la Solidaridad (JSP; antes UPD)",
+    "ideologia": "Islamismo moderado, federalismo centralizador",
+    "desde": "2022-05-23",
+    "wiki": "es:Hassan Sheikh Mohamud",
+    "info": "Ya fue presidente entre 2012 y 2017. La oposición lo considera expresidente desde mayo de 2026."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Hamza Abdi Barre",
+    "partido": "Partido de la Justicia y la Solidaridad (JSP; antes UPD)",
+    "ideologia": "Islamismo moderado",
+    "desde": "2022-06-25",
+    "wiki": "es:Hamza Abdi Barre"
+   },
+   {
+    "cargo": "Presidente de Somalilandia (Estado de facto; solo reconocido por Israel)",
+    "nombre": "Abdirahman Mohamed Abdullahi «Irro»",
+    "partido": "Partido Nacional Waddani",
+    "ideologia": "Independentismo somalilandés, socialdemocracia",
+    "desde": "2024-12-12",
+    "wiki": "es:Abdirahman Mohamed Abdullahi",
+    "info": "Ganó las elecciones de noviembre de 2024 al presidente Muse Bihi Abdi."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Abdisalam Abdi Ali",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2025-04-27",
+    "wiki": "en:Abdisalam Abdi Ali"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Saadaq Omar Mohamed Hassan",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2026-11-23",
+    "info": "Sustituyó a Ahmed Moallim Fiqi, destituido horas después de acusar a los EAU de mantener bases militares ilegales en Somalia."
+   },
+   {
+    "cargo": "Ministro del Interior, Asuntos Federales y Reconciliación",
+    "nombre": "Ali Yusuf Ali «Hoosh»",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2024"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Bihi Iman Egeh",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2023"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Somalia says it will hold elections in 2027 (15/10/2026)",
+    "url": "https://www.aljazeera.com/news/2026/10/15/somalia-says-it-will-hold-elections-in-2027"
+   },
+   {
+    "titulo": "Africa Center for Strategic Studies: Somalia – Electoral process under construction amid a security crisis (2026)",
+    "url": "https://africacenter.org/spotlight/en-elections-2026/somalia/"
+   },
+   {
+    "titulo": "Dawan Africa: Somalia replaces defence minister Fiqi with Saadaq Omar (23/11/2026)",
+    "url": "https://www.dawan.africa/news/somalia-replaces-defence-minister-fiqi-with-saadaq-omar-hours-after-uae-accusations"
+   },
+   {
+    "titulo": "Wikipedia: Cabinet of Somalia",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Somalia"
+   }
+  ]
+ }
+]

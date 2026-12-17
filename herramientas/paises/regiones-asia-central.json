@@ -1,0 +1,93 @@
+[
+ {
+  "iso": "kz",
+  "regiones": [
+   {
+    "id": "baikonur",
+    "nombre": "Baikonur (arrendado a Rusia)",
+    "tipo": "autonoma",
+    "controla": "Rusia, que administra la ciudad y el cosmódromo en virtud de un arrendamiento",
+    "reclama": "",
+    "desde": "1994",
+    "resumen": "La ciudad de Baikonur y el cosmódromo, en la región de Kyzylorda, están arrendados a Rusia hasta 2050 por unos 115 millones de dólares anuales. La soberanía es kazaja, pero la ciudad se rige por leyes y administración rusas, con un jefe de la administración nombrado de común acuerdo. Kazajistán ha ido recuperando instalaciones y terrenos no utilizados y desarrolla su propio programa en el complejo Baiterek con Rusia.",
+    "geometria": "NE: Baykonur",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Baikonur",
+      "url": "https://en.wikipedia.org/wiki/Baikonur"
+     },
+     {
+      "titulo": "Wikipedia: Baikonur Cosmodrome",
+      "url": "https://en.wikipedia.org/wiki/Baikonur_Cosmodrome"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "uz",
+  "regiones": [
+   {
+    "id": "karakalpakistan",
+    "nombre": "Karakalpakistán",
+    "tipo": "autonoma",
+    "controla": "República de Karakalpakistán (república soberana dentro de Uzbekistán, según la Constitución)",
+    "reclama": "",
+    "desde": "1993",
+    "resumen": "República autónoma del noroeste, en la cuenca del desaparecido mar de Aral, con derecho constitucional a separarse por referéndum. En julio de 2022 el proyecto de reforma constitucional que suprimía ese derecho provocó protestas en Nukus reprimidas con al menos 21 muertos; el presidente Mirziyóyev retiró los cambios y la Constitución de 2023 mantuvo el estatus. Varios activistas, entre ellos el periodista Dauletmurat Tazhimuratov, condenado a 16 años, siguen presos.",
+    "geometria": "ADM1: Republic of Karakalpakstan",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Karakalpakstan",
+      "url": "https://en.wikipedia.org/wiki/Karakalpakstan"
+     },
+     {
+      "titulo": "Wikipedia: 2022 Karakalpak protests",
+      "url": "https://en.wikipedia.org/wiki/2022_Karakalpak_protests"
+     },
+     {
+      "titulo": "Human Rights Watch: World Report 2025 – Uzbekistan",
+      "url": "https://www.hrw.org/world-report/2025/country-chapters/uzbekistan"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "tm",
+  "regiones": []
+ },
+ {
+  "iso": "kg",
+  "regiones": []
+ },
+ {
+  "iso": "tj",
+  "regiones": [
+   {
+    "id": "alto-badajshan",
+    "nombre": "Alto Badajshán (Gorno-Badajshán)",
+    "tipo": "autonoma",
+    "controla": "Región Autónoma de Gorno-Badajshán, bajo un gobernador nombrado por el presidente",
+    "reclama": "",
+    "desde": "1925",
+    "resumen": "Región montañosa del Pamir, habitada sobre todo por pamiríes ismaelíes, con autonomía formal pero sin autogobierno real. En mayo de 2022 las fuerzas de seguridad aplastaron protestas en Jorog y Rushan, mataron a decenas de personas y encarcelaron a líderes informales locales. El gobernador Alisher Mirzonabot murió en un accidente en junio de 2026 y fue sustituido por Sharifjon Safarzoda; la frontera con Afganistán sufrió a finales de 2025 ataques desde territorio afgano que mataron a trabajadores chinos.",
+    "geometria": "ADM1: Gorno-Badakhshan Autonomous Region",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Gorno-Badakhshan Autonomous Region",
+      "url": "https://en.wikipedia.org/wiki/Gorno-Badakhshan_Autonomous_Region"
+     },
+     {
+      "titulo": "Al Jazeera: Tajikistan-Taliban border clashes – what's behind them (26/12/2025)",
+      "url": "https://www.aljazeera.com/news/2025/12/26/tajikistan-taliban-border-clashes-whats-behind-them-why-it-affects-china"
+     },
+     {
+      "titulo": "Pamir Inside, número 2 de 2026",
+      "url": "https://pamirinside.org/wp-content/uploads/2026/08/Pamir_Inside_Issue_2_2026_EN.pdf"
+     }
+    ]
+   }
+  ]
+ }
+]

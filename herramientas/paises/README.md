@@ -1,11 +1,11 @@
 # Fichas de país
 
-Datos de las fichas que se abren al pulsar el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Irak u Oriente Medio.
+Datos de las fichas que se abren al pulsar el nombre de un país con ficha: Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia, Haití y México (84 en total).
 
 | Fichero | Qué contiene |
 |---|---|
-| `lista.json` | Países con ficha: ISO alfa-2 y alfa-3, nombre y, si hace falta, los códigos de Natural Earth que forman su territorio |
-| `regiones.json` | Regiones ocupadas, independientes de facto, disputadas, independentistas o autónomas de cada país, con fuentes y cómo dibujarlas (`geometria`) |
+| `lista.json` | Países con ficha: ISO alfa-2 y alfa-3, nombre y, si hace falta, los códigos de Natural Earth que forman su territorio. `"recortar": false` dibuja el país entero; sin él, se recorta a Europa y Oriente Medio para dejar fuera ultramar |
+| `regiones*.json` | Regiones ocupadas, independientes de facto, disputadas, independentistas o autónomas de cada país, con fuentes y cómo dibujarlas (`geometria`) |
 | `gobiernos-*.json` | Jefes de Estado y de Gobierno y ministros importantes, con su artículo de Wikipedia para la foto |
 | `geo.json` | Generado por `../zonas/paises.py`: encuadres y puntos para los nombres |
 
@@ -16,6 +16,8 @@ cd ../zonas && .venv/bin/python paises.py    # geometría: public/data/paises/*.
 cd ../paises && python3 construir.py          # public/data/paises.json, con las fotos de Wikipedia
 cd ../.. && npm test
 ```
+
+Tipos de región: `ocupada`, `ocupa`, `de-facto`, `grupos-armados` (estos cuatro se restan del territorio del Gobierno), `disputada`, `independentista`, `autonoma` y `crimen-organizado` (zonas dominadas por cárteles o mafias donde el Estado sigue presente; no se resta). La sintaxis de `geometria` está al principio de `../zonas/paises.py`.
 
 Los gobiernos cambian: tras unas elecciones o una remodelación, edite `gobiernos-*.json` (y la fecha `actualizado`) y vuelva a ejecutar `construir.py`.
 

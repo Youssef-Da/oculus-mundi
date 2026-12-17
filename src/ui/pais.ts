@@ -8,6 +8,7 @@ export const TIPOS_REGION: { id: TipoRegion | "estado"; nombre: string; color: s
   { id: "ocupa", nombre: "Territorio ajeno que ocupa", color: "#8c2a3c" },
   { id: "de-facto", nombre: "Independiente de facto", color: "#a66bd6" },
   { id: "grupos-armados", nombre: "En manos de grupos armados", color: "#e0812f" },
+  { id: "crimen-organizado", nombre: "Dominada por el crimen organizado", color: "#d6609e" },
   { id: "disputada", nombre: "Reclamada por otro Estado", color: "#e8b730" },
   { id: "independentista", nombre: "Movimiento independentista", color: "#3fa6e0" },
   { id: "autonoma", nombre: "Autonomía especial", color: "#4fb07a" },

@@ -1,0 +1,339 @@
+[
+ {
+  "iso": "sd",
+  "regiones": [
+   {
+    "id": "zona-rsf",
+    "nombre": "Darfur y oeste de Kordofán (zona de las RSF)",
+    "tipo": "de-facto",
+    "controla": "Fuerzas de Apoyo Rápido (RSF) y gobierno paralelo de la alianza Tasis («Gobierno de Paz y Unidad», con sede en Nyala)",
+    "reclama": "Gobierno de Jartum/Puerto Sudán (Consejo de Soberanía de al-Burhan), reconocido internacionalmente",
+    "desde": "2023",
+    "resumen": "Desde la guerra iniciada en abril de 2023, las RSF de Mohamed Hamdan Dagalo («Hemedti») dominan los cinco estados de Darfur, tras tomar El Fasher en octubre de 2025, y la mayor parte de Kordofán Occidental. En agosto de 2025 juraron en Nyala un gobierno paralelo que la ONU, la Unión Africana y la Liga Árabe no reconocen. En 2026 los combates se concentran en Kordofán, con Kadugli y Dilling asediadas, y en el Nilo Azul.",
+    "geometria": "zona: sudan/rsf; dentro",
+    "fuentes": [
+     {
+      "titulo": "CFR Global Conflict Tracker: Civil War in Sudan",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+     },
+     {
+      "titulo": "Al Jazeera: RSF paramilitary-led coalition forms parallel government in war-torn Sudan (26/07/2025)",
+      "url": "https://www.aljazeera.com/news/2025/7/26/rsf-paramilitary-led-coalition-forms-parallel-government-in-war-torn-sudan"
+     },
+     {
+      "titulo": "Wikipedia: Government of Peace and Unity",
+      "url": "https://en.wikipedia.org/wiki/Government_of_Peace_and_Unity"
+     }
+    ]
+   },
+   {
+    "id": "splm-n-nuba-nilo-azul",
+    "nombre": "Montes Nuba y sur del Nilo Azul (SPLM-N)",
+    "tipo": "grupos-armados",
+    "controla": "Movimiento de Liberación del Pueblo de Sudán-Norte (SPLM-N, facción de Abdelaziz al-Hilu), aliado de las RSF",
+    "reclama": "Gobierno de Jartum/Puerto Sudán",
+    "desde": "2011",
+    "resumen": "El SPLM-N de Abdelaziz al-Hilu controla desde 2011 parte de los montes Nuba (Kordofán del Sur), con Kauda como centro. En 2025 se alió con las RSF en la coalición Tasis y al-Hilu es vicepresidente de su consejo presidencial. En 2026 combate también en el sur del Nilo Azul, en torno a Kurmuk y Geissan.",
+    "geometria": "zona: sudan/splmn; dentro",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Sudan People's Liberation Movement–North",
+      "url": "https://en.wikipedia.org/wiki/Sudan_People%27s_Liberation_Movement%E2%80%93North"
+     },
+     {
+      "titulo": "Wikipedia: 2026 Blue Nile campaign",
+      "url": "https://en.wikipedia.org/wiki/2026_Blue_Nile_campaign"
+     },
+     {
+      "titulo": "Radio Tamazuj: Sudan – RSF-led coalition announces parallel government",
+      "url": "https://www.radiotamazuj.org/en/news/article/sudan-rsf-led-coalition-announces-parallel-government"
+     }
+    ]
+   },
+   {
+    "id": "abyei",
+    "nombre": "Abyei",
+    "tipo": "disputada",
+    "controla": "Fuerza Provisional de Seguridad de la ONU para Abyei (UNISFA); administración de facto de Sudán del Sur",
+    "reclama": "Sudán y Sudán del Sur",
+    "desde": "2011",
+    "resumen": "Zona fronteriza rica en petróleo que reclaman Sudán y Sudán del Sur; el referéndum de autodeterminación previsto en el acuerdo de paz de 2005 nunca se celebró. Desde 2011 la vigila la misión de cascos azules UNISFA. La comunidad ngok dinka y los misseriya nómadas se la disputan, con brotes de violencia recurrentes.",
+    "geometria": "NE: Abyei",
+    "fuentes": [
+     {
+      "titulo": "ONU: UNISFA – United Nations Interim Security Force for Abyei",
+      "url": "https://peacekeeping.un.org/en/mission/unisfa"
+     },
+     {
+      "titulo": "Wikipedia: Abyei",
+      "url": "https://en.wikipedia.org/wiki/Abyei"
+     }
+    ]
+   },
+   {
+    "id": "triangulo-de-halaib",
+    "nombre": "Triángulo de Halaib",
+    "tipo": "disputada",
+    "controla": "Egipto",
+    "reclama": "Sudán",
+    "desde": "1995",
+    "resumen": "Territorio a orillas del mar Rojo que Sudán reclama y Egipto administra y ocupa militarmente desde mediados de los años noventa. Jartum renueva cada año su queja ante el Consejo de Seguridad de la ONU, aunque Egipto es hoy uno de los principales apoyos del Ejército sudanés en la guerra.",
+    "geometria": "NE: Halayib Triangle",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Halaib Triangle",
+      "url": "https://en.wikipedia.org/wiki/Hala%27ib_Triangle"
+     },
+     {
+      "titulo": "Africanews: Sudan protests to UN over Egypt voting in disputed Halayeb triangle (19/04/2018)",
+      "url": "https://www.africanews.com/2018/04/19/sudan-protests-to-un-over-egypt-voting-in-disputed-halayeb-triangle"
+     }
+    ]
+   },
+   {
+    "id": "al-fashaga",
+    "nombre": "Al-Fashaga",
+    "tipo": "disputada",
+    "controla": "Sudán (Ejército)",
+    "reclama": "Etiopía",
+    "desde": "2020",
+    "resumen": "Tierras agrícolas fértiles de Gedaref, en la frontera con la región etíope de Amhara, que cultivaban agricultores etíopes bajo un arreglo informal. El Ejército sudanés las recuperó a finales de 2020, aprovechando la guerra de Tigray, y Etiopía no lo acepta. En diciembre de 2026 la tensión volvió a subir cuando mandos sudaneses denunciaron preparativos de ataque contra Gedaref desde territorio etíope. El polígono es la localidad de Al Fashaga, más amplia que la zona disputada.",
+    "geometria": "ADM2: Al Fashaga",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Containing the Volatile Sudan-Ethiopia Border Dispute (jun. 2021)",
+      "url": "https://www.crisisgroup.org/sites/default/files/b173-ethiopia-sudan-border.pdf"
+     },
+     {
+      "titulo": "Al Jazeera: Could regional rivalries widen Sudan's war? (16/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ml",
+  "regiones": [
+   {
+    "id": "zonas-jnim",
+    "nombre": "Centro y norte de Malí (JNIM y FLA)",
+    "tipo": "grupos-armados",
+    "controla": "Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda) y, en Kidal, el Frente de Liberación del Azawad (FLA)",
+    "reclama": "Gobierno de Malí (junta militar)",
+    "desde": "2012",
+    "resumen": "El JNIM domina el campo en el centro (Mopti, delta interior del Níger, Niono) y gran parte del norte, donde cobra impuestos e impone su orden, aunque las capitales siguen en manos del Ejército. Desde septiembre de 2025 bloquea el combustible hacia Bamako y en abril de 2026 lanzó con el FLA ataques coordinados en todo el país en los que murió el ministro de Defensa. No hay frentes fijos: la zona marca presencia y control rural, no control exclusivo.",
+    "geometria": "zona: sahel/jnim; dentro",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Al Jazeera: Tuareg rebels withdraw from strategic town of Kidal in northern Mali (06/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+     },
+     {
+      "titulo": "Real Instituto Elcano: Asedio sin batalla, el bloqueo económico de JNIM pone en jaque a Bamako",
+      "url": "https://www.realinstitutoelcano.org/comentarios/asedio-sin-batalla-el-bloqueo-economico-de-jnim-pone-en-jaque-a-bamako/"
+     }
+    ]
+   },
+   {
+    "id": "estado-islamico-menaka",
+    "nombre": "Ménaka y Ansongo (Estado Islámico en el Sahel)",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico en el Sahel",
+    "reclama": "Gobierno de Malí (junta militar)",
+    "desde": "2022",
+    "resumen": "La rama saheliana del Estado Islámico controla gran parte del campo de las regiones de Ménaka y del sur de Gao (Ansongo), en la frontera con Níger, desde su ofensiva de 2022. El Ejército y el Africa Corps ruso mantienen la ciudad de Ménaka.",
+    "geometria": "zona: sahel/ei; dentro",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Wikipedia: Islamic State – Sahel Province",
+      "url": "https://en.wikipedia.org/wiki/Islamic_State_%E2%80%93_Sahel_Province"
+     }
+    ]
+   },
+   {
+    "id": "azawad",
+    "nombre": "Azawad (norte de Malí)",
+    "tipo": "independentista",
+    "controla": "Disputado: Ejército de Malí y Africa Corps ruso en las ciudades; FLA, JNIM y Estado Islámico en el campo",
+    "reclama": "Frente de Liberación del Azawad (FLA), que reclama la independencia",
+    "desde": "2012",
+    "resumen": "Los movimientos tuaregs proclamaron la independencia del Azawad en 2012. Tras la ruptura del acuerdo de Argel por la junta en 2024, el FLA retomó la lucha separatista, tomó Kidal en abril de 2026 y se retiró de la ciudad el 6 de octubre de 2026 ante la ofensiva del Ejército y el Africa Corps, aunque sigue activo en el norte.",
+    "geometria": "ADM1: Kidal; ADM1: Tombouctou; ADM1: Gao",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Tuareg rebels withdraw from strategic town of Kidal in northern Mali (06/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+     },
+     {
+      "titulo": "Wikipedia: Azawad Liberation Front",
+      "url": "https://en.wikipedia.org/wiki/Azawad_Liberation_Front"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "bf",
+  "regiones": [
+   {
+    "id": "zonas-jnim",
+    "nombre": "Norte, este y oeste de Burkina Faso (JNIM)",
+    "tipo": "grupos-armados",
+    "controla": "Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda)",
+    "reclama": "Gobierno de Burkina Faso (junta militar)",
+    "desde": "2016",
+    "resumen": "El JNIM controla o disputa grandes zonas rurales del norte (Sahel, Soum), el este y el oeste, asedia ciudades como Djibo y en 2025 llegó a ocupar brevemente las capitales provinciales de Djibo y Diapaga. El Estado Islámico actúa además en la frontera con Níger. La junta reivindica avances y en 2026 se redujeron las muertes, pero la amenaza sigue siendo alta. La zona marca presencia y control rural, no control exclusivo.",
+    "geometria": "zona: sahel/jnim; dentro",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "ADF: Terror deaths drop in Burkina Faso but threat remains high (dic. 2026)",
+      "url": "https://adf-magazine.com/2026/12/terror-deaths-drop-in-burkina-faso-but-threat-remains-high/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ne",
+  "regiones": [
+   {
+    "id": "estado-islamico-tillaberi",
+    "nombre": "Norte de Tillabéri y Tahoua (Estado Islámico en el Sahel)",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico en el Sahel",
+    "reclama": "Gobierno de Níger (junta militar)",
+    "desde": "2017",
+    "resumen": "La rama saheliana del Estado Islámico domina el campo en el norte de Tillabéri, junto a la frontera con Malí, y extiende sus ataques a Tahoua y Dosso, incluido el oleoducto Níger-Benín. En enero de 2026 atacó el aeropuerto de Niamey. La zona marca presencia y control rural, no control exclusivo.",
+    "geometria": "zona: sahel/ei; dentro",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Semafor: Niger leader blames France, Benin, Côte d'Ivoire for airport attack (30/01/2026)",
+      "url": "https://www.semafor.com/article/01/30/2026/niger-leader-blames-france-benin-cte-divoire-for-airport-attack"
+     }
+    ]
+   },
+   {
+    "id": "jnim-oeste-tillaberi",
+    "nombre": "Oeste de Tillabéri (JNIM)",
+    "tipo": "grupos-armados",
+    "controla": "Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda)",
+    "reclama": "Gobierno de Níger (junta militar)",
+    "desde": "2020",
+    "resumen": "El JNIM opera en el oeste de Tillabéri, en la triple frontera con Burkina Faso y cerca de Benín, con ataques a puestos militares y bloqueos de carreteras. En 2025 la violencia se extendió hacia Dosso y el sur del país.",
+    "geometria": "zona: sahel/jnim; dentro",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Economic warfare escalates as militants expand beyond the Sahel (dic. 2025)",
+      "url": "https://acleddata.com/report/economic-warfare-escalates-militants-expand-beyond-sahel"
+     },
+     {
+      "titulo": "Wikipedia: Jama'at Nasr al-Islam wal-Muslimin",
+      "url": "https://en.wikipedia.org/wiki/Jama%27at_Nasr_al-Islam_wal-Muslimin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ng",
+  "regiones": [
+   {
+    "id": "iswap-lago-chad",
+    "nombre": "Lago Chad y norte de Borno (ISWAP)",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico en África Occidental (ISWAP)",
+    "reclama": "Gobierno federal de Nigeria",
+    "desde": "2016",
+    "resumen": "ISWAP, escindido de Boko Haram en 2016, domina las islas del lago Chad y zonas rurales del norte de Borno, donde cobra impuestos, y en 2025-2026 atacó bases militares con drones. ACLED sitúa a Nigeria como el segundo conflicto más grave de 2026.",
+    "geometria": "zona: nigeria/iswap; dentro",
+    "fuentes": [
+     {
+      "titulo": "CTC Sentinel: Barnett y Musa, enero de 2026",
+      "url": "https://ctc.westpoint.edu/wp-content/uploads/2025/12/CTC-SENTINEL-012026_Barnett-Musa.pdf"
+     },
+     {
+      "titulo": "UPI: ACLED Conflict Index 2026 (14/12/2026)",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/14/acled-conflict-index-report-myanmar-nigeria-yemen-palestine/3641797280922"
+     }
+    ]
+   },
+   {
+    "id": "boko-haram-sambisa",
+    "nombre": "Bosque de Sambisa y montes Mandara (Boko Haram)",
+    "tipo": "grupos-armados",
+    "controla": "Jama'atu Ahlis Sunna Lidda'awati wal-Jihad (JAS, Boko Haram)",
+    "reclama": "Gobierno federal de Nigeria",
+    "desde": "2009",
+    "resumen": "La facción original de Boko Haram (JAS), enfrentada con ISWAP, mantiene bastiones en el bosque de Sambisa y los montes Mandara, en la frontera con Camerún, desde donde lanza secuestros y ataques contra civiles.",
+    "geometria": "zona: nigeria/jas; dentro",
+    "fuentes": [
+     {
+      "titulo": "CTC Sentinel: Barnett y Musa, enero de 2026",
+      "url": "https://ctc.westpoint.edu/wp-content/uploads/2025/12/CTC-SENTINEL-012026_Barnett-Musa.pdf"
+     },
+     {
+      "titulo": "Wikipedia: Boko Haram",
+      "url": "https://en.wikipedia.org/wiki/Boko_Haram"
+     }
+    ]
+   },
+   {
+    "id": "bandidos-noroeste",
+    "nombre": "Noroeste (bandas armadas)",
+    "tipo": "grupos-armados",
+    "controla": "Bandas armadas («bandidos»), con decenas de miles de miembros, y grupos yihadistas como Lakurawa",
+    "reclama": "Gobierno federal de Nigeria",
+    "desde": "2011",
+    "resumen": "En Zamfara y partes de Katsina, Sokoto, Kaduna y Níger, bandas armadas de origen sobre todo pastoral controlan pueblos y bosques, cobran impuestos y secuestran a gran escala. En diciembre de 2025 EE. UU. bombardeó posiciones yihadistas en Sokoto. La zona marca presencia armada sostenida, no control exclusivo.",
+    "geometria": "zona: nigeria/bandidos; dentro",
+    "fuentes": [
+     {
+      "titulo": "ADF: Nigeria's banditry crisis worsens (jul. 2026)",
+      "url": "https://adf-magazine.com/2026/07/nigerias-banditry-crisis-worsens/"
+     },
+     {
+      "titulo": "Crisis Group: Violence in Nigeria's North West – Rolling Back the Mayhem (2020)",
+      "url": "https://www.crisisgroup.org/sites/default/files/288-violence-in-nigerias-north-west_0.pdf"
+     }
+    ]
+   },
+   {
+    "id": "biafra",
+    "nombre": "Biafra (sudeste)",
+    "tipo": "independentista",
+    "controla": "Gobierno federal de Nigeria",
+    "reclama": "",
+    "desde": "2012",
+    "resumen": "En el sudeste igbo, el movimiento IPOB reclama la independencia de Biafra, que ya se proclamó entre 1967 y 1970. Su brazo armado y grupos afines atacan a fuerzas de seguridad e imponen jornadas de «quedarse en casa». Su líder, Nnamdi Kanu, fue condenado a cadena perpetua por terrorismo en noviembre de 2025.",
+    "geometria": "ADM1: Abia; ADM1: Anambra; ADM1: Ebonyi; ADM1: Enugu; ADM1: Imo",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Nigeria jails separatist leader Nnamdi Kanu for life on ‘terrorism’ charges (20/11/2025)",
+      "url": "https://www.aljazeera.com/news/2025/11/20/nigeria-convicts-separatist-leader-nnamdi-kanu-on-terrorism-charges"
+     },
+     {
+      "titulo": "Wikipedia: Indigenous People of Biafra",
+      "url": "https://en.wikipedia.org/wiki/Indigenous_People_of_Biafra"
+     }
+    ]
+   }
+  ]
+ }
+]

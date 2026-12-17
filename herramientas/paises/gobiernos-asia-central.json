@@ -1,0 +1,421 @@
+[
+ {
+  "iso": "kz",
+  "nombre": "Kazajistán",
+  "sistema": "República presidencialista",
+  "resumen": "Kasim-Yomart Tokáyev impulsó una nueva Constitución, aprobada en referéndum el 15 de marzo de 2026 con un 87 % y en vigor desde el 1 de julio, que sustituye el Parlamento bicameral por un Kurultái unicameral de 145 escaños y recupera la vicepresidencia. En las elecciones del 23 de agosto de 2026 el partido oficialista Ädilet, en el que se integró Amanat, obtuvo 110 escaños; la OSCE señaló falta de pluralismo. El Tribunal Constitucional entendió que los mandatos anteriores no cuentan con la nueva Carta, lo que permitiría a Tokáyev volver a presentarse.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Kasim-Yomart Tokáyev",
+    "partido": "Independiente (apoyado por Ädilet)",
+    "ideologia": "Autoritarismo tecnocrático, multivectorialismo",
+    "desde": "2019-03-20",
+    "wiki": "es:Kasim-Yomart Tokáev",
+    "info": "Sucedió a Nursultán Nazarbáyev en 2019 y desplazó a su clan tras los disturbios de enero de 2022, reprimidos con ayuda de tropas de la OTSC. Reelegido en 2022 para un mandato único de siete años, ha reformado la Constitución en 2026."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Olzhas Bektenov",
+    "partido": "Ädilet (antes Amanat)",
+    "ideologia": "Oficialismo, tecnocracia",
+    "desde": "2024-02-06",
+    "wiki": "es:Olzhas Bektenov",
+    "info": "Exjefe de la Agencia Anticorrupción y de la Administración Presidencial. El Kurultái aprobó su continuidad el 31 de agosto de 2026 por 137 votos."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Erlan Karin",
+    "partido": "Independiente",
+    "ideologia": "Oficialismo",
+    "desde": "2026-08-31",
+    "wiki": "en:Erlan Karin",
+    "info": "Primer titular de la vicepresidencia restablecida por la Constitución de 2026, primer puesto en la línea de sucesión. Politólogo y estrecho asesor de Tokáyev, fue consejero de Estado entre 2022 y 2026."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Mujtar Tleuberdí",
+    "partido": "Independiente",
+    "ideologia": "Diplomacia multivectorial",
+    "desde": "2026-09-02",
+    "wiki": "en:Mukhtar Tileuberdi",
+    "info": "Vuelve al cargo, que ya ocupó entre 2019 y 2023; sustituyó a Yermek Kosherbáyev al formarse el nuevo Gobierno tras las elecciones de 2026."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Dauren Kosánov",
+    "partido": "Independiente",
+    "ideologia": "Militar de carrera",
+    "desde": "2025-06",
+    "wiki": "en:Däuren Qosanov",
+    "info": "General; confirmado en el Gobierno formado en septiembre de 2026."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Yerzhán Sadénov",
+    "partido": "Independiente",
+    "ideologia": "Policía de carrera",
+    "desde": "2023-09-02",
+    "wiki": "en:Erjan Sädenov",
+    "info": "Exjefe de la policía de Astaná; confirmado en septiembre de 2026."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Madí Takíyev",
+    "partido": "Independiente",
+    "ideologia": "Tecnocracia",
+    "desde": "2024-02-06",
+    "wiki": "en:Mädi Takiev",
+    "info": "Confirmado en el Gobierno de septiembre de 2026."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Economía Nacional",
+    "nombre": "Serik Zhumangarin",
+    "partido": "Independiente",
+    "ideologia": "Tecnocracia",
+    "desde": "2026-09",
+    "wiki": "en:Serik Jumanğarin",
+    "info": "Viceprimer ministro desde 2022; dirige de nuevo la Economía Nacional en el Gobierno formado en septiembre de 2026."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Eurasianet: Snap referendum in Kazakhstan approves new constitution",
+    "url": "https://eurasianet.org/snap-referendum-in-kazakhstan-approves-new-constitution"
+   },
+   {
+    "titulo": "The Times of Central Asia: Kazakhstan Vice President and Prime Minister Approved by Parliament",
+    "url": "https://timesca.com/kazakhstan-vice-president-prime-minister-approved/"
+   },
+   {
+    "titulo": "The Astana Times: Kazakhstan forms new government with majority of ministers retaining posts (09/2026)",
+    "url": "https://astanatimes.com/2026/09/kazakhstan-forms-new-government-with-majority-of-ministers-retaining-posts/"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Kazakh legislative election",
+    "url": "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"
+   }
+  ]
+ },
+ {
+  "iso": "uz",
+  "nombre": "Uzbekistán",
+  "sistema": "República presidencialista",
+  "resumen": "Shavkat Mirziyóyev gobierna desde 2016 con una apertura económica y diplomática sin pluralismo político: no hay partidos de oposición registrados. La Constitución aprobada en referéndum en 2023 amplió el mandato presidencial a siete años y reinició el cómputo, lo que le permite seguir hasta 2037; fue reelegido en julio de 2023. Su hija Saida Mirziyóyeva, jefa de la Administración Presidencial, ganó poder ejecutivo con la ley constitucional de agosto de 2026 y el 4 de diciembre de 2026 fue elegida líder del partido gobernante, rebautizado Nuevo Uzbekistán, lo que la sitúa como número dos de facto.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Shavkat Mirziyóyev",
+    "partido": "Independiente (apoyado por Nuevo Uzbekistán, antes UzLiDeP)",
+    "ideologia": "Autoritarismo reformista, apertura económica",
+    "desde": "2016-12-14",
+    "wiki": "es:Shavkat Mirziyoyev",
+    "info": "Primer ministro desde 2003, asumió la presidencia interina tras la muerte de Islam Karímov en septiembre de 2016. Reelegido en 2021 y, con la nueva Constitución, en 2023."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Abdulla Aripov",
+    "partido": "Independiente",
+    "ideologia": "Tecnocracia",
+    "desde": "2016-12-14",
+    "wiki": "es:Abdulla Aripov",
+    "info": "Ya fue viceprimer ministro con Karímov; renovado en el cargo tras las elecciones legislativas de 2024."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Jefa de la Administración Presidencial",
+    "nombre": "Saida Mirziyóyeva",
+    "partido": "Nuevo Uzbekistán (antes UzLiDeP)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-06-24",
+    "wiki": "en:Saida Mirziyoyeva",
+    "info": "Hija mayor del presidente. Vicepresidenta del Consejo de Seguridad Nacional desde agosto de 2026 y líder del partido Nuevo Uzbekistán desde el 4 de diciembre de 2026."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Bajtiyor Saídov",
+    "partido": "Independiente",
+    "ideologia": "Diplomacia multivectorial",
+    "desde": "2022",
+    "wiki": "en:Bakhtiyor Saidov",
+    "info": "Exministro de Educación y exembajador en China; dirige la diplomacia desde 2022."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Botir Qudratjo'jáyev",
+    "partido": "Independiente",
+    "ideologia": "Fuerzas de seguridad",
+    "desde": "2026-10-12",
+    "wiki": "en:Botir Kudratkhodjaev",
+    "info": "Jurista; fue ministro de Situaciones de Emergencia y primer viceministro del Interior. Sustituyó a Shujrat Jolmujamédov."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Aziz Toshpulátov",
+    "partido": "Independiente",
+    "ideologia": "Policía de carrera",
+    "desde": "2025-03-03",
+    "info": "Exjefe de la policía de Taskent; sustituyó a Pulat Bobojónov, que llevaba más de seis años en el cargo."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Economía y Finanzas",
+    "nombre": "Jamshid Kuchkárov",
+    "partido": "Independiente",
+    "ideologia": "Tecnocracia",
+    "desde": "2022-12",
+    "info": "Viceprimer ministro desde 2017; dirige el ministerio unificado de Economía y Finanzas."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Kun.uz: Botir Kudratkhojayev replaces Shuhrat Kholmukhamedov as defense minister (12/10/2026)",
+    "url": "https://kun.uz/en/news/2026/10/12/botir-kudratkhojayev-replaces-shuhrat-kholmukhamedov-as-defense-minister"
+   },
+   {
+    "titulo": "Kun.uz: Aziz Toshpulatov replaces Polat Bobojonov as Minister of Internal Affairs (03/03/2025)",
+    "url": "https://kun.uz/en/news/2025/03/03/aziz-toshpulatov-replaces-polat-bobojonov-as-minister-of-internal-affairs"
+   },
+   {
+    "titulo": "Al Jazeera: Daughter of Uzbekistan's president elected governing party leader (04/12/2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader"
+   },
+   {
+    "titulo": "Wikipedia: 2023 Uzbek constitutional referendum",
+    "url": "https://en.wikipedia.org/wiki/2023_Uzbek_constitutional_referendum"
+   }
+  ]
+ },
+ {
+  "iso": "tm",
+  "nombre": "Turkmenistán",
+  "sistema": "República presidencialista (régimen totalitario)",
+  "resumen": "Uno de los regímenes más cerrados del mundo, gobernado por la familia Berdimujamédov: Serdar es presidente desde 2022 y su padre, Gurbangulí, preside el Halk Maslahaty (Consejo del Pueblo), máximo órgano del Estado, con el título de «Líder Nacional». En febrero de 2026 Serdar destituyó a tres viceprimeros ministros y al ministro de Seguridad Nacional, una purga que algunos analistas leen como tensión entre padre e hijo. No hay oposición ni prensa libre.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y presidente del Gabinete de Ministros",
+    "nombre": "Serdar Berdimujamédov",
+    "partido": "Partido Democrático de Turkmenistán",
+    "ideologia": "Autoritarismo personalista, neutralidad permanente",
+    "desde": "2022-03-19",
+    "wiki": "es:Serdar Berdimuhamedow",
+    "info": "Hijo de Gurbangulí; ganó unas elecciones anticipadas sin competencia real en marzo de 2022. Como presidente encabeza también el Gobierno."
+   },
+   {
+    "cargo": "Presidente del Halk Maslahaty y «Líder Nacional del pueblo turcomano» (poder real compartido)",
+    "nombre": "Gurbangulí Berdimujamédov",
+    "partido": "Partido Democrático de Turkmenistán",
+    "ideologia": "Autoritarismo personalista, culto a la personalidad",
+    "desde": "2023-01-21",
+    "wiki": "es:Gurbanguly Berdimuhamedow",
+    "info": "Presidente entre 2006 y 2022. La reforma de 2023 convirtió el Halk Maslahaty en el órgano supremo del Estado, lo que le permite seguir decidiendo junto a su hijo."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Vicepresidente primero del Gabinete y ministro de Asuntos Exteriores",
+    "nombre": "Raşit Meredow",
+    "partido": "Partido Democrático de Turkmenistán",
+    "ideologia": "Neutralidad permanente",
+    "desde": "2001",
+    "wiki": "es:Raşit Meredow",
+    "info": "Jefe de la diplomacia desde 2001 con tres presidentes distintos."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Begench Gündogdýyew",
+    "partido": "Independiente",
+    "ideologia": "Militar de carrera",
+    "desde": "2018-06-14",
+    "wiki": "en:Begenç Gündogdyýew",
+    "info": "Teniente general; ya ocupó el cargo entre 2011 y 2015."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Muhammet Hydyrow",
+    "partido": "Independiente",
+    "ideologia": "Policía de carrera",
+    "desde": "2022-04-06",
+    "info": "No se vio afectado por la purga de 2026."
+   },
+   {
+    "cargo": "Ministro de Seguridad Nacional",
+    "nombre": "Döwletgeldi Meredow",
+    "partido": "Independiente",
+    "ideologia": "Servicios de seguridad",
+    "desde": "2026-02-14",
+    "info": "Exjefe de la escolta personal de Serdar Berdimujamédov; sustituyó a Nazar Atagaráyev, destituido oficialmente por corrupción."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Fergana: Turkmenistan's President Replaces Three Deputy Prime Ministers and the Head of the National Security Ministry (02/2026)",
+    "url": "https://en.fergana.ru/news/145802/"
+   },
+   {
+    "titulo": "Carnegie Politika: Turkmenistan, father and son power (10/2026)",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/10/turkmenistan-father-son-power"
+   },
+   {
+    "titulo": "bne IntelliNews: Battle of the Berdimuhamedovs (09/10/2026)",
+    "url": "https://www.intellinews.com/battle-of-the-berdimuhamedovs-is-turkmenistan-s-ruling-regime-at-risk-from-a-father-and-son-feud-474829/"
+   }
+  ]
+ },
+ {
+  "iso": "kg",
+  "nombre": "Kirguistán",
+  "sistema": "República presidencialista",
+  "resumen": "Sadyr Zhapárov concentró el poder con la Constitución de 2021 y en febrero de 2026 destituyó a Kamchybek Tashíyev, jefe del Comité de Seguridad Nacional y número dos del régimen, detenido en mayo por presunta conspiración golpista y condenado en septiembre, lo que le impide ser candidato. Las elecciones presidenciales, en las que Zhapárov opta a un segundo mandato, se celebrarán el 27 de enero de 2027. Organizaciones de derechos humanos denuncian el cierre de medios independientes y la persecución de críticos.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Sadyr Zhapárov",
+    "partido": "Independiente (fundador de Mekenchil)",
+    "ideologia": "Populismo nacionalista, autoritarismo",
+    "desde": "2021-01-28",
+    "wiki": "es:Sadyr Zhaparov",
+    "info": "Liberado de prisión durante las protestas de octubre de 2020, fue nombrado primer ministro y ganó las presidenciales de enero de 2021. El Tribunal Constitucional avaló en febrero de 2026 que opte a otro mandato."
+   },
+   {
+    "cargo": "Presidente del Gabinete de Ministros y jefe de la Administración Presidencial",
+    "nombre": "Adylbek Kasymáliyev",
+    "partido": "Independiente",
+    "ideologia": "Tecnocracia",
+    "desde": "2024-12-16",
+    "wiki": "es:Adylbek Kasymaliev",
+    "info": "Economista; sustituyó a Akylbek Zhapárov tras haber sido vicepresidente primero del Gabinete desde 2022."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Zheenbek Kulubáyev",
+    "partido": "Independiente",
+    "ideologia": "Diplomacia multivectorial",
+    "desde": "2022-05",
+    "wiki": "en:Jeenbek Kulubayev",
+    "info": "Diplomático de carrera, en el cargo desde 2022."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Ruslan Mukambétov",
+    "partido": "Independiente",
+    "ideologia": "Militar de carrera",
+    "desde": "2025-05",
+    "wiki": "en:Ruslan Mukambetov",
+    "info": "Exjefe del Estado Mayor; nombrado primero ministro interino en mayo de 2025."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ulan Niyazbékov",
+    "partido": "Independiente",
+    "ideologia": "Policía de carrera",
+    "desde": "2020-10-14",
+    "info": "El ministro con más tiempo en el cargo del Gabinete."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Ruslan Suyunáliyev",
+    "partido": "Independiente",
+    "ideologia": "Tecnocracia",
+    "desde": "2026-03",
+    "info": "El Parlamento aprobó su nombramiento el 18 de marzo de 2026."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "OSW: Tashiev's dismissal – a political earthquake in Kyrgyzstan (13/02/2026)",
+    "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-02-13/tashievs-dismissal-a-political-earthquake-kyrgyzstan"
+   },
+   {
+    "titulo": "The Diplomat: Kyrgyz Presidential Election Set for January 2027 (09/2026)",
+    "url": "https://thediplomat.com/2026/09/kyrgyz-presidential-election-set-for-january-2027-candidates-start-to-step-forward/"
+   },
+   {
+    "titulo": "The Diplomat: Former Kyrgyz Security Chief Charged With Coup-plotting (05/2026)",
+    "url": "https://thediplomat.com/2026/05/former-kyrgyz-security-chief-charged-with-coup-plotting-and-abuse-of-office/"
+   }
+  ]
+ },
+ {
+  "iso": "tj",
+  "nombre": "Tayikistán",
+  "sistema": "República presidencialista (régimen autoritario)",
+  "resumen": "Emomali Rahmon gobierna desde 1992, el mandato más largo de la antigua URSS, sin oposición legal desde la ilegalización del Partido del Renacimiento Islámico en 2015. Su hijo Rustam Emomali, presidente de la Asamblea Nacional, es el sucesor constitucional y se le prepara para relevarle; las próximas presidenciales están previstas para 2027. En marzo de 2025 firmó con Kirguistán el tratado que cerró la disputa fronteriza tras los choques de 2021 y 2022, y la frontera afgana sufre tensiones tras los ataques de finales de 2025.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Emomali Rahmon",
+    "partido": "Partido Democrático Popular de Tayikistán",
+    "ideologia": "Autoritarismo personalista, nacionalismo",
+    "desde": "1992-11-19",
+    "wiki": "es:Emomali Rahmon",
+    "info": "Jefe del Estado desde noviembre de 1992, en plena guerra civil, y presidente desde 1994. Desde 2015 ostenta por ley el título de «Líder de la Nación», y el referéndum de 2016 le permite presentarse sin límite de mandatos."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Kohir Rasulzoda",
+    "partido": "Partido Democrático Popular de Tayikistán",
+    "ideologia": "Oficialismo",
+    "desde": "2013-11-23",
+    "wiki": "es:Kokhir Rasulzoda",
+    "info": "Exgobernador de la región de Sughd."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Presidente de la Asamblea Nacional y alcalde de Dusambé",
+    "nombre": "Rustam Emomali",
+    "partido": "Partido Democrático Popular de Tayikistán",
+    "ideologia": "Oficialismo",
+    "desde": "2020-04-17",
+    "wiki": "es:Rustam Emomali",
+    "info": "Hijo mayor del presidente y primero en la línea de sucesión constitucional."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Sirojiddin Muhriddin",
+    "partido": "Independiente",
+    "ideologia": "Diplomacia",
+    "desde": "2013-11",
+    "wiki": "en:Sirojiddin Muhriddin",
+    "info": "Exrepresentante permanente ante la ONU (2006-2013)."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Emomali Sobirzoda",
+    "partido": "Independiente",
+    "ideologia": "Militar de carrera",
+    "desde": "2025-01",
+    "wiki": "en:Emomali Sobirzoda",
+    "info": "Teniente general; jefe del Estado Mayor entre 2015 y 2025, sustituyó a Sherali Mirzo."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ramazon Rahimzoda",
+    "partido": "Independiente",
+    "ideologia": "Policía de carrera",
+    "desde": "2012",
+    "wiki": "en:Ramazon Rahimzoda",
+    "info": "Coronel general; uno de los ministros más veteranos del Gobierno."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Tajikistan-Taliban border clashes – what's behind them (26/12/2025)",
+    "url": "https://www.aljazeera.com/news/2025/12/26/tajikistan-taliban-border-clashes-whats-behind-them-why-it-affects-china"
+   },
+   {
+    "titulo": "Wikipedia: Emomali Rahmon",
+    "url": "https://en.wikipedia.org/wiki/Emomali_Rahmon"
+   },
+   {
+    "titulo": "Wikipedia: Kyrgyzstan–Tajikistan border",
+    "url": "https://en.wikipedia.org/wiki/Kyrgyzstan%E2%80%93Tajikistan_border"
+   }
+  ]
+ }
+]

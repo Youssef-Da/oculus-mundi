@@ -132,7 +132,7 @@ export function validateNombres(data: unknown): string[] {
   return e;
 }
 
-const TIPOS_REGION = ["de-facto", "ocupada", "ocupa", "disputada", "independentista", "autonoma", "grupos-armados"];
+const TIPOS_REGION = ["de-facto", "ocupada", "ocupa", "disputada", "independentista", "autonoma", "grupos-armados", "crimen-organizado"];
 const esCaja = (e: any) => Array.isArray(e) && e.length === 4 && e.every(esNumero) && e[0] < e[2] && e[1] < e[3];
 const esFuente = (f: any) => esTexto(f?.titulo) && /^https?:\/\//.test(f?.url ?? "");
 

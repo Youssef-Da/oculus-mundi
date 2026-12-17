@@ -345,5 +345,111 @@
   "iso": "ru",
   "iso3": "RUS",
   "nombre": "Rusia"
+ },
+ {
+  "iso": "sd",
+  "iso3": "SDN",
+  "nombre": "Sudán",
+  "recortar": false
+ },
+ {
+  "iso": "ml",
+  "iso3": "MLI",
+  "nombre": "Malí",
+  "recortar": false
+ },
+ {
+  "iso": "bf",
+  "iso3": "BFA",
+  "nombre": "Burkina Faso",
+  "recortar": false
+ },
+ {
+  "iso": "ne",
+  "iso3": "NER",
+  "nombre": "Níger",
+  "recortar": false
+ },
+ {
+  "iso": "ng",
+  "iso3": "NGA",
+  "nombre": "Nigeria",
+  "recortar": false
+ },
+ {
+  "iso": "cd",
+  "iso3": "COD",
+  "nombre": "República Democrática del Congo",
+  "recortar": false
+ },
+ {
+  "iso": "so",
+  "iso3": "SOM",
+  "nombre": "Somalia",
+  "ne": [
+   "SOM",
+   "SOL"
+  ],
+  "recortar": false
+ },
+ {
+  "iso": "mm",
+  "iso3": "MMR",
+  "nombre": "Myanmar",
+  "recortar": false
+ },
+ {
+  "iso": "ht",
+  "iso3": "HTI",
+  "nombre": "Haití",
+  "recortar": false
+ },
+ {
+  "iso": "am",
+  "iso3": "ARM",
+  "nombre": "Armenia",
+  "recortar": false
+ },
+ {
+  "iso": "az",
+  "iso3": "AZE",
+  "nombre": "Azerbaiyán",
+  "recortar": false
+ },
+ {
+  "iso": "kz",
+  "iso3": "KAZ",
+  "nombre": "Kazajistán",
+  "recortar": false
+ },
+ {
+  "iso": "uz",
+  "iso3": "UZB",
+  "nombre": "Uzbekistán",
+  "recortar": false
+ },
+ {
+  "iso": "tm",
+  "iso3": "TKM",
+  "nombre": "Turkmenistán",
+  "recortar": false
+ },
+ {
+  "iso": "kg",
+  "iso3": "KGZ",
+  "nombre": "Kirguistán",
+  "recortar": false
+ },
+ {
+  "iso": "tj",
+  "iso3": "TJK",
+  "nombre": "Tayikistán",
+  "recortar": false
+ },
+ {
+  "iso": "mx",
+  "iso3": "MEX",
+  "nombre": "México",
+  "recortar": false
  }
 ]

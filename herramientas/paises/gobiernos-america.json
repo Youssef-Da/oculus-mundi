@@ -1,0 +1,161 @@
+[
+ {
+  "iso": "mx",
+  "nombre": "México",
+  "sistema": "República federal presidencialista",
+  "resumen": "Claudia Sheinbaum (Morena), primera mujer presidenta, gobierna desde octubre de 2024 con mayoría cualificada en el Congreso, que le ha permitido aprobar reformas como la elección popular de los jueces (celebrada en junio de 2025). La seguridad domina la agenda: la guerra interna del Cártel de Sinaloa, la muerte del líder del CJNG «el Mencho» en febrero de 2026 y el Plan Michoacán. La relación con EE. UU. está marcada por aranceles, la revisión del T-MEC y la presión de Trump, que designó a varios cárteles como organizaciones terroristas y ha amenazado con ataques, rechazados por Sheinbaum. En abril de 2026 Roberto Velasco sustituyó en Exteriores a Juan Ramón de la Fuente, que dimitió por motivos de salud.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República (jefa de Estado y de Gobierno)",
+    "nombre": "Claudia Sheinbaum",
+    "partido": "Morena",
+    "ideologia": "Izquierda, «humanismo mexicano»",
+    "desde": "2024-10-01",
+    "wiki": "es:Claudia Sheinbaum",
+    "info": "Elegida en junio de 2024 con cerca del 60 % de los votos; mandato de seis años hasta 2030."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Secretaria de Gobernación",
+    "nombre": "Rosa Icela Rodríguez",
+    "partido": "Morena",
+    "ideologia": "Izquierda",
+    "desde": "2024-10-01",
+    "wiki": "es:Rosa Icela Rodríguez"
+   },
+   {
+    "cargo": "Secretario de Relaciones Exteriores",
+    "nombre": "Roberto Velasco Álvarez",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2026-04-01",
+    "wiki": "es:Roberto Velasco Álvarez",
+    "info": "Antes subsecretario para América del Norte; ratificado por el Senado en abril de 2026."
+   },
+   {
+    "cargo": "Secretario de la Defensa Nacional",
+    "nombre": "Ricardo Trevilla Trejo",
+    "partido": "Sin partido",
+    "ideologia": "Militar (general de división)",
+    "desde": "2024-10-01",
+    "wiki": "es:Ricardo Trevilla Trejo"
+   },
+   {
+    "cargo": "Secretario de Marina",
+    "nombre": "Raymundo Pedro Morales Ángeles",
+    "partido": "Sin partido",
+    "ideologia": "Militar (almirante)",
+    "desde": "2024-10-01",
+    "wiki": "es:Raymundo Pedro Morales Ángeles"
+   },
+   {
+    "cargo": "Secretario de Seguridad y Protección Ciudadana",
+    "nombre": "Omar García Harfuch",
+    "partido": "Independiente",
+    "ideologia": "Cercano a Morena",
+    "desde": "2024-10-01",
+    "wiki": "es:Omar García Harfuch",
+    "info": "Coordina la estrategia federal contra los cárteles."
+   },
+   {
+    "cargo": "Secretario de Hacienda y Crédito Público",
+    "nombre": "Edgar Amador Zamora",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2025-03-08",
+    "wiki": "es:Edgar Amador Zamora"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Gabinete de Claudia Sheinbaum",
+    "url": "https://es.wikipedia.org/wiki/Gabinete_de_Claudia_Sheinbaum"
+   },
+   {
+    "titulo": "Bloomberg Línea: Roberto Velasco es nombrado canciller de México (01/04/2026)",
+    "url": "https://www.bloomberglinea.com/latinoamerica/mexico/roberto-velasco-cercano-a-ebrard-es-nombrado-canciller-de-mexico-en-medio-de-revision-de-t-mec/"
+   },
+   {
+    "titulo": "Al Jazeera: 'Not going to happen': Sheinbaum dismisses Trump threat of Mexico strikes",
+    "url": "https://www.aljazeera.com/news/2025/11/18/not-going-to-happen-sheinbaum-dismisses-trump-threat-of-mexico-strikes"
+   }
+  ]
+ },
+ {
+  "iso": "ht",
+  "nombre": "Haití",
+  "sistema": "Transición; sin presidente ni Parlamento electos",
+  "resumen": "Haití no tiene presidente desde el asesinato de Jovenel Moïse en 2021 ni Parlamento en funciones desde 2023. El 7 de febrero de 2026 expiró el mandato del Consejo Presidencial de Transición, que en enero había intentado destituir al primer ministro; el poder pasó en solitario a Alix Didier Fils-Aimé, respaldado por EE. UU., que remodeló el gobierno en marzo. Las bandas armadas controlan la mayor parte de la capital y las elecciones, previstas primero para agosto y luego para diciembre de 2026, se han aplazado al 18 de julio de 2027.",
+  "lideres": [
+   {
+    "cargo": "Primer ministro (único titular del poder ejecutivo desde el 7 de febrero de 2026; no electo)",
+    "nombre": "Alix Didier Fils-Aimé",
+    "partido": "Independiente",
+    "ideologia": "Empresario, independiente",
+    "desde": "2024-11-11",
+    "wiki": "es:Alix Didier Fils-Aimé",
+    "info": "Nombrado por el Consejo Presidencial de Transición en noviembre de 2024; la jefatura del Estado está vacante y él ejerce el ejecutivo en solitario hasta las elecciones."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores y Culto",
+    "nombre": "Raina Forbin",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2026-03",
+    "wiki": "en:Raina Forbin",
+    "info": "Fue jefa de gabinete del coordinador del Consejo Presidencial, Laurent Saint-Cyr."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Mario Andrésol",
+    "partido": "Independiente",
+    "ideologia": "Expolicía (ex director general de la Policía Nacional)",
+    "desde": "2026-03",
+    "wiki": "en:Mario Andrésol"
+   },
+   {
+    "cargo": "Ministro de Justicia y Seguridad Pública",
+    "nombre": "Patrick Pélissier",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2024-11"
+   },
+   {
+    "cargo": "Ministro del Interior y de las Colectividades Territoriales",
+    "nombre": "Paul Antoine Bien-Aimé",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "wiki": "en:Paul Antoine Bien-Aimé"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Serge Gabriel Colin",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-02-24",
+    "info": "Ex director general del Fondo de Asistencia Económica y Social (FAES)."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Haiti's transitional council hands power to US-backed PM (07/02/2026)",
+    "url": "https://www.aljazeera.com/news/2026/2/7/haitis-transitional-council-hands-power-to-us-backed-pm"
+   },
+   {
+    "titulo": "CIA World Leaders: Haiti (marzo de 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/haiti"
+   },
+   {
+    "titulo": "The Star (Reuters): Haiti postpones first presidential election in a decade to July 2027 (29/10/2026)",
+    "url": "https://www.thestar.com.my/news/world/2026/10/29/haiti-postpones-first-presidential-election-in-a-decade-to-july-2027"
+   },
+   {
+    "titulo": "Caribbean National Weekly: Haiti announces cabinet reshuffle (marzo de 2026)",
+    "url": "https://www.caribbeannationalweekly.com/news/haiti-announces-cabinet-reshuffle-11-new-ministers-appointed/"
+   }
+  ]
+ }
+]

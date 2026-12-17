@@ -1,0 +1,299 @@
+[
+ {
+  "iso": "mm",
+  "nombre": "Myanmar",
+  "sistema": "Régimen militar con fachada civil; gobierno en el exilio rival",
+  "resumen": "Cinco años después del golpe de Estado de febrero de 2021, la junta celebró entre diciembre de 2025 y enero de 2026 unas elecciones excluyentes, sin la Liga Nacional para la Democracia y sin votación en buena parte del país, que ganó el USDP afín al ejército; gobiernos occidentales y la ONU las consideraron una farsa. El nuevo Parlamento eligió presidente al jefe golpista Min Aung Hlaing, que juró el 10 de abril de 2026 tras ceder la jefatura militar a su aliado Ye Win Oo. El Gobierno de Unidad Nacional (NUG), formado por diputados depuestos, no reconoce al régimen y coordina parte de la resistencia armada, mientras la guerra civil continúa en Rakáin, Kachin, Sagaing y otras regiones. Aung San Suu Kyi sigue presa.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (régimen surgido del golpe de 2021, no reconocido por el NUG)",
+    "nombre": "Min Aung Hlaing",
+    "partido": "Sin partido (militar); apoyado por el USDP",
+    "ideologia": "Militarismo, nacionalismo birmano",
+    "desde": "2026-04-10",
+    "wiki": "es:Min Aung Hlaing",
+    "info": "Encabezó el golpe de Estado de 2021 y gobernó como jefe de la junta (Consejo de Administración del Estado y luego Comisión de Seguridad y Paz del Estado). Fue elegido por el nuevo Parlamento el 3 de abril de 2026 tras unas elecciones calificadas de farsa por críticos y gobiernos occidentales."
+   },
+   {
+    "cargo": "Vicepresidente primero",
+    "nombre": "Nyo Saw",
+    "partido": "Sin partido (militar) (general retirado)",
+    "ideologia": "Militarismo",
+    "desde": "2026-04-10",
+    "wiki": "en:Nyo Saw",
+    "info": "Antiguo general y asesor cercano de Min Aung Hlaing; fue primer ministro del gobierno de la junta entre julio de 2025 y abril de 2026."
+   },
+   {
+    "cargo": "Comandante en jefe de los Servicios de Defensa (Tatmadaw)",
+    "nombre": "Ye Win Oo",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Militarismo",
+    "desde": "2026-03-30",
+    "wiki": "en:Ye Win Oo",
+    "info": "Exjefe de la inteligencia militar y hombre de confianza de Min Aung Hlaing, que le cedió el mando del ejército al optar a la presidencia."
+   },
+   {
+    "cargo": "Presidente en funciones del Gobierno de Unidad Nacional (en el exilio y la clandestinidad, no reconocido por el régimen)",
+    "nombre": "Duwa Lashi La",
+    "partido": "Independiente (vinculado a la NLD)",
+    "ideologia": "Federalismo democrático",
+    "desde": "2021-04-16",
+    "wiki": "en:Duwa Lashi La",
+    "info": "Ejerce la presidencia en funciones en nombre de Win Myint, presidente depuesto y encarcelado. En marzo de 2026 el NUG creó un consejo para impulsar una unión federal democrática."
+   },
+   {
+    "cargo": "Primer ministro del Gobierno de Unidad Nacional",
+    "nombre": "Mahn Winn Khaing Thann",
+    "partido": "Liga Nacional para la Democracia (NLD)",
+    "ideologia": "Democracia liberal, federalismo",
+    "desde": "2021-04-16",
+    "wiki": "en:Mahn Winn Khaing Thann",
+    "info": "Expresidente de la Cámara de las Nacionalidades, de etnia karen."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Yar Pyae",
+    "partido": "Sin partido (militar) (teniente general)",
+    "ideologia": "Militarismo",
+    "desde": "2026-10-14",
+    "wiki": "en:Yar Pyae",
+    "info": "Sustituyó a Tun Aung en una remodelación de octubre de 2026; antes fue ministro del Interior y de Asuntos Fronterizos."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ko Ko Oo",
+    "partido": "Sin partido (militar) (general)",
+    "ideologia": "Militarismo",
+    "desde": "2026-09-17",
+    "wiki": "en:Ko Ko Oo (general)",
+    "info": "Era jefe del Estado Mayor; analistas vieron el cambio como un apartamiento tras los fracasos militares en Kachin y Rakáin."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Tin Maung Swe",
+    "partido": "Independiente (diplomático)",
+    "ideologia": "Alineado con el régimen",
+    "desde": "2026-04-10"
+   },
+   {
+    "cargo": "Ministro de Finanzas e Ingresos",
+    "nombre": "Kan Zaw",
+    "partido": "Independiente (tecnócrata)",
+    "ideologia": "Alineado con el régimen",
+    "wiki": "en:Kan Zaw"
+   },
+   {
+    "cargo": "Ministro de Asuntos Fronterizos",
+    "nombre": "Phone Myat",
+    "partido": "Sin partido (militar) (teniente general)",
+    "ideologia": "Militarismo",
+    "desde": "2026-04-10",
+    "wiki": "en:Phone Myat"
+   },
+   {
+    "cargo": "Ministra de Asuntos Exteriores del Gobierno de Unidad Nacional",
+    "nombre": "Zin Mar Aung",
+    "partido": "Liga Nacional para la Democracia (NLD)",
+    "ideologia": "Democracia liberal",
+    "desde": "2021-04-16",
+    "wiki": "es:Zin Mar Aung"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Myanmar's coup leader Min Aung Hlaing sworn in as president (10/04/2026)",
+    "url": "https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president"
+   },
+   {
+    "titulo": "The Star: Myanmar announces changes to ministerial appointments in three ministries (15/10/2026)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/15/myanmar-announces-changes-to-ministerial-appointments-and-duties-in-three-ministries"
+   },
+   {
+    "titulo": "The Irrawaddy: Home Affairs reshuffle sidelines top general after battlefield setbacks (18/09/2026)",
+    "url": "https://www.irrawaddy.com/news/politics/home-affairs-reshuffle-sidelines-top-general-after-battlefield-setbacks.html"
+   },
+   {
+    "titulo": "CIA World Leaders: Burma (oct. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burma"
+   }
+  ]
+ },
+ {
+  "iso": "am",
+  "nombre": "Armenia",
+  "sistema": "República parlamentaria",
+  "resumen": "Nikol Pashinián gobierna desde la revolución de 2018. Su partido, Contrato Civil, ganó las elecciones del 7 de junio de 2026 con cerca del 50 % de los votos y 64 de los 105 escaños, y el 2 de agosto fue reelegido primer ministro, con un gabinete casi sin cambios; entraron en el Parlamento la oposición prorrusa de Robert Kocharián y Armenia Fuerte. El Gobierno se aleja de Rusia y se acerca a la UE y a EE. UU. El tratado de paz con Azerbaiyán, rubricado en agosto de 2025, sigue sin firmarse: Bakú exige suprimir de la Constitución la referencia a Karabaj, y el 23 de noviembre de 2026 Pashinián presentó un borrador de nueva Constitución que necesita 70 votos para ir a referéndum.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Vahagn Jachaturián",
+    "partido": "Independiente (elegido con apoyo de Contrato Civil)",
+    "ideologia": "Independiente",
+    "desde": "2022-03-13",
+    "wiki": "es:Vahagn Jachaturián",
+    "info": "Jefe del Estado con funciones sobre todo ceremoniales, elegido por la Asamblea Nacional."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Nikol Pashinián",
+    "partido": "Contrato Civil",
+    "ideologia": "Liberalismo, proeuropeísmo",
+    "desde": "2018-05-08",
+    "wiki": "es:Nikol Pashinián",
+    "info": "Llegó al poder con la Revolución de Terciopelo de 2018 y fue reelegido por el Parlamento el 2 de agosto de 2026 tras ganar las elecciones de junio. Firmó con Aliyev y Trump la declaración de Washington de agosto de 2025."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Comercio Internacional",
+    "nombre": "Ararat Mirzoyan",
+    "partido": "Contrato Civil",
+    "ideologia": "Liberalismo, proeuropeísmo",
+    "desde": "2021-08-19",
+    "wiki": "es:Ararat Mirzoyan"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Suren Papikyan",
+    "partido": "Contrato Civil",
+    "ideologia": "Liberalismo",
+    "desde": "2021-11-15",
+    "wiki": "es:Suren Papikyan"
+   },
+   {
+    "cargo": "Ministra del Interior",
+    "nombre": "Arpine Sargsyan",
+    "partido": "Independiente",
+    "ideologia": "Independiente",
+    "desde": "2024-11-20",
+    "wiki": "en:Arpine Sargsyan",
+    "info": "Primera mujer al frente del Ministerio del Interior."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Vahe Hovhannisyan",
+    "partido": "Contrato Civil",
+    "ideologia": "Liberalismo",
+    "desde": "2022-12-20",
+    "wiki": "en:Vahe Hovhannisyan"
+   },
+   {
+    "cargo": "Viceprimer ministro",
+    "nombre": "Mher Grigoryan",
+    "partido": "Contrato Civil",
+    "ideologia": "Liberalismo",
+    "wiki": "en:Mher Grigoryan",
+    "info": "Encabeza por parte armenia la comisión de delimitación de la frontera con Azerbaiyán."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Irish Times: Armenia's pro-Europe party wins election and confirms move away from Russia (08/06/2026)",
+    "url": "https://www.irishtimes.com/world/europe/2026/06/08/armenias-pro-europe-party-wins-election-and-confirms-move-away-from-russia/"
+   },
+   {
+    "titulo": "JAMnews: Armenia approves new government as Pashinyan promises appointments based on merit (ago. 2026)",
+    "url": "https://jam-news.net/armenia-approves-new-government-as-pashinyan-promises-appointments-based-on-merit/"
+   },
+   {
+    "titulo": "Eurasia Review / Hudson Institute: Armenia-Azerbaijan Peace Agreement – The Constitutional Challenge (11/12/2026)",
+    "url": "https://www.eurasiareview.com/11122026-armenia-azerbaijan-peace-agreement-the-constitutional-challenge-analysis/"
+   },
+   {
+    "titulo": "CIA World Leaders: Armenia (sep. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/armenia"
+   }
+  ]
+ },
+ {
+  "iso": "az",
+  "nombre": "Azerbaiyán",
+  "sistema": "República presidencialista (régimen autoritario)",
+  "resumen": "Ilham Alíyev gobierna desde 2003, cuando sucedió a su padre, Heydar Alíyev; su esposa, Mehriban Alíyeva, es vicepresidenta primera. El régimen reprime a la oposición y a la prensa independiente, con decenas de periodistas encarcelados. Tras recuperar Nagorno Karabaj en septiembre de 2023, lo que provocó la huida de casi toda su población armenia, Bakú negocia la paz con Armenia: el tratado rubricado en agosto de 2025 sigue sin firmarse a la espera de que Armenia cambie su Constitución. El 1 de diciembre de 2026 Alíyev y Trump firmaron una carta de asociación estratégica integral, mientras la relación con Rusia sigue tensa.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Ilham Alíyev",
+    "partido": "Partido Nuevo Azerbaiyán (YAP)",
+    "ideologia": "Nacionalismo, autoritarismo",
+    "desde": "2003-10-31",
+    "wiki": "es:Ilham Alíyev",
+    "info": "Reelegido en febrero de 2024 en unas elecciones anticipadas sin competencia real, según los observadores de la OSCE."
+   },
+   {
+    "cargo": "Vicepresidenta primera",
+    "nombre": "Mehriban Alíyeva",
+    "partido": "Partido Nuevo Azerbaiyán (YAP)",
+    "ideologia": "Nacionalismo",
+    "desde": "2017-02-21",
+    "wiki": "es:Mehriban Aliyeva",
+    "info": "Esposa del presidente; cargo creado en la reforma constitucional de 2016."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Ali Asadov",
+    "partido": "Partido Nuevo Azerbaiyán (YAP)",
+    "ideologia": "Tecnócrata",
+    "desde": "2019-10-08",
+    "wiki": "es:Ali Asadov"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Jeyhun Bayramov",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2020-07-16",
+    "wiki": "en:Jeyhun Bayramov"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Zakir Hasanov",
+    "partido": "Sin partido (militar, coronel general)",
+    "ideologia": "Militar",
+    "desde": "2013-10-22",
+    "wiki": "es:Zakir Hasanov"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Vilayat Eyvazov",
+    "partido": "Sin partido (coronel general de policía)",
+    "ideologia": "Seguridad",
+    "desde": "2019-06-20",
+    "wiki": "es:Vilayat Eyvazov"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Sahil Babayev",
+    "partido": "Partido Nuevo Azerbaiyán (YAP)",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-02-06",
+    "wiki": "es:Sahil Babayev"
+   },
+   {
+    "cargo": "Ministro de Economía",
+    "nombre": "Mikayil Jabbarov",
+    "partido": "Partido Nuevo Azerbaiyán (YAP)",
+    "ideologia": "Tecnócrata",
+    "wiki": "es:Mikayil Jabbarov"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Euronews: Trump and Aliyev sign strategic charter as US ends 34-year restrictions on Azerbaijan (01/12/2026)",
+    "url": "https://www.euronews.com/2026/12/01/trump-and-aliyev-sign-strategic-charter-as-us-ends-34-year-restrictions-on-azerbaijan"
+   },
+   {
+    "titulo": "CIA World Leaders: Azerbaijan (may. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/azerbaijan"
+   },
+   {
+    "titulo": "Eurasia Review / Hudson Institute: Armenia-Azerbaijan Peace Agreement – The Constitutional Challenge (11/12/2026)",
+    "url": "https://www.eurasiareview.com/11122026-armenia-azerbaijan-peace-agreement-the-constitutional-challenge-analysis/"
+   }
+  ]
+ }
+]

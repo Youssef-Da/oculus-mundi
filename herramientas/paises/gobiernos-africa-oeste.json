@@ -1,0 +1,443 @@
+[
+ {
+  "iso": "sd",
+  "nombre": "Sudán",
+  "sistema": "Transición bajo control militar; guerra civil con un gobierno paralelo de las RSF",
+  "resumen": "Sudán está en guerra desde abril de 2023 entre el Ejército de Abdelfatah al Burhan y las Fuerzas de Apoyo Rápido (RSF) de Mohamed Hamdan Dagalo («Hemedti»). Al Burhan, que dirige el Consejo de Soberanía desde 2019 y dio un golpe de Estado en 2021, gobierna con el primer ministro civil Kamil Idris, nombrado en 2025; tras recuperar Jartum, las instituciones vuelven en 2026 a la capital desde Puerto Sudán. Las RSF y sus aliados de la alianza Tasis juraron en agosto de 2025 un gobierno paralelo en Nyala que ningún Estado ni la ONU reconocen. A diciembre de 2026 no hay alto el fuego.",
+  "lideres": [
+   {
+    "cargo": "Presidente del Consejo de Soberanía de Transición y comandante del Ejército (jefe del Estado de facto)",
+    "nombre": "Abdelfatah al Burhan",
+    "partido": "Sin partido (Fuerzas Armadas)",
+    "ideologia": "Militar",
+    "desde": "2019-08-21",
+    "wiki": "es:Abdelfatah al Burhan",
+    "info": "Disolvió el gobierno civil en el golpe de Estado del 25 de octubre de 2021. Su gobierno es el reconocido internacionalmente."
+   },
+   {
+    "cargo": "Primer ministro (gobierno reconocido)",
+    "nombre": "Kamil Idris",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-05-31",
+    "wiki": "es:Kamil Idris",
+    "info": "Exdirector general de la OMPI. Nombrado por al Burhan el 19 de mayo de 2025; encabeza el llamado «gobierno de la esperanza»."
+   },
+   {
+    "cargo": "Presidente del Consejo Presidencial del «Gobierno de Paz y Unidad» (RSF y alianza Tasis, no reconocido)",
+    "nombre": "Mohamed Hamdan Dagalo («Hemedti»)",
+    "partido": "Fuerzas de Apoyo Rápido (RSF)",
+    "ideologia": "Paramilitar",
+    "desde": "2025-08-30",
+    "wiki": "es:Mohamed Hamdan Dagalo",
+    "info": "Comandante de las RSF. Juró el cargo en Nyala (Darfur del Sur); la ONU, la Unión Africana y la Liga Árabe rechazan este gobierno."
+   },
+   {
+    "cargo": "Primer ministro del gobierno paralelo (Tasis, no reconocido)",
+    "nombre": "Mohamed Hassan al-Taishi",
+    "partido": "Alianza Tasis",
+    "ideologia": "Civil aliado de las RSF",
+    "desde": "2025-08-30",
+    "wiki": "en:Mohammed Hassan al-Ta'ishi",
+    "info": "Exmiembro civil del Consejo de Soberanía (2019-2021). Nombrado el 26 de julio de 2025 y juramentado en Nyala."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Vicepresidente del Consejo de Soberanía",
+    "nombre": "Malik Agar",
+    "partido": "SPLM-N (facción de Agar)",
+    "ideologia": "Antiguo rebelde, aliado del Ejército",
+    "desde": "2023-05",
+    "wiki": "es:Malik Agar",
+    "info": "Sustituyó a Hemedti como número dos del Consejo tras el inicio de la guerra."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Mohieldin Salim",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2025-09-12"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Hassan Daoud Kabroun",
+    "partido": "Sin partido (Fuerzas Armadas)",
+    "ideologia": "Militar (teniente general)",
+    "desde": "2025-06"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Babiker Samra Mustafa",
+    "partido": "Sin partido",
+    "ideologia": "Militar (teniente general)",
+    "desde": "2025-06"
+   },
+   {
+    "cargo": "Ministro de Finanzas y Planificación Económica",
+    "nombre": "Jibril Ibrahim",
+    "partido": "Movimiento Justicia e Igualdad (JEM)",
+    "ideologia": "Islamismo; antiguo movimiento rebelde de Darfur aliado del Ejército",
+    "desde": "2025-07",
+    "wiki": "en:Gibril Ibrahim",
+    "info": "Ya ocupó la cartera desde 2021; renombrado en el gobierno de Kamil Idris."
+   },
+   {
+    "cargo": "Vicepresidente del Consejo Presidencial del gobierno paralelo (Tasis)",
+    "nombre": "Abdelaziz al-Hilu",
+    "partido": "SPLM-N (facción de al-Hilu)",
+    "ideologia": "Secularismo, autodeterminación de los montes Nuba",
+    "desde": "2025-08-30",
+    "wiki": "en:Abdelaziz al-Hilu",
+    "info": "Líder rebelde que controla parte de los montes Nuba, aliado de las RSF."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Sudan's army leader al-Burhan appoints former UN official as prime minister (19/05/2025)",
+    "url": "https://www.aljazeera.com/news/2025/5/19/sudans-army-leader-al-burhan-appoints-former-un-official-as-prime-minister"
+   },
+   {
+    "titulo": "Al Jazeera: RSF paramilitary-led coalition forms parallel government in war-torn Sudan (26/07/2025)",
+    "url": "https://www.aljazeera.com/news/2025/7/26/rsf-paramilitary-led-coalition-forms-parallel-government-in-war-torn-sudan"
+   },
+   {
+    "titulo": "Asharq: Sudán nombra a Mohieldin Salim ministro de Exteriores (12/09/2025)",
+    "url": "https://asharq.com/politics/152303/السودان-تعيين-محي-الدين-سالم-وزيرا-للخارجية/"
+   },
+   {
+    "titulo": "Wikipedia: Kamil Idris government",
+    "url": "https://en.wikipedia.org/wiki/Kamil_Idris_government"
+   },
+   {
+    "titulo": "Al Jazeera: Could regional rivalries widen Sudan's war? (16/12/2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war"
+   }
+  ]
+ },
+ {
+  "iso": "ml",
+  "nombre": "Malí",
+  "sistema": "Junta militar (transición)",
+  "resumen": "Malí está gobernado por la junta del general Assimi Goïta, surgida de los golpes de Estado de 2020 y 2021. En 2025 disolvió los partidos políticos y se concedió un mandato presidencial de cinco años renovable sin elecciones; forma con Burkina Faso y Níger la Alianza de Estados del Sahel y se apoya en el Africa Corps ruso. En abril de 2026 una ofensiva coordinada del JNIM y los separatistas del FLA mató al ministro de Defensa, Sadio Camara, y Goïta asumió también la cartera; el bloqueo yihadista del combustible asfixia Bamako. El Ejército recuperó Kidal en octubre de 2026.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la Transición (jefe de la junta militar); también ministro de Defensa",
+    "nombre": "Assimi Goïta",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Junta militar; soberanismo, alineado con Rusia",
+    "desde": "2021-05-24",
+    "wiki": "es:Assimi Goïta",
+    "info": "Tomó el poder en el golpe de mayo de 2021, tras el de 2020. En julio de 2025 recibió un mandato de cinco años renovable sin elecciones. Ministro de Defensa desde el 4 de mayo de 2026."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Abdoulaye Maïga",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Junta militar",
+    "desde": "2024-11-21",
+    "wiki": "es:Abdoulaye Maïga",
+    "info": "General de división; sustituyó al civil Choguel Kokalla Maïga, destituido por criticar a la junta."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Abdoulaye Diop",
+    "partido": "Independiente",
+    "ideologia": "Soberanismo"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Alousséni Sanou",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata"
+   },
+   {
+    "cargo": "Ministro de Seguridad y Protección Civil",
+    "nombre": "Daoud Aly Mohammedine",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Militar (coronel mayor)"
+   },
+   {
+    "cargo": "Ministro de Administración Territorial y Descentralización",
+    "nombre": "Issa Ousmane Coulibaly",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Militar (general)"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Mali (ago. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/mali"
+   },
+   {
+    "titulo": "Wikipedia: 2026 in Mali",
+    "url": "https://en.wikipedia.org/wiki/2026_in_Mali"
+   },
+   {
+    "titulo": "Al Jazeera: Tuareg rebels withdraw from strategic town of Kidal in northern Mali (06/10/2026)",
+    "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+   },
+   {
+    "titulo": "Africanews: Mali's junta appoints military general as new prime minister (21/11/2024)",
+    "url": "https://www.africanews.com/2024/11/21/malis-junta-appoints-military-general-as-new-prime-minister/"
+   }
+  ]
+ },
+ {
+  "iso": "bf",
+  "nombre": "Burkina Faso",
+  "sistema": "Junta militar (transición)",
+  "resumen": "Burkina Faso está gobernado por el capitán Ibrahim Traoré, que tomó el poder en un golpe de Estado en septiembre de 2022, el segundo de ese año. La junta prorrogó la transición hasta 2029, disolvió la comisión electoral en 2025 y todos los partidos políticos en enero de 2026 y Traoré ha declarado que «la democracia no está hecha» para el país. Forma con Malí y Níger la Alianza de Estados del Sahel, que preside en 2026, y se ha acercado a Rusia. El JNIM controla o disputa amplias zonas rurales; la junta denunció en enero de 2026 un complot para asesinar a Traoré.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la Transición (jefe de la junta militar)",
+    "nombre": "Ibrahim Traoré",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Junta militar; soberanismo, panafricanismo, alineado con Rusia",
+    "desde": "2022-09-30",
+    "wiki": "es:Ibrahim Traoré",
+    "info": "Capitán; derrocó a Paul-Henri Damiba. Investido presidente de la Transición el 21 de octubre de 2022."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Rimtalba Jean Emmanuel Ouédraogo",
+    "partido": "Independiente",
+    "ideologia": "Alineado con la junta",
+    "desde": "2024-12-07",
+    "wiki": "en:Jean Emmanuel Ouédraogo",
+    "info": "Exministro de Comunicación y periodista; remodeló su gobierno el 12 de enero de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Estado, ministro de la Guerra y la Defensa Patriótica",
+    "nombre": "Célestin Simporé",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Militar (general de brigada)",
+    "desde": "2024-12",
+    "wiki": "en:Célestin Simpore",
+    "info": "Antiguo jefe del Estado Mayor General."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Karamoko Jean-Marie Traoré",
+    "partido": "Independiente",
+    "ideologia": "Diplomático",
+    "wiki": "en:Karamoko Jean-Marie Traoré"
+   },
+   {
+    "cargo": "Ministro de Seguridad",
+    "nombre": "Mahamadou Sana",
+    "partido": "Sin partido",
+    "ideologia": "Policía",
+    "wiki": "en:Mahamadou Sana"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Aboubakar Nacanabo",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata"
+   },
+   {
+    "cargo": "Ministro de Administración Territorial y Movilidad",
+    "nombre": "Émile Zerbo",
+    "partido": "Independiente",
+    "ideologia": "Alineado con la junta"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Burkina Faso (may. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/burkina-faso"
+   },
+   {
+    "titulo": "Burkina24: Le Burkina Faso dispose d'un nouveau gouvernement (12/01/2026)",
+    "url": "https://burkina24.com/2026/01/12/le-burkina-faso-dispose-dun-nouveau-gouvernement/"
+   },
+   {
+    "titulo": "Al Jazeera: Burkina Faso's military government dissolves political parties (29/01/2026)",
+    "url": "https://www.aljazeera.com/news/2026/1/29/burkina-faso-military-government-dissolves-political-parties"
+   },
+   {
+    "titulo": "Africanews: Traoré marks four years in power (28/09/2026)",
+    "url": "https://www.africanews.com/2026/09/28/traore-marks-four-years-in-power-following-sankaras-legacy/"
+   },
+   {
+    "titulo": "AllAfrica: Burkina Faso says it foiled coup attempt against President Traoré (ene. 2026)",
+    "url": "https://allafrica.com/stories/202601080408.html"
+   }
+  ]
+ },
+ {
+  "iso": "ne",
+  "nombre": "Níger",
+  "sistema": "Junta militar (transición)",
+  "resumen": "Níger está gobernado por el general Abdourahamane Tchiani (Tiani), que derrocó al presidente electo Mohamed Bazoum en el golpe de Estado del 26 de julio de 2023; Bazoum sigue detenido. En marzo de 2025 la junta disolvió los partidos y Tchiani juró como presidente para una transición de cinco años «flexible». Forma con Malí y Burkina Faso la Alianza de Estados del Sahel y expulsó a las tropas francesas y estadounidenses. En 2026 sufrió el ataque del Estado Islámico al aeropuerto de Niamey (enero) y un motín sofocado en la capital a finales de agosto, tras el que cambió la cúpula militar y cuatro ministros.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe de la junta militar, Consejo Nacional para la Salvaguarda de la Patria)",
+    "nombre": "Abdourahamane Tchiani",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Junta militar; soberanismo, alineado con Rusia",
+    "desde": "2023-07-26",
+    "wiki": "es:Abdourahamane Tchiani",
+    "info": "Tomó el poder en el golpe de Estado de 2023; juró como presidente de la transición el 26 de marzo de 2025."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Ali Mahaman Lamine Zeine",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata, alineado con la junta",
+    "desde": "2023-08-08",
+    "wiki": "es:Ali Lamine Zeine",
+    "info": "Exministro de Finanzas; perdió la cartera de Economía y Finanzas que también ocupaba en enero de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Estado, ministro de Defensa Nacional",
+    "nombre": "Salifou Mody",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Militar (general)",
+    "desde": "2023-08-10",
+    "wiki": "en:Salifou Modi"
+   },
+   {
+    "cargo": "Ministro de Estado, ministro del Interior, Seguridad Pública y Administración Territorial",
+    "nombre": "Mohamed Toumba",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Militar (general)",
+    "desde": "2023-08-10",
+    "wiki": "en:Mohamed Toumba"
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores, Cooperación y Nigerinos en el Exterior",
+    "nombre": "Bakary Yaou Sangaré",
+    "partido": "Independiente",
+    "ideologia": "Diplomático",
+    "desde": "2023-08-10",
+    "wiki": "en:Yaou Sangaré Bakary"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Mamane Laouali Abdou Rafa",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2026-01-26"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "AP: Niger's junta leader sworn in as president for a five-year transition (26/03/2025)",
+    "url": "https://www.yahoo.com/news/niger-junta-leader-sworn-president-100623438.html"
+   },
+   {
+    "titulo": "AllAfrica: Niger – Le Premier ministre Ali Mahamane Lamine Zeine perd le portefeuille des Finances (ene. 2026)",
+    "url": "https://fr.allafrica.com/stories/202601280150.html"
+   },
+   {
+    "titulo": "La Nouvelle Tribune: Niger, Tiani remanie quatre postes ministériels (sep. 2026)",
+    "url": "https://lanouvelletribune.info/2026/09/niger-apres-le-haut-commandement-militaire-tiani-remanie-quatre-postes-ministeriels/"
+   },
+   {
+    "titulo": "ABC News / AP: Niger's junta leader appoints new head of military following mutiny (sep. 2026)",
+    "url": "https://abcnews.com/International/wireStory/nigers-junta-leader-appoints-new-head-military-mutiny-136386285"
+   }
+  ]
+ },
+ {
+  "iso": "ng",
+  "nombre": "Nigeria",
+  "sistema": "República federal presidencialista",
+  "resumen": "Bola Tinubu (Congreso de Todos los Progresistas, APC) gobierna desde mayo de 2023 y aspira a la reelección en las elecciones presidenciales y legislativas del 16 de enero de 2027, adelantadas por la comisión electoral; sus principales rivales son Atiku Abubakar (ADC) y Peter Obi (NDC). En 2026 remodeló el gabinete: Taiwo Oyedele asumió Finanzas y Bianca Odumegwu-Ojukwu, Exteriores. El país afronta la insurgencia yihadista del noreste, el bandidaje en el noroeste y la violencia separatista en el sudeste.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+    "nombre": "Bola Tinubu",
+    "partido": "Congreso de Todos los Progresistas (APC)",
+    "ideologia": "Centroderecha, liberalismo económico",
+    "desde": "2023-05-29",
+    "wiki": "es:Bola Tinubu",
+    "info": "Candidato del APC a la reelección en enero de 2027."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Kashim Shettima",
+    "partido": "Congreso de Todos los Progresistas (APC)",
+    "ideologia": "Centroderecha",
+    "desde": "2023-05-29",
+    "wiki": "es:Kashim Shettima",
+    "info": "Exgobernador de Borno."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Christopher Musa",
+    "partido": "Sin partido",
+    "ideologia": "General retirado",
+    "desde": "2025-12-04",
+    "wiki": "en:Christopher Gwabin Musa",
+    "info": "Exjefe del Estado Mayor de la Defensa; sustituyó a Mohammed Badaru, que dimitió por motivos de salud."
+   },
+   {
+    "cargo": "Ministra de Asuntos Exteriores",
+    "nombre": "Bianca Odumegwu-Ojukwu",
+    "partido": "Gran Alianza de Todos los Progresistas (APGA)",
+    "ideologia": "Centro",
+    "desde": "2026",
+    "wiki": "es:Bianca Odumegwu-Ojukwu",
+    "info": "Era ministra de Estado de Exteriores; ascendió tras la dimisión de Yusuf Tuggar para presentarse a las elecciones de 2027."
+   },
+   {
+    "cargo": "Ministro de Finanzas y coordinador de la Economía",
+    "nombre": "Taiwo Oyedele",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata, reformista fiscal",
+    "desde": "2026-04",
+    "wiki": "en:Taiwo Oyedele",
+    "info": "Sustituyó a Wale Edun; antes era ministro de Estado de Finanzas."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Olubunmi Tunji-Ojo",
+    "partido": "Congreso de Todos los Progresistas (APC)",
+    "ideologia": "Centroderecha",
+    "desde": "2023-08-21",
+    "wiki": "en:Olubunmi Tunji-Ojo"
+   },
+   {
+    "cargo": "Consejero de Seguridad Nacional",
+    "nombre": "Nuhu Ribadu",
+    "partido": "Congreso de Todos los Progresistas (APC)",
+    "ideologia": "Centroderecha",
+    "desde": "2023-06-19",
+    "wiki": "en:Nuhu Ribadu"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA World Leaders: Nigeria (may. 2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/nigeria"
+   },
+   {
+    "titulo": "Presidencia de Nigeria: Tinubu names Bianca Odumegwu-Ojukwu as Minister of Foreign Affairs",
+    "url": "https://statehouse.gov.ng/president-tinubu-names-bianca-odumegwu-ojukwu-as-minister-of-foreign-affairs-nominates-amb-sola-enikanolaiye-as-minister-of-state/"
+   },
+   {
+    "titulo": "Ministerio de Información: Tinubu approves minor cabinet reshuffle as Edun, Dangiwa leave FEC (21/04/2026)",
+    "url": "https://fmino.gov.ng/tinubu-approves-minor-cabinet-reshuffle-as-edun-dangiwa-leave-fec/"
+   },
+   {
+    "titulo": "Pulse: INEC announces new dates for 2027 general elections (26/02/2026)",
+    "url": "https://www.pulse.ng/story/inec-announces-new-dates-for-2027-general-elections-2026022709475914622"
+   },
+   {
+    "titulo": "Channels TV: Tinubu swears in General Christopher Musa as defence minister (04/12/2025)",
+    "url": "https://www.channelstv.com/2025/12/04/just-in-tinubu-swears-in-general-christopher-musa-as-defence-minister"
+   }
+  ]
+ }
+]

@@ -97,7 +97,7 @@ export interface Detalle {
   fuentes: Fuente[];
 }
 
-export type TipoRegion = "de-facto" | "ocupada" | "ocupa" | "disputada" | "independentista" | "autonoma" | "grupos-armados";
+export type TipoRegion = "de-facto" | "ocupada" | "ocupa" | "disputada" | "independentista" | "autonoma" | "grupos-armados" | "crimen-organizado";
 
 export interface Region {
   id: string;
