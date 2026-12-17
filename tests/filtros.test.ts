@@ -95,6 +95,19 @@ describe("paraCinta", () => {
     const evs = Array.from({ length: 50 }, (_, i) => ev({ id: String(i), url: `https://a.org/${i}`, titulo: `t${i}` }));
     expect(paraCinta(evs, 30)).toHaveLength(30);
   });
+  it("prefiere los eventos de un conflicto y los graves, y los muestra por fecha", () => {
+    const hora = (h: number) => `2026-12-16T${String(h).padStart(2, "0")}:00:00.000Z`;
+    const r = paraCinta(
+      [
+        ev({ id: "suceso", url: "https://a.org/1", titulo: "Suceso local", fecha: hora(15) }),
+        ev({ id: "guerra", url: "https://a.org/2", titulo: "Combate en Sudán", conflicto: "sudan", fecha: hora(10) }),
+        ev({ id: "bomba", url: "https://a.org/3", titulo: "Explosión", cat: "explosion", fecha: hora(12) }),
+        ev({ id: "otro", url: "https://a.org/4", titulo: "Otro suceso", fecha: hora(14) }),
+      ],
+      2,
+    );
+    expect(r.map((e) => e.id)).toEqual(["bomba", "guerra"]);
+  });
 });
 
 describe("agruparPorPunto", () => {

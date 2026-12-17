@@ -75,18 +75,30 @@ export function buscar(q: string, cs: Conflicto[], evs: Evento[], max = 8, paise
   return out.slice(0, max);
 }
 
-/** Eventos de la cinta: los más recientes con titular, sin repetir la misma noticia. */
+/** Categorías que, fuera de un conflicto, merecen la cinta. GDELT mete mucho suceso local en «combate» o «detención». */
+const GRAVES_CINTA = new Set<Categoria>(["masacre", "aereo", "explosion"]);
+
+/**
+ * Eventos de la cinta, sin repetir la misma noticia: primero los de los conflictos del mapa,
+ * luego los graves de cualquier lugar y, si faltan, el resto. Se muestran del más reciente al más antiguo.
+ */
 export function paraCinta(evs: Evento[], max = 30): Evento[] {
   const vistos = new Set<string>();
-  const out: Evento[] = [];
+  const unicos: Evento[] = [];
   for (const e of [...evs].sort((a, b) => Date.parse(b.fecha) - Date.parse(a.fecha))) {
     if (!e.titulo || vistos.has(e.url) || vistos.has(e.titulo)) continue;
     vistos.add(e.url);
     vistos.add(e.titulo);
-    out.push(e);
-    if (out.length >= max) break;
+    unicos.push(e);
   }
-  return out;
+  const nivel = (e: Evento) => (e.conflicto ? 0 : GRAVES_CINTA.has(e.cat) ? 1 : 2);
+  const elegidos = new Set<Evento>();
+  for (const n of [0, 1, 2])
+    for (const e of unicos) {
+      if (elegidos.size >= max) break;
+      if (nivel(e) === n) elegidos.add(e);
+    }
+  return unicos.filter((e) => elegidos.has(e));
 }
 
 export interface Punto {
