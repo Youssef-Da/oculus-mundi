@@ -532,7 +532,7 @@
     "info": "Vicepresidente de VMRO-DPMNE; mantuvo el cargo en la remodelación de 2026."
    },
    {
-    "cargo": "Ministro de Asuntos Exteriores",
+    "cargo": "Ministro de Asuntos Exteriores y Comercio Exterior",
     "nombre": "Timčo Mucunski",
     "partido": "VMRO-DPMNE",
     "ideologia": "Nacionalconservadurismo",
@@ -544,7 +544,7 @@
     "nombre": "Vlado Misajlovski",
     "partido": "VMRO-DPMNE",
     "ideologia": "Nacionalconservadurismo",
-    "desde": "2024-06-24",
+    "desde": "2024-06-23",
     "wiki": "en:Vlado Misajlovski"
    },
    {
@@ -619,16 +619,17 @@
     "partido": "Independiente",
     "ideologia": "Diplomático de carrera",
     "desde": "2024-09-05",
-    "wiki": "es:Andrii Sybiha"
+    "wiki": "es:Andrii Sybiha",
+    "info": "En funciones desde el 17 de julio de 2026; la Rada lo volvió a nombrar el 19 de agosto con 266 votos."
    },
    {
     "cargo": "Ministro de Defensa",
     "nombre": "Yevhén Jmara",
     "partido": "Independiente",
     "ideologia": "Perfil militar y de seguridad",
-    "desde": "2026-07-20",
+    "desde": "2026-08-19",
     "wiki": "es:Yevhenii Khmara",
-    "info": "General y ex jefe interino del Servicio de Seguridad (SBU); ministro interino desde el 20 de julio y confirmado el 19 de agosto de 2026, tras el cese de Fedorov."
+    "info": "General y ex jefe interino del Servicio de Seguridad (SBU); ministro interino desde el 20 de julio y confirmado el 19 de agosto de 2026, tras el cese de Fedorov. Ministro en funciones desde el 20 de julio de 2026; la Rada lo nombró el 19 de agosto con 312 votos."
    },
    {
     "cargo": "Ministro del Interior",
@@ -644,9 +645,9 @@
     "nombre": "Serhí Marchenko",
     "partido": "Independiente",
     "ideologia": "Perfil técnico",
-    "desde": "2026-07-17",
+    "desde": "2020-03-30",
     "wiki": "en:Serhiy Marchenko",
-    "info": "Ya fue ministro de Finanzas entre 2020 y 2026; reconfirmado en el Gobierno de Koretski."
+    "info": "Ya fue ministro de Finanzas entre 2020 y 2026; reconfirmado en el Gobierno de Koretski. Ministro sin interrupción desde 2020; la Rada lo volvió a nombrar el 16 de julio de 2026."
    },
    {
     "cargo": "Viceprimer ministro de Integración Europea y Euroatlántica",
@@ -803,7 +804,7 @@
     "nombre": "Antón Siluánov",
     "partido": "Rusia Unida",
     "ideologia": "Ortodoxia fiscal",
-    "desde": "2011-12",
+    "desde": "2011-12-16",
     "wiki": "es:Anton Siluanov",
     "info": "Ministro de Finanzas desde 2011; nombrado además viceprimer ministro el 22 de octubre de 2026."
    },

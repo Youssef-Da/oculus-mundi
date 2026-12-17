@@ -306,7 +306,8 @@
     "nombre": "Ziad Hab al-Rih",
     "partido": "Fatah",
     "ideologia": "Nacionalismo palestino",
-    "info": "Mantenido en el cargo al formarse el gobierno Mustafa en 2024."
+    "info": "Mantenido en el cargo al formarse el gobierno Mustafa en 2024.",
+    "desde": "2022-01"
    },
    {
     "cargo": "Ministro de Finanzas",
@@ -662,27 +663,30 @@
     "cargo": "Ministro de Defensa Nacional",
     "nombre": "Khaled Sehili",
     "partido": "Independiente",
-    "ideologia": "Independiente"
+    "ideologia": "Independiente",
+    "desde": "2024-08-25"
    },
    {
     "cargo": "Ministro del Interior",
     "nombre": "Khaled Nouri",
     "partido": "Independiente",
     "ideologia": "Independiente",
-    "desde": "2024-05"
+    "desde": "2024-05-25"
    },
    {
     "cargo": "Ministra de Finanzas",
     "nombre": "Mechket Slama Khaldi",
     "partido": "Independiente",
     "ideologia": "Tecnócrata",
-    "info": "Defendió ante el Parlamento la ley de presupuestos de 2027 en noviembre de 2026."
+    "info": "Defendió ante el Parlamento la ley de presupuestos de 2027 en noviembre de 2026.",
+    "desde": "2025-02-05"
    },
    {
     "cargo": "Ministro de Economía y Planificación",
     "nombre": "Samir Abdelhafidh",
     "partido": "Independiente",
-    "ideologia": "Tecnócrata"
+    "ideologia": "Tecnócrata",
+    "desde": "2024-08-25"
    }
   ],
   "fuentes": [
@@ -764,7 +768,7 @@
     "nombre": "Mourad Adjal",
     "partido": "Independiente",
     "ideologia": "Tecnócrata",
-    "desde": "2025-09"
+    "desde": "2025-09-14"
    }
   ],
   "fuentes": [
@@ -1017,7 +1021,7 @@
     "nombre": "Sulkhan Tamazashvili",
     "partido": "Sueño Georgiano",
     "ideologia": "Conservadurismo",
-    "desde": "2026-04",
+    "desde": "2026-04-21",
     "info": "Expresidente del gobierno de Ayaria; sancionado por Reino Unido, Lituania y Estonia."
    },
    {

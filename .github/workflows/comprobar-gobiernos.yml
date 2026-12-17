@@ -1,0 +1,52 @@
+name: Comprobar gobiernos
+
+# Cada lunes compara los líderes de las fichas de país con Wikidata. Si algo no cuadra,
+# abre (o actualiza) un issue; no cambia ningún dato. Si deja de haber avisos, lo cierra.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: comprobar-gobiernos
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx tsx scripts/comprobar-gobiernos.ts informe.md
+      - name: Abrir, actualizar o cerrar el issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITULO: "Gobiernos: posibles cambios detectados"
+        run: |
+          numero=$(gh issue list --state open --limit 100 --json number,title \
+            -q '.[] | select(.title == env.TITULO) | .number' | head -n 1)
+          primera=$(head -n 1 informe.md)
+          if [[ $primera == AVISOS* ]]; then
+            if [[ -n $numero ]]; then
+              anterior=$(gh issue view "$numero" --json body -q .body | tail -n +2 | grep -v '^Comprobación del')
+              ahora=$(tail -n +2 informe.md | grep -v '^Comprobación del')
+              gh issue edit "$numero" --body-file informe.md
+              if [[ $anterior != "$ahora" ]]; then
+                gh issue comment "$numero" --body "La comprobación de hoy ha cambiado: ${primera,,}. El informe de arriba está actualizado."
+              fi
+            else
+              gh issue create --title "$TITULO" --body-file informe.md
+            fi
+          elif [[ -n $numero ]]; then
+            gh issue close "$numero" --comment "La comprobación de hoy ya no encuentra diferencias con Wikidata."
+          fi
+          cat informe.md >> "$GITHUB_STEP_SUMMARY"

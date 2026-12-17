@@ -507,7 +507,7 @@
      "nombre": "Isabelle Berro-Amadeï",
      "partido": "Sin partido",
      "ideologia": "Perfil técnico",
-     "desde": "2022-01",
+     "desde": "2022-01-17",
      "wiki": "es:Isabelle Berro-Amadeï",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Isabelle_BERRO-AMADE%C3%8F_6-3-2020_%28cropped%29.jpg/250px-Isabelle_BERRO-AMADE%C3%8F_6-3-2020_%28cropped%29.jpg"
     },
@@ -516,7 +516,7 @@
      "nombre": "Lionel Beffre",
      "partido": "Sin partido",
      "ideologia": "Alto funcionario",
-     "desde": "2024",
+     "desde": "2024-08-05",
      "wiki": "en:Lionel Beffre",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Lionel_Beffre.jpg/250px-Lionel_Beffre.jpg"
     },
@@ -533,7 +533,7 @@
      "nombre": "Christophe Robino",
      "partido": "Sin partido",
      "ideologia": "Perfil técnico",
-     "desde": "2022-04",
+     "desde": "2022-04-20",
      "wiki": "en:Christophe Robino"
     },
     {
@@ -541,7 +541,7 @@
      "nombre": "Céline Caron-Dagioni",
      "partido": "Sin partido",
      "ideologia": "Perfil técnico",
-     "desde": "2021-08",
+     "desde": "2021-09-01",
      "wiki": "en:Céline Caron-Dagioni"
     }
    ],
@@ -1255,7 +1255,7 @@
      "nombre": "Albana Koçiu",
      "partido": "Partido Socialista (PS)",
      "ideologia": "Socialdemocracia",
-     "desde": "2026-03",
+     "desde": "2026-03-06",
      "info": "Sustituyó a Belinda Balluku, apartada por una investigación de corrupción; antes era ministra del Interior.",
      "wiki": "en:Albana Koçiu",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Albana_Kociu_6Feb26_%28cropped%29.jpg/250px-Albana_Kociu_6Feb26_%28cropped%29.jpg"
@@ -1265,7 +1265,7 @@
      "nombre": "Ferit Hoxha",
      "partido": "Gobierno del PS (diplomático de carrera)",
      "ideologia": "Perfil técnico",
-     "desde": "2026-03",
+     "desde": "2026-03-06",
      "info": "Exembajador ante la ONU y la UE; sustituyó a Elisa Spiropali.",
      "wiki": "en:Ferit Hoxha",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ferit_Hoxha_in_2026.jpg/250px-Ferit_Hoxha_in_2026.jpg"
@@ -1275,7 +1275,7 @@
      "nombre": "Ermal Nufi",
      "partido": "Partido Socialista (PS)",
      "ideologia": "Socialdemocracia",
-     "desde": "2026-03",
+     "desde": "2026-03-06",
      "wiki": "en:Ermal Nufi",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2026_Ermal_Nufi_%28cropped%29.jpg/250px-2026_Ermal_Nufi_%28cropped%29.jpg"
     },
@@ -1483,7 +1483,7 @@
      "nombre": "Vasilis Palmas",
      "partido": "Sin confirmar",
      "ideologia": "Sin confirmar",
-     "desde": "2024-01"
+     "desde": "2024-01-10"
     },
     {
      "cargo": "Ministro del Interior",
@@ -2200,7 +2200,7 @@
      "nombre": "Sulkhan Tamazashvili",
      "partido": "Sueño Georgiano",
      "ideologia": "Conservadurismo",
-     "desde": "2026-04",
+     "desde": "2026-04-21",
      "info": "Expresidente del gobierno de Ayaria; sancionado por Reino Unido, Lituania y Estonia."
     },
     {
@@ -2781,6 +2781,7 @@
      "nombre": "Ziad Hab al-Rih",
      "partido": "Fatah",
      "ideologia": "Nacionalismo palestino",
+     "desde": "2022-01",
      "info": "Mantenido en el cargo al formarse el gobierno Mustafa en 2024."
     },
     {
@@ -3313,27 +3314,30 @@
      "cargo": "Ministro de Defensa Nacional",
      "nombre": "Khaled Sehili",
      "partido": "Independiente",
-     "ideologia": "Independiente"
+     "ideologia": "Independiente",
+     "desde": "2024-08-25"
     },
     {
      "cargo": "Ministro del Interior",
      "nombre": "Khaled Nouri",
      "partido": "Independiente",
      "ideologia": "Independiente",
-     "desde": "2024-05"
+     "desde": "2024-05-25"
     },
     {
      "cargo": "Ministra de Finanzas",
      "nombre": "Mechket Slama Khaldi",
      "partido": "Independiente",
      "ideologia": "Tecnócrata",
+     "desde": "2025-02-05",
      "info": "Defendió ante el Parlamento la ley de presupuestos de 2027 en noviembre de 2026."
     },
     {
      "cargo": "Ministro de Economía y Planificación",
      "nombre": "Samir Abdelhafidh",
      "partido": "Independiente",
-     "ideologia": "Tecnócrata"
+     "ideologia": "Tecnócrata",
+     "desde": "2024-08-25"
     }
    ],
    "fuentes": [
@@ -3459,7 +3463,7 @@
      "nombre": "Mourad Adjal",
      "partido": "Independiente",
      "ideologia": "Tecnócrata",
-     "desde": "2025-09"
+     "desde": "2025-09-14"
     }
    ],
    "fuentes": [
@@ -4383,7 +4387,7 @@
      "nombre": "Abdulmalik al-Houthi",
      "partido": "Ansar Allah (hutíes)",
      "ideologia": "Islamismo chií zaidí, antisaudí y antiisraelí; aliado de Irán",
-     "desde": "2004",
+     "desde": "2004-09-10",
      "info": "No reconocido internacionalmente; el Parlamento leal a Adén declaró a los hutíes organización terrorista en noviembre de 2026.",
      "wiki": "es:Abdul-Malik al-Houthi"
     },
@@ -4422,7 +4426,10 @@
      "nombre": "Ibrahim Haidan",
      "partido": "Sin partido",
      "ideologia": "Militar",
-     "info": "Mantenido en el gabinete de 2026."
+     "desde": "2020-12-18",
+     "info": "Mantenido en el gabinete de 2026.",
+     "wiki": "en:Ibrahim Haidan",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jonathan_Peccia_and_Ibrahim_Haidan_%28cropped%29.jpg/250px-Jonathan_Peccia_and_Ibrahim_Haidan_%28cropped%29.jpg"
     },
     {
      "cargo": "Ministro de Finanzas",
@@ -4505,18 +4512,10 @@
      "nombre": "Shihab bin Tariq",
      "partido": "Casa real (Al Said)",
      "ideologia": "Monarquía",
-     "desde": "2020",
+     "desde": "2020-03-09",
      "info": "Hermano del sultán; Omán no tiene ministro de Defensa separado.",
      "wiki": "en:Shihab bin Tariq",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sayyid-Shihab-bin-Tarik-bin_Taimur-Al-Said-withbg.png/250px-Sayyid-Shihab-bin-Tarik-bin_Taimur-Al-Said-withbg.png"
-    },
-    {
-     "cargo": "Viceprimer ministro para el Consejo de Ministros",
-     "nombre": "Fahd bin Mahmud al Said",
-     "partido": "Casa real (Al Said)",
-     "ideologia": "Monarquía",
-     "wiki": "en:Fahd bin Mahmoud al Said",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Fahd_bin_Mahmoud_Sept_2020_%28cropped%29.jpg/250px-Fahd_bin_Mahmoud_Sept_2020_%28cropped%29.jpg"
     },
     {
      "cargo": "Ministro de Exteriores",
@@ -4542,7 +4541,7 @@
      "nombre": "Sultan bin Salem al-Habsi",
      "partido": "Sin partido",
      "ideologia": "Tecnócrata",
-     "desde": "2020",
+     "desde": "2020-08-18",
      "wiki": "en:Sultan bin Salem al-Habsi",
      "foto": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Sultan-bin-Salem-Al-Habsi-2-200x273.jpg"
     },
@@ -4551,7 +4550,7 @@
      "nombre": "Salim al-Aufi",
      "partido": "Sin partido",
      "ideologia": "Tecnócrata",
-     "desde": "2022",
+     "desde": "2022-06-16",
      "wiki": "en:Salim Al Aufi",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Salim_bin_Nasser_Al_Aufi%2C_Omani_Minister_for_Energy_and_Minerals_-_2025_%28cropped%29.jpg/250px-Salim_bin_Nasser_Al_Aufi%2C_Omani_Minister_for_Energy_and_Minerals_-_2025_%28cropped%29.jpg"
     }
@@ -4598,7 +4597,7 @@
      "nombre": "Mohamed bin Rashid Al Maktoum",
      "partido": "Casa real (Al Maktoum)",
      "ideologia": "Monarquía absoluta",
-     "desde": "2006",
+     "desde": "2006-01-05",
      "info": "Emir de Dubái.",
      "wiki": "es:Mohammed bin Rashid Al Maktoum",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mohammed_bin_Rashid_Al_Maktoum_%2815-02-2021%29.jpg/250px-Mohammed_bin_Rashid_Al_Maktoum_%2815-02-2021%29.jpg"
@@ -4620,7 +4619,7 @@
      "nombre": "Abdalá bin Zayed Al Nahyan",
      "partido": "Casa real (Al Nahyan)",
      "ideologia": "Monarquía",
-     "desde": "2006",
+     "desde": "2006-02-09",
      "wiki": "es:Abdullah bin Zayed Al Nahayan",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Abdullah_bin_Zayed_Al_Nahyan_in_London_-_2018_%2829653209427%29_%28cropped%29.jpg/250px-Abdullah_bin_Zayed_Al_Nahyan_in_London_-_2018_%2829653209427%29_%28cropped%29.jpg"
     },
@@ -4639,7 +4638,7 @@
      "nombre": "Saif bin Zayed Al Nahyan",
      "partido": "Casa real (Al Nahyan)",
      "ideologia": "Monarquía",
-     "desde": "2004",
+     "desde": "2004-11-01",
      "wiki": "en:Saif bin Zayed Al Nahyan",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Saif_bin_Zayed_Al_Nahyan.jpg/250px-Saif_bin_Zayed_Al_Nahyan.jpg"
     },
@@ -4648,7 +4647,7 @@
      "nombre": "Maktum bin Mohamed Al Maktoum",
      "partido": "Casa real (Al Maktoum)",
      "ideologia": "Monarquía",
-     "desde": "2021-09",
+     "desde": "2021-09-25",
      "wiki": "en:Maktoum bin Mohammed Al Maktoum",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sheikh_Maktoum.jpg/250px-Sheikh_Maktoum.jpg"
     },
@@ -4657,7 +4656,7 @@
      "nombre": "Tahnun bin Zayed Al Nahyan",
      "partido": "Casa real (Al Nahyan)",
      "ideologia": "Monarquía",
-     "desde": "2016",
+     "desde": "2016-02-14",
      "info": "Hermano del presidente; controla grandes fondos soberanos.",
      "wiki": "en:Tahnoun bin Zayed Al Nahyan (national security advisor)",
      "foto": "https://upload.wikimedia.org/wikipedia/commons/5/54/Tahnoun_bin_Zayed_Al_Nahyan_-_2025_%28cropped%29.jpg"
@@ -4667,7 +4666,7 @@
      "nombre": "Sultan al-Jaber",
      "partido": "Sin partido",
      "ideologia": "Tecnócrata",
-     "desde": "2020-07",
+     "desde": "2020-07-05",
      "info": "Consejero delegado de ADNOC.",
      "wiki": "en:Sultan Al Jaber",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sultan_Al_Jaber_-_2023_%28cropped%29.jpg/250px-Sultan_Al_Jaber_-_2023_%28cropped%29.jpg"
@@ -4726,7 +4725,7 @@
      "nombre": "Saud bin Abdulrahmán Al Thani",
      "partido": "Casa real (Al Thani)",
      "ideologia": "Monarquía",
-     "desde": "2024-11",
+     "desde": "2024-11-12",
      "wiki": "en:Saoud bin Abdulrahman Al Thani"
     },
     {
@@ -4734,7 +4733,7 @@
      "nombre": "Jalifa bin Hamad bin Jalifa Al Thani",
      "partido": "Casa real (Al Thani)",
      "ideologia": "Monarquía",
-     "desde": "2023-03",
+     "desde": "2023-03-07",
      "info": "Hermano del emir.",
      "wiki": "en:Khalifa bin Hamad Al Thani (born 1991)",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/%D8%B5%D9%88%D8%B1%D9%87_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9_%D9%84%D9%84%D8%B4%D9%8A%D8%AE_%D8%AE%D9%84%D9%8A%D9%81%D8%A9_%D8%A8%D9%86_%D8%AD%D9%85%D8%AF_%D8%A2%D9%84_%D8%AB%D8%A7%D9%86%D9%8A.jpg/250px-%D8%B5%D9%88%D8%B1%D9%87_%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9_%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9_%D9%84%D9%84%D8%B4%D9%8A%D8%AE_%D8%AE%D9%84%D9%8A%D9%81%D8%A9_%D8%A8%D9%86_%D8%AD%D9%85%D8%AF_%D8%A2%D9%84_%D8%AB%D8%A7%D9%86%D9%8A.jpg"
@@ -4744,7 +4743,7 @@
      "nombre": "Ali bin Ahmed al-Kuwari",
      "partido": "Sin partido",
      "ideologia": "Tecnócrata",
-     "desde": "2021",
+     "desde": "2021-10-19",
      "wiki": "en:Ali bin Ahmed al-Kuwari",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ali_bin_Ahmed_Al_Kuwari.png/250px-Ali_bin_Ahmed_Al_Kuwari.png"
     },
@@ -4753,7 +4752,7 @@
      "nombre": "Saad Sherida al-Kaabi",
      "partido": "Sin partido",
      "ideologia": "Tecnócrata",
-     "desde": "2018",
+     "desde": "2018-11-04",
      "info": "Presidente de QatarEnergy.",
      "wiki": "en:Saad Sherida al-Kaabi",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Saad_Sherida_al-Kaabi.jpg/250px-Saad_Sherida_al-Kaabi.jpg"
@@ -4916,7 +4915,9 @@
      "nombre": "Fahad Yusuf Saud al-Sabah",
      "partido": "Casa real (Al Sabah)",
      "ideologia": "Monarquía",
-     "desde": "2024-05-12"
+     "desde": "2024-05-12",
+     "wiki": "en:Fahad Yusuf Al-Sabah",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2025_Fahad_Yusuf_Al-Sabah_%28cropped%29.jpg/250px-2025_Fahad_Yusuf_Al-Sabah_%28cropped%29.jpg"
     },
     {
      "cargo": "Ministro de Exteriores",
@@ -5176,7 +5177,7 @@
      "nombre": "Imma Tor Faus",
      "partido": "Gobierno de DA",
      "ideologia": "Centroderecha",
-     "desde": "2023-05",
+     "desde": "2023-05-17",
      "info": "Lleva la negociación del acuerdo de asociación con la Unión Europea.",
      "wiki": "en:Imma Tor Faus",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Imma_Tor_Faus_-_Au%C3%9Fenministerin_Beate_Meinl-Reisinger_beim_Festakt_zu_30_Jahren_bilateraler_Beziehung_mit_Andorra_in_Wien_-_2025-11-17_-_MGR1922_%28cropped_2%29.jpg/250px-thumbnail.jpg"
@@ -5186,7 +5187,7 @@
      "nombre": "Conxita Marsol",
      "partido": "Gobierno de DA",
      "ideologia": "Centroderecha",
-     "desde": "2023-05",
+     "desde": "2023-05-17",
      "wiki": "es:Conxita Marsol",
      "foto": "https://upload.wikimedia.org/wikipedia/commons/8/8f/%28Conxita_Marsol%29_Apuesta_de_los_Gobiernos_locales_iberoamericanos_por_la_autonom%C3%ADa%2C_la_participaci%C3%B3n_y_la_educaci%C3%B3n.jpg"
     },
@@ -5195,14 +5196,14 @@
      "nombre": "Ramon Lladós",
      "partido": "Gobierno de DA",
      "ideologia": "Centroderecha",
-     "desde": "2023-05"
+     "desde": "2023-05-17"
     },
     {
      "cargo": "Ministra de Justicia e Interior",
      "nombre": "Ester Molné",
      "partido": "Gobierno de DA",
      "ideologia": "Centroderecha",
-     "desde": "2023-05",
+     "desde": "2023-05-17",
      "wiki": "en:Ester Molné"
     }
    ],
@@ -5871,8 +5872,8 @@
      "ideologia": "Socialdemocracia, centroizquierda",
      "desde": "2020-10-01",
      "info": "Su partido rechazó los recortes en sanidad que precipitaron la crisis.",
-     "wiki": "es:Frank Vandenbroucke",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Franck_VANDENBROUCKE.jpg/250px-Franck_VANDENBROUCKE.jpg"
+     "wiki": "en:Frank Vandenbroucke (politician)",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/EU2024BE_240620_EPSCO_Council_European_Convention_Center_JNZT_0116_%2853803594402%29.jpg/250px-EU2024BE_240620_EPSCO_Council_European_Convention_Center_JNZT_0116_%2853803594402%29.jpg"
     }
    ],
    "fuentes": [
@@ -6578,17 +6579,17 @@
   "regiones": [],
   "gobierno": {
    "sistema": "Monarquía parlamentaria",
-   "resumen": "Gobierno en minoría del Partido Laborista en solitario, encabezado por Jonas Gahr Støre. Revalidó el poder en las elecciones de septiembre de 2025 y en septiembre de 2026 remodeló el gabinete. Próximas elecciones legislativas en 2029.",
+   "resumen": "Gobierno en minoría del Partido Laborista en solitario, encabezado por Jonas Gahr Støre. Revalidó el poder en las elecciones de septiembre de 2025 y en septiembre de 2026 remodeló el gabinete. Haakon VIII es rey desde la muerte de Harald V, el 28 de agosto de 2026. Próximas elecciones legislativas en 2029.",
    "lideres": [
     {
      "cargo": "Rey",
-     "nombre": "Harald V",
+     "nombre": "Haakon VIII",
      "partido": "Casa real",
      "ideologia": "Jefe de Estado sin funciones partidistas",
-     "desde": "1991-01-17",
-     "info": "Su papel es ceremonial.",
-     "wiki": "es:Harald V de Noruega",
-     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kong_Harald_%C3%A5pner_Sametinget_1993_%28cropped%29.jpg/250px-Kong_Harald_%C3%A5pner_Sametinget_1993_%28cropped%29.jpg"
+     "desde": "2026-08-28",
+     "info": "Sucedió a su padre, Harald V, que murió el 28 de agosto de 2026 tras 35 años de reinado. Su papel es ceremonial.",
+     "wiki": "es:Haakon VIII de Noruega",
+     "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/King_Haakon_VIII_arrives_Stortinget_03_%281x3_cropped%29.jpg/250px-King_Haakon_VIII_arrives_Stortinget_03_%281x3_cropped%29.jpg"
     },
     {
      "cargo": "Primer ministro",
@@ -6635,7 +6636,7 @@
      "nombre": "Astri Aas-Hansen",
      "partido": "Partido Laborista",
      "ideologia": "Socialdemocracia",
-     "desde": "2025",
+     "desde": "2025-02-04",
      "wiki": "en:Astri Aas-Hansen",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Visit_of_Astri_Aas-Hansen%2C_Norwegian_Minister_for_Justice_and_Public_Security%2C_to_the_European_Commission_-_2026_%2803%29_%28cropped%29.jpg/250px-Visit_of_Astri_Aas-Hansen%2C_Norwegian_Minister_for_Justice_and_Public_Security%2C_to_the_European_Commission_-_2026_%2803%29_%28cropped%29.jpg"
     }
@@ -7055,7 +7056,7 @@
      "nombre": "Ülle Madise",
      "partido": "Independiente",
      "ideologia": "Sin adscripción partidista",
-     "desde": "2026-10",
+     "desde": "2026-10-12",
      "info": "Era canciller de Justicia (defensora del pueblo). El Riigikogu la eligió el 2-9-2026 en primera vuelta, con 71 votos y como candidata única, para suceder a Alar Karis.",
      "wiki": "es:Ülle Madise",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Visit_of_%C3%9Clle_Madise_to_Latvia%2C_13_October_2026_-_03_%28cropped%29.jpg/250px-Visit_of_%C3%9Clle_Madise_to_Latvia%2C_13_October_2026_-_03_%28cropped%29.jpg"
@@ -7275,7 +7276,7 @@
      "nombre": "Robertas Kaunas",
      "partido": "Partido Socialdemócrata (LSDP)",
      "ideologia": "Socialdemocracia",
-     "desde": "2025-10",
+     "desde": "2025-11-11",
      "wiki": "en:Robertas Kaunas",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Robertas_Kaunas%2C_2025%2C_Minister_of_Ministry_of_National_Defence%2C_Lithuania.png/250px-Robertas_Kaunas%2C_2025%2C_Minister_of_Ministry_of_National_Defence%2C_Lithuania.png"
     },
@@ -7956,7 +7957,7 @@
      "info": "Vicepresidente de VMRO-DPMNE; mantuvo el cargo en la remodelación de 2026."
     },
     {
-     "cargo": "Ministro de Asuntos Exteriores",
+     "cargo": "Ministro de Asuntos Exteriores y Comercio Exterior",
      "nombre": "Timčo Mucunski",
      "partido": "VMRO-DPMNE",
      "ideologia": "Nacionalconservadurismo",
@@ -7969,7 +7970,7 @@
      "nombre": "Vlado Misajlovski",
      "partido": "VMRO-DPMNE",
      "ideologia": "Nacionalconservadurismo",
-     "desde": "2024-06-24",
+     "desde": "2024-06-23",
      "wiki": "en:Vlado Misajlovski",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Vlado_Misajlovski_in_2024_%28cropped%29.jpg/250px-Vlado_Misajlovski_in_2024_%28cropped%29.jpg"
     },
@@ -8148,6 +8149,7 @@
      "partido": "Independiente",
      "ideologia": "Diplomático de carrera",
      "desde": "2024-09-05",
+     "info": "En funciones desde el 17 de julio de 2026; la Rada lo volvió a nombrar el 19 de agosto con 266 votos.",
      "wiki": "es:Andrii Sybiha",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Andrii_Sybiha_in_Kyiv%2C_Ukraine_on_11_September_2024_%28cropped%29.jpg/250px-Andrii_Sybiha_in_Kyiv%2C_Ukraine_on_11_September_2024_%28cropped%29.jpg"
     },
@@ -8156,8 +8158,8 @@
      "nombre": "Yevhén Jmara",
      "partido": "Independiente",
      "ideologia": "Perfil militar y de seguridad",
-     "desde": "2026-07-20",
-     "info": "General y ex jefe interino del Servicio de Seguridad (SBU); ministro interino desde el 20 de julio y confirmado el 19 de agosto de 2026, tras el cese de Fedorov.",
+     "desde": "2026-08-19",
+     "info": "General y ex jefe interino del Servicio de Seguridad (SBU); ministro interino desde el 20 de julio y confirmado el 19 de agosto de 2026, tras el cese de Fedorov. Ministro en funciones desde el 20 de julio de 2026; la Rada lo nombró el 19 de agosto con 312 votos.",
      "wiki": "es:Yevhenii Khmara",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Yevheniy_Khmara_%28cropped_1x1%29.jpg/250px-Yevheniy_Khmara_%28cropped_1x1%29.jpg"
     },
@@ -8176,8 +8178,8 @@
      "nombre": "Serhí Marchenko",
      "partido": "Independiente",
      "ideologia": "Perfil técnico",
-     "desde": "2026-07-17",
-     "info": "Ya fue ministro de Finanzas entre 2020 y 2026; reconfirmado en el Gobierno de Koretski.",
+     "desde": "2020-03-30",
+     "info": "Ya fue ministro de Finanzas entre 2020 y 2026; reconfirmado en el Gobierno de Koretski. Ministro sin interrupción desde 2020; la Rada lo volvió a nombrar el 16 de julio de 2026.",
      "wiki": "en:Serhiy Marchenko",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Serhiy_Marchenko_%28Sergii_Marchenko%29%2C_Ukrainian_Finance_Minister_in_2024_%28cropped%29.jpg/250px-Serhiy_Marchenko_%28Sergii_Marchenko%29%2C_Ukrainian_Finance_Minister_in_2024_%28cropped%29.jpg"
     },
@@ -8427,7 +8429,7 @@
      "nombre": "Antón Siluánov",
      "partido": "Rusia Unida",
      "ideologia": "Ortodoxia fiscal",
-     "desde": "2011-12",
+     "desde": "2011-12-16",
      "info": "Ministro de Finanzas desde 2011; nombrado además viceprimer ministro el 22 de octubre de 2026.",
      "wiki": "es:Anton Siluanov",
      "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Anton_Siluanov_official_portrait.png/250px-Anton_Siluanov_official_portrait.png"

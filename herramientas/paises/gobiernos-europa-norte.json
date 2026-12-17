@@ -58,16 +58,16 @@
  },
  {
   "iso": "no", "nombre": "Noruega", "sistema": "Monarquía parlamentaria",
-  "resumen": "Gobierno en minoría del Partido Laborista en solitario, encabezado por Jonas Gahr Støre. Revalidó el poder en las elecciones de septiembre de 2025 y en septiembre de 2026 remodeló el gabinete. Próximas elecciones legislativas en 2029.",
+  "resumen": "Gobierno en minoría del Partido Laborista en solitario, encabezado por Jonas Gahr Støre. Revalidó el poder en las elecciones de septiembre de 2025 y en septiembre de 2026 remodeló el gabinete. Haakon VIII es rey desde la muerte de Harald V, el 28 de agosto de 2026. Próximas elecciones legislativas en 2029.",
   "lideres": [
-   {"cargo": "Rey", "nombre": "Harald V", "partido": "Casa real", "ideologia": "Jefe de Estado sin funciones partidistas", "desde": "1991-01-17", "wiki": "es:Harald V de Noruega", "info": "Su papel es ceremonial."},
+   {"cargo": "Rey", "nombre": "Haakon VIII", "partido": "Casa real", "ideologia": "Jefe de Estado sin funciones partidistas", "desde": "2026-08-28", "wiki": "es:Haakon VIII de Noruega", "info": "Sucedió a su padre, Harald V, que murió el 28 de agosto de 2026 tras 35 años de reinado. Su papel es ceremonial."},
    {"cargo": "Primer ministro", "nombre": "Jonas Gahr Støre", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2021-10-14", "wiki": "es:Jonas Gahr Støre", "info": "Gobierna en solitario desde que el Partido de Centro salió de la coalición en enero de 2025. Ganó de nuevo las elecciones de 2025."}
   ],
   "ministros": [
    {"cargo": "Ministro de Finanzas", "nombre": "Jens Stoltenberg", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2025-02-04", "wiki": "es:Jens Stoltenberg", "info": "Ex secretario general de la OTAN (2014-2024) y ex primer ministro."},
    {"cargo": "Ministro de Exteriores", "nombre": "Espen Barth Eide", "partido": "Partido Laborista", "ideologia": "Socialdemocracia", "desde": "2023-10-16", "wiki": "en:Espen Barth Eide"},
    {"cargo": "Ministro de Defensa", "nombre": "Tore O. Sandvik", "partido": "Partido Laborista", "ideologia": "Socialdemocracia", "desde": "2025-02-04", "wiki": "en:Tore O. Sandvik"},
-   {"cargo": "Ministra de Justicia y Seguridad Pública", "nombre": "Astri Aas-Hansen", "partido": "Partido Laborista", "ideologia": "Socialdemocracia", "desde": "2025", "wiki": "en:Astri Aas-Hansen"}
+   {"cargo": "Ministra de Justicia y Seguridad Pública", "nombre": "Astri Aas-Hansen", "partido": "Partido Laborista", "ideologia": "Socialdemocracia", "desde": "2025-02-04", "wiki": "en:Astri Aas-Hansen"}
   ],
   "fuentes": [
    {"titulo": "Regjeringen.no: Changes in the Government (11-09-2026)", "url": "https://www.regjeringen.no/en/whats-new/changes-in-the-government/id3172378/"}
@@ -135,7 +135,7 @@
   "iso": "ee", "nombre": "Estonia", "sistema": "República parlamentaria",
   "resumen": "Coalición en minoría del Partido Reformista y Estonia 200, encabezada por Kristen Michal desde julio de 2024. Perdió la mayoría en agosto de 2026 y superó una moción de censura en octubre. Las próximas elecciones legislativas son en marzo de 2027.",
   "lideres": [
-   {"cargo": "Presidenta", "nombre": "Ülle Madise", "partido": "Independiente", "ideologia": "Sin adscripción partidista", "desde": "2026-10", "wiki": "es:Ülle Madise", "info": "Era canciller de Justicia (defensora del pueblo). El Riigikogu la eligió el 2-9-2026 en primera vuelta, con 71 votos y como candidata única, para suceder a Alar Karis."},
+   {"cargo": "Presidenta", "nombre": "Ülle Madise", "partido": "Independiente", "ideologia": "Sin adscripción partidista", "desde": "2026-10-12", "wiki": "es:Ülle Madise", "info": "Era canciller de Justicia (defensora del pueblo). El Riigikogu la eligió el 2-9-2026 en primera vuelta, con 71 votos y como candidata única, para suceder a Alar Karis."},
    {"cargo": "Primer ministro", "nombre": "Kristen Michal", "partido": "Partido Reformista", "ideologia": "Liberalismo, centroderecha", "desde": "2024-07-23", "wiki": "es:Kristen Michal", "info": "Sustituyó a Kaja Kallas. En marzo de 2025 expulsó a los socialdemócratas de la coalición."}
   ],
   "ministros": [
@@ -179,7 +179,7 @@
   "ministros": [
    {"cargo": "Ministro de Exteriores", "nombre": "Kęstutis Budrys", "partido": "Independiente (propuesto por el presidente)", "ideologia": "Sin partido", "desde": "2024-12-12", "wiki": "en:Kęstutis Budrys"},
    {"cargo": "Ministro de Finanzas", "nombre": "Taurimas Valys", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia", "desde": "2026-07-14", "wiki": "en:Taurimas Valys"},
-   {"cargo": "Ministro de Defensa", "nombre": "Robertas Kaunas", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia", "desde": "2025-10", "wiki": "en:Robertas Kaunas"},
+   {"cargo": "Ministro de Defensa", "nombre": "Robertas Kaunas", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia", "desde": "2025-11-11", "wiki": "en:Robertas Kaunas"},
    {"cargo": "Ministro del Interior", "nombre": "Martynas Katelynas", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia", "desde": "2026-07-14", "wiki": "en:Martynas Katelynas"},
    {"cargo": "Ministra de Seguridad Social y Trabajo", "nombre": "Inga Ruginienė", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia, sindicalismo", "desde": "2026-07-14", "wiki": "es:Inga Ruginienė", "info": "Fue primera ministra entre 2025 y 2026. Vuelve a la cartera que ya había ocupado."}
   ],
