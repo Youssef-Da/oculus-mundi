@@ -35,6 +35,8 @@ export const ICONOS: Record<Categoria, Parte[]> = {
     { d: "M3 9.5 H7 L16 4 V20 L7 14.5 H3 Z M7.5 15 L9.5 21 H12 L10.5 15.5", modo: "relleno" },
     { d: "M18.5 8.5 C20.5 10.3 20.5 13.7 18.5 15.5", modo: "linea" },
   ],
+  // Edificio con columnas: una embajada.
+  diplomacia: [{ d: "M12 2 L22 7 V9 H2 V7 Z M4 10 H7 V18 H4 Z M10.5 10 H13.5 V18 H10.5 Z M17 10 H20 V18 H17 Z M2 19 H22 V22 H2 Z", modo: "relleno" }],
   disturbios: [
     { d: "M12.5 1.5 C14 6 19 8.5 19 14.5 A7 7 0 0 1 5 14.5 C5 11 7 9.5 7.5 7 C9.3 8.4 10 10.2 10 11.8 C11.8 9.6 12.8 6 12.5 1.5 Z", modo: "relleno" },
   ],

@@ -1,5 +1,6 @@
 import type { Categoria, Conflicto, Evento } from "../../src/types";
 import { fipsAIso } from "./paises";
+import { clasificar, tieneContexto } from "./clasificar";
 import { dominioEn, esDeportes, tituloDesdeUrl } from "./titulos";
 
 /** Evento suelto de GDELT, antes de agruparlo. */
@@ -15,8 +16,27 @@ export function categoriaDe(codigo: string): Categoria | null {
   if (codigo === "173" || codigo.startsWith("173") || codigo.startsWith("175")) return "detencion";
   if (codigo.startsWith("145")) return "disturbios";
   if (codigo.startsWith("14")) return "protesta";
+  // Diplomacia: reunirse o negociar (036, 04x), cooperación diplomática y acuerdos (05x), ayuda (07x),
+  // alivio de sanciones y treguas (085-087x), ruptura de relaciones, sanciones y expulsiones (161-166x).
+  if (/^(036|04[2-6]|05[1-7]|07[0-5]|08[5-7]|16[1-6])/.test(codigo)) return "diplomacia";
   return null;
 }
+
+/** Fecha que aparece en la ruta de una URL (/2015/02/, /2026-12-17/, /20261217/), o null. */
+export function fechaEnUrl(url: string): Date | null {
+  let ruta: string;
+  try {
+    ruta = new URL(url).pathname;
+  } catch {
+    return null;
+  }
+  const m = ruta.match(/(?:^|[/_-])((?:19|20)\d\d)(?:[/_-]?(0[1-9]|1[0-2]))?(?:[/_-]?(0[1-9]|[12]\d|3[01]))?(?=[/_.-]|$)/);
+  if (!m) return null;
+  return new Date(Date.UTC(+m[1], m[2] ? +m[2] - 1 : 11, m[3] ? +m[3] : m[2] ? 28 : 31));
+}
+
+/** Un artículo más antiguo que esto respecto a cuándo lo procesó GDELT no es un evento de ahora. */
+const ANTIGUEDAD_MAX = 10 * 24 * 3600_000;
 const COLUMNAS = 61;
 
 /** "YYYYMMDDHHMMSS" (UTC) → Date */
@@ -62,13 +82,22 @@ export function parseEventsCsv(text: string, bloqueados: readonly string[] = [])
     if (c[25] !== "1") continue;
     // ActionGeo_Type 1 = solo se sabe el país: GDELT lo pone en su centro, donde no ha pasado nada.
     if (c[51] === "1") continue;
-    const cat = categoriaDe(c[26]);
-    if (!cat) continue;
+    const cruda = categoriaDe(c[26]);
+    if (!cruda) continue;
     if (c[56] === "" || c[57] === "") continue;
     const lat = Number(c[56]);
     const lon = Number(c[57]);
     if (!Number.isFinite(lat) || !Number.isFinite(lon) || !/^\d{14}$/.test(c[59])) continue;
     if ((bloqueados.length && dominioEn(c[60], bloqueados)) || esDeportes(c[60])) continue;
+    // Artículos viejos que GDELT vuelve a leer (una noticia de 2014 no es de hoy): por la fecha del evento
+    // (SQLDATE) y por la fecha de la URL, si la tiene.
+    const añadido = marcaADate(c[59]).getTime();
+    const sql = /^\d{8}$/.test(c[1]) ? Date.UTC(+c[1].slice(0, 4), +c[1].slice(4, 6) - 1, +c[1].slice(6, 8)) : añadido;
+    const enUrl = fechaEnUrl(c[60]);
+    if (añadido - sql > ANTIGUEDAD_MAX || (enUrl && añadido - enUrl.getTime() > ANTIGUEDAD_MAX)) continue;
+    const titulo = tituloDesdeUrl(c[60]);
+    const cat = clasificar(cruda, titulo);
+    if (!cat) continue;
     out.push({
       id: c[0],
       fecha: marcaADate(c[59]).toISOString(),
@@ -78,11 +107,23 @@ export function parseEventsCsv(text: string, bloqueados: readonly string[] = [])
       codigo: c[26],
       pais: fipsAIso(c[53]),
       lugar: c[52],
-      titulo: tituloDesdeUrl(c[60]),
+      titulo,
       url: c[60],
     });
   }
   return out;
+}
+
+/**
+ * Fuera de las guerras (también en los focos de crimen) un hecho violento solo cuenta con contexto político,
+ * armado o de crimen organizado en el titular: si no, es un suceso local (un atraco en Texas, un juicio en
+ * Melbourne, «la policía de Bombay prohíbe los drones»). Dentro de una guerra se aceptan también los eventos
+ * sin titular legible. La diplomacia ya trae su propio vocabulario.
+ */
+function aceptable(cat: Categoria, titulo: string | null, c: Conflicto | undefined): boolean {
+  if (c !== undefined && c.tipo !== "crimen") return true;
+  if (!titulo) return false;
+  return cat === "diplomacia" || tieneContexto(titulo);
 }
 
 const area = (c: Conflicto) => (c.encuadre[2] - c.encuadre[0]) * (c.encuadre[3] - c.encuadre[1]);
@@ -93,6 +134,8 @@ export function agrupar(crudos: EventoCrudo[], conflicts: Conflicto[]): Evento[]
   const urls = new Set<string>();
   const grupos = new Map<string, Evento>();
   for (const e of crudos) {
+    const c = ordenados.find(({ encuadre: [o, s, este, n] }) => e.lon >= o && e.lon <= este && e.lat >= s && e.lat <= n);
+    if (!aceptable(e.cat, e.titulo, c)) continue;
     const id = `${e.lat.toFixed(2)},${e.lon.toFixed(2)},${e.cat},${e.fecha.slice(0, 10).replace(/-/g, "")}`;
     const claveUrl = `${id}|${e.url}`;
     if (urls.has(claveUrl)) continue;
@@ -103,7 +146,6 @@ export function agrupar(crudos: EventoCrudo[], conflicts: Conflicto[]): Evento[]
       if (e.fecha > g.fecha) Object.assign(g, { fecha: e.fecha, url: e.url, titulo: e.titulo ?? g.titulo, codigo: e.codigo });
       continue;
     }
-    const c = ordenados.find(({ encuadre: [o, s, este, n] }) => e.lon >= o && e.lon <= este && e.lat >= s && e.lat <= n);
     grupos.set(id, { ...e, id, n: 1, conflicto: c?.id ?? null });
   }
   return [...grupos.values()];
@@ -126,4 +168,24 @@ export function mergeWindow(prev: Evento[], next: Evento[], now: Date, hours = 7
   return [...porId.values()]
     .filter((e) => Date.parse(e.fecha) >= limite)
     .sort((a, b) => Date.parse(b.fecha) - Date.parse(a.fecha));
+}
+
+/**
+ * Revisa eventos ya publicados con las reglas actuales (los de antes de cambiarlas): fuera los de artículos
+ * viejos, los que el titular no confirma y los sucesos locales sin contexto.
+ */
+export function depurar(evs: Evento[], conflicts: Conflicto[]): Evento[] {
+  const porId = new Map(conflicts.map((c) => [c.id, c]));
+  const out: Evento[] = [];
+  for (const e of evs) {
+    if (typeof e?.cat !== "string") continue;
+    const enUrl = e.url ? fechaEnUrl(e.url) : null;
+    if (enUrl && Date.parse(e.fecha) - enUrl.getTime() > ANTIGUEDAD_MAX) continue;
+    const cat = clasificar(e.cat, e.titulo);
+    if (!cat) continue;
+    const c = e.conflicto ? porId.get(e.conflicto) : undefined;
+    if (!aceptable(cat, e.titulo, c)) continue;
+    out.push(cat === e.cat ? e : { ...e, cat, id: e.id.replace(`,${e.cat},`, `,${cat},`) });
+  }
+  return out;
 }

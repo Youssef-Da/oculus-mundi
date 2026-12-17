@@ -82,7 +82,7 @@
 |---|---|
 | **Botones de conflictos** | Palestina, Líbano, Libia, Yemen, Irak… arriba, con el resto en el desplegable, ordenados por región: el Mediterráneo y Europa primero. |
 | **Ventana de tiempo** | Últimas 24 h, 48 h o 3 días. |
-| **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión y protesta. Cada uno se puede ocultar. |
+| **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión, protesta y diplomacia (embajadas, treguas, negociaciones, sanciones, cumbres, intercambios de prisioneros). Cada uno se puede ocultar. |
 | **Buscador** | Por país, región, conflicto o ciudad con eventos. |
 | **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. En los focos de crimen organizado, cada barrio con el grupo que lo controla o se lo disputa, una cifra reciente y sus fuentes. En Ucrania, además, lo que ha ganado cada bando en los últimos 30 días y los últimos partes del frente, que llevan al lugar del mapa. |
 | **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia (Sudán, el Sahel, Nigeria, RD Congo, Somalia, Myanmar) o América del Norte y el Caribe (Estados Unidos, Canadá, México, Cuba, Haití, República Dominicana, Jamaica, Bahamas, Trinidad y Tobago): el territorio que controla su Gobierno, las zonas ocupadas, disputadas, en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…), los territorios y autonomías (Puerto Rico, la Nación Navajo, Nunavut, las zonas zapatistas…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Quebec, Cabilia, Biafra…). |
@@ -177,7 +177,7 @@ flowchart LR
 Cada hora, un workflow de GitHub Actions:
 
 1. **Descarga** los ficheros de eventos de [GDELT](https://www.gdeltproject.org/) publicados desde la última actualización, y recupera los huecos si GitHub se salta alguna ejecución.
-2. **Filtra** lo que importa: violencia armada, detenciones y represión, protestas y disturbios. Se queda solo con el hecho principal de cada noticia, descarta las de deportes y las de medios bloqueados.
+2. **Filtra** lo que importa: violencia armada, detenciones y represión, protestas, disturbios y diplomacia. Se queda solo con el hecho principal de cada noticia y descarta las de deportes, las de medios bloqueados y los artículos viejos que GDELT vuelve a leer (por la fecha del evento y la de la URL). El titular tiene que confirmar la categoría de GDELT, que se equivoca mucho: si confirma otra, se reclasifica, y si no confirma ninguna, se descarta. Fuera de las guerras, un hecho violento solo cuenta si el titular tiene contexto político, armado o de crimen organizado; así no se cuelan sucesos locales.
 3. **Clasifica** cada evento, le pone la bandera de su país y un titular sacado de la noticia, y agrupa los del mismo lugar y día para que el mapa no se sature.
 4. **Lee las noticias** de los canales RSS de los medios de confianza y las reparte por conflicto con sus términos de búsqueda: el lugar tiene que salir en el titular. Se suman a las ya publicadas y se quedan 7 días.
 5. **Publica** la web en GitHub Pages.

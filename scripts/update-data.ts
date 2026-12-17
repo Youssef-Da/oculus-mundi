@@ -4,7 +4,7 @@ import { pathToFileURL } from "node:url";
 import { strFromU8, unzipSync } from "fflate";
 import type { Conflicto, Evento, Meta, Noticia } from "../src/types";
 import type { EventoCrudo } from "./lib/events";
-import { agrupar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
+import { agrupar, depurar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
 import { httpFetch } from "./lib/http";
 import { type Canal, type Medios, mediosPara } from "./lib/news";
 import { type EntradaDeCanal, leerCanal, noticiasDe } from "./lib/rss";
@@ -124,7 +124,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     errores.push(`eventos: ${mensaje(e)}`);
     nuevos = [];
   }
-  const eventos = mergeWindow(eventosPrevios, nuevos, o.now);
+  const eventos = mergeWindow(depurar(eventosPrevios, conflictos), nuevos, o.now);
   writeFileSync(join(o.outDir, "events.json"), JSON.stringify(eventos));
 
   log(`eventos: ${crudos.length} nuevos en ${nuevos.length} grupos, ${eventos.length} en la ventana de 72 h`);

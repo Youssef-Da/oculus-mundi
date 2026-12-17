@@ -15,7 +15,7 @@ const conflicto: Conflicto = {
 
 function filaCsv(id: string): string {
   const c = new Array(61).fill("");
-  Object.assign(c, { 0: id, 6: "A", 25: "1", 51: "4", 26: "190", 28: "19", 52: "Jartum", 53: "SU", 56: "15.5", 57: "32.5", 59: "20261216130000", 60: `https://e.org/${id}` });
+  Object.assign(c, { 0: id, 6: "A", 25: "1", 51: "4", 26: "190", 28: "19", 52: "Jartum", 53: "SU", 56: "15.5", 57: "32.5", 59: "20261216130000", 60: `https://e.org/${id}/rsf-fighters-clash-with-army-in-khartoum` });
   return c.join("\t");
 }
 const zip = (txt: string) => zipSync({ "x.export.CSV": strToU8(txt) });

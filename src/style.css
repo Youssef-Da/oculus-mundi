@@ -850,6 +850,11 @@ body.acercado .borde-globo {
   font-weight: 700;
 }
 
+.cat-diplomacia .ficha-cat,
+.cat-diplomacia .ficha-item-cat {
+  color: var(--azul-diplomacia, #6fb3ff);
+}
+
 .cat-masacre .ficha-item-cat,
 .cat-aereo .ficha-item-cat,
 .cat-explosion .ficha-item-cat {

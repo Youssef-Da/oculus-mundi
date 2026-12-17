@@ -47,7 +47,7 @@
         "color": "#3d8bfd"
       }
     ],
-    "terminos": "(Ukraine OR Ucrania) (Russia OR Rusia) (front OR attack OR frente OR ataque)",
+    "terminos": "(Ukraine OR Ucrania) (Russia OR Rusia) (front OR attack OR frente OR ataque OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-15",
     "fuentes_zonas": [
       {
@@ -95,7 +95,7 @@
         "color": "#6f9a7a"
       }
     ],
-    "terminos": "(Iran OR Irán) (strike OR missile OR war OR ataque OR misil OR guerra)",
+    "terminos": "(Iran OR Irán) (strike OR missile OR war OR ataque OR misil OR guerra OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -151,7 +151,7 @@
         "color": "#5f8fa6"
       }
     ],
-    "terminos": "(Gaza OR \"West Bank\" OR Cisjordania OR Palestina OR Palestine OR Palestinian OR palestino OR Jenin OR Yenín OR Nablus OR Ramallah OR Ramala) (Israel OR Israeli OR settlers OR colonos OR ocupación OR occupation)",
+    "terminos": "(Gaza OR \"West Bank\" OR Cisjordania OR Palestina OR Palestine OR Palestinian OR palestino OR Jenin OR Yenín OR Nablus OR Ramallah OR Ramala) (Israel OR Israeli OR settlers OR colonos OR ocupación OR occupation OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -222,7 +222,7 @@
         "color": "#9a7bb0"
       }
     ],
-    "terminos": "(Sudan OR Sudán) (RSF OR \"Rapid Support Forces\" OR \"Fuerzas de Apoyo Rápido\" OR Darfur OR Kordofan)",
+    "terminos": "(Sudan OR Sudán) (RSF OR \"Rapid Support Forces\" OR \"Fuerzas de Apoyo Rápido\" OR Darfur OR Kordofan OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -276,7 +276,7 @@
         "color": "#5a9a72"
       }
     ],
-    "terminos": "(Myanmar OR Birmania OR Burma) (junta OR military OR resistance OR \"Arakan Army\")",
+    "terminos": "(Myanmar OR Birmania OR Burma) (junta OR military OR resistance OR \"Arakan Army\" OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -328,7 +328,7 @@
         "color": "#8a6f9e"
       }
     ],
-    "terminos": "(Mali OR Malí OR \"Burkina Faso\" OR Niger) (JNIM OR jihadist OR yihadista OR \"Islamic State\")",
+    "terminos": "(Mali OR Malí OR \"Burkina Faso\" OR Niger) (JNIM OR jihadist OR yihadista OR \"Islamic State\" OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -378,7 +378,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos": "(Congo OR RDC OR DRC) (M23 OR Goma OR Bukavu OR Kivu)",
+    "terminos": "(Congo OR RDC OR DRC) (M23 OR Goma OR Bukavu OR Kivu OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -429,7 +429,7 @@
         "color": "#5f86a8"
       }
     ],
-    "terminos": "Yemen (Houthi OR Houthis OR hutíes OR Saná OR Sanaa OR Aden)",
+    "terminos": "Yemen (Houthi OR Houthis OR hutíes OR Saná OR Sanaa OR Aden OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -484,7 +484,7 @@
         "color": "#b8574d"
       }
     ],
-    "terminos": "(Syria OR Siria) (Suwayda OR Sweida OR clashes OR enfrentamientos OR Israel)",
+    "terminos": "(Syria OR Siria) (Suwayda OR Sweida OR clashes OR enfrentamientos OR Israel OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -537,7 +537,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos": "(Haiti OR Haití) (gang OR gangs OR bandas OR \"Port-au-Prince\" OR \"Puerto Príncipe\")",
+    "terminos": "(Haiti OR Haití) (gang OR gangs OR bandas OR \"Port-au-Prince\" OR \"Puerto Príncipe\" OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -582,7 +582,7 @@
         "color": "#5a9a72"
       }
     ],
-    "terminos": "Somalia (\"al-Shabaab\" OR \"al Shabaab\" OR Shabab OR Mogadishu OR Mogadiscio)",
+    "terminos": "Somalia (\"al-Shabaab\" OR \"al Shabaab\" OR Shabab OR Mogadishu OR Mogadiscio OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -637,7 +637,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos": "Nigeria (ISWAP OR \"Boko Haram\" OR bandits OR bandidos OR Borno OR Zamfara)",
+    "terminos": "Nigeria (ISWAP OR \"Boko Haram\" OR bandits OR bandidos OR Borno OR Zamfara OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -691,7 +691,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos": "(Lebanon OR Líbano) (Israel OR Israeli OR strike OR ataque OR Hezbollah)",
+    "terminos": "(Lebanon OR Líbano) (Israel OR Israeli OR strike OR ataque OR Hezbollah OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -754,7 +754,7 @@
         "color": "#c08a45"
       }
     ],
-    "terminos": "(Libya OR Libia) (Tripoli OR Haftar OR Dbeibah OR clashes OR enfrentamientos OR militia)",
+    "terminos": "(Libya OR Libia) (Tripoli OR Haftar OR Dbeibah OR clashes OR enfrentamientos OR militia OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -809,7 +809,7 @@
         "color": "#8a8f98"
       }
     ],
-    "terminos": "(Iraq OR Irak) (attack OR ataque OR militia OR milicias OR ISIS OR drone)",
+    "terminos": "(Iraq OR Irak) (attack OR ataque OR militia OR milicias OR ISIS OR drone OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
@@ -864,7 +864,7 @@
         "color": "#5a9a72"
       }
     ],
-    "terminos": "(\"Western Sahara\" OR \"Sahara Occidental\" OR Polisario) (Morocco OR Marruecos OR drone OR attack)",
+    "terminos": "(\"Western Sahara\" OR \"Sahara Occidental\" OR Polisario) (Morocco OR Marruecos OR drone OR attack OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados)",
     "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {

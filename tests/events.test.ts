@@ -1,13 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { agrupar, categoriaDe, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "../scripts/lib/events";
+import { agrupar, categoriaDe, exportUrls, fechaEnUrl, ficherosPendientes, mergeWindow, parseEventsCsv } from "../scripts/lib/events";
 import type { Conflicto, Evento } from "../src/types";
 
 function fila(
-  o: { id?: string; codigo?: string; lat?: string; lon?: string; added?: string; url?: string; fips?: string; raiz?: string; tipo?: string } = {},
+  o: { id?: string; codigo?: string; lat?: string; lon?: string; added?: string; url?: string; fips?: string; raiz?: string; tipo?: string; sql?: string } = {},
 ): string {
   const c = new Array(61).fill("");
   const codigo = o.codigo ?? "193";
   c[0] = o.id ?? "1";
+  c[1] = o.sql ?? "20261216";
   c[6] = "SUDAN";
   c[16] = "REBEL";
   c[25] = o.raiz ?? "1";
@@ -81,11 +82,37 @@ describe("categoriaDe", () => {
   });
 });
 
+describe("fechaEnUrl", () => {
+  it("lee fechas de la ruta y no confunde identificadores", () => {
+    expect(fechaEnUrl("https://a.com/2015/02/oruga.html")?.toISOString().slice(0, 10)).toBe("2015-02-28");
+    expect(fechaEnUrl("https://a.com/economy/20261217/bok-uproar")?.toISOString().slice(0, 10)).toBe("2026-12-17");
+    expect(fechaEnUrl("https://a.com/news/2026-12-16/x")?.toISOString().slice(0, 10)).toBe("2026-12-16");
+    expect(fechaEnUrl("https://a.com/article/10973280")).toBeNull();
+    expect(fechaEnUrl("https://a.com/news/2011234567-story")).toBeNull();
+  });
+});
+
 describe("parseEventsCsv", () => {
+  it("descarta artículos viejos por la fecha del evento o de la URL", () => {
+    const texto = [
+      fila({ id: "1" }),
+      fila({ id: "2", sql: "20251216" }),
+      fila({ id: "3", url: "https://e.org/2014/05/rsf-shells-market-in-khartoum" }),
+      fila({ id: "4", url: "https://e.org/2026/12/15/rsf-shells-market-in-khartoum" }),
+    ].join("\n");
+    expect(parseEventsCsv(texto).map((e) => e.id)).toEqual(["1", "4"]);
+  });
+  it("añade la diplomacia con su código CAMEO", () => {
+    expect(categoriaDe("046")).toBe("diplomacia");
+    expect(categoriaDe("0871")).toBe("diplomacia");
+    expect(categoriaDe("163")).toBe("diplomacia");
+    const [e] = parseEventsCsv(fila({ codigo: "057", url: "https://e.org/sudan-and-chad-sign-peace-agreement" }));
+    expect(e.cat).toBe("diplomacia");
+  });
   it("conserva las categorías del radar y descarta el resto", () => {
     const texto = [
       fila({ id: "1" }),
-      fila({ id: "2", codigo: "036" }),
+      fila({ id: "2", codigo: "010" }),
       fila({ id: "3", lat: "" }),
       fila({ id: "4" }).split("\t").slice(0, 40).join("\t"),
       fila({ id: "5", codigo: "173" }),
@@ -109,9 +136,9 @@ describe("parseEventsCsv", () => {
   });
   it("descarta las fuentes bloqueadas, también con subdominio", () => {
     const texto = [
-      fila({ id: "1", url: "https://www.timesofisrael.com/liveblog/x-y-z" }),
-      fila({ id: "2", url: "https://timesofisrael.com/a-b-c" }),
-      fila({ id: "3", url: "https://notimesofisrael.com/a-b-c" }),
+      fila({ id: "1", url: "https://www.timesofisrael.com/liveblog/rsf-fighters-clash-with-army" }),
+      fila({ id: "2", url: "https://timesofisrael.com/rsf-fighters-clash-with-army" }),
+      fila({ id: "3", url: "https://notimesofisrael.com/rsf-fighters-clash-with-army" }),
     ].join("\n");
     expect(parseEventsCsv(texto, ["timesofisrael.com"]).map((e) => e.id)).toEqual(["3"]);
   });
@@ -147,7 +174,7 @@ const crudo = (o: Partial<ReturnType<typeof parseEventsCsv>[number]> = {}) => ({
   codigo: "193",
   pais: "sd",
   lugar: "Khartoum, Sudan",
-  titulo: "Titular",
+  titulo: "Rebel fighters clash with the army",
   url: "https://example.org/a",
   ...o,
 });
@@ -176,6 +203,21 @@ describe("agrupar", () => {
   it("los eventos fuera de todo conflicto se conservan sin conflicto", () => {
     const [e] = agrupar([crudo({ lat: 59.33, lon: 18.06 })], [sudan]);
     expect(e.conflicto).toBeNull();
+  });
+  it("fuera de las zonas vigiladas, ataques y detenciones necesitan contexto político o armado", () => {
+    const fuera = { lat: 29.4, lon: -98.5 };
+    const evs = agrupar(
+      [
+        crudo({ ...fuera, id: "1", cat: "detencion", titulo: "Man arrested for kicking woman", url: "https://a.org/1" }),
+        crudo({ ...fuera, id: "2", cat: "detencion", titulo: "Journalist arrested at protest", url: "https://a.org/2" }),
+        crudo({ ...fuera, id: "3", cat: "combate", titulo: "Troops clash", url: "https://a.org/3" }),
+        crudo({ id: "4", cat: "detencion", titulo: "Man arrested in Khartoum", url: "https://a.org/4" }),
+        crudo({ ...fuera, id: "5", cat: "combate", titulo: null, url: "https://a.org/5" }),
+        crudo({ id: "6", cat: "combate", titulo: null, url: "https://a.org/6" }),
+      ],
+      [sudan],
+    );
+    expect(evs.map((e) => e.url).sort()).toEqual(["https://a.org/2", "https://a.org/3", "https://a.org/4", "https://a.org/6"]);
   });
 });
 
