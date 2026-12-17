@@ -451,5 +451,47 @@
   "iso3": "MEX",
   "nombre": "México",
   "recortar": false
+ },
+ {
+  "iso": "us",
+  "iso3": "USA",
+  "nombre": "Estados Unidos",
+  "recortar": false
+ },
+ {
+  "iso": "ca",
+  "iso3": "CAN",
+  "nombre": "Canadá",
+  "recortar": false
+ },
+ {
+  "iso": "cu",
+  "iso3": "CUB",
+  "nombre": "Cuba",
+  "recortar": false
+ },
+ {
+  "iso": "do",
+  "iso3": "DOM",
+  "nombre": "República Dominicana",
+  "recortar": false
+ },
+ {
+  "iso": "jm",
+  "iso3": "JAM",
+  "nombre": "Jamaica",
+  "recortar": false
+ },
+ {
+  "iso": "bs",
+  "iso3": "BHS",
+  "nombre": "Bahamas",
+  "recortar": false
+ },
+ {
+  "iso": "tt",
+  "iso3": "TTO",
+  "nombre": "Trinidad y Tobago",
+  "recortar": false
  }
 ]

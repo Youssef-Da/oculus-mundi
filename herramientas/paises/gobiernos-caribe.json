@@ -1,0 +1,420 @@
+[
+ {
+  "iso": "cu",
+  "nombre": "Cuba",
+  "sistema": "República socialista de partido único (Partido Comunista de Cuba)",
+  "resumen": "El Partido Comunista es el único legal y la Constitución de 2019 lo define como fuerza dirigente del Estado; Miguel Díaz-Canel concentra la presidencia de la República y la primera secretaría del partido. El país vive en 2026 su peor crisis económica en décadas, con apagones diarios de más de 20 horas, escasez de alimentos y medicinas y emigración masiva, agravada por lo que La Habana llama el «cerco energético» de EE. UU. En diciembre de 2026 Díaz-Canel calificó de «reales y crecientes» las amenazas militares de Washington y anunció un 2027 igual de difícil; la Ley 186, vigente desde noviembre, reduce los organismos centrales del Estado de 27 a 21.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe de Estado) y primer secretario del Partido Comunista",
+    "nombre": "Miguel Díaz-Canel",
+    "partido": "Partido Comunista de Cuba",
+    "ideologia": "Comunismo, marxismo-leninismo",
+    "desde": "2019-10-10",
+    "wiki": "es:Miguel Díaz-Canel",
+    "info": "Jefe de Estado desde abril de 2018 (como presidente del Consejo de Estado) y primer secretario del partido desde el 19 de abril de 2021, cuando sucedió a Raúl Castro."
+   },
+   {
+    "cargo": "Primer ministro (jefe de Gobierno)",
+    "nombre": "Manuel Marrero Cruz",
+    "partido": "Partido Comunista de Cuba",
+    "ideologia": "Comunismo, marxismo-leninismo",
+    "desde": "2019-12-21",
+    "wiki": "es:Manuel Marrero",
+    "info": "Exministro de Turismo; dirige la aplicación del programa de 176 medidas económicas."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Bruno Rodríguez Parrilla",
+    "partido": "Partido Comunista de Cuba",
+    "ideologia": "Comunismo",
+    "desde": "2009-03-02",
+    "wiki": "es:Bruno Rodríguez Parrilla"
+   },
+   {
+    "cargo": "Ministro de las Fuerzas Armadas Revolucionarias",
+    "nombre": "Álvaro López Miera",
+    "partido": "Partido Comunista de Cuba",
+    "ideologia": "Militar (general de cuerpo de ejército)",
+    "desde": "2021-04-15",
+    "wiki": "es:Álvaro López Miera"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Lázaro Alberto Álvarez Casas",
+    "partido": "Partido Comunista de Cuba",
+    "ideologia": "Militar (general de cuerpo de ejército)",
+    "desde": "2020-11",
+    "wiki": "es:Lázaro Alberto Álvarez Casas",
+    "info": "Sancionado por EE. UU. en virtud de la Ley Magnitsky en enero de 2021."
+   },
+   {
+    "cargo": "Ministro de Economía y Planificación",
+    "nombre": "Joaquín Alonso Vázquez",
+    "partido": "Partido Comunista de Cuba",
+    "ideologia": "Comunismo",
+    "desde": "2024-02",
+    "info": "Antes presidente del Banco Central de Cuba."
+   },
+   {
+    "cargo": "Ministro de Finanzas y Precios",
+    "nombre": "Vladimir Regueiro Ale",
+    "partido": "Partido Comunista de Cuba",
+    "ideologia": "Comunismo",
+    "desde": "2023"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Council of Ministers of Cuba",
+    "url": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Cuba"
+   },
+   {
+    "titulo": "Infobae (EFE): Díaz-Canel llama a impulsar la defensa y las reformas, y avisa de un 2027 difícil (13/12/2026)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/13/diaz-canel-llama-a-impulsar-la-defensa-y-las-reformas-y-avisa-de-un-2027-dificil-en-cuba/"
+   },
+   {
+    "titulo": "Diario Libre: Cuba reduce ministerios, descarta privatizaciones (02/11/2026)",
+    "url": "https://www.diariolibre.com/mundo/america-latina/2026/11/02/cuba-reduce-ministerios-descarta-privatizaciones-y-el-dolar-recae/3708402"
+   }
+  ]
+ },
+ {
+  "iso": "do",
+  "nombre": "República Dominicana",
+  "sistema": "República presidencialista",
+  "resumen": "Luis Abinader (PRM) gobierna desde 2020 y fue reelegido en mayo de 2024 con mayoría en ambas cámaras; la Constitución le impide presentarse de nuevo en 2028. La política migratoria y la frontera con Haití dominan la agenda: unos 11.000 militares vigilan la frontera, se amplía el muro y las deportaciones de haitianos superan las decenas de miles al mes. En agosto de 2026 Víctor Bisonó sustituyó como canciller a Roberto Álvarez, que dimitió tras seis años en el cargo.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe de Estado y de Gobierno)",
+    "nombre": "Luis Abinader",
+    "partido": "Partido Revolucionario Moderno (PRM)",
+    "ideologia": "Centro, liberalismo",
+    "desde": "2020-08-16",
+    "wiki": "es:Luis Abinader",
+    "info": "Reelegido en mayo de 2024; su segundo mandato termina en agosto de 2028."
+   },
+   {
+    "cargo": "Vicepresidenta de la República",
+    "nombre": "Raquel Peña",
+    "partido": "Partido Revolucionario Moderno (PRM)",
+    "ideologia": "Centro",
+    "desde": "2020-08-16",
+    "wiki": "es:Raquel Peña"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Víctor Bisonó",
+    "partido": "Partido Revolucionario Moderno (PRM)",
+    "ideologia": "Centro",
+    "desde": "2026-08-16",
+    "wiki": "es:Víctor Bisonó",
+    "info": "Antes ministro de Vivienda; nombrado por el decreto 554-26 tras la dimisión de Roberto Álvarez."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Carlos Antonio Fernández Onofre",
+    "partido": "Sin partido",
+    "ideologia": "Militar (teniente general)",
+    "desde": "2024-08-16",
+    "wiki": "es:Carlos Antonio Fernández Onofre",
+    "info": "Dirige el despliegue de unos 11.000 militares en la frontera con Haití."
+   },
+   {
+    "cargo": "Ministra de Interior y Policía",
+    "nombre": "Faride Raful",
+    "partido": "Partido Revolucionario Moderno (PRM)",
+    "ideologia": "Centro",
+    "desde": "2024-08-16",
+    "wiki": "es:Faride Raful",
+    "info": "Impulsa la reforma de la Policía Nacional."
+   },
+   {
+    "cargo": "Ministro de Hacienda y Economía",
+    "nombre": "Magín Díaz",
+    "partido": "Independiente",
+    "ideologia": "Economista",
+    "desde": "2025-07-15",
+    "info": "Nombrado ministro de Hacienda en julio de 2025; el ministerio se fusionó después con el de Economía."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Presidencia: la vicepresidenta Raquel Peña juramenta a Víctor Bisonó como nuevo ministro de Relaciones Exteriores (agosto de 2026)",
+    "url": "https://presidencia.gob.do/noticias/la-vicepresidenta-raquel-pena-juramenta-victor-bisono-como-nuevo-ministro-de-relaciones"
+   },
+   {
+    "titulo": "Presidencia: Magín J. Díaz es designado ministro de Hacienda (julio de 2025)",
+    "url": "https://presidencia.gob.do/noticias/magin-j-diaz-es-designado-ministro-de-hacienda-inicio-su-carrera-en-el-servicio-publico-en"
+   },
+   {
+    "titulo": "CDN: RD mantiene 11.000 soldados en la frontera con Haití",
+    "url": "https://cdn.com.do/nacionales/rd-mantiene-11000-soldados-en-la-frontera-con-haiti/"
+   }
+  ]
+ },
+ {
+  "iso": "jm",
+  "nombre": "Jamaica",
+  "sistema": "Monarquía parlamentaria (reino de la Commonwealth)",
+  "resumen": "Andrew Holness (JLP) ganó el 3 de septiembre de 2025 un tercer mandato consecutivo, poco antes de que el huracán Melissa devastara el oeste de la isla en octubre de 2025; la reconstrucción marca 2026. El Gobierno presume de una caída histórica de los asesinatos (un 25 % menos en 2026), aunque mantiene las Zonas de Operaciones Especiales. El proyecto de ley presentado en diciembre de 2024 para convertir el país en república y sustituir al rey Carlos III sigue pendiente del referéndum obligatorio.",
+  "lideres": [
+   {
+    "cargo": "Rey de Jamaica (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por el gobernador general."
+   },
+   {
+    "cargo": "Gobernador general",
+    "nombre": "Patrick Allen",
+    "partido": "Sin partido",
+    "ideologia": "Representante del monarca",
+    "desde": "2009-02-26",
+    "wiki": "es:Patrick Allen (político)"
+   },
+   {
+    "cargo": "Primer ministro (jefe de Gobierno) y ministro de Defensa",
+    "nombre": "Andrew Holness",
+    "partido": "Partido Laborista de Jamaica (JLP)",
+    "ideologia": "Centroderecha, conservadurismo",
+    "desde": "2016-03-03",
+    "wiki": "es:Andrew Holness",
+    "info": "Reelegido en las elecciones del 3 de septiembre de 2025; antes fue primer ministro en 2011-2012."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Seguridad Nacional y Paz",
+    "nombre": "Horace Chang",
+    "partido": "Partido Laborista de Jamaica (JLP)",
+    "ideologia": "Centroderecha",
+    "desde": "2018-03",
+    "wiki": "en:Horace Chang"
+   },
+   {
+    "cargo": "Ministra de Asuntos Exteriores y Comercio Exterior",
+    "nombre": "Kamina Johnson Smith",
+    "partido": "Partido Laborista de Jamaica (JLP)",
+    "ideologia": "Centroderecha",
+    "desde": "2016-03",
+    "wiki": "en:Kamina Johnson Smith"
+   },
+   {
+    "cargo": "Ministra de Finanzas y Función Pública",
+    "nombre": "Fayval Williams",
+    "partido": "Partido Laborista de Jamaica (JLP)",
+    "ideologia": "Centroderecha",
+    "desde": "2024-10-30",
+    "wiki": "en:Fayval Williams",
+    "info": "Primera mujer al frente de Finanzas; sustituyó a Nigel Clarke, que se fue al FMI."
+   },
+   {
+    "cargo": "Ministro de Justicia",
+    "nombre": "Delroy Chuck",
+    "partido": "Partido Laborista de Jamaica (JLP)",
+    "ideologia": "Centroderecha",
+    "desde": "2016-03",
+    "wiki": "en:Delroy Chuck"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "JIS: Prime Minister Andrew Holness announces new Cabinet (18/09/2025)",
+    "url": "https://jis.gov.jm/prime-minister-dr-the-most-honourable-andrew-holness-announces-new-cabinet-and-government-senate-appointments/"
+   },
+   {
+    "titulo": "The Gleaner: Murders down 25 per cent, 471 homicides recorded so far (08/12/2026)",
+    "url": "https://jamaica-gleaner.com/article/news/20261208/murders-down-25-cent-471-homicides-recorded-so-far-jcf"
+   },
+   {
+    "titulo": "Wikipedia: Cabinet of Jamaica",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Jamaica"
+   }
+  ]
+ },
+ {
+  "iso": "bs",
+  "nombre": "Bahamas",
+  "sistema": "Monarquía parlamentaria (reino de la Commonwealth)",
+  "resumen": "Philip Davis (PLP) ganó las elecciones anticipadas del 12 de mayo de 2026 con 33 de los 41 escaños y se convirtió en el primer primer ministro desde 1997 en lograr dos mandatos seguidos. Formó uno de los gabinetes más amplios de la historia del país y cedió la cartera de Finanzas a Michael Halkitis. Las prioridades son el coste de la vida, la seguridad marítima y la relación con EE. UU. en migración y narcotráfico.",
+  "lideres": [
+   {
+    "cargo": "Rey de las Bahamas (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por la gobernadora general."
+   },
+   {
+    "cargo": "Gobernadora general",
+    "nombre": "Cynthia Pratt",
+    "partido": "Partido Liberal Progresista (PLP, antes de su nombramiento)",
+    "ideologia": "Representante del monarca",
+    "desde": "2023-09-01",
+    "wiki": "es:Cynthia Pratt"
+   },
+   {
+    "cargo": "Primer ministro (jefe de Gobierno)",
+    "nombre": "Philip Davis",
+    "partido": "Partido Liberal Progresista (PLP)",
+    "ideologia": "Centroizquierda, socialdemocracia",
+    "desde": "2021-09-17",
+    "wiki": "en:Philip Davis (Bahamian politician)",
+    "info": "Reelegido el 12 de mayo de 2026 y juramentado para su segundo mandato el 14 de mayo."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Educación, Ciencia y Tecnología",
+    "nombre": "Chester Cooper",
+    "partido": "Partido Liberal Progresista (PLP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2021-09",
+    "wiki": "en:Chester Cooper",
+    "info": "Viceprimer ministro desde 2021; pasó de Turismo a Educación en mayo de 2026."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Fred Mitchell",
+    "partido": "Partido Liberal Progresista (PLP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-05",
+    "wiki": "en:Fred Mitchell (politician)",
+    "info": "Cuarta vez en el cargo; ya lo ocupaba antes de las elecciones de 2026."
+   },
+   {
+    "cargo": "Ministro de Seguridad Nacional",
+    "nombre": "Myles Laroda",
+    "partido": "Partido Liberal Progresista (PLP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-05",
+    "wiki": "en:Myles Laroda"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Michael Halkitis",
+    "partido": "Partido Liberal Progresista (PLP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-05",
+    "wiki": "en:Michael Halkitis",
+    "info": "Antes ministro de Asuntos Económicos (2021-2026); hasta 2026 Finanzas la llevaba el propio Davis."
+   },
+   {
+    "cargo": "Fiscal general y ministro de Asuntos Jurídicos",
+    "nombre": "Wayne Munroe",
+    "partido": "Partido Liberal Progresista (PLP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-05",
+    "wiki": "en:Wayne Munroe",
+    "info": "Ministro de Seguridad Nacional de 2021 a 2026; no volvió a la Cámara en 2026 y fue nombrado senador."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Philip Davis and Progressive Liberal Party win general election in Bahamas (13/05/2026)",
+    "url": "https://www.aljazeera.com/news/2026/5/13/philip-davis-and-progressive-liberal-party-win-general-election-in-bahamas"
+   },
+   {
+    "titulo": "The Tribune: Cabinet line-up changes and appointments announced (18/05/2026)",
+    "url": "https://www.tribune242.com/news/2026/may/18/cabinet-line-up-changes-and-appointments-announced/"
+   },
+   {
+    "titulo": "Wikipedia: Fred Mitchell (politician)",
+    "url": "https://en.wikipedia.org/wiki/Fred_Mitchell_(politician)"
+   }
+  ]
+ },
+ {
+  "iso": "tt",
+  "nombre": "Trinidad y Tobago",
+  "sistema": "República parlamentaria",
+  "resumen": "Kamla Persad-Bissessar (UNC) volvió al poder tras ganar las elecciones del 28 de abril de 2025 y dividió el antiguo Ministerio de Seguridad Nacional en Defensa y Seguridad Interior. La lucha contra las bandas domina su mandato: el país estuvo en estado de excepción 13 de sus primeros 17 meses, hasta septiembre de 2026, con miles de detenidos. Se ha alineado con EE. UU. en su campaña militar en el Caribe contra Venezuela, a diferencia de la mayoría de la CARICOM. En Tobago, el TPP ganó todos los escaños de la Asamblea en enero de 2026.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República (jefa de Estado)",
+    "nombre": "Christine Kangaloo",
+    "partido": "Sin partido (antes PNM)",
+    "ideologia": "Cargo ceremonial",
+    "desde": "2023-03-20",
+    "wiki": "es:Christine Kangaloo",
+    "info": "Elegida por el Colegio Electoral; primera presidenta de origen indio de América."
+   },
+   {
+    "cargo": "Primera ministra (jefa de Gobierno)",
+    "nombre": "Kamla Persad-Bissessar",
+    "partido": "Congreso Nacional Unido (UNC)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-05-01",
+    "wiki": "es:Kamla Persad-Bissessar",
+    "info": "Ya fue primera ministra en 2010-2015; ganó las elecciones de abril de 2025 al frente de la coalición liderada por el UNC."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y de la CARICOM",
+    "nombre": "Sean Sobers",
+    "partido": "Congreso Nacional Unido (UNC)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-05",
+    "wiki": "en:Sean Sobers"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Wayne Sturge",
+    "partido": "Congreso Nacional Unido (UNC)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-05",
+    "wiki": "en:Wayne Sturge"
+   },
+   {
+    "cargo": "Ministro de Seguridad Interior",
+    "nombre": "Roger Alexander",
+    "partido": "Congreso Nacional Unido (UNC)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-05",
+    "wiki": "en:Roger Alexander",
+    "info": "Exsuperintendente de policía; responsable de la policía y de la inmigración irregular."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Davendranath Tancoo",
+    "partido": "Congreso Nacional Unido (UNC)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-05",
+    "wiki": "en:Davendranath Tancoo",
+    "info": "Presidente del UNC; presentó los presupuestos de 2027 el 12 de octubre de 2026."
+   },
+   {
+    "cargo": "Fiscal general",
+    "nombre": "John Jeremie",
+    "partido": "Congreso Nacional Unido (UNC)",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-05"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Newsday: Trinidad and Tobago's new government (03/05/2025)",
+    "url": "https://newsday.co.tt/2025/05/03/trinidad-and-tobagos-new-government/"
+   },
+   {
+    "titulo": "Al Jazeera: Trinidad and Tobago ends state of emergency amid pushback over mass arrests (17/09/2026)",
+    "url": "https://www.aljazeera.com/news/2026/9/17/trinidad-and-tobago-ends-state-of-emergency-amid-pushback-over-mass-arrests"
+   },
+   {
+    "titulo": "Rio Times: Trinidad and Tobago politics, key players 2026",
+    "url": "https://www.riotimesonline.com/trinidad-and-tobago-politics-key-players-2026/"
+   }
+  ]
+ }
+]

@@ -3,7 +3,7 @@
   "iso": "mx",
   "nombre": "México",
   "sistema": "República federal presidencialista",
-  "resumen": "Claudia Sheinbaum (Morena), primera mujer presidenta, gobierna desde octubre de 2024 con mayoría cualificada en el Congreso, que le ha permitido aprobar reformas como la elección popular de los jueces (celebrada en junio de 2025). La seguridad domina la agenda: la guerra interna del Cártel de Sinaloa, la muerte del líder del CJNG «el Mencho» en febrero de 2026 y el Plan Michoacán. La relación con EE. UU. está marcada por aranceles, la revisión del T-MEC y la presión de Trump, que designó a varios cárteles como organizaciones terroristas y ha amenazado con ataques, rechazados por Sheinbaum. En abril de 2026 Roberto Velasco sustituyó en Exteriores a Juan Ramón de la Fuente, que dimitió por motivos de salud.",
+  "resumen": "Claudia Sheinbaum (Morena), primera mujer presidenta, gobierna desde octubre de 2024 con mayoría cualificada en el Congreso, que le ha permitido aprobar reformas como la elección popular de los jueces (celebrada en junio de 2025). La seguridad domina la agenda: la guerra interna del Cártel de Sinaloa, la muerte del líder del CJNG «el Mencho» en febrero de 2026, el Plan Michoacán y focos en Guanajuato, Zacatecas, Colima, Guerrero y Chiapas. La relación con EE. UU. está marcada por aranceles, la revisión del T-MEC y la presión de Trump, que designó a varios cárteles como organizaciones terroristas y ha amenazado con ataques, rechazados por Sheinbaum. En la primavera de 2026 renovó parte del gabinete (Exteriores, Bienestar, Agricultura, Consejería Jurídica) de cara a las elecciones intermedias de 2027; en noviembre negó rumores de salida de García Harfuch.",
   "lideres": [
    {
     "cargo": "Presidenta de la República (jefa de Estado y de Gobierno)",
@@ -79,6 +79,10 @@
    {
     "titulo": "Al Jazeera: 'Not going to happen': Sheinbaum dismisses Trump threat of Mexico strikes",
     "url": "https://www.aljazeera.com/news/2025/11/18/not-going-to-happen-sheinbaum-dismisses-trump-threat-of-mexico-strikes"
+   },
+   {
+    "titulo": "Expansión: Sheinbaum reconfigura su gabinete con perfiles cercanos (01/05/2026)",
+    "url": "https://politica.expansion.mx/presidencia/2026/05/01/sheinbaum-reconfigura-su-gabinete-con-perfiles-cercanos"
    }
   ]
  },

@@ -20,6 +20,8 @@ def limpiar(g, tolerancia=0.003, minimo_km2=0.5):
     """Simplifica (grados), quita astillas y devuelve Polygon/MultiPolygon válido."""
     g = g.buffer(0).simplify(tolerancia, preserve_topology=True).buffer(0)
     partes = [p for p in getattr(g, 'geoms', [g]) if isinstance(p, Polygon) and km2(p) >= minimo_km2]
+    # Fuera también los huecos menores que el mínimo (los miles de lagos de Canadá).
+    partes = [Polygon(p.exterior, [h for h in p.interiors if km2(Polygon(h)) >= minimo_km2]) for p in partes]
     if not partes:
         return None
     return partes[0] if len(partes) == 1 else MultiPolygon(partes)

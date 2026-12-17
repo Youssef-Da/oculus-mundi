@@ -1,0 +1,195 @@
+[
+ {
+  "iso": "us",
+  "nombre": "Estados Unidos",
+  "sistema": "República federal presidencialista",
+  "resumen": "Donald Trump gobierna desde enero de 2025 en su segundo mandato, con una política de aranceles generalizados, deportaciones masivas y despliegues de la Guardia Nacional y agentes federales en ciudades como Los Ángeles, Washington, Chicago y Minneapolis. En 2026 una operación militar capturó a Nicolás Maduro en Venezuela, EE. UU. combatió contra Irán y mantuvo la presión sobre Dinamarca por Groenlandia. Tras destituir a la secretaria de Seguridad Nacional Kristi Noem (marzo) y a la fiscal general Pam Bondi (abril), los demócratas ganaron ambas cámaras en las elecciones de mitad de mandato del 3 de noviembre de 2026 (unos 260 escaños de 435 en la Cámara y 56 de 100 en el Senado), con efecto el 3 de enero de 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe de Estado y de Gobierno)",
+    "nombre": "Donald Trump",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha, nacionalpopulismo («America First»)",
+    "desde": "2025-01-20",
+    "wiki": "es:Donald Trump",
+    "info": "Segundo mandato, no consecutivo; ya fue presidente de 2017 a 2021. Su mandato termina el 20 de enero de 2029."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "J. D. Vance",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha, nacionalpopulismo",
+    "desde": "2025-01-20",
+    "wiki": "es:J. D. Vance",
+    "info": "Exsenador por Ohio; preside el Senado."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Secretario de Estado",
+    "nombre": "Marco Rubio",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2025-01-21",
+    "wiki": "es:Marco Rubio",
+    "info": "También fue asesor de Seguridad Nacional en funciones desde mayo de 2025."
+   },
+   {
+    "cargo": "Secretario de Defensa (también «de Guerra» por orden ejecutiva de 2025)",
+    "nombre": "Pete Hegseth",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2025-01-25",
+    "wiki": "es:Pete Hegseth",
+    "info": "Una orden ejecutiva de septiembre de 2025 añadió el nombre «Departamento de Guerra», sin cambio legal aprobado por el Congreso."
+   },
+   {
+    "cargo": "Secretario del Tesoro",
+    "nombre": "Scott Bessent",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2025-01-28",
+    "wiki": "es:Scott Bessent"
+   },
+   {
+    "cargo": "Secretario de Seguridad Nacional",
+    "nombre": "Markwayne Mullin",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha, conservadurismo",
+    "desde": "2026-03-24",
+    "wiki": "es:Markwayne Mullin",
+    "info": "Exsenador por Oklahoma y ciudadano de la Nación Cheroqui; sustituyó a Kristi Noem, destituida en marzo de 2026."
+   },
+   {
+    "cargo": "Fiscal general",
+    "nombre": "Todd Blanche",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha",
+    "desde": "2026-08-10",
+    "wiki": "es:Todd Blanche",
+    "info": "Exabogado defensor de Trump; fiscal general en funciones desde la destitución de Pam Bondi el 2 de abril de 2026 y confirmado por el Senado por 50 votos a 49."
+   },
+   {
+    "cargo": "Jefe de Gabinete de la Casa Blanca",
+    "nombre": "Stephen Miller",
+    "partido": "Partido Republicano",
+    "ideologia": "Derecha radical, restriccionismo migratorio",
+    "desde": "2026-11-09",
+    "wiki": "es:Stephen Miller (asesor político)",
+    "info": "Artífice de la política migratoria; sustituyó a Susie Wiles."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Second cabinet of Donald Trump",
+    "url": "https://en.wikipedia.org/wiki/Second_cabinet_of_Donald_Trump"
+   },
+   {
+    "titulo": "Al Jazeera: Trump fires Pam Bondi as US attorney general, elevates Todd Blanche (02/04/2026)",
+    "url": "https://aljazeera.com/news/2026/4/2/trump-says-pam-bondi-out-as-attorney-general"
+   },
+   {
+    "titulo": "Euronews (AP): Todd Blanche sworn in as US attorney general (10/08/2026)",
+    "url": "https://www.euronews.com/2026/08/10/todd-blanche-sworn-in-as-us-attorney-general-after-bruising-confirmation-fight"
+   },
+   {
+    "titulo": "NBC News: Markwayne Mullin sworn in as DHS secretary",
+    "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-markwayne-mullin-dhs-congress-immigration-elections-live-updates-rcna264796"
+   },
+   {
+    "titulo": "Wikipedia: 2026 United States elections",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_elections"
+   }
+  ]
+ },
+ {
+  "iso": "ca",
+  "nombre": "Canadá",
+  "sistema": "Monarquía parlamentaria federal",
+  "resumen": "Mark Carney, exgobernador de los bancos centrales de Canadá e Inglaterra, sustituyó a Justin Trudeau en marzo de 2025 y ganó las elecciones de abril de ese año con un gobierno en minoría. El 13 de abril de 2026, tras el paso de cinco diputados de la oposición a su bancada y la victoria en tres elecciones parciales, los liberales lograron la mayoría absoluta (174 de 343 escaños). La agenda la marcan la guerra comercial y la retórica anexionista de Trump, el aumento del gasto militar y la unidad nacional: Alberta rechazó la secesión en referéndum en octubre de 2026 y el soberanista Partido Quebequés gobierna Quebec desde ese mismo mes.",
+  "lideres": [
+   {
+    "cargo": "Rey de Canadá (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca constitucional",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Comparte la Corona con el Reino Unido y otros reinos de la Mancomunidad; le representa la gobernadora general."
+   },
+   {
+    "cargo": "Gobernadora general (representante del rey)",
+    "nombre": "Louise Arbour",
+    "partido": "Sin partido",
+    "ideologia": "Independiente (jurista)",
+    "desde": "2026-06-08",
+    "wiki": "es:Louise Arbour",
+    "info": "Exjueza del Tribunal Supremo de Canadá, ex fiscal jefa de los tribunales de la ONU para la ex-Yugoslavia y Ruanda y ex alta comisionada de la ONU para los Derechos Humanos; sucedió a Mary Simon."
+   },
+   {
+    "cargo": "Primer ministro (jefe de Gobierno)",
+    "nombre": "Mark Carney",
+    "partido": "Partido Liberal de Canadá",
+    "ideologia": "Centro, liberalismo",
+    "desde": "2025-03-14",
+    "wiki": "es:Mark Carney",
+    "info": "Mayoría absoluta desde abril de 2026; las próximas elecciones no son obligatorias hasta 2029."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores",
+    "nombre": "Anita Anand",
+    "partido": "Partido Liberal de Canadá",
+    "ideologia": "Centro, liberalismo",
+    "desde": "2025-05-13",
+    "wiki": "es:Anita Anand",
+    "info": "Antes ministra de Defensa y de Industria."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "David McGuinty",
+    "partido": "Partido Liberal de Canadá",
+    "ideologia": "Centro, liberalismo",
+    "desde": "2025-05-13",
+    "wiki": "en:David McGuinty"
+   },
+   {
+    "cargo": "Ministro de Finanzas e Ingresos Nacionales",
+    "nombre": "François-Philippe Champagne",
+    "partido": "Partido Liberal de Canadá",
+    "ideologia": "Centro, liberalismo",
+    "desde": "2025-03-14",
+    "wiki": "es:François-Philippe Champagne",
+    "info": "Ministro de Finanzas desde marzo de 2025; suma Ingresos Nacionales desde el 13 de mayo de 2025."
+   },
+   {
+    "cargo": "Ministro de Seguridad Pública",
+    "nombre": "Gary Anandasangaree",
+    "partido": "Partido Liberal de Canadá",
+    "ideologia": "Centro, liberalismo",
+    "desde": "2025-05-13",
+    "wiki": "en:Gary Anandasangaree",
+    "info": "Responsable de fronteras, policía federal y seguridad nacional."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Primer Ministro de Canadá: el gabinete",
+    "url": "https://www.pm.gc.ca/en/cabinet"
+   },
+   {
+    "titulo": "Al Jazeera: Carney vows focus on affordability after winning Canada's special election (14/04/2026)",
+    "url": "https://www.aljazeera.com/news/2026/4/14/carney-vows-focus-on-affordability-after-winning-canadas-special-election"
+   },
+   {
+    "titulo": "Washington Times (AP): Retired Supreme Court justice becomes Canada's governor general (08/06/2026)",
+    "url": "https://www.washingtontimes.com/news/2026/jun/8/retired-supreme-court-justice-becomes-canadas-governor-general/"
+   },
+   {
+    "titulo": "Wikipedia: 30th Canadian Ministry",
+    "url": "https://en.wikipedia.org/wiki/30th_Canadian_Ministry"
+   }
+  ]
+ }
+]

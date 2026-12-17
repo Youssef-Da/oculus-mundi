@@ -98,8 +98,12 @@ function fichaRegion(r: Region, onRegion: (r: Region) => void): HTMLElement {
   cab.append(el("span", "region-tipo", NOMBRE_TIPO.get(r.tipo) ?? r.tipo), el("span", "region-nombre", r.nombre));
   cab.addEventListener("click", () => onRegion(r));
   li.append(cab);
-  const quien = [`Controla: ${r.controla}`, r.reclama ? `Reclama: ${r.reclama}` : "", r.desde ? `Desde ${r.desde}` : ""].filter(Boolean).join(". ");
-  li.append(el("p", "region-quien", quien + "."), el("p", "region-resumen", r.resumen));
+  // Sin punto doble cuando un texto acaba en abreviatura («EE. UU.»).
+  const quien = [`Controla: ${r.controla}`, r.reclama ? `Reclama: ${r.reclama}` : "", r.desde ? `Desde ${r.desde}` : ""]
+    .filter(Boolean)
+    .map((t, i, ts) => (i < ts.length - 1 && !t.endsWith(".") ? `${t}.` : t))
+    .join(" ");
+  li.append(el("p", "region-quien", quien.endsWith(".") ? quien : `${quien}.`), el("p", "region-resumen", r.resumen));
   if (r.fuentes.length) li.append(fuentes(r.fuentes, "Fuentes: "));
   return li;
 }

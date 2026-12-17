@@ -9,7 +9,7 @@
     "controla": "Facciones del Cártel de Sinaloa (Los Chapitos, Los Mayos y otras células), con fuerte despliegue federal",
     "reclama": "Gobierno de México",
     "desde": "2024-09",
-    "resumen": "Tras la captura de Ismael «el Mayo» Zambada en julio de 2024, la guerra entre Los Chapitos y Los Mayos estalló en septiembre de 2024 en Culiacán y su entorno. Según Crisis Group (julio de 2026), el cártel se ha fragmentado en cuatro grandes facciones y más de 20 células; el despliegue federal redujo bloqueos y enfrentamientos visibles en Culiacán, pero la violencia se desplazó a zonas rurales. Se contabilizan unas 2600 víctimas de homicidio entre septiembre de 2024 y marzo de 2026, y en diciembre de 2026 seguían los enfrentamientos.",
+    "resumen": "Tras la captura de Ismael «el Mayo» Zambada en julio de 2024, la guerra entre Los Chapitos y Los Mayos (La Mayiza) estalló en septiembre de 2024 en Culiacán y su entorno. Según Crisis Group (julio de 2026), el cártel se ha fragmentado en cuatro grandes facciones y más de 20 células; la guerra suma más de 3000 homicidios en el estado, la mitad o más en Culiacán. El Gobierno federal afirma que los homicidios bajaron un 52 % entre junio de 2025 (pico de 6,9 al día) y julio de 2026 (3,3 al día), pero la violencia se ha desplazado a zonas rurales y en el segundo aniversario, en septiembre de 2026, seguían los ataques y desapariciones.",
     "geometria": "ADM2: Culiacán; ADM2: Navolato; ADM2: Elota; ADM2: Cosalá; ADM2: Badiraguato",
     "fuentes": [
      {
@@ -17,12 +17,12 @@
       "url": "https://wtop.com/news/2026/07/batalla-por-el-cartel-de-sinaloa-asi-es-la-confrontacion-entre-grupos-que-ha-disparado-la-violencia-en-ese-estado-de-mexico/"
      },
      {
-      "titulo": "La Razón: informe de Crisis Group sobre Sinaloa (08/07/2026)",
-      "url": "https://www.razon.com.mx/mexico/2026/07/08/pese-a-ofensiva-federal-sinaloa-es-firme-epicentro-del-fentanilo/"
+      "titulo": "Expansión: El Gobierno presume caída de homicidios en Sinaloa (11/08/2026)",
+      "url": "https://politica.expansion.mx/presidencia/2026/08/11/gobierno-caida-homicidios-sinaloa-seguridad"
      },
      {
-      "titulo": "Wikipedia: Guerra interna del Cártel de Sinaloa",
-      "url": "https://es.wikipedia.org/wiki/Guerra_interna_del_C%C3%A1rtel_de_Sinaloa"
+      "titulo": "La Razón: informe de Crisis Group sobre Sinaloa (08/07/2026)",
+      "url": "https://www.razon.com.mx/mexico/2026/07/08/pese-a-ofensiva-federal-sinaloa-es-firme-epicentro-del-fentanilo/"
      }
     ]
    },
@@ -71,6 +71,222 @@
      {
       "titulo": "Expansión: Operativo Bastión en Edomex contra la Familia Michoacana (28/03/2025)",
       "url": "https://politica.expansion.mx/estados/2025/03/28/autoridades-lanzan-operativo-bastion-en-edomex-contra-la-familia-michoacana"
+     }
+    ]
+   },
+   {
+    "id": "frontera-tamaulipas",
+    "nombre": "Frontera de Tamaulipas (Nuevo Laredo, Reynosa, Matamoros)",
+    "tipo": "crimen-organizado",
+    "controla": "Cártel del Noreste (Nuevo Laredo) y facciones del Cártel del Golfo: Metros (Reynosa y la Frontera Chica) y Ciclones/Escorpiones (Matamoros); el CJNG intenta entrar",
+    "reclama": "Gobierno de México",
+    "desde": "2010",
+    "resumen": "Desde la ruptura entre el Cártel del Golfo y Los Zetas en 2010, la franja fronteriza de Tamaulipas está repartida entre el Cártel del Noreste, heredero de Los Zetas, en Nuevo Laredo, y facciones rivales del Cártel del Golfo en Reynosa y Matamoros, que controlan aduanas, huachicol (robo de combustible) y paso de migrantes. El CJNG busca implantarse desde 2023, según EE. UU. aliado con parte de los Metros. Tras la muerte de «el Mencho» en febrero de 2026 hubo bloqueos en Reynosa, y la captura de «Metro 9» en abril de 2026 provocó nuevos bloqueos, quemas de vehículos y balaceras; EE. UU. mantiene a Tamaulipas en su nivel máximo de alerta de viaje.",
+    "geometria": "ADM2: Nuevo Laredo; ADM2: Reynosa; ADM2: Río Bravo; ADM2: Matamoros; ADM2: Valle Hermoso; ADM2: Miguel Alemán; ADM2: Camargo; ADM2: Gustavo Díaz Ordaz; menos ADM1: Chihuahua; menos ADM1: Coahuila de Zaragoza",
+    "fuentes": [
+     {
+      "titulo": "Excélsior: Bloqueos, balaceras e incendios tras la caída de «Metro 9» en Reynosa (27/04/2026)",
+      "url": "https://www.excelsior.com.mx/nacional/bloqueos-balaceras-e-incendios-tras-caida-metro-9-lider-cartel-golfo-reynosa"
+     },
+     {
+      "titulo": "Texas Public Radio: De Jalisco a Texas, la muerte de «el Mencho» desencadena violencia en la frontera (27/02/2026)",
+      "url": "https://www.tpr.org/tpr-noticias/2026-02-27/de-jalisco-a-texas-la-muerte-de-el-mencho-desencadena-violencia-en-la-frontera"
+     },
+     {
+      "titulo": "InSight Crime: El CJNG busca desplazar al Cártel del Golfo en Tamaulipas",
+      "url": "https://insightcrime.org/es/noticias/cjng-busca-desplazar-cartel-golfo-tamaulipas-mexico/"
+     }
+    ]
+   },
+   {
+    "id": "zacatecas",
+    "nombre": "Zacatecas: Fresnillo y centro del estado",
+    "tipo": "crimen-organizado",
+    "controla": "Disputada entre el Cártel de Sinaloa (Los Cabrera y La Mayiza, en el centro y norte) y el CJNG (en el sur)",
+    "reclama": "Gobierno de México",
+    "desde": "2020",
+    "resumen": "Zacatecas es un corredor de drogas hacia EE. UU. y su frontera interna entre el Cártel de Sinaloa, dominante en el centro y norte, y el CJNG, en el sur, pasa por Fresnillo. Tras el pico de 2020-2023 (más de 1000 homicidios al año), la violencia cayó con fuerza en 2024-2025, pero repuntó a mediados de 2026: cinco cuerpos colgados de un puente en Pánuco en julio, vídeos del CJNG declarando la guerra a la facción del «Mayito Flaco» y a Los Cabrera en agosto y un coche bomba contra la policía de Ojocaliente el 30 de agosto de 2026.",
+    "geometria": "ADM2: Fresnillo; ADM2: Zacatecas; ADM2: Guadalupe; ADM2: Jerez; ADM2: Pánuco; ADM2: Ojocaliente; menos ADM1: Chihuahua; menos ADM1: Nuevo Leon; menos ADM1: Puebla; menos ADM1: Veracruz de Ignacio de la Llave",
+    "fuentes": [
+     {
+      "titulo": "Expansión: Zacatecas, en disputa entre el CJNG y el Cártel de Sinaloa (02/09/2026)",
+      "url": "https://politica.expansion.mx/estados/2026/09/02/zacatecas-disputa-cjng-cartel-sinaloa"
+     },
+     {
+      "titulo": "Milenio: Radiografía criminal de Zacatecas, mapa y claves de la disputa entre cárteles",
+      "url": "https://www.milenio.com/policia/narcotrafico/violencia-en-zacatecas-mapa-y-claves-disputa-entre-carteles"
+     },
+     {
+      "titulo": "Zeta Tijuana: Zacatecas, entre la extorsión y el narcogobierno (agosto de 2026)",
+      "url": "https://zetatijuana.com/2026/08/zacatecas-entre-la-extorsion-y-el-narcogobierno/"
+     }
+    ]
+   },
+   {
+    "id": "guanajuato-corredor",
+    "nombre": "Corredor industrial de Guanajuato (Celaya, Salamanca, Irapuato)",
+    "tipo": "crimen-organizado",
+    "controla": "Disputado entre el CJNG y el Cártel de Santa Rosa de Lima",
+    "reclama": "Gobierno de México",
+    "desde": "2017",
+    "resumen": "El CJNG y el Cártel de Santa Rosa de Lima, nacido del robo de combustible en torno a la refinería de Salamanca, se disputan desde 2017 el corredor industrial del Bajío, lo que hizo de Guanajuato el estado con más homicidios del país durante años (2539 en 2025). El 25 de enero de 2026 un ataque a un campo de fútbol en Salamanca mató a 11 personas, atribuido a la disputa; en febrero fue detenido un líder del Santa Rosa de Lima señalado por la matanza. El Gobierno federal informa de una fuerte caída de homicidios desde 2025, pero las masacres continúan en Celaya y Salamanca.",
+    "geometria": "ADM2: Celaya; ADM2: Salamanca; ADM2: Irapuato; ADM2: Villagrán; ADM2: Cortazar; ADM2: Santa Cruz de Juventino Rosas; ADM2: Pénjamo; menos ADM1: Tamaulipas",
+    "fuentes": [
+     {
+      "titulo": "Expansión: Guanajuato, tierra de masacres y epicentro de la violencia homicida (28/01/2026)",
+      "url": "https://politica.expansion.mx/estados/2026/01/28/guanajuato-tierra-de-masacres-y-epicentro-de-la-violencia-homicida"
+     },
+     {
+      "titulo": "El Financiero: Detienen a líder del Cártel de Santa Rosa de Lima que ordenó la masacre de Salamanca (19/02/2026)",
+      "url": "https://www.elfinanciero.com.mx/estados/2026/02/19/detienen-a-lider-de-cartel-santa-rosa-de-lima-que-ordeno-masacre-en-salamanca/"
+     },
+     {
+      "titulo": "AP (KSAT): Mexico investigates soccer field attack that killed at least 11 people (26/01/2026)",
+      "url": "https://www.ksat.com/sports/2026/01/26/mexico-investigates-soccer-field-attack-that-killed-at-least-11-people/"
+     }
+    ]
+   },
+   {
+    "id": "sierra-tarahumara",
+    "nombre": "Sierra Tarahumara (Chihuahua, Triángulo Dorado)",
+    "tipo": "crimen-organizado",
+    "controla": "Disputada entre células del Cártel de Sinaloa y La Línea (Cártel de Juárez)",
+    "reclama": "Gobierno de México",
+    "desde": "2015",
+    "resumen": "En la sierra del suroeste de Chihuahua, parte del Triángulo Dorado de cultivo de amapola y marihuana, grupos ligados al Cártel de Sinaloa y al Cártel de Juárez (La Línea) se disputan el territorio, la tala ilegal y la minería, y reclutan a jóvenes por la fuerza. Guadalupe y Calvo es el municipio con más desplazamiento forzado del estado: 1335 de las al menos 4492 personas desplazadas en Chihuahua en 2025; en 2026 hubo nuevas huidas hacia Parral y en julio un ataque con dron y explosivos en Cinco Llagas mató a una mujer. Las comunidades rarámuri y ódami son las más afectadas.",
+    "geometria": "ADM2: Guadalupe y Calvo; ADM2: Guachochi; ADM2: Batopilas; ADM2: Urique; ADM2: Guazapares; ADM2: Uruachi",
+    "fuentes": [
+     {
+      "titulo": "Gobierno de Chihuahua: el gabinete estatal da seguimiento al desplazamiento forzado en Guadalupe y Calvo (julio de 2026)",
+      "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2026-07/Gabinete%20estatal%20da%20seguimiento%20a%20desplazamiento%20forzado%20en%20Guadalupe%20y%20Calvo.pdf"
+     },
+     {
+      "titulo": "Mongabay: Indígenas de la Sierra Tarahumara, desplazados por minería y tala ilegales (febrero de 2026)",
+      "url": "https://es.mongabay.com/2026/02/indigenas-chihuahua-sierra-tarahumara-mexico-mineria-tala-ilegales/"
+     },
+     {
+      "titulo": "Grupo Animal: Reclutamiento forzado de jóvenes en zona disputada por los cárteles de Juárez y Sinaloa (03/09/2025)",
+      "url": "https://grupoanimal.mx/estados/chihuahua-reclutamiento-forzado-jovenes-carteles-juarez-sinaloa"
+     }
+    ]
+   },
+   {
+    "id": "colima-manzanillo",
+    "nombre": "Colima: Manzanillo y Tecomán",
+    "tipo": "crimen-organizado",
+    "controla": "Disputado entre el CJNG y Los Mezcales (Cártel Independiente de Colima), con facciones del Cártel de Sinaloa",
+    "reclama": "Gobierno de México",
+    "desde": "2022",
+    "resumen": "Desde la ruptura de 2022 entre el CJNG y Los Mezcales, Colima tiene la mayor tasa de homicidios por habitante del país (557 carpetas por homicidio doloso en 2025, con unos 700 000 habitantes). La disputa gira en torno al puerto de Manzanillo, entrada de precursores químicos para drogas sintéticas, y al corredor de Tecomán hacia Michoacán. En mayo de 2026 los enfrentamientos y bloqueos obligaron a suspender las clases en cuatro municipios, y en julio las fuerzas federales abatieron en Manzanillo a un jefe de sicarios del CJNG.",
+    "geometria": "ADM2: Manzanillo; ADM2: Tecomán; ADM2: Armería; ADM2: Colima; ADM2: Villa de Álvarez",
+    "fuentes": [
+     {
+      "titulo": "Grupo Animal: Los Mezcales, el CJNG y la disputa por Manzanillo (28/05/2026)",
+      "url": "https://grupoanimal.mx/seguridad/colima-cjng-disputa-manzanillo-violencia"
+     },
+     {
+      "titulo": "Milenio: Operativo en Tecomán desata enfrentamientos y bloqueos",
+      "url": "https://amp.milenio.com/policia/operativo-tecoman-colima-desata-enfrentamientos-bloqueos-esto-sabemos"
+     },
+     {
+      "titulo": "Zeta Tijuana: Fuerzas federales matan a jefe de sicarios del CJNG en Manzanillo (julio de 2026)",
+      "url": "https://zetatijuana.com/2026/07/fuerzas-federales-matan-a-jefe-de-sicarios-del-cjng-en-manzanillo/"
+     }
+    ]
+   },
+   {
+    "id": "guerrero-centro-montana",
+    "nombre": "Centro y Montaña Baja de Guerrero (Chilpancingo, Chilapa)",
+    "tipo": "crimen-organizado",
+    "controla": "Disputada entre Los Ardillos y Los Tlacos",
+    "reclama": "Gobierno de México",
+    "desde": "2022",
+    "resumen": "Los Ardillos, con base en Quechultenango y Chilapa, y Los Tlacos, de la sierra de Heliodoro Castillo, libran desde 2022 una guerra por la capital del estado y la Montaña Baja, con asesinatos de transportistas, extorsión y desplazamiento de comunidades indígenas nahuas. En mayo de 2026 el asedio a comunidades de Chilapa desplazó a más de 90 personas y obligó a desplegar más de 1200 agentes federales y estatales; el secretario de Seguridad, García Harfuch, atribuyó la crisis a ambos grupos. La disputa se relaciona también con el asesinato del alcalde de Chilpancingo en 2024.",
+    "geometria": "ADM2: Chilpancingo de los Bravo; ADM2: Chilapa de Álvarez; ADM2: Zitlala; ADM2: Quechultenango; ADM2: José Joaquín de Herrera; ADM2: General Heliodoro Castillo; ADM2: Leonardo Bravo",
+    "fuentes": [
+     {
+      "titulo": "Expansión: Los Ardillos y Los Tlacos están detrás del conflicto en Chilapa, dice Harfuch (12/05/2026)",
+      "url": "https://politica.expansion.mx/presidencia/2026/05/12/los-ardillos-y-los-tlacos-estan-detras-del-conflicto-en-chilapa-dice-harfuch"
+     },
+     {
+      "titulo": "Expansión: ¿Quiénes son Los Ardillos y Los Tlacos? (17/05/2026)",
+      "url": "https://politica.expansion.mx/mexico/2026/05/17/quienes-son-los-ardillos-los-tlacos-desplazamiento-chilapa"
+     },
+     {
+      "titulo": "La Razón: Autoridades federales retoman el control de Chilapa (12/05/2026)",
+      "url": "https://www.razon.com.mx/mexico/2026/05/12/autoridades-federales-retoman-control-de-chilapa-tras-desplazamientos-en-guerrero/"
+     }
+    ]
+   },
+   {
+    "id": "frontera-chiapas",
+    "nombre": "Frontera y Sierra de Chiapas (Frontera Comalapa, Chicomuselo)",
+    "tipo": "crimen-organizado",
+    "controla": "Disputada entre el CJNG (con el llamado Cártel Chiapas-Guatemala) y el Cártel de Sinaloa",
+    "reclama": "Gobierno de México",
+    "desde": "2021",
+    "resumen": "La franja fronteriza con Guatemala es disputada por el CJNG y el Cártel de Sinaloa por las rutas de drogas, armas y migrantes; en 2023 Frontera Comalapa quedó partida en dos y miles de vecinos huyeron. El gobernador Eduardo Ramírez creó en diciembre de 2024 la Fuerza de Reacción Inmediata Pakal, cuyas operaciones redujeron la presencia visible de los grupos, aunque con denuncias de abusos y un incidente de cruce armado a Guatemala. En 2025 cientos de chiapanecos se refugiaron en Guatemala y en 2026 el desplazamiento seguía sin resolverse en la Sierra.",
+    "geometria": "ADM2: Frontera Comalapa; ADM2: Chicomuselo; ADM2: Amatenango de la Frontera; ADM2: La Trinitaria; ADM2: Bella Vista; ADM2: Siltepec",
+    "fuentes": [
+     {
+      "titulo": "InSight Crime: Chiapas bleeds as CJNG and Sinaloa Cartel fight over Guatemala trafficking routes",
+      "url": "https://insightcrime.org/news/chiapas-bleeds-cjng-sinaloa-cartel-guatemala-trafficking-routes/"
+     },
+     {
+      "titulo": "AP (WTOP): Guatemala grants temporary status to 161 Mexicans fleeing organized crime (agosto de 2025)",
+      "url": "https://wtop.com/world/2025/08/guatemala-grants-temporary-status-to-161-mexicans-fleeing-organized-crime"
+     },
+     {
+      "titulo": "Infobae: Vinculan a proceso a «el Peque», presunto líder ligado al CJNG en Chiapas (04/02/2026)",
+      "url": "https://www.infobae.com/mexico/2026/02/04/vinculan-a-proceso-a-el-peque-presunto-lider-criminal-ligado-al-cjng-en-chiapas/"
+     }
+    ]
+   },
+   {
+    "id": "zapatistas",
+    "nombre": "Territorio zapatista (Chiapas)",
+    "tipo": "autonoma",
+    "controla": "Bases de apoyo del EZLN, organizadas en Gobiernos Autónomos Locales (GAL), en convivencia con comunidades no zapatistas y con presencia del Estado",
+    "reclama": "",
+    "desde": "1994",
+    "resumen": "Tras el levantamiento de 1994, el Ejército Zapatista de Liberación Nacional (EZLN) construyó un autogobierno de hecho, no reconocido legalmente, en comunidades indígenas tseltales, tsotsiles, tojolabales y choles de Los Altos, la Selva Lacandona y el norte de Chiapas, con cinco caracoles desde 2003 y doce desde 2019. En noviembre de 2023 el EZLN disolvió los municipios autónomos (MAREZ) y las Juntas de Buen Gobierno y los sustituyó por miles de Gobiernos Autónomos Locales, uno por comunidad, coordinados en colectivos (CGAZ). El dibujo es aproximado: abarca los municipios de los cinco caracoles originales (La Realidad, Oventik, La Garrucha, Morelia y Roberto Barrios), donde el territorio zapatista es discontinuo y está presionado por la violencia de grupos armados.",
+    "geometria": "ADM2: Ocosingo; ADM2: Las Margaritas; ADM2: Altamirano; ADM2: Larráinzar; ADM2: Palenque",
+    "fuentes": [
+     {
+      "titulo": "El Financiero: El EZLN anuncia cambios en su organización (07/11/2023)",
+      "url": "https://www.elfinanciero.com.mx/nacional/2023/11/07/ezln-anuncia-cambios-en-su-organizacion-enmedio-de-alza-de-violencia-en-chiapas/"
+     },
+     {
+      "titulo": "El Universal: ¿Qué son los GAL, las estructuras que reemplazan a los municipios autónomos del EZLN?",
+      "url": "https://www.eluniversal.com.mx/estados/que-son-los-gal-estructuras-que-remplazaran-a-los-municipios-autonomos-rebeldes-del-ezln/"
+     },
+     {
+      "titulo": "Wikipedia: Ejército Zapatista de Liberación Nacional",
+      "url": "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_Zapatista_de_Liberaci%C3%B3n_Nacional"
+     }
+    ]
+   },
+   {
+    "id": "cheran",
+    "nombre": "Cherán (Michoacán)",
+    "tipo": "autonoma",
+    "controla": "Gobierno comunal purépecha (Concejo Mayor de Gobierno Comunal), elegido por usos y costumbres",
+    "reclama": "",
+    "desde": "2011",
+    "resumen": "En abril de 2011 la comunidad purépecha de Cherán se levantó contra talamontes ligados al crimen organizado, expulsó a partidos y policía municipal y creó su propia ronda comunitaria. Tras una resolución del Tribunal Electoral de noviembre de 2011, se gobierna desde 2012 por usos y costumbres, sin partidos, con un Concejo Mayor elegido en asamblea; el Tribunal Electoral volvió a pronunciarse sobre su gobierno comunal en 2026. Es una autonomía reconocida dentro del Estado mexicano y un referente para otras comunidades indígenas.",
+    "geometria": "ADM2: Cherán",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Cherán",
+      "url": "https://es.wikipedia.org/wiki/Cher%C3%A1n"
+     },
+     {
+      "titulo": "Tribunal Electoral (Sala Toluca): sentencia ST-JDC-12/2026",
+      "url": "https://www.te.gob.mx/media/SentenciasN/pdf/toluca/ST-JDC-0012-2026.pdf"
+     },
+     {
+      "titulo": "Dialnet: Cherán, gobierno por usos y costumbres (artículo académico)",
+      "url": "https://dialnet.unirioja.es/descarga/articulo/8331300.pdf"
      }
     ]
    }

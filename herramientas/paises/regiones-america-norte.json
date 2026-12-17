@@ -1,0 +1,244 @@
+[
+ {
+  "iso": "us",
+  "regiones": [
+   {
+    "id": "puerto-rico",
+    "nombre": "Puerto Rico",
+    "tipo": "autonoma",
+    "controla": "Gobierno de Puerto Rico (Estado Libre Asociado), bajo soberanía de EE. UU.",
+    "reclama": "",
+    "desde": "1952",
+    "resumen": "Territorio no incorporado de EE. UU. con autogobierno interno desde la Constitución de 1952; sus habitantes son ciudadanos estadounidenses, pero no votan en las presidenciales y solo tienen una comisionada residente sin voto en la Cámara. En el plebiscito no vinculante de noviembre de 2024 la estadidad obtuvo cerca del 59 %, la independencia en torno al 30 % y la libre asociación alrededor del 12 %. En octubre de 2026 la gobernadora Jenniffer González (PNP) firmó una resolución conjunta que pide formalmente al Congreso y a la Casa Blanca la admisión como estado 51, pero el Congreso, que decide, no la ha votado. La Junta de Supervisión Fiscal creada por la ley PROMESA (2016) sigue controlando sus finanzas.",
+    "geometria": "NE: país PRI",
+    "fuentes": [
+     {
+      "titulo": "Spectrum News: Government of Puerto Rico petitions Congress, White House for statehood (22/10/2026)",
+      "url": "https://spectrumnews1.com/wi/madison/politics/2026/10/22/government-of-puerto-rico-petitions-congress--white-house-for-statehood"
+     },
+     {
+      "titulo": "El Nuevo Día: Jenniffer González, la estadidad, Medicaid y SNAP serán prioridad ante el próximo Congreso (05/11/2026)",
+      "url": "https://www.elnuevodia.com/corresponsalias/washington-dc/notas/jenniffer-gonzalez-la-estadidad-medicaid-y-snap-seran-prioridad-de-cara-al-proximo-congreso-que-sera-muy-democrata/"
+     },
+     {
+      "titulo": "Wikipedia: Estatus político de Puerto Rico",
+      "url": "https://es.wikipedia.org/wiki/Estatus_pol%C3%ADtico_de_Puerto_Rico"
+     }
+    ]
+   },
+   {
+    "id": "islas-virgenes",
+    "nombre": "Islas Vírgenes de los Estados Unidos",
+    "tipo": "autonoma",
+    "controla": "Gobierno territorial de las Islas Vírgenes, bajo soberanía de EE. UU.",
+    "reclama": "",
+    "desde": "1917",
+    "resumen": "Compradas a Dinamarca en 1917, son un territorio no incorporado y organizado con gobernador y legislatura propios. Sus habitantes son ciudadanos estadounidenses sin voto en las elecciones presidenciales y con una delegada sin voto en la Cámara de Representantes. Nunca han aprobado una constitución propia: varios intentos fracasaron, el último en 2009.",
+    "geometria": "NE: país VIR",
+    "fuentes": [
+     {
+      "titulo": "Departamento del Interior de EE. UU. (Office of Insular Affairs): U.S. Virgin Islands",
+      "url": "https://www.doi.gov/oia/islands/usvi"
+     },
+     {
+      "titulo": "Wikipedia: Islas Vírgenes de los Estados Unidos",
+      "url": "https://es.wikipedia.org/wiki/Islas_V%C3%ADrgenes_de_los_Estados_Unidos"
+     }
+    ]
+   },
+   {
+    "id": "territorios-pacifico",
+    "nombre": "Territorios del Pacífico: Guam, Marianas del Norte y Samoa Americana",
+    "tipo": "autonoma",
+    "controla": "Gobiernos territoriales propios, bajo soberanía de EE. UU.",
+    "reclama": "",
+    "desde": "1898",
+    "resumen": "Guam (anexionada en 1898) y la Mancomunidad de las Islas Marianas del Norte (unida a EE. UU. por un pacto de 1976) eligen gobernador y legislatura y sus habitantes son ciudadanos estadounidenses; Samoa Americana, con constitución propia y un sistema de tierras comunales y jefes tradicionales (matai), es el único territorio cuyos nacidos son «nacionales» y no ciudadanos de EE. UU. Ninguno vota en las presidenciales y cada uno tiene un delegado sin voto en la Cámara. Guam y las Marianas son piezas clave del despliegue militar estadounidense en el Pacífico, y en Guam el pueblo chamorro mantiene la reivindicación de un referéndum de autodeterminación, frenado por los tribunales en 2019.",
+    "geometria": "NE: país GUM; NE: país MNP; NE: país ASM",
+    "fuentes": [
+     {
+      "titulo": "Departamento del Interior de EE. UU. (Office of Insular Affairs): islas y territorios",
+      "url": "https://www.doi.gov/oia/islands"
+     },
+     {
+      "titulo": "Wikipedia: Samoa Americana",
+      "url": "https://es.wikipedia.org/wiki/Samoa_Americana"
+     },
+     {
+      "titulo": "Wikipedia: Guam",
+      "url": "https://es.wikipedia.org/wiki/Guam"
+     }
+    ]
+   },
+   {
+    "id": "guantanamo",
+    "nombre": "Base naval de la bahía de Guantánamo (Cuba)",
+    "tipo": "ocupa",
+    "controla": "Estados Unidos (Armada)",
+    "reclama": "Cuba",
+    "desde": "1903",
+    "resumen": "EE. UU. ocupa unos 117 km² del sureste de Cuba en virtud de un arriendo de 1903, que el tratado de 1934 hizo indefinido salvo acuerdo de ambas partes. Desde 1959 Cuba exige su devolución, considera el arriendo nulo y no cobra los cheques anuales; EE. UU. la mantiene contra esa reclamación. En 2026 la prisión militar abierta en 2002 seguía con 15 presos, varios nunca acusados y el juicio del 11-S aún pendiente, y desde 2025 la base alberga también a migrantes detenidos por el ICE, práctica impugnada en los tribunales.",
+    "geometria": "NE: país USG",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Base Naval de la Bahía de Guantánamo",
+      "url": "https://es.wikipedia.org/wiki/Base_Naval_de_la_Bah%C3%ADa_de_Guant%C3%A1namo"
+     },
+     {
+      "titulo": "Global Detention Project: Guantánamo Migrant Operations Center",
+      "url": "https://www.globaldetentionproject.org/countries/americas/united-states/detention-centres/924/guantanamo-migrant-operations-center"
+     },
+     {
+      "titulo": "The Star (AFP): Guantanamo enters its 25th year (29/01/2026)",
+      "url": "https://www.thestar.com.my/news/focus/2026/01/29/guantanamo-enters-its-25th-year"
+     }
+    ]
+   },
+   {
+    "id": "navassa",
+    "nombre": "Isla de Navaza",
+    "tipo": "disputada",
+    "controla": "Estados Unidos (deshabitada, refugio de fauna)",
+    "reclama": "Haití",
+    "desde": "1857",
+    "resumen": "Pequeña isla deshabitada del Caribe, entre Haití y Jamaica, reclamada por EE. UU. desde 1857 en virtud de la Ley de Islas Guaneras. Haití la reivindica en sus constituciones desde 1801. EE. UU. la administra como territorio no incorporado, gestionado por el Servicio de Pesca y Vida Silvestre.",
+    "geometria": "NE: Navassa I.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla de Navaza",
+      "url": "https://es.wikipedia.org/wiki/Isla_de_Navaza"
+     },
+     {
+      "titulo": "U.S. Fish and Wildlife Service: Navassa Island National Wildlife Refuge",
+      "url": "https://www.fws.gov/refuge/navassa-island"
+     }
+    ]
+   },
+   {
+    "id": "nacion-navajo",
+    "nombre": "Nación Navajo (Diné Bikéyah)",
+    "tipo": "autonoma",
+    "controla": "Gobierno de la Nación Navajo (presidencia, Consejo de 24 miembros y tribunales propios)",
+    "reclama": "",
+    "desde": "1868",
+    "resumen": "La mayor reserva indígena de EE. UU., unos 71 000 km² entre Arizona, Nuevo México y Utah, reconocida por el tratado de 1868 con el pueblo diné; la reserva hopi queda en su interior. Es una nación soberana dependiente con gobierno, policía y tribunales propios, bajo la autoridad federal y con competencias limitadas sobre no indígenas. En las elecciones del 3 de noviembre de 2026 Crystalyne Curley quedó como presidenta electa, la primera mujer, tras un recuento que en diciembre confirmó su ventaja; su rival impugna el resultado y el traspaso está previsto para enero de 2027.",
+    "geometria": "osm: Navajo Nation Reservation",
+    "fuentes": [
+     {
+      "titulo": "KJZZ: 5-day recount widens margin of victory for Navajo President-elect Crystalyne Curley (05/12/2026)",
+      "url": "https://www.kjzz.org/text/indigenous-affairs/2026-12-05/5-day-recount-widens-margin-of-victory-for-navajo-president-elect-crystalyne-curley"
+     },
+     {
+      "titulo": "Gobierno de la Nación Navajo",
+      "url": "https://www.navajo-nsn.gov/"
+     },
+     {
+      "titulo": "Wikipedia: Nación Navajo",
+      "url": "https://es.wikipedia.org/wiki/Naci%C3%B3n_Navajo"
+     },
+     {
+      "titulo": "OpenStreetMap: límite de la Nación Navajo (Naabeehó Bináhásdzo)",
+      "url": "https://www.openstreetmap.org/search?query=Navajo%20Nation"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ca",
+  "regiones": [
+   {
+    "id": "quebec",
+    "nombre": "Quebec",
+    "tipo": "independentista",
+    "controla": "Gobierno de Quebec (Partido Quebequés, en minoría)",
+    "reclama": "",
+    "desde": "1968",
+    "resumen": "Provincia francófona con amplias competencias propias; los referéndums de independencia de 1980 y 1995 fracasaron, el segundo con el 49,4 % a favor. El soberanista Partido Quebequés ganó las elecciones del 5 de octubre de 2026 con unos 60 de 127 escaños, a pocos de la mayoría, y Paul St-Pierre Plamondon es primer ministro desde el 21 de octubre. Promete un tercer referéndum en este mandato, pero no antes del fin de la presidencia de Trump el 20 de enero de 2029.",
+    "geometria": "ADM1: Quebec",
+    "fuentes": [
+     {
+      "titulo": "Global News: Nuevo gabinete de Quebec del PQ (21/10/2026)",
+      "url": "https://globalnews.ca/news/12112237/new-quebec-cabinet-pq-plamondon/"
+     },
+     {
+      "titulo": "Wikipedia: 2026 Quebec general election",
+      "url": "https://en.wikipedia.org/wiki/2026_Quebec_general_election"
+     },
+     {
+      "titulo": "CTV News: Quebec premier-designate Paul St-Pierre Plamondon to be sworn in",
+      "url": "https://www.ctvnews.ca/montreal/article/quebec-premier-designate-paul-st-pierre-plamondon-to-be-sworn-in-and-unveil-cabinet/"
+     }
+    ]
+   },
+   {
+    "id": "alberta",
+    "nombre": "Alberta",
+    "tipo": "independentista",
+    "controla": "Gobierno de Alberta (Partido Conservador Unido)",
+    "reclama": "",
+    "desde": "2025",
+    "resumen": "Tras la victoria liberal de 2025 creció un movimiento separatista, impulsado por el agravio económico con Ottawa y las simpatías de parte de él por EE. UU. En el referéndum del 19 de octubre de 2026, convocado tras una petición ciudadana y una batalla judicial sobre la pregunta, cerca del 75 % votó por seguir en Canadá frente al 25 % que apoyaba iniciar un proceso de separación.",
+    "geometria": "ADM1: Alberta",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Alberta voters reject separation from Canada, early results show (20/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/20/alberta-voters-reject-separation-from-canada-early-results-show"
+     },
+     {
+      "titulo": "PBS News: Alberta voters reject independence from Canada in victory for Carney",
+      "url": "https://www.pbs.org/newshour/world/alberta-voters-reject-independence-from-canada-in-victory-for-carney"
+     },
+     {
+      "titulo": "Wikipedia: 2026 Alberta independence referendum",
+      "url": "https://en.wikipedia.org/wiki/2026_Alberta_independence_referendum"
+     }
+    ]
+   },
+   {
+    "id": "nunavut",
+    "nombre": "Nunavut",
+    "tipo": "autonoma",
+    "controla": "Gobierno de Nunavut (gobierno público de mayoría inuit)",
+    "reclama": "",
+    "desde": "1999-04-01",
+    "resumen": "Territorio creado en 1999 a raíz del Acuerdo de Reivindicación Territorial de Nunavut de 1993, el mayor acuerdo de tierras indígenas de Canadá; unos 85 % de sus habitantes son inuit y la asamblea funciona por consenso, sin partidos. El acuerdo de transferencia firmado en 2024 le dará el control de las tierras, aguas y recursos de la Corona el 1 de abril de 2027; el primer ministro John Main tramita en 2026 las leyes necesarias.",
+    "geometria": "ADM1: Nunavut",
+    "fuentes": [
+     {
+      "titulo": "Radio Canada International: Nunavut has 1 year left before devolution comes into effect (01/04/2026)",
+      "url": "https://www.rcinet.ca/eye-on-the-arctic/2026/04/01/nunavut-has-1-year-left-before-devolution-comes-into-effect-is-the-territory-ready"
+     },
+     {
+      "titulo": "Gobierno de Canadá (CIRNAC): Nunavut devolution",
+      "url": "https://www.rcaanc-cirnac.gc.ca/eng/1352471770723"
+     },
+     {
+      "titulo": "Wikipedia: Nunavut",
+      "url": "https://es.wikipedia.org/wiki/Nunavut"
+     }
+    ]
+   },
+   {
+    "id": "machias-seal",
+    "nombre": "Isla Machias Seal y North Rock",
+    "tipo": "disputada",
+    "controla": "Canadá (faro con fareros)",
+    "reclama": "Estados Unidos",
+    "desde": "1832",
+    "resumen": "Islote del golfo de Maine, entre Nuevo Brunswick y Maine, con un faro canadiense habitado desde 1832; EE. UU. lo reclama desde el tratado de 1783. La disputa afecta sobre todo a la «zona gris» de aguas de pesca de langosta a su alrededor, explotadas por pescadores de ambos países. Es la única frontera terrestre en litigio entre los dos países.",
+    "geometria": "punto: 44.502,-67.101,5",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla Machias Seal",
+      "url": "https://es.wikipedia.org/wiki/Isla_Machias_Seal"
+     },
+     {
+      "titulo": "Wikipedia: Machias Seal Island",
+      "url": "https://en.wikipedia.org/wiki/Machias_Seal_Island"
+     }
+    ]
+   }
+  ]
+ }
+]
