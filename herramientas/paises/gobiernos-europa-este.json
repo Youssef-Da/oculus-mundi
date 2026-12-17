@@ -1,0 +1,835 @@
+[
+ {
+  "iso": "pl",
+  "nombre": "Polonia",
+  "sistema": "República parlamentaria",
+  "resumen": "Donald Tusk encabeza desde diciembre de 2023 un Gobierno de coalición proeuropeo (Coalición Cívica, PSL, Polonia 2050, la Izquierda y Centro) que convive con un presidente conservador, Karol Nawrocki, con capacidad de veto. El 17 de noviembre de 2026 el Sejm rechazó una moción de censura constructiva de la oposición. Las próximas elecciones legislativas están previstas para otoño de 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Karol Nawrocki",
+    "partido": "Independiente (apoyado por PiS)",
+    "ideologia": "Nacionalconservadurismo, derecha",
+    "desde": "2025-08-06",
+    "wiki": "es:Karol Nawrocki",
+    "info": "Historiador y exdirector del Instituto de la Memoria Nacional; ganó la segunda vuelta de 2025 a Rafał Trzaskowski y ha vetado varias leyes del Gobierno."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Donald Tusk",
+    "partido": "Coalición Cívica (KO)",
+    "ideologia": "Liberalismo, centroderecha proeuropeo",
+    "desde": "2023-12-13",
+    "wiki": "es:Donald Tusk",
+    "info": "Ya fue primer ministro entre 2007 y 2014 y presidente del Consejo Europeo (2014-2019). Volvió al poder tras las elecciones de 2023, que pusieron fin a ocho años de gobiernos de PiS."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Asuntos Exteriores",
+    "nombre": "Radosław Sikorski",
+    "partido": "Coalición Cívica (KO)",
+    "ideologia": "Liberalismo conservador, atlantismo",
+    "desde": "2023-12-13",
+    "wiki": "es:Radosław Sikorski",
+    "info": "Asumió además la vicepresidencia del Gobierno el 24 de julio de 2025."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Defensa Nacional",
+    "nombre": "Władysław Kosiniak-Kamysz",
+    "partido": "PSL",
+    "ideologia": "Agrarismo, democracia cristiana",
+    "desde": "2023-12-13",
+    "wiki": "es:Władysław Kosiniak-Kamysz",
+    "info": "Líder del Partido Popular Polaco; dirige el fuerte rearme de Polonia."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Finanzas y Economía",
+    "nombre": "Andrzej Domański",
+    "partido": "Coalición Cívica (KO)",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2023-12-13",
+    "wiki": "en:Andrzej Domański",
+    "info": "Ministro de Finanzas desde 2023 (Finanzas y Economía desde julio de 2025); nombrado viceprimer ministro el 20 de noviembre de 2026."
+   },
+   {
+    "cargo": "Ministro del Interior y de la Administración",
+    "nombre": "Marcin Kierwiński",
+    "partido": "Coalición Cívica (KO)",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2025-07-24",
+    "wiki": "es:Marcin Kierwiński",
+    "info": "Ya ocupó el cargo entre diciembre de 2023 y mayo de 2024."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Asuntos Digitales",
+    "nombre": "Krzysztof Gawkowski",
+    "partido": "Nueva Izquierda",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2023-12-13",
+    "wiki": "es:Krzysztof Gawkowski"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Third Tusk cabinet (composición y moción de censura de nov. 2026)",
+    "url": "https://en.wikipedia.org/wiki/Third_Tusk_cabinet"
+   },
+   {
+    "titulo": "Gobierno de Polonia: cambios en el Gobierno",
+    "url": "https://www.gov.pl/web/primeminister/changes-in-the-government"
+   },
+   {
+    "titulo": "Euronews: dimite la ministra de Fondos (23-oct-2026)",
+    "url": "https://es.euronews.com/2026/10/23/ministra-fondos-polonia-dimite-tras-chocar-con-coalicion-por-los-mandatos-alcaldes"
+   }
+  ]
+ },
+ {
+  "iso": "cz",
+  "nombre": "Chequia",
+  "sistema": "República parlamentaria",
+  "resumen": "Andrej Babiš (ANO) gobierna desde diciembre de 2025 con una coalición de mayoría con la ultraderechista SPD y los Motoristas (AUTO), tras ganar las elecciones de octubre de 2025. El Gobierno ha superado mociones de censura en enero, febrero y octubre de 2026. Las próximas legislativas tocan en 2029.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Petr Pavel",
+    "partido": "Independiente",
+    "ideologia": "Liberalismo, proeuropeo y atlantista",
+    "desde": "2023-03-09",
+    "wiki": "es:Petr Pavel",
+    "info": "General retirado y expresidente del Comité Militar de la OTAN; ha chocado con el Gobierno por nombramientos ministeriales."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Andrej Babiš",
+    "partido": "ANO 2011",
+    "ideologia": "Populismo de derecha, euroescepticismo",
+    "desde": "2025-12-09",
+    "wiki": "es:Andrej Babiš",
+    "info": "Empresario multimillonario (Agrofert) y primer ministro entre 2017 y 2021; su conflicto de intereses y un caso de fraude con fondos europeos han marcado su regreso."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro primero y ministro de Industria y Comercio",
+    "nombre": "Karel Havlíček",
+    "partido": "ANO 2011",
+    "ideologia": "Populismo de derecha",
+    "desde": "2025-12-15",
+    "wiki": "en:Karel Havlíček (politician)"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Asuntos Exteriores",
+    "nombre": "Petr Macinka",
+    "partido": "Motoristas por sí mismos (AUTO)",
+    "ideologia": "Nacionalconservadurismo, euroescepticismo",
+    "desde": "2025-12-15",
+    "wiki": "en:Petr Macinka",
+    "info": "Líder de AUTO; en 2026 se le acusó de presionar al presidente para nombrar a Filip Turek ministro, lo que provocó una moción de censura."
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Defensa",
+    "nombre": "Jaromír Zůna",
+    "partido": "Independiente (propuesto por la SPD)",
+    "ideologia": "Perfil técnico (general retirado)",
+    "desde": "2025-12-15",
+    "wiki": "en:Jaromír Zůna"
+   },
+   {
+    "cargo": "Viceprimera ministra y ministra de Finanzas",
+    "nombre": "Alena Schillerová",
+    "partido": "ANO 2011",
+    "ideologia": "Populismo de derecha",
+    "desde": "2025-12-15",
+    "wiki": "en:Alena Schillerová",
+    "info": "Ya fue ministra de Finanzas entre 2017 y 2021."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Lubomír Metnar",
+    "partido": "ANO 2011",
+    "ideologia": "Populismo de derecha",
+    "desde": "2025-12-15",
+    "wiki": "en:Lubomír Metnar"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Third cabinet of Andrej Babiš",
+    "url": "https://en.wikipedia.org/wiki/Third_cabinet_of_Andrej_Babi%C5%A1"
+   },
+   {
+    "titulo": "Gobierno checo (vlada.gov.cz)",
+    "url": "https://vlada.gov.cz/en/vlada/"
+   },
+   {
+    "titulo": "PISM Bulletin, 16-ene-2026",
+    "url": "https://pism.pl/webroot/upload/files/PISM%20Bulletin%20no%201%20(2633)%2016%20January%202026.pdf"
+   }
+  ]
+ },
+ {
+  "iso": "sk",
+  "nombre": "Eslovaquia",
+  "sistema": "República parlamentaria",
+  "resumen": "Robert Fico (Smer-SD) gobierna desde octubre de 2023 con Hlas-SD y el Partido Nacional Eslovaco (SNS). Desde noviembre de 2026 la coalición está en minoría en el Parlamento, después de que el SNS se aliara con la oposición para destituir a su propio ministro de Medio Ambiente y se rompiera con pequeños grupos elegidos en sus listas. Las próximas elecciones están previstas para 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Peter Pellegrini",
+    "partido": "Independiente (fundador de Hlas-SD)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-06-15",
+    "wiki": "es:Peter Pellegrini",
+    "info": "Exprimer ministro y aliado de Fico; ganó las presidenciales de 2024."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Robert Fico",
+    "partido": "Smer-SD",
+    "ideologia": "Populismo de izquierda nacionalista, euroescepticismo",
+    "desde": "2023-10-25",
+    "wiki": "es:Robert Fico",
+    "info": "Cuarto mandato como primer ministro (antes 2006-2010 y 2012-2018). Sobrevivió a un intento de asesinato en mayo de 2024; cortó la ayuda militar estatal a Ucrania y en 2025 fue el único líder de la UE en el desfile del Día de la Victoria en Moscú."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Defensa",
+    "nombre": "Robert Kaliňák",
+    "partido": "Smer-SD",
+    "ideologia": "Populismo de izquierda nacionalista",
+    "desde": "2023-10-25",
+    "wiki": "en:Robert Kaliňák",
+    "info": "Mano derecha de Fico; fue ministro del Interior en gobiernos anteriores."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Europeos",
+    "nombre": "Juraj Blanár",
+    "partido": "Smer-SD",
+    "ideologia": "Populismo de izquierda nacionalista",
+    "desde": "2023-10-25",
+    "wiki": "en:Juraj Blanár"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Matúš Šutaj Eštok",
+    "partido": "Hlas-SD",
+    "ideologia": "Socialdemocracia",
+    "desde": "2023-10-25",
+    "wiki": "en:Matúš Šutaj Eštok"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Ladislav Kamenický",
+    "partido": "Smer-SD",
+    "ideologia": "Socialdemocracia",
+    "desde": "2023-10-25",
+    "wiki": "en:Ladislav Kamenický"
+   },
+   {
+    "cargo": "Viceprimera ministra y ministra de Economía",
+    "nombre": "Denisa Saková",
+    "partido": "Hlas-SD",
+    "ideologia": "Socialdemocracia",
+    "desde": "2023-10-25",
+    "wiki": "en:Denisa Saková"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Fico's Fourth Cabinet",
+    "url": "https://en.wikipedia.org/wiki/Fico%27s_Fourth_Cabinet"
+   },
+   {
+    "titulo": "TASR: Fico sobre el conflicto entre el SNS y Taraba (25-may-2026)",
+    "url": "https://www.tasr.sk/tasr-clanok/TASR:2026052500000405"
+   },
+   {
+    "titulo": "OSW: la política del cuarto Gobierno de Fico (27-may-2026)",
+    "url": "https://www.osw.waw.pl/pl/publikacje/komentarze-osw/2026-05-27/szybciej-nizej-mocniej-polityka-czwartego-rzadu-ficy-na"
+   }
+  ]
+ },
+ {
+  "iso": "hu",
+  "nombre": "Hungría",
+  "sistema": "República parlamentaria",
+  "resumen": "Péter Magyar (Tisza) gobierna desde mayo de 2026 con mayoría de dos tercios tras derrotar a Viktor Orbán en las elecciones del 12 de abril de 2026, poniendo fin a 16 años de gobiernos de Fidesz. Una reforma constitucional forzó la salida del presidente Tamás Sulyok y el Parlamento eligió a András Baka. Las próximas elecciones están previstas para 2030.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "András Baka",
+    "partido": "Independiente (propuesto por Tisza)",
+    "ideologia": "Jurista, sin adscripción partidista",
+    "desde": "2026-08-19",
+    "wiki": "es:András Baka",
+    "info": "Expresidente del Tribunal Supremo, destituido en 2012 por la reforma judicial de Orbán. Elegido el 11 de agosto de 2026 con 140 votos y el boicot de Fidesz, que no reconoce la destitución de Sulyok."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Péter Magyar",
+    "partido": "Tisza",
+    "ideologia": "Centroderecha, liberal-conservador y proeuropeo",
+    "desde": "2026-05-09",
+    "wiki": "es:Péter Magyar",
+    "info": "Exmiembro del entorno de Fidesz que rompió con Orbán en 2024 y fundó el mayor partido de oposición; ganó las elecciones de abril de 2026 por amplia mayoría. Prometió una nueva Constitución en dos o tres años."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimera ministra y ministra de Asuntos Exteriores",
+    "nombre": "Anita Orbán",
+    "partido": "Tisza",
+    "ideologia": "Centroderecha, atlantista",
+    "desde": "2026-05-12",
+    "wiki": "es:Anita Orbán",
+    "info": "Exdiplomática especializada en seguridad energética; sin relación familiar con Viktor Orbán."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Romulusz Ruszin-Szendi",
+    "partido": "Tisza",
+    "ideologia": "Perfil militar",
+    "desde": "2026-05-12",
+    "wiki": "en:Romulusz Ruszin-Szendi",
+    "info": "Ex jefe del Estado Mayor; fue apartado del Ejército por el Gobierno de Orbán y se unió a Tisza."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Gábor Pósfai",
+    "partido": "Tisza",
+    "ideologia": "Centroderecha",
+    "desde": "2026-05-12",
+    "wiki": "en:Gábor Pósfai"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "András Kármán",
+    "partido": "Tisza",
+    "ideologia": "Liberalismo económico",
+    "desde": "2026-05-12",
+    "wiki": "en:András Kármán",
+    "info": "Tiene poder de veto sobre la legislación antes de que llegue al Parlamento."
+   },
+   {
+    "cargo": "Ministro de Economía y Energía",
+    "nombre": "István Kapitány",
+    "partido": "Tisza",
+    "ideologia": "Liberalismo económico",
+    "desde": "2026-05-12",
+    "wiki": "en:István Kapitány",
+    "info": "Exdirectivo de Shell."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Magyar government",
+    "url": "https://en.wikipedia.org/wiki/Magyar_government"
+   },
+   {
+    "titulo": "Telex: Magyar government officially formed (12-may-2026)",
+    "url": "https://telex.hu/english/2026/05/12/hungarian-government-formed"
+   },
+   {
+    "titulo": "Anadolu: el Parlamento húngaro elige nuevo presidente (ago-2026)",
+    "url": "https://aa.com.tr/en/europe/hungarian-parliament-elects-nations-new-president/3148569"
+   }
+  ]
+ },
+ {
+  "iso": "ro",
+  "nombre": "Rumanía",
+  "sistema": "República semipresidencial",
+  "resumen": "Tras meses de crisis abierta en mayo de 2026 por la caída de Ilie Bolojan en una moción de censura apoyada por el PSD y la ultraderechista AUR, el Parlamento invistió el 20 de octubre al independiente Luca Niculescu. Su Gobierno, del PSD con independientes, es minoritario y cuenta con el apoyo externo de PNL, UDMR y otros grupos. Las próximas legislativas son en 2028.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Nicușor Dan",
+    "partido": "Independiente",
+    "ideologia": "Centro liberal, proeuropeo",
+    "desde": "2025-05-26",
+    "wiki": "es:Nicușor Dan",
+    "info": "Exalcalde de Bucarest; ganó la repetición de las presidenciales de 2025 al ultranacionalista George Simion tras la anulación de las de 2024."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Luca Niculescu",
+    "partido": "Independiente",
+    "ideologia": "Perfil técnico (diplomático)",
+    "desde": "2026-10-20",
+    "wiki": "es:Luca Niculescu",
+    "info": "Diplomático de carrera y exembajador; fue el cuarto candidato propuesto por el presidente tras tres intentos fallidos de formar Gobierno."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro del Interior",
+    "nombre": "Marian Neacșu",
+    "partido": "PSD",
+    "ideologia": "Socialdemocracia",
+    "desde": "2026-10-20",
+    "wiki": "en:Marian Neacșu"
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Dan Neculăescu",
+    "partido": "Independiente",
+    "ideologia": "Perfil técnico (diplomático)",
+    "desde": "2026-10-20",
+    "wiki": "en:Dan Neculăescu"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Ștefan-Radu Oprea",
+    "partido": "PSD",
+    "ideologia": "Socialdemocracia",
+    "desde": "2026-10-20",
+    "wiki": "en:Ștefan-Radu Oprea"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Alexandru Nazare",
+    "partido": "Independiente",
+    "ideologia": "Liberalismo económico",
+    "desde": "2025-06-23",
+    "wiki": "en:Alexandru Nazare",
+    "info": "Ya era ministro de Finanzas en el Gobierno de Bolojan y continúa en el cargo."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Niculescu cabinet",
+    "url": "https://en.wikipedia.org/wiki/Niculescu_cabinet"
+   },
+   {
+    "titulo": "Reuters: el Parlamento confirma al nuevo primer ministro (20-oct-2026)",
+    "url": "https://www.reuters.com/world/europe/romanian-parliament-confirms-new-prime-minister-after-months-deadlock-2026-10-20/"
+   },
+   {
+    "titulo": "AP: el presidente propone un cuarto candidato (5-oct-2026)",
+    "url": "https://apnews.com/article/romania-prime-minister-dan-luca-niculescu-71955b90561342ec3b24774acbc43aa"
+   }
+  ]
+ },
+ {
+  "iso": "bg",
+  "nombre": "Bulgaria",
+  "sistema": "República parlamentaria",
+  "resumen": "Rumen Radev dimitió como presidente en enero de 2026 para presentarse a las elecciones con su nueva coalición Bulgaria Progresista, que el 19 de abril logró mayoría absoluta (131 de 240 escaños). Gobierna en solitario desde el 8 de mayo de 2026. Iliana Yotova, que le sucedió en la jefatura del Estado, ganó las presidenciales de octubre-noviembre de 2026.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República",
+    "nombre": "Iliana Iotova",
+    "partido": "Independiente (procedente del BSP)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2026-01-23",
+    "wiki": "es:Iliana Yotova",
+    "info": "Vicepresidenta desde 2017, asumió la presidencia tras la dimisión de Radev y fue elegida el 1 de noviembre de 2026 con el 57,6 % frente a Andrey Gurov; es la primera mujer elegida presidenta de Bulgaria."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Rumen Radev",
+    "partido": "Bulgaria Progresista (PB)",
+    "ideologia": "Populismo de centroizquierda, euroescéptico",
+    "desde": "2026-05-08",
+    "wiki": "es:Rumen Radev",
+    "info": "Expiloto militar y presidente entre 2017 y 2026. Crítico con la ayuda militar a Ucrania y con la entrada en el euro; su victoria puso fin a cinco años de crisis y siete elecciones anticipadas."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Finanzas",
+    "nombre": "Galab Donev",
+    "partido": "Bulgaria Progresista (PB)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-05-08",
+    "wiki": "es:Galab Donev",
+    "info": "Fue primer ministro interino en 2022-2023."
+   },
+   {
+    "cargo": "Ministra de Asuntos Exteriores",
+    "nombre": "Velislava Petrova-Chamova",
+    "partido": "Independiente",
+    "ideologia": "Perfil técnico (diplomática)",
+    "desde": "2026-05-08",
+    "wiki": "en:Velislava Petrova-Chamova"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Dimitar Stoyanov",
+    "partido": "Bulgaria Progresista (PB)",
+    "ideologia": "Perfil militar",
+    "desde": "2026-05-08",
+    "info": "Militar de carrera y uno de los copresidentes de Bulgaria Progresista."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ivan Demerdzhiev",
+    "partido": "Bulgaria Progresista (PB)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-05-08",
+    "wiki": "en:Ivan Demerdzhiev",
+    "info": "Ya fue ministro del Interior en gobiernos interinos nombrados por Radev."
+   },
+   {
+    "cargo": "Viceprimer ministro",
+    "nombre": "Atanas Pekanov",
+    "partido": "Independiente",
+    "ideologia": "Economista, proeuropeo",
+    "desde": "2026-05-08",
+    "wiki": "en:Atanas Pekanov"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Radev government",
+    "url": "https://en.wikipedia.org/wiki/Radev_government"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Bulgarian presidential election",
+    "url": "https://en.wikipedia.org/wiki/2026_Bulgarian_presidential_election"
+   },
+   {
+    "titulo": "dnes.bg: Radev elegido primer ministro (8-may-2026)",
+    "url": "https://www.dnes.bg/a/1-bulgaria/720647-zakleha-se-izbraha-radev-za-premier-noviyat-redoven-kabinet-zapochva-rabota"
+   }
+  ]
+ },
+ {
+  "iso": "mk",
+  "nombre": "Macedonia del Norte",
+  "sistema": "República parlamentaria",
+  "resumen": "Hristijan Mickoski (VMRO-DPMNE) gobierna desde junio de 2024 con la coalición albanesa VLEN y el partido ZNAM. En julio de 2026 el Parlamento aprobó una amplia remodelación: salieron ocho ministros y entró el Partido Democrático de los Turcos. Las próximas legislativas están previstas para 2028.",
+  "lideres": [
+   {
+    "cargo": "Presidenta",
+    "nombre": "Gordana Siljanovska-Davkova",
+    "partido": "Independiente (apoyada por VMRO-DPMNE)",
+    "ideologia": "Nacionalconservadurismo",
+    "desde": "2024-05-12",
+    "wiki": "es:Gordana Silianovska-Davkova",
+    "info": "Profesora de Derecho Constitucional y primera mujer en la jefatura del Estado; se niega a usar el nombre «Macedonia del Norte» acordado con Grecia."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Hristijan Mickoski",
+    "partido": "VMRO-DPMNE",
+    "ideologia": "Nacionalconservadurismo, centroderecha",
+    "desde": "2024-06-23",
+    "wiki": "es:Hristijan Mickoski",
+    "info": "Ganó las elecciones de 2024; ha frenado las reformas constitucionales que exige Bulgaria para avanzar en la adhesión a la UE."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Transporte",
+    "nombre": "Aleksandar Nikoloski",
+    "partido": "VMRO-DPMNE",
+    "ideologia": "Nacionalconservadurismo",
+    "desde": "2024-06-23",
+    "info": "Vicepresidente de VMRO-DPMNE; mantuvo el cargo en la remodelación de 2026."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Timčo Mucunski",
+    "partido": "VMRO-DPMNE",
+    "ideologia": "Nacionalconservadurismo",
+    "desde": "2024-06-23",
+    "wiki": "en:Timčo Mucunski"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Vlado Misajlovski",
+    "partido": "VMRO-DPMNE",
+    "ideologia": "Nacionalconservadurismo",
+    "desde": "2024-06-24",
+    "wiki": "en:Vlado Misajlovski"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Panče Toškovski",
+    "partido": "VMRO-DPMNE",
+    "ideologia": "Nacionalconservadurismo",
+    "desde": "2024-06-23",
+    "wiki": "en:Panče Toškovski"
+   },
+   {
+    "cargo": "Ministra de Finanzas",
+    "nombre": "Gordana Dimitrieska-Kočoska",
+    "partido": "VMRO-DPMNE",
+    "ideologia": "Centroderecha",
+    "desde": "2024-06-23"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "IntelliNews: Mickoski presenta la remodelación del Gobierno (30-jun-2026)",
+    "url": "https://www.intellinews.com/north-macedonia-s-pm-mickoski-unveils-new-cabinet-lineup-after-coalition-talks-451863/"
+   },
+   {
+    "titulo": "BTA: el Parlamento aprueba la remodelación",
+    "url": "https://www.bta.bg/en/news/1166493-north-macedonia-s-parliament-approves-cabinet-reshuffle"
+   },
+   {
+    "titulo": "Gobierno de Macedonia del Norte (vlada.mk)",
+    "url": "https://vlada.mk/node/17586?ln=en-gb"
+   }
+  ]
+ },
+ {
+  "iso": "ua",
+  "nombre": "Ucrania",
+  "sistema": "República semipresidencial (bajo ley marcial)",
+  "resumen": "Ucrania resiste la invasión rusa a gran escala iniciada en febrero de 2022, con ley marcial prorrogada hasta el 29 de enero de 2027, lo que aplaza las elecciones. Desde el 16 de julio de 2026 el primer ministro es Serhí Koretski, ex director de Naftogaz, tras la destitución de Yulia Svyrydenko. La remodelación incluyó el cese del popular ministro de Defensa Mijailo Fedorov, que provocó protestas. En octubre de 2026 Zelenski propuso un alto el fuego para celebrar elecciones y Rusia lo rechazó.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Volodímir Zelenski",
+    "partido": "Servidor del Pueblo",
+    "ideologia": "Centrismo, proeuropeo",
+    "desde": "2019-05-20",
+    "wiki": "es:Volodímir Zelenski",
+    "info": "Ganó las elecciones de 2019. Lidera el país desde la invasión rusa de 2022; su mandato se prorroga por la ley marcial, que impide votar."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Serhí Koretski",
+    "partido": "Independiente (propuesto por Servidor del Pueblo)",
+    "ideologia": "Perfil técnico (sector energético)",
+    "desde": "2026-07-16",
+    "wiki": "es:Sergii Koretskyi",
+    "info": "Ex consejero delegado de Naftogaz; elegido con 289 votos para preparar el sistema energético ante el invierno y los ataques rusos."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro primero y ministro de Energía",
+    "nombre": "Denís Shmihal",
+    "partido": "Independiente",
+    "ideologia": "Centrismo",
+    "desde": "2026-01-14",
+    "wiki": "es:Denís Shmihal",
+    "info": "Primer ministro entre 2020 y 2025 y luego ministro de Defensa; dirige el ministerio de Energía desde enero de 2026."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Andrí Sibiha",
+    "partido": "Independiente",
+    "ideologia": "Diplomático de carrera",
+    "desde": "2024-09-05",
+    "wiki": "es:Andrii Sybiha"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Yevhén Jmara",
+    "partido": "Independiente",
+    "ideologia": "Perfil militar y de seguridad",
+    "desde": "2026-07-20",
+    "wiki": "es:Yevhenii Khmara",
+    "info": "General y ex jefe interino del Servicio de Seguridad (SBU); ministro interino desde el 20 de julio y confirmado el 19 de agosto de 2026, tras el cese de Fedorov."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Iván Vihivski",
+    "partido": "Independiente",
+    "ideologia": "Perfil policial",
+    "desde": "2026-07-16",
+    "wiki": "en:Ivan Vyhivskyi",
+    "info": "Ex jefe de la Policía Nacional."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Serhí Marchenko",
+    "partido": "Independiente",
+    "ideologia": "Perfil técnico",
+    "desde": "2026-07-17",
+    "wiki": "en:Serhiy Marchenko",
+    "info": "Ya fue ministro de Finanzas entre 2020 y 2026; reconfirmado en el Gobierno de Koretski."
+   },
+   {
+    "cargo": "Viceprimer ministro de Integración Europea y Euroatlántica",
+    "nombre": "Vsévolod Chentsov",
+    "partido": "Independiente",
+    "ideologia": "Diplomático, proeuropeo",
+    "desde": "2026-07-16",
+    "wiki": "en:Vsevolod Chentsov"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Koretskyi Government",
+    "url": "https://en.wikipedia.org/wiki/Koretskyi_Government"
+   },
+   {
+    "titulo": "Ukrainska Pravda: la Rada nombra a Koretski (16-jul-2026)",
+    "url": "https://www.pravda.com.ua/eng/news/2026/07/16/8044351/"
+   },
+   {
+    "titulo": "Reuters: Zelenski nombra nuevo ministro de Defensa en plena crisis (16-jul-2026)",
+    "url": "https://www.reuters.com/world/europe/ukraines-parliament-elect-new-government-amid-outcry-over-defence-chief-2026-07-16/"
+   }
+  ]
+ },
+ {
+  "iso": "by",
+  "nombre": "Bielorrusia",
+  "sistema": "República presidencialista autoritaria",
+  "resumen": "Aleksandr Lukashenko gobierna desde 1994 un régimen autoritario, estrecho aliado de Rusia, que permitió usar su territorio para la invasión de Ucrania en 2022 y alberga armas nucleares tácticas rusas. La UE no reconoce como libres ni justas las elecciones presidenciales de 2020 ni las de enero de 2025, celebradas con la oposición encarcelada o en el exilio. El Gobierno lo dirige Aleksandr Turchín desde marzo de 2025.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Aleksandr Lukashenko",
+    "partido": "Independiente",
+    "ideologia": "Autoritarismo, nacionalismo prorruso",
+    "desde": "1994-07-20",
+    "wiki": "es:Aleksandr Lukashenko",
+    "info": "En el poder desde 1994. Su «reelección» de 2020 desató protestas masivas reprimidas con miles de detenidos; la UE no le reconoce como presidente legítimo desde entonces y tampoco reconoció las elecciones de enero de 2025 (86,8 % oficial). Preside también la Asamblea Popular de toda Bielorrusia desde 2024."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Aleksandr Turchín",
+    "partido": "Sin partido",
+    "ideologia": "Tecnócrata afín al régimen",
+    "desde": "2025-03-10",
+    "wiki": "es:Aleksandr Turchin",
+    "info": "Antes gobernador de la región de Minsk; nombrado tras la nueva investidura de Lukashenko en 2025."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Maksim Rizhenkov",
+    "partido": "Sin partido",
+    "ideologia": "Afín al régimen",
+    "desde": "2024-06-27",
+    "wiki": "es:Maksim Ryzhenkov",
+    "info": "Antes número dos de la Administración Presidencial."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Víktor Jrenin",
+    "partido": "Sin partido",
+    "ideologia": "Perfil militar",
+    "desde": "2020-01-20",
+    "wiki": "es:Víktor Jrenin",
+    "info": "Sancionado por la UE por el papel de Bielorrusia en la invasión de Ucrania."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Iván Kubrakov",
+    "partido": "Sin partido",
+    "ideologia": "Perfil policial",
+    "desde": "2020-10-29",
+    "wiki": "en:Ivan Kubrakov",
+    "info": "Sancionado por la UE por la represión de las protestas de 2020."
+   },
+   {
+    "cargo": "Presidente del KGB",
+    "nombre": "Iván Tertel",
+    "partido": "Sin partido",
+    "ideologia": "Aparato de seguridad",
+    "desde": "2020-09-03",
+    "wiki": "en:Ivan Tertel",
+    "info": "Dirige el servicio secreto, que mantiene el nombre soviético; sancionado por la UE."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: 2025 Belarusian presidential election (reacción de la UE)",
+    "url": "https://en.wikipedia.org/wiki/2025_Belarusian_presidential_election"
+   },
+   {
+    "titulo": "Wikipedia: Alexander Turchin",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Turchin"
+   }
+  ]
+ },
+ {
+  "iso": "ru",
+  "nombre": "Rusia",
+  "sistema": "República federal semipresidencial (autoritaria)",
+  "resumen": "Vladímir Putin concentra el poder desde 2000 y dirige la invasión a gran escala de Ucrania iniciada el 24 de febrero de 2022, además de la ocupación de Crimea desde 2014. Mijaíl Mishustin es primer ministro; tras las legislativas de septiembre de 2026, en las que Rusia Unida obtuvo 349 de 450 escaños en elecciones sin oposición real, el Gobierno se remodeló en octubre. Las próximas presidenciales tocan en 2030.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Vladímir Putin",
+    "partido": "Independiente (respaldado por Rusia Unida)",
+    "ideologia": "Autoritarismo, nacionalismo imperial",
+    "desde": "2012-05-07",
+    "wiki": "es:Vladímir Putin",
+    "info": "Presidente en 2000-2008 y desde 2012 (primer ministro entre medias); una reforma constitucional de 2020 le permite seguir hasta 2036. La Corte Penal Internacional emitió el 17 de marzo de 2023 una orden de arresto contra él por la deportación ilegal de niños ucranianos desde territorios ocupados."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Mijaíl Mishustin",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata afín al Kremlin",
+    "desde": "2020-01-16",
+    "wiki": "es:Mijaíl Mishustin",
+    "info": "Exdirector del Servicio Federal de Impuestos; reconfirmado en mayo de 2024."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Serguéi Lavrov",
+    "partido": "Independiente",
+    "ideologia": "Afín al Kremlin",
+    "desde": "2004-03-09",
+    "wiki": "es:Serguéi Lavrov",
+    "info": "Jefe de la diplomacia rusa desde 2004; sancionado por la UE y EE. UU. desde 2022."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Andréi Beloúsov",
+    "partido": "Independiente",
+    "ideologia": "Economista, afín al Kremlin",
+    "desde": "2024-05-14",
+    "wiki": "es:Andréi Beloúsov",
+    "info": "Economista que sustituyó a Serguéi Shoigú para gestionar el gasto de la guerra."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Vladímir Kolokóltsev",
+    "partido": "Independiente",
+    "ideologia": "Perfil policial",
+    "desde": "2012-05-21",
+    "wiki": "en:Vladimir Kolokoltsev"
+   },
+   {
+    "cargo": "Viceprimer ministro de Finanzas y ministro de Finanzas",
+    "nombre": "Antón Siluánov",
+    "partido": "Rusia Unida",
+    "ideologia": "Ortodoxia fiscal",
+    "desde": "2011-12",
+    "wiki": "es:Anton Siluanov",
+    "info": "Ministro de Finanzas desde 2011; nombrado además viceprimer ministro el 22 de octubre de 2026."
+   },
+   {
+    "cargo": "Viceprimer ministro primero",
+    "nombre": "Denís Mánturov",
+    "partido": "Independiente",
+    "ideologia": "Afín al Kremlin (industria de defensa)",
+    "desde": "2024-05-14",
+    "wiki": "en:Denis Manturov",
+    "info": "Coordina la industria y la producción militar."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CPI: orden de arresto contra Vladímir Putin (17-mar-2023)",
+    "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and"
+   },
+   {
+    "titulo": "Wikipedia: Mikhail Mishustin's Second Cabinet (remodelación de oct. 2026)",
+    "url": "https://en.wikipedia.org/wiki/Mikhail_Mishustin%27s_Second_Cabinet"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Russian legislative election",
+    "url": "https://en.wikipedia.org/wiki/2026_Russian_legislative_election"
+   }
+  ]
+ }
+]

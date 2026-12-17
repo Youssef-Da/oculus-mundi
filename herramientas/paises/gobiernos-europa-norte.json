@@ -1,0 +1,192 @@
+[
+ {
+  "iso": "gb", "nombre": "Reino Unido", "sistema": "Monarquía parlamentaria",
+  "resumen": "Gobierno laborista con mayoría absoluta en los Comunes, encabezado desde julio de 2026 por Andy Burnham tras la dimisión de Keir Starmer. Próximas elecciones generales, a más tardar en 2029.",
+  "lideres": [
+   {"cargo": "Rey", "nombre": "Carlos III", "partido": "Casa real", "ideologia": "Jefe de Estado sin funciones partidistas", "desde": "2022-09-08", "wiki": "es:Carlos III del Reino Unido", "info": "Sucedió a su madre, Isabel II. Su papel es ceremonial."},
+   {"cargo": "Primer ministro", "nombre": "Andy Burnham", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centroizquierda (ala blanda de la izquierda laborista)", "desde": "2026-07-20", "wiki": "es:Andy Burnham", "info": "Exalcalde del Gran Mánchester. Ganó el liderazgo laborista después de que Starmer anunciara su dimisión en junio de 2026, tras meses de desgaste y malos resultados electorales."}
+  ],
+  "ministros": [
+   {"cargo": "Primera secretaria de Estado y canciller del Ducado de Lancaster (número dos de facto)", "nombre": "Louise Haigh", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, izquierda laborista", "desde": "2026-07-20", "wiki": "es:Louise Haigh", "info": "Coordina el centro del Gobierno."},
+   {"cargo": "Ministro de Hacienda (Chancellor of the Exchequer)", "nombre": "John Healey", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2026-07-20", "wiki": "es:John Healey", "info": "Había dimitido como ministro de Defensa en junio de 2026 por discrepar del gasto en defensa de Starmer."},
+   {"cargo": "Ministro de Exteriores", "nombre": "Ed Miliband", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2026-07-20", "wiki": "es:Ed Miliband", "info": "Exlíder laborista; antes, ministro de Energía y Cero Emisiones."},
+   {"cargo": "Ministra del Interior", "nombre": "Shabana Mahmood", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, ala conservadora del laborismo", "desde": "2025-09-05", "wiki": "es:Shabana Mahmood", "info": "Continúa del gabinete de Starmer."},
+   {"cargo": "Ministro de Defensa", "nombre": "Wes Streeting", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centro (ala derecha laborista)", "desde": "2026-07-20", "wiki": "en:Wes Streeting", "info": "Antes, ministro de Sanidad."}
+  ],
+  "fuentes": [
+   {"titulo": "ITV: Andy Burnham's cabinet, who's in and who's out (21-07-2026)", "url": "https://www.itv.com/news/2026-07-21/andy-burnhams-cabinet-whos-in-and-whos-out"},
+   {"titulo": "GOV.UK: Keir Starmer's final speech as Prime Minister (20-07-2026)", "url": "https://www.gov.uk/government/speeches/keir-starmers-final-speech-as-prime-minister-20-july-2026"},
+   {"titulo": "Civil Service World: Louise Haigh given key centre-of-government role", "url": "https://www.civilserviceworld.com/news/article/louise-haigh-given-key-cabinet-office-brief-as-burnham-names-first-cabinet"}
+  ]
+ },
+ {
+  "iso": "ie", "nombre": "Irlanda", "sistema": "República parlamentaria",
+  "resumen": "Coalición de Fianna Fáil y Fine Gael con apoyo de diputados independientes, encabezada por el taoiseach Micheál Martin desde enero de 2025. Próximas elecciones generales, a más tardar en 2030.",
+  "lideres": [
+   {"cargo": "Presidenta", "nombre": "Catherine Connolly", "partido": "Independiente", "ideologia": "Izquierda independiente", "desde": "2025-11-11", "wiki": "es:Catherine Connolly", "info": "Ganó las presidenciales de octubre de 2025 con apoyo de la izquierda. Su cargo es sobre todo representativo y es muy crítica con la ocupación israelí de Palestina."},
+   {"cargo": "Taoiseach (primer ministro)", "nombre": "Micheál Martin", "partido": "Fianna Fáil", "ideologia": "Centrismo, republicanismo liberal", "desde": "2025-01-23", "wiki": "es:Micheál Martin", "info": "Es su segundo mandato como taoiseach (el primero fue de 2020 a 2022). En 2026 sobrevivió a una moción de confianza durante la crisis por las protestas del combustible."}
+  ],
+  "ministros": [
+   {"cargo": "Tánaiste (viceprimer ministro) y ministro de Finanzas", "nombre": "Simon Harris", "partido": "Fine Gael", "ideologia": "Democracia cristiana liberal, centroderecha", "desde": "2025-11-18", "wiki": "es:Simon Harris", "info": "Es tánaiste desde enero de 2025 y asumió Finanzas cuando Paschal Donohoe se fue al Banco Mundial."},
+   {"cargo": "Ministra de Exteriores y de Defensa", "nombre": "Helen McEntee", "partido": "Fine Gael", "ideologia": "Centroderecha", "desde": "2025-11-18", "wiki": "en:Helen McEntee", "info": "Es la primera mujer al frente de ambas carteras. Lleva la ley de Territorios Ocupados."},
+   {"cargo": "Ministro de Justicia", "nombre": "Jim O'Callaghan", "partido": "Fianna Fáil", "ideologia": "Centrismo", "desde": "2025-01-23", "wiki": "en:Jim O'Callaghan"},
+   {"cargo": "Ministro de Gasto Público", "nombre": "Jack Chambers", "partido": "Fianna Fáil", "ideologia": "Centrismo", "desde": "2025-01-23", "wiki": "en:Jack Chambers (politician)"}
+  ],
+  "fuentes": [
+   {"titulo": "Irish Examiner: Harris appointed finance minister as Donohoe exits Cabinet", "url": "https://www.irishexaminer.com/news/politics/arid-41744604.html"},
+   {"titulo": "Irish Times: Who are the new ministers (18-11-2025)", "url": "https://www.irishtimes.com/politics/2025/11/18/who-are-the-new-ministers-and-what-are-their-qualifications"},
+   {"titulo": "Irish Times: Coalition suffers first major defection as Michael Healy-Rae resigns (15-04-2026)", "url": "https://www.irishtimes.com/politics/2026/04/15/coalition-suffers-first-major-defection-as-michael-healy-rae-resigns/"}
+  ]
+ },
+ {
+  "iso": "is", "nombre": "Islandia", "sistema": "República parlamentaria",
+  "resumen": "Coalición de centroizquierda formada por la Alianza Socialdemócrata, Viðreisn (Partido Reformista) y el Partido del Pueblo, encabezada por Kristrún Frostadóttir desde diciembre de 2024. Próximas elecciones legislativas, a más tardar en 2028.",
+  "lideres": [
+   {"cargo": "Presidenta", "nombre": "Halla Tómasdóttir", "partido": "Independiente", "ideologia": "Sin adscripción partidista", "desde": "2024-08-01", "wiki": "es:Halla Tómasdóttir", "info": "Empresaria elegida en las presidenciales de junio de 2024. Su cargo es mayormente representativo."},
+   {"cargo": "Primera ministra", "nombre": "Kristrún Frostadóttir", "partido": "Alianza Socialdemócrata", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2024-12-21", "wiki": "es:Kristrún Frostadóttir", "info": "Economista. Es la jefa de Gobierno más joven de la historia de Islandia."}
+  ],
+  "ministros": [
+   {"cargo": "Ministra de Exteriores", "nombre": "Þorgerður Katrín Gunnarsdóttir", "partido": "Viðreisn", "ideologia": "Liberalismo, proeuropeísmo, centro", "desde": "2024-12-21", "wiki": "es:Þorgerður Katrín Gunnarsdóttir", "info": "Líder de Viðreisn."},
+   {"cargo": "Ministro de Finanzas y Asuntos Económicos", "nombre": "Daði Már Kristófersson", "partido": "Viðreisn", "ideologia": "Liberalismo, centro", "desde": "2024-12-21", "wiki": "en:Daði Már Kristófersson", "info": "Economista. No es diputado."},
+   {"cargo": "Ministra de Justicia", "nombre": "Þorbjörg Sigríður Gunnlaugsdóttir", "partido": "Viðreisn", "ideologia": "Liberalismo, centro", "desde": "2024-12-21", "wiki": "en:Þorbjörg Sigríður Gunnlaugsdóttir"},
+   {"cargo": "Ministra de Educación e Infancia", "nombre": "Inga Sæland", "partido": "Partido del Pueblo", "ideologia": "Populismo de bienestar, centro", "desde": "2026-01-11", "wiki": "en:Inga Sæland", "info": "Líder del Partido del Pueblo. Antes fue ministra de Asuntos Sociales."}
+  ],
+  "fuentes": [
+   {"titulo": "Gobierno de Islandia: Current government", "url": "https://government.is/government/current-government"},
+   {"titulo": "Gobierno de Islandia: New Icelandic Government takes office (21-12-2024)", "url": "https://government.is/news/article/2024/12/21/New-Icelandic-Government-takes-office"}
+  ]
+ },
+ {
+  "iso": "no", "nombre": "Noruega", "sistema": "Monarquía parlamentaria",
+  "resumen": "Gobierno en minoría del Partido Laborista en solitario, encabezado por Jonas Gahr Støre. Revalidó el poder en las elecciones de septiembre de 2025 y en septiembre de 2026 remodeló el gabinete. Próximas elecciones legislativas en 2029.",
+  "lideres": [
+   {"cargo": "Rey", "nombre": "Harald V", "partido": "Casa real", "ideologia": "Jefe de Estado sin funciones partidistas", "desde": "1991-01-17", "wiki": "es:Harald V de Noruega", "info": "Su papel es ceremonial."},
+   {"cargo": "Primer ministro", "nombre": "Jonas Gahr Støre", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2021-10-14", "wiki": "es:Jonas Gahr Støre", "info": "Gobierna en solitario desde que el Partido de Centro salió de la coalición en enero de 2025. Ganó de nuevo las elecciones de 2025."}
+  ],
+  "ministros": [
+   {"cargo": "Ministro de Finanzas", "nombre": "Jens Stoltenberg", "partido": "Partido Laborista", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2025-02-04", "wiki": "es:Jens Stoltenberg", "info": "Ex secretario general de la OTAN (2014-2024) y ex primer ministro."},
+   {"cargo": "Ministro de Exteriores", "nombre": "Espen Barth Eide", "partido": "Partido Laborista", "ideologia": "Socialdemocracia", "desde": "2023-10-16", "wiki": "en:Espen Barth Eide"},
+   {"cargo": "Ministro de Defensa", "nombre": "Tore O. Sandvik", "partido": "Partido Laborista", "ideologia": "Socialdemocracia", "desde": "2025-02-04", "wiki": "en:Tore O. Sandvik"},
+   {"cargo": "Ministra de Justicia y Seguridad Pública", "nombre": "Astri Aas-Hansen", "partido": "Partido Laborista", "ideologia": "Socialdemocracia", "desde": "2025", "wiki": "en:Astri Aas-Hansen"}
+  ],
+  "fuentes": [
+   {"titulo": "Regjeringen.no: Changes in the Government (11-09-2026)", "url": "https://www.regjeringen.no/en/whats-new/changes-in-the-government/id3172378/"}
+  ]
+ },
+ {
+  "iso": "se", "nombre": "Suecia", "sistema": "Monarquía parlamentaria",
+  "resumen": "Gobierno en minoría de moderados, Partido de Centro, democristianos y liberales, encabezado por Ulf Kristersson. El bloque de izquierdas ganó por poco las elecciones del 13 de septiembre de 2026, pero no logró formar gobierno, y Kristersson fue reelegido el 30 de noviembre gracias a la abstención de los Demócratas de Suecia, que pasan a la oposición. Próximas elecciones en 2030.",
+  "lideres": [
+   {"cargo": "Rey", "nombre": "Carlos XVI Gustavo", "partido": "Casa real", "ideologia": "Jefe de Estado sin funciones partidistas", "desde": "1973-09-15", "wiki": "es:Carlos XVI Gustavo de Suecia", "info": "Su papel es estrictamente ceremonial."},
+   {"cargo": "Primer ministro", "nombre": "Ulf Kristersson", "partido": "Partido Moderado", "ideologia": "Liberalconservadurismo, centroderecha", "desde": "2022-10-18", "wiki": "es:Ulf Kristersson", "info": "Dimitió tras perder las elecciones de 2026. El Riksdag lo reeligió el 30-11-2026 (127 votos a favor, 158 en contra y 63 abstenciones) y su segundo gobierno tomó posesión el 4-12-2026."}
+  ],
+  "ministros": [
+   {"cargo": "Viceprimera ministra y ministra de Empresa e Industria", "nombre": "Elisabeth Thand Ringqvist", "partido": "Partido de Centro", "ideologia": "Liberalismo agrario, centro", "desde": "2026-12-04", "wiki": "es:Elisabeth Thand Ringqvist", "info": "Líder del Partido de Centro, que entra en el Gobierno."},
+   {"cargo": "Ministra de Exteriores", "nombre": "Ebba Busch", "partido": "Democristianos (KD)", "ideologia": "Democracia cristiana, derecha", "desde": "2026-12-04", "wiki": "es:Ebba Busch", "info": "Fue viceprimera ministra entre 2022 y 2026. Mantiene una postura claramente proisraelí."},
+   {"cargo": "Ministra de Finanzas", "nombre": "Elisabeth Svantesson", "partido": "Partido Moderado", "ideologia": "Liberalconservadurismo", "desde": "2022-10-18", "wiki": "en:Elisabeth Svantesson"},
+   {"cargo": "Ministro de Defensa", "nombre": "Pål Jonson", "partido": "Partido Moderado", "ideologia": "Liberalconservadurismo", "desde": "2022-10-18", "wiki": "en:Pål Jonson"},
+   {"cargo": "Ministro de Justicia", "nombre": "Gunnar Strömmer", "partido": "Partido Moderado", "ideologia": "Liberalconservadurismo", "desde": "2022-10-18", "wiki": "en:Gunnar Strömmer"}
+  ],
+  "fuentes": [
+   {"titulo": "Euronews: Swedish lawmakers elect Ulf Kristersson to second term (30-11-2026)", "url": "https://www.euronews.com/2026/11/30/swedish-lawmakers-elect-ulf-kristersson-to-second-term-as-prime-minister"},
+   {"titulo": "Al Jazeera: Who is Ebba Busch, Sweden's new foreign minister (06-12-2026)", "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister"},
+   {"titulo": "Wikipedia: Kristersson II cabinet", "url": "https://en.wikipedia.org/wiki/Kristersson_II_cabinet"}
+  ]
+ },
+ {
+  "iso": "fi", "nombre": "Finlandia", "sistema": "República semipresidencialista (parlamentaria)",
+  "resumen": "Coalición mayoritaria de centroderecha y derecha formada por la Coalición Nacional, los Finlandeses, el Partido Popular Sueco y los democristianos, encabezada por Petteri Orpo desde junio de 2023. Próximas elecciones legislativas en abril de 2027.",
+  "lideres": [
+   {"cargo": "Presidente", "nombre": "Alexander Stubb", "partido": "Coalición Nacional (KOK)", "ideologia": "Liberalconservadurismo, centroderecha", "desde": "2024-03-01", "wiki": "es:Alexander Stubb", "info": "Dirige la política exterior junto con el Gobierno. Fue primer ministro entre 2014 y 2015."},
+   {"cargo": "Primer ministro", "nombre": "Petteri Orpo", "partido": "Coalición Nacional (KOK)", "ideologia": "Liberalconservadurismo, centroderecha", "desde": "2023-06-20", "wiki": "es:Petteri Orpo"}
+  ],
+  "ministros": [
+   {"cargo": "Viceprimera ministra y ministra de Finanzas", "nombre": "Riikka Purra", "partido": "Los Finlandeses (PS)", "ideologia": "Nacionalismo, derecha populista", "desde": "2023-06-20", "wiki": "es:Riikka Purra", "info": "Líder de Los Finlandeses."},
+   {"cargo": "Ministra de Exteriores", "nombre": "Elina Valtonen", "partido": "Coalición Nacional (KOK)", "ideologia": "Liberalconservadurismo", "desde": "2023-06-20", "wiki": "en:Elina Valtonen"},
+   {"cargo": "Ministro de Defensa", "nombre": "Antti Häkkänen", "partido": "Coalición Nacional (KOK)", "ideologia": "Liberalconservadurismo", "desde": "2023-06-20", "wiki": "en:Antti Häkkänen"},
+   {"cargo": "Ministra del Interior", "nombre": "Mari Rantanen", "partido": "Los Finlandeses (PS)", "ideologia": "Nacionalismo, derecha populista", "desde": "2023-06-20", "wiki": "en:Mari Rantanen"}
+  ],
+  "fuentes": [
+   {"titulo": "Valtioneuvosto: Gobierno de Orpo, ministros", "url": "https://valtioneuvosto.fi/en/governments-and-ministers/governments/-/gov/orpo"},
+   {"titulo": "Valtioneuvosto: Karoliina Partanen appointed as Minister of Social Security (06-2026)", "url": "https://valtioneuvosto.fi/en/-/karoliina-partanen-appointed-as-minister-of-social-security"}
+  ]
+ },
+ {
+  "iso": "dk", "nombre": "Dinamarca", "sistema": "Monarquía parlamentaria",
+  "resumen": "Coalición de centroizquierda en minoría formada por socialdemócratas, el Partido Popular Socialista (SF), los Moderados y los social-liberales, encabezada por Mette Frederiksen. Tomó posesión el 3 de junio de 2026, tras 69 días de negociación después de las elecciones de marzo, y cuenta con el apoyo externo de la Alianza Rojiverde y Alternativa. Las próximas elecciones deberán celebrarse a más tardar en 2030.",
+  "lideres": [
+   {"cargo": "Rey", "nombre": "Federico X", "partido": "Casa real", "ideologia": "Jefe de Estado sin funciones partidistas", "desde": "2024-01-14", "wiki": "es:Federico X de Dinamarca", "info": "Llegó al trono tras la abdicación de Margarita II."},
+   {"cargo": "Primera ministra", "nombre": "Mette Frederiksen", "partido": "Socialdemócratas", "ideologia": "Socialdemocracia, centroizquierda con política migratoria restrictiva", "desde": "2019-06-27", "wiki": "es:Mette Frederiksen", "info": "Es su tercer gobierno. Su firmeza frente a las pretensiones de Estados Unidos sobre Groenlandia reforzó su posición."}
+  ],
+  "ministros": [
+   {"cargo": "Ministro de Exteriores", "nombre": "Lars Løkke Rasmussen", "partido": "Moderados", "ideologia": "Liberalismo, centro", "desde": "2022-12-15", "wiki": "es:Lars Løkke Rasmussen", "info": "Ex primer ministro. Lleva las negociaciones con Estados Unidos sobre Groenlandia."},
+   {"cargo": "Ministro de Finanzas", "nombre": "Peter Hummelgaard", "partido": "Socialdemócratas", "ideologia": "Socialdemocracia", "desde": "2026-06-03", "wiki": "en:Peter Hummelgaard", "info": "Antes, ministro de Justicia. Se le considera un posible sucesor de Frederiksen."},
+   {"cargo": "Ministro de Defensa", "nombre": "Jeppe Bruus", "partido": "Socialdemócratas", "ideologia": "Socialdemocracia", "desde": "2026-06-03", "wiki": "en:Jeppe Bruus Christensen"},
+   {"cargo": "Ministro de Justicia", "nombre": "Nicolai Wammen", "partido": "Socialdemócratas", "ideologia": "Socialdemocracia", "desde": "2026-06-03", "wiki": "en:Nicolai Wammen", "info": "Fue ministro de Finanzas entre 2019 y 2026."},
+   {"cargo": "Ministra de Economía e Interior", "nombre": "Pia Olsen Dyhr", "partido": "Partido Popular Socialista (SF)", "ideologia": "Socialismo democrático y ecologismo, izquierda", "desde": "2026-06-03", "wiki": "es:Pia Olsen Dyhr"}
+  ],
+  "fuentes": [
+   {"titulo": "Statsministeriet: Regeringen Mette Frederiksen III", "url": "https://stm.dk/media/utnhl5on/regeringen-mette-frederiksen-iii.pdf"},
+   {"titulo": "The Star (Reuters): Lars Lokke Rasmussen remains Denmark's foreign minister (03-06-2026)", "url": "https://www.thestar.com.my/news/world/2026/06/03/lars-lokke-rasmussen-remains-denmark039s-foreign-minister-in-new-government"},
+   {"titulo": "PISM: The formation of Mette Frederiksen's third government", "url": "https://pism.pl/publications/the-formation-of-mette-frederiksens-third-government-in-denmark"}
+  ]
+ },
+ {
+  "iso": "ee", "nombre": "Estonia", "sistema": "República parlamentaria",
+  "resumen": "Coalición en minoría del Partido Reformista y Estonia 200, encabezada por Kristen Michal desde julio de 2024. Perdió la mayoría en agosto de 2026 y superó una moción de censura en octubre. Las próximas elecciones legislativas son en marzo de 2027.",
+  "lideres": [
+   {"cargo": "Presidenta", "nombre": "Ülle Madise", "partido": "Independiente", "ideologia": "Sin adscripción partidista", "desde": "2026-10", "wiki": "es:Ülle Madise", "info": "Era canciller de Justicia (defensora del pueblo). El Riigikogu la eligió el 2-9-2026 en primera vuelta, con 71 votos y como candidata única, para suceder a Alar Karis."},
+   {"cargo": "Primer ministro", "nombre": "Kristen Michal", "partido": "Partido Reformista", "ideologia": "Liberalismo, centroderecha", "desde": "2024-07-23", "wiki": "es:Kristen Michal", "info": "Sustituyó a Kaja Kallas. En marzo de 2025 expulsó a los socialdemócratas de la coalición."}
+  ],
+  "ministros": [
+   {"cargo": "Ministro de Exteriores", "nombre": "Margus Tsahkna", "partido": "Estonia 200", "ideologia": "Liberalismo, centro", "desde": "2023-04-17", "wiki": "en:Margus Tsahkna"},
+   {"cargo": "Ministro de Finanzas", "nombre": "Jürgen Ligi", "partido": "Partido Reformista", "ideologia": "Liberalismo, centroderecha", "desde": "2024-07-23", "wiki": "es:Jürgen Ligi"},
+   {"cargo": "Ministro de Defensa", "nombre": "Martin Herem", "partido": "Independiente", "ideologia": "Sin partido (militar)", "desde": "2026-09-16", "wiki": "en:Martin Herem", "info": "Excomandante de las Fuerzas de Defensa. Sustituyó a Hanno Pevkur."},
+   {"cargo": "Ministro del Interior", "nombre": "Igor Taro", "partido": "Estonia 200", "ideologia": "Liberalismo, centro", "desde": "2025-03-25", "wiki": "en:Igor Taro"}
+  ],
+  "fuentes": [
+   {"titulo": "OSW: Estonia presidential election in the shadow of a political crisis (04-09-2026)", "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-09-04/estonia-presidential-election-shadow-a-political-crisis"},
+   {"titulo": "Anadolu: Estonian parliament elects Ülle Madise as next president", "url": "https://aa.com.tr/en/europe/estonian-parliament-elects-ulle-madise-as-next-president/4045840"},
+   {"titulo": "Wikipedia: Kristen Michal's cabinet", "url": "https://en.wikipedia.org/wiki/Kristen_Michal's_cabinet"}
+  ]
+ },
+ {
+  "iso": "lv", "nombre": "Letonia", "sistema": "República parlamentaria",
+  "resumen": "Coalición mayoritaria de la Lista Unida y la Alianza Nacional, encabezada por Andris Kulbergs. Llegó al cargo en mayo de 2026 tras la caída del gobierno de Evika Siliņa y ganó las elecciones del 3 de octubre de 2026 con el 35 % de los votos. Su segundo gobierno se aprobó el 17 de noviembre de 2026 por 57 votos contra 34. Próximas elecciones en 2030.",
+  "lideres": [
+   {"cargo": "Presidente", "nombre": "Edgars Rinkēvičs", "partido": "Independiente (antes, Nueva Unidad)", "ideologia": "Liberalconservadurismo, proatlantismo", "desde": "2023-07-08", "wiki": "es:Edgars Rinkēvičs", "info": "Fue ministro de Exteriores entre 2011 y 2023. Es el primer jefe de Estado abiertamente gay de la UE."},
+   {"cargo": "Primer ministro", "nombre": "Andris Kulbergs", "partido": "Lista Unida (AS)", "ideologia": "Conservadurismo, centroderecha", "desde": "2026-05-28", "wiki": "es:Andris Kulbergs", "info": "Sustituyó a Siliņa, cuya coalición cayó por una disputa sobre drones. Es firme defensor del apoyo a Ucrania."}
+  ],
+  "ministros": [
+   {"cargo": "Ministro de Exteriores", "nombre": "Ģirts Jaunzems", "partido": "Independiente (propuesto por la Lista Unida)", "ideologia": "Diplomático de carrera", "desde": "2026-11-17", "wiki": "en:Ģirts Jaunzems", "info": "Era embajador en Uzbekistán. Sustituyó a Baiba Braže."},
+   {"cargo": "Ministro de Finanzas", "nombre": "Kārlis Purgailis", "partido": "Independiente (propuesto por la Lista Unida)", "ideologia": "Tecnócrata", "desde": "2026-11-17"},
+   {"cargo": "Ministro de Defensa", "nombre": "Raivis Melnis", "partido": "Independiente (propuesto por la Lista Unida)", "ideologia": "Sin partido", "desde": "2026-05-28", "wiki": "en:Raivis Melnis"},
+   {"cargo": "Ministro del Interior", "nombre": "Jānis Dombrava", "partido": "Alianza Nacional", "ideologia": "Nacionalismo conservador, derecha", "desde": "2026-05-28", "wiki": "en:Jānis Dombrava"}
+  ],
+  "fuentes": [
+   {"titulo": "LVportāls: Darbu sāk Andra Kulberga otrā valdība (17-11-2026)", "url": "https://lvportals.lv/dienaskartiba/397203-darbu-sak-andra-kulberga-otra-valdiba-2026"},
+   {"titulo": "LVportāls: Ārlietu ministra amatā apstiprināts Ģirts Jaunzems", "url": "https://lvportals.lv/dienaskartiba/397206-arlietu-ministra-amata-apstiprinats-karjeras-diplomats-girts-jaunzems-2026"},
+   {"titulo": "OSW: Latvian parliamentary election, historic victory for United List (06-10-2026)", "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-10-06/latvian-parliamentary-election-historic-victory-united-list"}
+  ]
+ },
+ {
+  "iso": "lt", "nombre": "Lituania", "sistema": "República semipresidencialista",
+  "resumen": "Coalición encabezada por el Partido Socialdemócrata, con la Unión de Demócratas «Por Lituania», la Unión de Campesinos y Verdes y Acción Electoral de los Polacos. Desde julio de 2026 la dirige Mindaugas Sinkevičius, tras la dimisión de Inga Ruginienė en junio. Próximas elecciones legislativas en 2028.",
+  "lideres": [
+   {"cargo": "Presidente", "nombre": "Gitanas Nausėda", "partido": "Independiente", "ideologia": "Centro, conservadurismo moderado", "desde": "2019-07-12", "wiki": "es:Gitanas Nausėda", "info": "Fue reelegido en 2024. Tiene peso en la política exterior y de defensa."},
+   {"cargo": "Primer ministro", "nombre": "Mindaugas Sinkevičius", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia, centroizquierda", "desde": "2026-06-30", "wiki": "es:Mindaugas Sinkevičius", "info": "Líder del LSDP. El Seimas aprobó su nombramiento el 30-6-2026 (80 votos a favor y 2 en contra) y su gabinete juró el 14-7-2026."}
+  ],
+  "ministros": [
+   {"cargo": "Ministro de Exteriores", "nombre": "Kęstutis Budrys", "partido": "Independiente (propuesto por el presidente)", "ideologia": "Sin partido", "desde": "2024-12-12", "wiki": "en:Kęstutis Budrys"},
+   {"cargo": "Ministro de Finanzas", "nombre": "Taurimas Valys", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia", "desde": "2026-07-14", "wiki": "en:Taurimas Valys"},
+   {"cargo": "Ministro de Defensa", "nombre": "Robertas Kaunas", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia", "desde": "2025-10", "wiki": "en:Robertas Kaunas"},
+   {"cargo": "Ministro del Interior", "nombre": "Martynas Katelynas", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia", "desde": "2026-07-14", "wiki": "en:Martynas Katelynas"},
+   {"cargo": "Ministra de Seguridad Social y Trabajo", "nombre": "Inga Ruginienė", "partido": "Partido Socialdemócrata (LSDP)", "ideologia": "Socialdemocracia, sindicalismo", "desde": "2026-07-14", "wiki": "es:Inga Ruginienė", "info": "Fue primera ministra entre 2025 y 2026. Vuelve a la cartera que ya había ocupado."}
+  ],
+  "fuentes": [
+   {"titulo": "LRT: Ruginienė resigns as Lithuanian prime minister (23-06-2026)", "url": "https://www.lrt.lt/en/news-in-english/19/2969119/ruginiene-resigns-as-lithuanian-prime-minister"},
+   {"titulo": "Euronews: Lithuania's parliament approves Sinkevičius as prime minister (30-06-2026)", "url": "https://www.euronews.com/my-europe/2026/06/30/lithuanias-parliament-approves-sinkevicius-as-prime-minister"},
+   {"titulo": "Wikipedia: Sinkevičius cabinet", "url": "https://en.wikipedia.org/wiki/Sinkevičius_cabinet"}
+  ]
+ }
+]

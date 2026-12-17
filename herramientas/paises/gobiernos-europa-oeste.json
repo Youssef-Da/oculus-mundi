@@ -1,0 +1,849 @@
+[
+ {
+  "iso": "pt",
+  "nombre": "Portugal",
+  "sistema": "República semipresidencialista",
+  "resumen": "Gobierna Luís Montenegro (PSD) al frente de la Alianza Democrática (PSD-CDS), en minoría desde las elecciones anticipadas de mayo de 2025. António José Seguro (exlíder del PS) es presidente desde marzo de 2026. Las próximas legislativas tocan en 2029.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "António José Seguro",
+    "partido": "Partido Socialista (PS)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2026-03-09",
+    "wiki": "es:António José Seguro",
+    "info": "Ganó la segunda vuelta del 8 de febrero de 2026 con el 66,8 % de los votos y sucedió a Marcelo Rebelo de Sousa. Fue secretario general del PS entre 2011 y 2014."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Luís Montenegro",
+    "partido": "Partido Social Demócrata (PSD)",
+    "ideologia": "Liberal-conservadurismo, centroderecha",
+    "desde": "2024-04-02",
+    "wiki": "es:Luís Montenegro",
+    "info": "Ganó las elecciones de 2024 y las anticipadas de mayo de 2025 tras perder una moción de confianza; en junio de 2025 formó su segundo Gobierno (XXV Gobierno Constitucional)."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Estado y de Asuntos Exteriores",
+    "nombre": "Paulo Rangel",
+    "partido": "PSD",
+    "ideologia": "Centroderecha, europeísmo",
+    "desde": "2024-04-02",
+    "wiki": "es:Paulo Rangel"
+   },
+   {
+    "cargo": "Ministro de Estado y de Finanzas",
+    "nombre": "Joaquim Miranda Sarmento",
+    "partido": "PSD",
+    "ideologia": "Centroderecha, liberalismo económico",
+    "desde": "2024-04-02",
+    "wiki": "es:Joaquim Miranda Sarmento"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Nuno Melo",
+    "partido": "CDS-Partido Popular",
+    "ideologia": "Democracia cristiana, conservadurismo",
+    "desde": "2024-04-02",
+    "wiki": "es:Nuno Melo",
+    "info": "Presidente del CDS-PP, socio menor de la Alianza Democrática."
+   },
+   {
+    "cargo": "Ministro de Administración Interna",
+    "nombre": "Luís Neves",
+    "partido": "Independiente",
+    "ideologia": "Perfil técnico",
+    "desde": "2026-02-23",
+    "wiki": "en:Luís Neves",
+    "info": "Exdirector nacional de la Policía Judicial; sustituyó a Maria Lúcia Amaral, que dimitió en febrero de 2026 por la gestión de una ola de temporales."
+   },
+   {
+    "cargo": "Ministro de la Presidencia",
+    "nombre": "António Leitão Amaro",
+    "partido": "PSD",
+    "ideologia": "Centroderecha",
+    "desde": "2024-04-02",
+    "wiki": "es:António Leitão Amaro",
+    "info": "Portavoz del Gobierno."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Portugal.gov.pt – Toma de posesión del ministro de Administración Interna (2026)",
+    "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/ministro-da-administracao-interna-toma-posse"
+   },
+   {
+    "titulo": "RR – António José Seguro toma posesión como presidente (9-3-2026)",
+    "url": "https://rr.pt/noticia/politica/2026/03/09/antonio-jose-seguro-toma-posse-como-presidente-da-republica/462253/"
+   }
+  ]
+ },
+ {
+  "iso": "ad",
+  "nombre": "Andorra",
+  "sistema": "Coprincipado parlamentario",
+  "resumen": "Xavier Espot (Demòcrates per Andorra) es jefe de Gobierno desde 2019 y fue reelegido tras las elecciones de abril de 2023. Los jefes de Estado son los dos copríncipes: el presidente de Francia y el obispo de Urgel. Las próximas elecciones generales están previstas para 2027.",
+  "lideres": [
+   {
+    "cargo": "Copríncipe francés",
+    "nombre": "Emmanuel Macron",
+    "partido": "Renaissance",
+    "ideologia": "Liberalismo, centro",
+    "desde": "2017-05-14",
+    "wiki": "es:Emmanuel Macron",
+    "info": "Es copríncipe por su condición de presidente de la República Francesa."
+   },
+   {
+    "cargo": "Copríncipe episcopal",
+    "nombre": "Josep-Lluís Serrano Pentinat",
+    "partido": "Sin partido (Iglesia católica)",
+    "ideologia": "Sin ideología (cargo religioso)",
+    "desde": "2025-05-31",
+    "wiki": "es:Josep-Lluís Serrano Pentinat",
+    "info": "Obispo de Urgel desde mayo de 2025, sucesor de Joan-Enric Vives; juró la Constitución andorrana el 26 de junio de 2025."
+   },
+   {
+    "cargo": "Jefe de Gobierno",
+    "nombre": "Xavier Espot Zamora",
+    "partido": "Demòcrates per Andorra (DA)",
+    "ideologia": "Liberal-conservadurismo, centroderecha",
+    "desde": "2019-05-16",
+    "wiki": "es:Xavier Espot Zamora",
+    "info": "Abogado y exministro de Justicia e Interior; encabeza el tercer mandato de DA y negocia el acuerdo de asociación con la UE."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores",
+    "nombre": "Imma Tor Faus",
+    "partido": "Gobierno de DA",
+    "ideologia": "Centroderecha",
+    "desde": "2023-05",
+    "wiki": "en:Imma Tor Faus",
+    "info": "Lleva la negociación del acuerdo de asociación con la Unión Europea."
+   },
+   {
+    "cargo": "Ministra de Presidencia, Economía, Trabajo y Vivienda",
+    "nombre": "Conxita Marsol",
+    "partido": "Gobierno de DA",
+    "ideologia": "Centroderecha",
+    "desde": "2023-05",
+    "wiki": "es:Conxita Marsol"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Ramon Lladós",
+    "partido": "Gobierno de DA",
+    "ideologia": "Centroderecha",
+    "desde": "2023-05"
+   },
+   {
+    "cargo": "Ministra de Justicia e Interior",
+    "nombre": "Ester Molné",
+    "partido": "Gobierno de DA",
+    "ideologia": "Centroderecha",
+    "desde": "2023-05",
+    "wiki": "en:Ester Molné"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Govern d'Andorra – Plan de trabajo Andorra–Cataluña 2026-2030",
+    "url": "https://www.govern.ad/ca/w/andorra-i-catalunya-ultimen-el-pla-de-treball-2026-2030-per-reforcar-la-cooperacio-transfronterera"
+   },
+   {
+    "titulo": "Viquipèdia – Govern d'Andorra",
+    "url": "https://ca.wikipedia.org/wiki/Govern_d'Andorra"
+   }
+  ]
+ },
+ {
+  "iso": "sm",
+  "nombre": "San Marino",
+  "sistema": "República parlamentaria directorial",
+  "resumen": "La jefatura del Estado la ejercen dos capitanes regentes que se renuevan cada seis meses; los actuales lo son del 1 de octubre de 2026 al 1 de abril de 2027. El Gobierno (Congreso de Estado) es una coalición encabezada por el PDCS salida de las elecciones de 2024; Luca Beccari, secretario de Asuntos Exteriores, es su figura principal.",
+  "lideres": [
+   {
+    "cargo": "Capitán regente",
+    "nombre": "Gerardo Giovagnoli",
+    "partido": "Partido de los Socialistas y los Demócratas (PSD)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2026-10-01",
+    "wiki": "en:Gerardo Giovagnoli",
+    "info": "Elegido por el Consejo Grande y General el 15 de septiembre de 2026 para el semestre octubre 2026 – abril 2027."
+   },
+   {
+    "cargo": "Capitán regente",
+    "nombre": "William Casali",
+    "partido": "Partido Demócrata Cristiano Sanmarinense (PDCS)",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2026-10-01",
+    "wiki": "en:William Casali",
+    "info": "Comparte la Regencia con Giovagnoli; sucedieron a Alice Mina y Vladimiro Selva."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Secretario de Estado de Asuntos Exteriores y Políticos",
+    "nombre": "Luca Beccari",
+    "partido": "PDCS",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2020-01-08",
+    "wiki": "es:Luca Beccari",
+    "info": "Equivale al jefe de la diplomacia y de facto al principal miembro del Gobierno; en 2026 culminó la aprobación por la UE del acuerdo de asociación."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Reggenza della Repubblica – Capitanes regentes en funciones",
+    "url": "https://www.reggenzadellarepubblica.sm/pub1/ReggenzaSM/Capitani_Reggenti/Capitani_Reggenti_In_Carica.html"
+   },
+   {
+    "titulo": "Secretaría de Estado de Exteriores – El secretario",
+    "url": "https://www.esteri.sm/pub1/EsteriSM/Segreteria/Segretario.html"
+   }
+  ]
+ },
+ {
+  "iso": "va",
+  "nombre": "Ciudad del Vaticano",
+  "sistema": "Monarquía absoluta electiva (teocrática)",
+  "resumen": "El papa León XIV, elegido en el cónclave de mayo de 2025, es soberano de la Santa Sede y del Estado de la Ciudad del Vaticano. El cardenal Pietro Parolin sigue como secretario de Estado, aunque la prensa italiana especula desde 2026 con su relevo; no hay anuncio oficial.",
+  "lideres": [
+   {
+    "cargo": "Sumo pontífice (jefe del Estado)",
+    "nombre": "León XIV (Robert Francis Prevost)",
+    "partido": "Sin partido (Iglesia católica)",
+    "ideologia": "Sin ideología (cargo religioso)",
+    "desde": "2025-05-08",
+    "wiki": "es:León XIV",
+    "info": "Primer papa nacido en Estados Unidos (con nacionalidad peruana también); agustino, sucedió a Francisco."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Cardenal secretario de Estado",
+    "nombre": "Pietro Parolin",
+    "partido": "Sin partido (Iglesia católica)",
+    "ideologia": "Sin ideología (cargo religioso)",
+    "desde": "2013-10-15",
+    "wiki": "es:Pietro Parolin",
+    "info": "Principal colaborador del papa en el gobierno de la Iglesia y en la diplomacia vaticana; nombrado por Francisco y confirmado por León XIV."
+   },
+   {
+    "cargo": "Secretario para las Relaciones con los Estados",
+    "nombre": "Paul Richard Gallagher",
+    "partido": "Sin partido (Iglesia católica)",
+    "ideologia": "Sin ideología (cargo religioso)",
+    "desde": "2014-11-08",
+    "wiki": "es:Paul Richard Gallagher",
+    "info": "Equivale al ministro de Exteriores de la Santa Sede."
+   },
+   {
+    "cargo": "Presidenta de la Gobernación del Estado de la Ciudad del Vaticano",
+    "nombre": "Raffaella Petrini",
+    "partido": "Sin partido (Iglesia católica)",
+    "ideologia": "Sin ideología (cargo religioso)",
+    "desde": "2025-03-01",
+    "wiki": "es:Raffaella Petrini",
+    "info": "Religiosa franciscana; primera mujer al frente de la administración del Estado vaticano."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Vatican.va – Declaraciones del secretario de Estado (2026)",
+    "url": "https://www.vatican.va/roman_curia/secretariat_state/parolin/2026/index-parolin-2026_en.html"
+   }
+  ]
+ },
+ {
+  "iso": "ch",
+  "nombre": "Suiza",
+  "sistema": "República federal directorial (Consejo Federal colegiado)",
+  "resumen": "El poder ejecutivo es el Consejo Federal de siete miembros (2 UDC, 2 FDP, 2 PS, 1 Centro). Guy Parmelin preside la Confederación en 2026 y deja el Gobierno a final de año; el 9 de diciembre de 2026 la Asamblea eligió a Marco Chiesa (UDC) para sucederle y a Ignazio Cassis como presidente para 2027. Próximas elecciones federales: octubre de 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la Confederación (2026) y jefe del Departamento de Economía, Formación e Investigación",
+    "nombre": "Guy Parmelin",
+    "partido": "Unión Democrática del Centro (UDC/SVP)",
+    "ideologia": "Conservadurismo nacional, derecha",
+    "desde": "2026-01-01",
+    "wiki": "es:Guy Parmelin",
+    "info": "Consejero federal desde 2016; anunció su retirada al terminar su año presidencial. Le sustituye Marco Chiesa el 1 de enero de 2027."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Consejero federal de Asuntos Exteriores (presidente electo para 2027)",
+    "nombre": "Ignazio Cassis",
+    "partido": "FDP. Los Liberales",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2017-11-01",
+    "wiki": "es:Ignazio Cassis",
+    "info": "Elegido presidente de la Confederación para 2027 con 155 votos; ya lo fue en 2022."
+   },
+   {
+    "cargo": "Consejera federal de Finanzas",
+    "nombre": "Karin Keller-Sutter",
+    "partido": "FDP. Los Liberales",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2023-01-01",
+    "wiki": "es:Karin Keller-Sutter",
+    "info": "Fue presidenta de la Confederación en 2025."
+   },
+   {
+    "cargo": "Consejero federal de Defensa, Protección Civil y Deporte",
+    "nombre": "Martin Pfister",
+    "partido": "El Centro",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2025-04-01",
+    "wiki": "en:Martin Pfister"
+   },
+   {
+    "cargo": "Consejero federal de Justicia y Policía",
+    "nombre": "Beat Jans",
+    "partido": "Partido Socialista (PS/SP)",
+    "ideologia": "Socialdemocracia, izquierda",
+    "desde": "2024-01-01",
+    "wiki": "es:Beat Jans"
+   },
+   {
+    "cargo": "Consejero federal de Medio Ambiente, Transporte, Energía y Comunicaciones (vicepresidente para 2027)",
+    "nombre": "Albert Rösti",
+    "partido": "UDC/SVP",
+    "ideologia": "Conservadurismo nacional, derecha",
+    "desde": "2023-01-01",
+    "wiki": "es:Albert Rösti"
+   },
+   {
+    "cargo": "Consejero federal electo (Economía desde el 1-1-2027)",
+    "nombre": "Marco Chiesa",
+    "partido": "UDC/SVP",
+    "ideologia": "Conservadurismo nacional, euroescepticismo",
+    "desde": "2026-12-09",
+    "wiki": "es:Marco Chiesa",
+    "info": "Senador por el Tesino y presidente de la UDC entre 2020 y 2024; elegido en tercera vuelta con 132 votos. Asume el Departamento de Economía el 1 de enero de 2027."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Parlamento suizo – Elección sustitutoria de Parmelin (9-12-2026)",
+    "url": "https://www.parlament.ch/de/ratsbetrieb/wahlen/ersatzwahl-br-parmelin"
+   },
+   {
+    "titulo": "DFAE – Presidencia 2027",
+    "url": "https://www.eda.admin.ch/de/praesidentschaft-2027"
+   },
+   {
+    "titulo": "Swissinfo – Chiesa asumirá el Departamento de Economía",
+    "url": "https://www.swissinfo.ch/eng/swiss-democracy/svp-federal-councillor-marco-chiesa-takes-over-parmelins-department-of-economic-affairs/92524989"
+   }
+  ]
+ },
+ {
+  "iso": "li",
+  "nombre": "Liechtenstein",
+  "sistema": "Monarquía constitucional",
+  "resumen": "Brigitte Haas (VU), primera mujer al frente del Gobierno, dirige desde abril de 2025 una coalición de la Unión Patriótica (VU) y el Partido Cívico Progresista (FBP). El príncipe Juan Adán II delega desde 2004 los asuntos de Estado en su hijo, el príncipe heredero Luis (Alois). Próximas elecciones: 2029.",
+  "lideres": [
+   {
+    "cargo": "Príncipe soberano",
+    "nombre": "Juan Adán II",
+    "partido": "Casa principesca",
+    "ideologia": "Sin ideología (cargo hereditario)",
+    "desde": "1989-11-13",
+    "wiki": "es:Juan Adán II de Liechtenstein",
+    "info": "Conserva amplios poderes constitucionales (veto, disolución del Parlamento), reforzados en el referéndum de 2003."
+   },
+   {
+    "cargo": "Príncipe heredero y regente",
+    "nombre": "Luis (Alois) de Liechtenstein",
+    "partido": "Casa principesca",
+    "ideologia": "Sin ideología (cargo hereditario)",
+    "desde": "2004-08-15",
+    "wiki": "es:Luis de Liechtenstein",
+    "info": "Ejerce las funciones de jefe del Estado como representante de su padre."
+   },
+   {
+    "cargo": "Jefa de Gobierno y ministra de Asuntos Generales y Finanzas",
+    "nombre": "Brigitte Haas",
+    "partido": "Unión Patriótica (VU)",
+    "ideologia": "Conservadurismo, centroderecha",
+    "desde": "2025-04-10",
+    "wiki": "es:Brigitte Haas",
+    "info": "Abogada y exdirectora de la Cámara de Comercio; la VU ganó las elecciones de febrero de 2025 con el 38,3 %."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Vicejefa de Gobierno y ministra de Exteriores, Medio Ambiente y Cultura",
+    "nombre": "Sabine Monauni",
+    "partido": "Partido Cívico Progresista (FBP)",
+    "ideologia": "Conservadurismo liberal, centroderecha",
+    "desde": "2025-04-10",
+    "wiki": "es:Sabine Monauni",
+    "info": "Ya era vicejefa de Gobierno desde 2021."
+   },
+   {
+    "cargo": "Ministro de Interior, Economía y Deporte",
+    "nombre": "Hubert Büchel",
+    "partido": "VU",
+    "ideologia": "Conservadurismo, centroderecha",
+    "desde": "2025-04-10",
+    "wiki": "en:Hubert Büchel (politician)"
+   },
+   {
+    "cargo": "Ministro de Asuntos Sociales y Justicia",
+    "nombre": "Emanuel Schädler",
+    "partido": "VU",
+    "ideologia": "Conservadurismo, centroderecha",
+    "desde": "2025-04-10",
+    "wiki": "en:Emanuel Schädler"
+   },
+   {
+    "cargo": "Ministro de Infraestructuras y Educación",
+    "nombre": "Daniel Oehry",
+    "partido": "FBP",
+    "ideologia": "Conservadurismo liberal, centroderecha",
+    "desde": "2025-04-10",
+    "wiki": "en:Daniel Oehry"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Regierung des Fürstentums Liechtenstein – Miembros del Gobierno",
+    "url": "https://www.regierung.li/regierung"
+   },
+   {
+    "titulo": "Auswärtiges Amt – Liechtenstein",
+    "url": "https://www.auswaertiges-amt.de/de/service/laender/liechtenstein-node/liechtenstein-222948"
+   }
+  ]
+ },
+ {
+  "iso": "at",
+  "nombre": "Austria",
+  "sistema": "República parlamentaria federal",
+  "resumen": "Christian Stocker (ÖVP) gobierna desde marzo de 2025 con la primera coalición tripartita del país (ÖVP-SPÖ-NEOS), que deja fuera al FPÖ, ganador de las elecciones de 2024. Andreas Babler anunció en otoño de 2026 su salida de la jefatura del SPÖ y de la vicecancillería; el ministro de Finanzas Markus Marterbauer debe asumir la vicecancillería a comienzos de 2027. Próximas elecciones: 2029.",
+  "lideres": [
+   {
+    "cargo": "Presidente federal",
+    "nombre": "Alexander Van der Bellen",
+    "partido": "Independiente (procedente de Los Verdes)",
+    "ideologia": "Ecologismo, liberalismo progresista",
+    "desde": "2017-01-26",
+    "wiki": "es:Alexander Van der Bellen",
+    "info": "Reelegido en 2022; su mandato termina en enero de 2029."
+   },
+   {
+    "cargo": "Canciller federal",
+    "nombre": "Christian Stocker",
+    "partido": "Partido Popular Austriaco (ÖVP)",
+    "ideologia": "Democracia cristiana, centroderecha",
+    "desde": "2025-03-03",
+    "wiki": "es:Christian Stocker",
+    "info": "Asumió la jefatura del ÖVP tras la dimisión de Karl Nehammer y cerró la coalición con SPÖ y NEOS después del fracaso de las negociaciones con el FPÖ."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Vicecanciller y ministro de Vivienda, Arte, Cultura, Medios y Deporte (saliente)",
+    "nombre": "Andreas Babler",
+    "partido": "Partido Socialdemócrata (SPÖ)",
+    "ideologia": "Socialdemocracia, izquierda",
+    "desde": "2025-03-03",
+    "wiki": "es:Andreas Babler",
+    "info": "Anunció en 2026 su retirada como líder del SPÖ y vicecanciller; seguirá en el cargo hasta el cambio de año."
+   },
+   {
+    "cargo": "Ministro de Finanzas (vicecanciller designado)",
+    "nombre": "Markus Marterbauer",
+    "partido": "SPÖ (independiente afín)",
+    "ideologia": "Socialdemocracia, keynesianismo",
+    "desde": "2025-03-03",
+    "wiki": "en:Markus Marterbauer",
+    "info": "Economista jefe de la Cámara de Trabajo; Babler le propuso como vicecanciller desde comienzos de 2027."
+   },
+   {
+    "cargo": "Ministra de Asuntos Europeos e Internacionales",
+    "nombre": "Beate Meinl-Reisinger",
+    "partido": "NEOS",
+    "ideologia": "Liberalismo, centro",
+    "desde": "2025-03-03",
+    "wiki": "es:Beate Meinl-Reisinger"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Gerhard Karner",
+    "partido": "ÖVP",
+    "ideologia": "Conservadurismo, centroderecha",
+    "desde": "2021-12-06",
+    "wiki": "en:Gerhard Karner"
+   },
+   {
+    "cargo": "Ministra de Defensa",
+    "nombre": "Klaudia Tanner",
+    "partido": "ÖVP",
+    "ideologia": "Conservadurismo, centroderecha",
+    "desde": "2020-01-07",
+    "wiki": "en:Klaudia Tanner"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia (de) – Bundesregierung Stocker",
+    "url": "https://de.wikipedia.org/wiki/Bundesregierung_Stocker"
+   },
+   {
+    "titulo": "Weekend.at – Marterbauer será vicecanciller",
+    "url": "https://www.weekend.at/politik/markus-marterbauer-vizekanzler-babler-nachfolger"
+   }
+  ]
+ },
+ {
+  "iso": "de",
+  "nombre": "Alemania",
+  "sistema": "República parlamentaria federal",
+  "resumen": "Friedrich Merz (CDU) es canciller desde mayo de 2025 al frente de una gran coalición CDU/CSU-SPD. En 2026 hubo varios relevos: Nina Warken pasó a la Cancillería, Carsten Linnemann a Sanidad, Steffen Bilger a Transporte y Alexander Schweitzer sustituyó a Bärbel Bas en Trabajo. La Asamblea Federal elegirá al sucesor de Steinmeier el 30 de enero de 2027; las próximas legislativas son en 2029.",
+  "lideres": [
+   {
+    "cargo": "Presidente federal",
+    "nombre": "Frank-Walter Steinmeier",
+    "partido": "SPD (en suspenso durante el mandato)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2017-03-19",
+    "wiki": "es:Frank-Walter Steinmeier",
+    "info": "Cumple su segundo y último mandato, que termina el 18 de marzo de 2027; la CDU/CSU propone a Ilse Aigner como sucesora."
+   },
+   {
+    "cargo": "Canciller federal",
+    "nombre": "Friedrich Merz",
+    "partido": "Unión Demócrata Cristiana (CDU)",
+    "ideologia": "Democracia cristiana, conservadurismo liberal",
+    "desde": "2025-05-06",
+    "wiki": "es:Friedrich Merz",
+    "info": "Ganó las elecciones de febrero de 2025; fue elegido canciller en segunda votación del Bundestag, algo inédito."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Vicecanciller y ministro de Finanzas",
+    "nombre": "Lars Klingbeil",
+    "partido": "Partido Socialdemócrata (SPD)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2025-05-06",
+    "wiki": "es:Lars Klingbeil",
+    "info": "Copresidente del SPD."
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Johann Wadephul",
+    "partido": "CDU",
+    "ideologia": "Democracia cristiana, centroderecha",
+    "desde": "2025-05-06",
+    "wiki": "es:Johann Wadephul"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Boris Pistorius",
+    "partido": "SPD",
+    "ideologia": "Socialdemocracia",
+    "desde": "2023-01-19",
+    "wiki": "es:Boris Pistorius",
+    "info": "Ya era ministro de Defensa con Olaf Scholz; impulsa el rearme y el nuevo servicio militar."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Alexander Dobrindt",
+    "partido": "Unión Social Cristiana (CSU)",
+    "ideologia": "Conservadurismo, derecha",
+    "desde": "2025-05-06",
+    "wiki": "es:Alexander Dobrindt",
+    "info": "Ha endurecido los controles fronterizos y la política migratoria."
+   },
+   {
+    "cargo": "Ministra de Economía y Energía",
+    "nombre": "Katherina Reiche",
+    "partido": "CDU",
+    "ideologia": "Democracia cristiana, liberalismo económico",
+    "desde": "2025-05-06",
+    "wiki": "es:Katherina Reiche"
+   },
+   {
+    "cargo": "Ministra para Asuntos Especiales y jefa de la Cancillería",
+    "nombre": "Nina Warken",
+    "partido": "CDU",
+    "ideologia": "Democracia cristiana, centroderecha",
+    "desde": "2026-07-29",
+    "wiki": "es:Nina Warken",
+    "info": "Exministra de Sanidad; sustituyó a Thorsten Frei, que pasó a dirigir el grupo parlamentario tras la dimisión de Jens Spahn."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Bundesregierung – Merz sobre los cambios en el Gabinete",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/merz-veraenderungen-im-kabinett--2448244"
+   },
+   {
+    "titulo": "Wikipedia (de) – Kabinett Merz",
+    "url": "https://de.wikipedia.org/wiki/Kabinett_Merz"
+   },
+   {
+    "titulo": "Bundestag – Convocatoria de la 18.ª Asamblea Federal (2026)",
+    "url": "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-260226-bundesversammlung-1150358"
+   }
+  ]
+ },
+ {
+  "iso": "be",
+  "nombre": "Bélgica",
+  "sistema": "Monarquía parlamentaria federal",
+  "resumen": "El Gobierno de Bart De Wever (coalición «Arizona»: N-VA, MR, Les Engagés, Vooruit y CD&V) cayó el 12 de diciembre de 2026 al no pactar el presupuesto de 2027; el rey aceptó la dimisión y el Ejecutivo sigue en funciones para los asuntos corrientes. No hay aún calendario para formar un nuevo Gobierno ni convocatoria electoral.",
+  "lideres": [
+   {
+    "cargo": "Rey",
+    "nombre": "Felipe",
+    "partido": "Casa real",
+    "ideologia": "Sin ideología (cargo neutral)",
+    "desde": "2013-07-21",
+    "wiki": "es:Felipe de Bélgica",
+    "info": "Aceptó la dimisión de De Wever en su segundo intento; en noviembre la había rechazado y fijado el 31 de diciembre como plazo para un acuerdo."
+   },
+   {
+    "cargo": "Primer ministro (en funciones)",
+    "nombre": "Bart De Wever",
+    "partido": "Nueva Alianza Flamenca (N-VA)",
+    "ideologia": "Nacionalismo flamenco, conservadurismo",
+    "desde": "2025-02-03",
+    "wiki": "es:Bart De Wever",
+    "info": "Primer nacionalista flamenco al frente del Gobierno federal; dimitió por el bloqueo en un ajuste de 10.000 millones de euros, con Vooruit opuesto a recortes sanitarios y a subir el IVA."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Asuntos Exteriores",
+    "nombre": "Maxime Prévot",
+    "partido": "Les Engagés",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2025-02-03",
+    "wiki": "en:Maxime Prévot"
+   },
+   {
+    "cargo": "Ministro de Defensa y Comercio Exterior",
+    "nombre": "Theo Francken",
+    "partido": "N-VA",
+    "ideologia": "Nacionalismo flamenco, derecha",
+    "desde": "2025-02-03",
+    "wiki": "es:Theo Francken"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Bernard Quintin",
+    "partido": "Movimiento Reformador (MR)",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2025-02-03",
+    "wiki": "en:Bernard Quintin"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Finanzas y Pensiones",
+    "nombre": "Jan Jambon",
+    "partido": "N-VA",
+    "ideologia": "Nacionalismo flamenco, conservadurismo",
+    "desde": "2025-02-03",
+    "wiki": "en:Jan Jambon"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Presupuesto",
+    "nombre": "Vincent Van Peteghem",
+    "partido": "CD&V",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2025-02-03",
+    "wiki": "en:Vincent Van Peteghem"
+   },
+   {
+    "cargo": "Viceprimer ministro y ministro de Sanidad y Asuntos Sociales",
+    "nombre": "Frank Vandenbroucke",
+    "partido": "Vooruit",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2020-10-01",
+    "wiki": "es:Frank Vandenbroucke",
+    "info": "Su partido rechazó los recortes en sanidad que precipitaron la crisis."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera – Cae el Gobierno belga (12-12-2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+   },
+   {
+    "titulo": "Irish Times – Dimite el primer ministro belga",
+    "url": "https://www.irishtimes.com/world/europe/2026/12/12/belgian-prime-minister-resigns-after-coalition-fails-to-agree-cost-cutting-budget/"
+   }
+  ]
+ },
+ {
+  "iso": "nl",
+  "nombre": "Países Bajos",
+  "sistema": "Monarquía parlamentaria",
+  "resumen": "Rob Jetten (D66), ganador de las elecciones de octubre de 2025, encabeza desde el 23 de febrero de 2026 un Gobierno en minoría de D66, VVD y CDA (66 de 150 escaños), el primero sin acuerdo de apoyo externo desde 1918. Próximas elecciones previstas para 2030 salvo adelanto.",
+  "lideres": [
+   {
+    "cargo": "Rey",
+    "nombre": "Guillermo Alejandro",
+    "partido": "Casa real",
+    "ideologia": "Sin ideología (cargo neutral)",
+    "desde": "2013-04-30",
+    "wiki": "es:Guillermo Alejandro de los Países Bajos",
+    "info": "Accedió al trono tras la abdicación de su madre, Beatriz."
+   },
+   {
+    "cargo": "Primer ministro y ministro de Asuntos Generales",
+    "nombre": "Rob Jetten",
+    "partido": "Demócratas 66 (D66)",
+    "ideologia": "Socioliberalismo, centro",
+    "desde": "2026-02-23",
+    "wiki": "es:Rob Jetten",
+    "info": "D66 fue la fuerza más votada el 29 de octubre de 2025; con 38 años es el primer ministro más joven del país."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimera ministra y ministra de Defensa",
+    "nombre": "Dilan Yeşilgöz",
+    "partido": "Partido Popular por la Libertad y la Democracia (VVD)",
+    "ideologia": "Liberalismo conservador, centroderecha",
+    "desde": "2026-02-23",
+    "wiki": "en:Dilan Yeşilgöz",
+    "info": "Líder del VVD."
+   },
+   {
+    "cargo": "Viceprimer ministro",
+    "nombre": "Bart van den Brink",
+    "partido": "Llamada Demócrata Cristiana (CDA)",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2026-02-23",
+    "wiki": "en:Bart van den Brink"
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Tom Berendsen",
+    "partido": "CDA",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2026-02-23",
+    "wiki": "es:Tom Berendsen"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Eelco Heinen",
+    "partido": "VVD",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2024-07-02",
+    "wiki": "en:Eelco Heinen",
+    "info": "Repite en el cargo que ya ocupaba en el Gobierno de Dick Schoof."
+   },
+   {
+    "cargo": "Ministro de Justicia y Seguridad",
+    "nombre": "David van Weel",
+    "partido": "VVD",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2026-02-23",
+    "wiki": "es:David van Weel"
+   },
+   {
+    "cargo": "Ministro del Interior y Relaciones del Reino",
+    "nombre": "Pieter Heerma",
+    "partido": "CDA",
+    "ideologia": "Democracia cristiana, centro",
+    "desde": "2026-02-23",
+    "wiki": "en:Pieter Heerma"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Rijksoverheid – Kabinet-Jetten",
+    "url": "https://www.rijksoverheid.nl/regering/over-de-regering/kabinetten-sinds-1945/kabinet-jetten"
+   },
+   {
+    "titulo": "Government.nl – Miembros del Gobierno",
+    "url": "https://www.government.nl/government/members-of-cabinet"
+   },
+   {
+    "titulo": "DutchNews – El equipo de Rob Jetten (feb. 2026)",
+    "url": "https://www.dutchnews.nl/2026/02/rob-jettens-team-who-is-who-in-the-new-dutch-cabinet"
+   }
+  ]
+ },
+ {
+  "iso": "lu",
+  "nombre": "Luxemburgo",
+  "sistema": "Monarquía constitucional (gran ducado) parlamentaria",
+  "resumen": "Luc Frieden (CSV) gobierna desde noviembre de 2023 en coalición con el Partido Democrático (DP) de Xavier Bettel; la última remodelación fue en diciembre de 2025 (salida de Georges Mischo). El gran duque Guillermo sucedió a su padre, Enrique, en octubre de 2025. Próximas elecciones: 2028.",
+  "lideres": [
+   {
+    "cargo": "Gran duque",
+    "nombre": "Guillermo",
+    "partido": "Casa gran ducal",
+    "ideologia": "Sin ideología (cargo neutral)",
+    "desde": "2025-10-03",
+    "wiki": "es:Guillermo V de Luxemburgo",
+    "info": "Accedió al trono tras la abdicación de su padre, el gran duque Enrique, del que era lugarteniente desde 2024."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Luc Frieden",
+    "partido": "Partido Popular Social Cristiano (CSV)",
+    "ideologia": "Democracia cristiana, centroderecha",
+    "desde": "2023-11-17",
+    "wiki": "es:Luc Frieden",
+    "info": "Devolvió al CSV al poder tras las elecciones de octubre de 2023, desbancando a Bettel."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Asuntos Exteriores y Comercio Exterior",
+    "nombre": "Xavier Bettel",
+    "partido": "Partido Democrático (DP)",
+    "ideologia": "Liberalismo, centro",
+    "desde": "2023-11-17",
+    "wiki": "es:Xavier Bettel",
+    "info": "Primer ministro entre 2013 y 2023."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Gilles Roth",
+    "partido": "CSV",
+    "ideologia": "Democracia cristiana, centroderecha",
+    "desde": "2023-11-17",
+    "wiki": "en:Gilles Roth"
+   },
+   {
+    "cargo": "Ministra de Defensa",
+    "nombre": "Yuriko Backes",
+    "partido": "DP",
+    "ideologia": "Liberalismo, centro",
+    "desde": "2023-11-17",
+    "wiki": "en:Yuriko Backes"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Léon Gloden",
+    "partido": "CSV",
+    "ideologia": "Democracia cristiana, centroderecha",
+    "desde": "2023-11-17",
+    "wiki": "en:Léon Gloden"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Gouvernement.lu – Consejo de Gobierno (20-11-2026)",
+    "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/20-conseil-gouvernement.html"
+   },
+   {
+    "titulo": "Wikipédia – Gouvernement Luc Frieden",
+    "url": "https://fr.wikipedia.org/wiki/Gouvernement_Luc_Frieden"
+   }
+  ]
+ }
+]

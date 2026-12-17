@@ -52,11 +52,11 @@
 <table>
   <tr>
     <td width="68%"><img src="docs/img/palestina.png" alt="Estado de Palestina: Cisjordania partida en las zonas A, B y C y Gaza con la Línea Amarilla de la ocupación israelí"></td>
-    <td width="32%"><img src="docs/img/sahara.png" alt="Sáhara Occidental en el móvil: la ocupación marroquí y la zona liberada por el Frente Polisario, separadas por el muro"></td>
+    <td width="32%"><img src="docs/img/ucrania.png" alt="Ucrania en el móvil: el territorio ocupado por Rusia y la sección zona por zona con el porcentaje ocupado de cada óblast"></td>
   </tr>
   <tr>
     <td align="center"><sub>Estado de Palestina: zonas A, B y C de Cisjordania y la Línea Amarilla de Gaza</sub></td>
-    <td align="center"><sub>Sáhara Occidental: el muro marroquí</sub></td>
+    <td align="center"><sub>Ucrania zona por zona</sub></td>
   </tr>
   <tr>
     <td width="68%"><img src="docs/img/alertas.png" alt="Campana de alertas abierta y ficha de un evento"></td>
@@ -65,6 +65,14 @@
   <tr>
     <td align="center"><sub>Campana de alertas y ficha de un evento</sub></td>
     <td align="center"><sub>En el móvil</sub></td>
+  </tr>
+  <tr>
+    <td width="68%"><img src="docs/img/paises.png" alt="Ficha de España: Cataluña, País Vasco y Galicia como movimientos independentistas y Olivenza, Ceuta, Melilla y Gibraltar como territorios reclamados"></td>
+    <td width="32%"><img src="docs/img/gobierno.png" alt="Gobierno de España en el móvil: el rey y el presidente del Gobierno con foto, partido y tiempo en el cargo"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Ficha de país: quién controla qué</sub></td>
+    <td align="center"><sub>«Ver gobierno»</sub></td>
   </tr>
 </table>
 
@@ -77,7 +85,7 @@
 | **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión y protesta. Cada uno se puede ocultar. |
 | **Buscador** | Por país, región, conflicto o ciudad con eventos. |
 | **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. |
-| **Fichas de país** | Pulse el nombre de un país del Mediterráneo, Irak u Oriente Medio: el territorio que controla su Gobierno, las zonas ocupadas, disputadas o independientes de facto (Transnistria, Chipre del Norte, Abjasia…) y los movimientos independentistas (Cataluña, Córcega, Cabilia…). |
+| **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Irak u Oriente Medio: el territorio que controla su Gobierno, las zonas ocupadas, disputadas o independientes de facto (Transnistria, Chipre del Norte, Abjasia, la Ucrania ocupada…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Cabilia…). |
 | **Gobiernos** | Desde la ficha de país, «Ver gobierno»: jefes de Estado y de Gobierno y ministros importantes, con foto, partido, ideología y tiempo en el cargo. |
 | **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
 | **Nombres palestinos** | Las ciudades y pueblos de la Palestina histórica aparecen con su nombre palestino y el actual entre paréntesis: «Al-Majdal (Ashkelon)», «Isdud (Asdod)», «Bir al-Sab' (Beerseba)». |

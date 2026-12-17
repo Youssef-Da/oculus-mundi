@@ -1,6 +1,6 @@
 # Fichas de país
 
-Datos de las fichas que se abren al pulsar el nombre de un país del Mediterráneo, Irak u Oriente Medio.
+Datos de las fichas que se abren al pulsar el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Irak u Oriente Medio.
 
 | Fichero | Qué contiene |
 |---|---|
