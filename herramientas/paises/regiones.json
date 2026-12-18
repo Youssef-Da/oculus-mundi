@@ -342,6 +342,22 @@
       "url": "https://en.wikipedia.org/wiki/Hatay_State"
      }
     ]
+   },
+   {
+    "id": "franja-norte-irak",
+    "nombre": "Franja del norte de Irak (bases turcas)",
+    "tipo": "ocupa",
+    "controla": "Turquía (bases y puestos militares)",
+    "reclama": "Irak",
+    "desde": "2019",
+    "resumen": "Más de un centenar de bases y puestos militares turcos en la franja montañosa de Duhok y Erbil, hasta unos 35 km de la frontera, levantados en las operaciones Garra contra el PKK sin el consentimiento de Bagdad. En septiembre de 2026 Ankara aceptó devolver gradualmente la base de Bashiqa.",
+    "geometria": "zona: irak/turquia",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Turkiye agrees to gradual handover of Bashiqa base to Iraq (24/09/2026)",
+      "url": "https://www.aljazeera.com/news/2026/9/24/turkiye-agrees-to-gradual-handover-of-bashiqa-base-to-iraq"
+     }
+    ]
    }
   ]
  },
@@ -557,25 +573,29 @@
    },
    {
     "id": "noreste-kurdo",
-    "nombre": "Noreste de Siria (antigua Administración Autónoma / Rojava)",
+    "nombre": "Zonas kurdas del noreste (Kobani, Qamishli, Derik)",
     "tipo": "autonoma",
-    "controla": "Gobierno sirio (integración en curso de las instituciones de la antigua Administración Autónoma)",
+    "controla": "Gobierno sirio; seguridad y servicios locales de antiguos cuadros de las FDS y la Asayish, en integración",
     "reclama": "",
     "desde": "2026",
-    "resumen": "Una ofensiva del gobierno en enero de 2026 recuperó cerca del 80 % del territorio de las FDS; el acuerdo del 30 de enero pactó la integración militar y civil. Las FDS anunciaron su disolución el 25 de agosto de 2026 al fusionarse con el ejército sirio, y las instituciones civiles se transfieren a los ministerios. Persisten dudas sobre la cohesión real y sobre el grado de autogobierno local en las zonas kurdas (Hasaka, Qamishli, Kobani).",
-    "geometria": "ADM1: Al-Hasakeh",
+    "resumen": "Una ofensiva del Gobierno en enero de 2026 recuperó cerca del 80 % del territorio que tenían las FDS (Raqqa, Deir ez-Zor y el sur de Hasaka), y el acuerdo del 30 de enero pactó su integración militar y civil. Las FDS se disolvieron el 25 de agosto de 2026 al fusionarse con el Ejército sirio: unos 10.000 combatientes forman una división en Hasaka y una brigada en Kobani, y la Asayish pasa al Ministerio del Interior. En los distritos de mayoría kurda (Kobani, Qamishli y Derik) la seguridad y los servicios siguen en manos de cuadros locales; la integración de la justicia, los funcionarios y la Universidad de Kobani debe culminar a finales de 2026, y el 8 de diciembre hubo choques con un muerto en Qamishli.",
+    "geometria": "zona: siria/kurdos",
     "fuentes": [
      {
       "titulo": "Al Jazeera: Kurdish-led SDF agrees integration with Syrian government forces (30/01/2026)",
       "url": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"
      },
      {
-      "titulo": "Al Jazeera: Kurdish-led SDF announces dissolution after merging with Syria's military (25/08/2026)",
-      "url": "https://aljazeera.com/news/2026/8/25/kurdish-led-forces-in-syria-dissolve-after-merging-with-the-army"
+      "titulo": "Al Jazeera: Kurdish-led SDF has dissolved, but has Syria really unified its military? (26/08/2026)",
+      "url": "https://aljazeera.com/news/2026/8/26/kurdish-led-sdf-has-dissolved-but-has-syria-really-unified-its-military"
      },
      {
-      "titulo": "EUAA: Developments in the relationship between the transitional government and SDF",
-      "url": "https://www.euaa.europa.eu/syria-country-focus/113-developments-relationship-between-transitional-government-and-sdf"
+      "titulo": "Enab Baladi: Damascus-SDF integration due by year-end: what remains? (11/2026)",
+      "url": "https://english.enabbaladi.net/archives/2026/11/damascus-sdf-integration-due-by-year-end-what-remains/"
+     },
+     {
+      "titulo": "The National: Syrian forces posted to Kobani, Hasakah and Qamishli (02/02/2026)",
+      "url": "https://www.thenationalnews.com/news/mena/2026/02/02/syrian-forces-posted-to-kobani-hasakah-and-qamishli-under-deal-to-integrate-sdf-held-areas/"
      }
     ]
    }
@@ -586,25 +606,29 @@
   "regiones": [
    {
     "id": "sur-del-libano-ocupado",
-    "nombre": "Sur del Líbano (posiciones ocupadas por Israel)",
+    "nombre": "Sur del Líbano ocupado (franja tras la Línea Amarilla)",
     "tipo": "ocupada",
     "controla": "Israel (ocupación)",
     "reclama": "Líbano",
     "desde": "2024",
-    "resumen": "Pese al alto el fuego de noviembre de 2024, Israel no se retiró: mantuvo cinco posiciones, luego amplió una 'zona tampón' y en abril de 2026 proclamó una 'línea amarilla' en el sur, con unas 23 nuevas posiciones según fuentes libanesas. Desde julio de 2026, en un marco trilateral con mediación de EE. UU., se ha retirado de algunas aldeas ('zonas piloto') a favor del ejército libanés, pero conserva las alturas y sigue atacando y demoliendo casas.",
+    "resumen": "Pese al alto el fuego de noviembre de 2024, Israel no se retiró y mantuvo cinco posiciones. Con la nueva guerra iniciada el 2 de marzo de 2026 invadió el sur y ocupa una franja de unos 10 km de profundidad, de Naqura a Kfarchouba, tras su llamada Línea Amarilla; unos 50 pueblos han sido arrasados. El marco trilateral de junio y las «zonas piloto» de julio, en las que el Ejército libanés debía relevar a Israel, apenas han avanzado; los bombardeos y demoliciones siguen casi a diario, también bajo el Gobierno de Gadi Eisenkot, que atacó el Líbano el 15 de diciembre de 2026.",
     "geometria": "zona: libano/israel",
     "fuentes": [
      {
-      "titulo": "The National: A year after the deadline to withdraw, Israel beds down in southern Lebanon (01/02/2026)",
-      "url": "https://www.thenationalnews.com/news/mena/2026/02/01/israel-beds-down-in-south-lebanon-a-year-after-deadline-to-withdraw"
+      "titulo": "Al Jazeera: How Israel's 'Yellow Line' is reshaping southern Lebanon (14/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/14/how-israels-yellow-line-is-reshaping-southern-lebanon"
+     },
+     {
+      "titulo": "L'Orient-Le Jour: What we know in maps about the buffer zone Israel is claiming in south Lebanon",
+      "url": "https://today.lorientlejour.com/article/1504502/what-we-know-in-maps-about-the-buffer-zone-israel-is-claiming-in-south-lebanon.html"
      },
      {
       "titulo": "Al Jazeera: Lebanon's military starts 'pilot zone' takeover in south (20/07/2026)",
       "url": "https://www.aljazeera.com/news/2026/7/20/lebanons-military-starts-pilot-zone-takeover-in-south"
      },
      {
-      "titulo": "The National: Lebanese army says Israel obstructing pilot zone scheme (27/07/2026)",
-      "url": "https://www.thenationalnews.com/news/mena/2026/07/27/lebanese-army-says-israel-obstructing-implementation-of-pilot-zone-scheme/"
+      "titulo": "Al Jazeera: Israel strikes Lebanon in first attack under new Eisenkot government (15/12/2026)",
+      "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
      }
     ]
    },
@@ -660,12 +684,20 @@
     "controla": "Israel (ocupación militar y colonias); la Autoridad Palestina administra las Áreas A y B",
     "reclama": "Estado de Palestina",
     "desde": "1967",
-    "resumen": "Ocupada desde 1967. Israel controla totalmente el Área C (alrededor del 60 %), donde están las colonias ilegales según el derecho internacional; la Corte Internacional de Justicia declaró ilegal la ocupación en su opinión consultiva de julio de 2024. La violencia de colonos y del ejército y la expansión de asentamientos se han intensificado desde 2023.",
+    "resumen": "Ocupada desde 1967. Israel controla totalmente la zona C (más del 60 %), donde están las colonias, ilegales según el derecho internacional; la Corte Internacional de Justicia declaró ilegal la ocupación en su opinión consultiva de julio de 2024. 2026 es el peor año de violencia de colonos que registra la ONU (55 ataques por semana), con más de 5.150 palestinos desplazados, los campos de refugiados de Yenín, Tulkarem y Nur Shams vaciados por el ejército y una anexión de facto aprobada en febrero de 2026.",
     "geometria": "ADM1: West Bank; menos NE: East Jerusalem",
     "fuentes": [
      {
       "titulo": "CIJ: Opinión consultiva sobre las políticas y prácticas de Israel en el Territorio Palestino Ocupado (19/07/2024)",
       "url": "https://www.icj-cij.org/case/186"
+     },
+     {
+      "titulo": "OCHA: Humanitarian situation report (03/12/2026)",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026"
+     },
+     {
+      "titulo": "HRW: West Bank: Israel-backed settler violence drives displacement (20/08/2026)",
+      "url": "https://www.hrw.org/news/2026/08/20/west-bank-israel-backed-settler-violence-drives-displacement"
      },
      {
       "titulo": "Wikipedia: Israeli occupation of the West Bank",
@@ -727,6 +759,42 @@
      {
       "titulo": "Wikipedia: Golan Heights",
       "url": "https://en.wikipedia.org/wiki/Golan_Heights"
+     }
+    ]
+   },
+   {
+    "id": "sur-de-siria-ocupado",
+    "nombre": "Sur de Siria (zona de separación, Hermón, Quneitra)",
+    "tipo": "ocupa",
+    "controla": "Israel (ocupación)",
+    "reclama": "Siria",
+    "desde": "2024",
+    "resumen": "Tras la caída de Asad en diciembre de 2024, Israel declaró nulo el acuerdo de separación de 1974 y ocupó la zona desmilitarizada de la ONU, el monte Hermón y una franja de Quneitra, con bases y puestos e incursiones casi diarias en Quneitra y Daraa.",
+    "geometria": "zona: siria/israel; menos NE: Golan Heights",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Israel redrawing the Syrian border under the guise of security",
+      "url": "https://acleddata.com/expert-comment/israel-redrawing-syrian-border-under-guise-security"
+     },
+     {
+      "titulo": "Syria Direct: Israel's occupation of southern Syria persists",
+      "url": "https://syriadirect.org/israels-occupation-of-southern-syria-persists-nearly-a-year-on/"
+     }
+    ]
+   },
+   {
+    "id": "sur-del-libano-ocupado",
+    "nombre": "Sur del Líbano (franja tras la Línea Amarilla)",
+    "tipo": "ocupa",
+    "controla": "Israel (ocupación)",
+    "reclama": "Líbano",
+    "desde": "2026",
+    "resumen": "En la guerra iniciada el 2 de marzo de 2026 Israel ocupó una franja del sur del Líbano de unos 10 km de profundidad, de Naqura a Kfarchouba, donde ha arrasado unos 50 pueblos y sigue demoliendo casas.",
+    "geometria": "zona: libano/israel",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: How Israel's 'Yellow Line' is reshaping southern Lebanon (14/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/14/how-israels-yellow-line-is-reshaping-southern-lebanon"
      }
     ]
    }
@@ -816,13 +884,13 @@
   "regiones": [
    {
     "id": "sahara-occidental",
-    "nombre": "Sáhara Occidental",
-    "tipo": "ocupada",
-    "controla": "Marruecos (ocupación de cerca del 80 % al oeste del muro); el Frente Polisario controla la franja oriental",
+    "nombre": "Sáhara Occidental (controlado por Marruecos)",
+    "tipo": "controlada",
+    "controla": "Marruecos (cerca del 70 % del territorio, al oeste del muro); el Frente Polisario controla la franja oriental",
     "reclama": "República Árabe Saharaui Democrática / Frente Polisario",
     "desde": "1975",
-    "resumen": "Territorio no autónomo según la ONU, ocupado por Marruecos desde la Marcha Verde de 1975; el Polisario reanudó la guerra en 2020. La resolución 2797 del Consejo de Seguridad (31/10/2025) sitúa el plan de autonomía marroquí como base de negociación; en el primer trimestre de 2026 hubo rondas impulsadas por EE. UU. en Washington y Madrid. El Polisario y Argelia insisten en el derecho a la autodeterminación y no hay acuerdo.",
-    "geometria": "NE: W. Sahara",
+    "resumen": "Territorio no autónomo según la ONU y disputado desde 1975: Marruecos lo controla y administra desde la Marcha Verde y lo considera sus provincias del sur, mientras el Frente Polisario reclama la independencia; la guerra se reanudó en 2020. La resolución 2797 del Consejo de Seguridad (31/10/2025) sitúa el plan de autonomía marroquí como base de negociación; en el primer trimestre de 2026 hubo rondas impulsadas por EE. UU. en Washington y Madrid. El Polisario y Argelia insisten en el derecho a la autodeterminación y no hay acuerdo.",
+    "geometria": "zona: sahara/marruecos",
     "fuentes": [
      {
       "titulo": "Africanews: US hosts new Western Sahara talks amid deep divergences (23/02/2026)",
@@ -886,12 +954,40 @@
     "controla": "Turquía (decenas de bases y puestos militares)",
     "reclama": "Irak",
     "desde": "2019",
-    "resumen": "Desde las operaciones Garra (2019-2022) Turquía mantiene una red de bases en la franja montañosa fronteriza de Duhok y una base en Bashiqa, contra la voluntad declarada de Bagdad. Su futuro depende del desarme del PKK pactado en 2025-2026; no consta retirada a diciembre de 2026.",
+    "resumen": "Desde las operaciones Garra (2019-2022) Turquía mantiene más de un centenar de bases y puestos en la franja montañosa fronteriza de Duhok y Erbil, contra la voluntad declarada de Bagdad. En septiembre de 2026 aceptó devolver de forma gradual la base de Bashiqa, cerca de Mosul; la retirada de la franja depende del desarme del PKK y no consta a diciembre de 2026.",
     "geometria": "zona: irak/turquia",
     "fuentes": [
      {
+      "titulo": "Al Jazeera: Turkiye agrees to gradual handover of Bashiqa base to Iraq (24/09/2026)",
+      "url": "https://www.aljazeera.com/news/2026/9/24/turkiye-agrees-to-gradual-handover-of-bashiqa-base-to-iraq"
+     },
+     {
       "titulo": "Wikipedia: Turkish military operations in Iraqi Kurdistan / Operation Claw-Lock",
       "url": "https://en.wikipedia.org/wiki/Operation_Claw-Lock"
+     }
+    ]
+   },
+   {
+    "id": "montes-qandil",
+    "nombre": "Montes Qandil (PKK)",
+    "tipo": "grupos-armados",
+    "controla": "PKK (Partido de los Trabajadores del Kurdistán), en proceso de desarme",
+    "reclama": "Irak (Gobierno Regional del Kurdistán)",
+    "desde": "1991",
+    "resumen": "Macizo fronterizo con Irán que ha sido durante décadas la retaguardia del PKK. El partido anunció su disolución en mayo de 2025 y retiró a sus combatientes de Turquía al norte de Irak en octubre de 2025. En diciembre de 2026, según Ankara, ha empezado la evacuación de Qandil bajo una comisión de verificación, sin confirmación independiente de su final.",
+    "geometria": "punto: 36.40,45.08,18; dentro",
+    "fuentes": [
+     {
+      "titulo": "Rudaw: entrevista sobre la verificación del desarme del PKK (07/12/2026)",
+      "url": "https://rudaw.net/english/categories/turkey/1080498"
+     },
+     {
+      "titulo": "The New Arab: Turkey-PKK peace process stalls amid disarmament dispute (05/2026)",
+      "url": "https://www.newarab.com/news/turkey-pkk-peace-process-stalls-amid-disarmament-dispute"
+     },
+     {
+      "titulo": "PBS: Kurdish rebel group PKK says it is withdrawing its fighters from Turkey (26/10/2025)",
+      "url": "https://www.pbs.org/newshour/world/kurdish-rebel-group-pkk-says-it-is-withdrawing-its-fighters-from-turkey-as-part-of-peace-effort"
      }
     ]
    }
@@ -992,7 +1088,7 @@
     "controla": "Ansarolá (hutíes), gobierno de Saná",
     "reclama": "Gobierno reconocido internacionalmente (Consejo de Liderazgo Presidencial), respaldado por Arabia Saudí",
     "desde": "2014",
-    "resumen": "Los hutíes controlan Saná y la mayor parte del noroeste, donde vive la mayoría de la población. En 2026 reanudaron la guerra contra el gobierno y los ataques en el mar Rojo tras la guerra de EE. UU. contra Irán, y en septiembre tomaron Mocha y buena parte de la costa del mar Rojo hasta Bab el-Mandeb.",
+    "resumen": "Los hutíes controlan Saná y la mayor parte del noroeste, donde vive la mayoría de la población. Tras la guerra de EE. UU. contra Irán reanudaron la guerra contra el Gobierno y los ataques en el mar Rojo: en septiembre de 2026 tomaron Hays y Al Khokha (toda Al Hudaydah), Moca, Dhubab y varias islas junto a Bab el-Mandeb, y desde octubre cercan la ciudad de Taiz. La contraofensiva del Gobierno reclama avances en la costa, Lahij y Al Jawf sin confirmación independiente.",
     "geometria": "zona: yemen/hutis",
     "fuentes": [
      {
@@ -1002,6 +1098,10 @@
      {
       "titulo": "Al Jazeera: Houthis control key shipping route after gains along Yemen's Red Sea coast (11/09/2026)",
       "url": "https://www.aljazeera.com/news/2026/9/11/houthis-take-control-of-yemens-red-sea-coast-key-shipping-route"
+     },
+     {
+      "titulo": "Al Jazeera: Yemen government forces claim new advances as Houthi border attacks resume (09/11/2026)",
+      "url": "https://www.aljazeera.com/news/2026/11/9/yemen-government-forces-claim-new-advances-as-houthi-border-attacks-resume"
      }
     ]
    },
@@ -1012,12 +1112,16 @@
     "controla": "Gobierno reconocido (Consejo de Liderazgo Presidencial) y fuerzas respaldadas por Arabia Saudí",
     "reclama": "",
     "desde": "2017",
-    "resumen": "El Consejo de Transición del Sur (STC), separatista y apoyado por los EAU, tomó en diciembre de 2025 Hadramaut, Mahra y el palacio presidencial de Adén, pero fuerzas respaldadas por Arabia Saudí recuperaron el sur y su líder Aidarous al-Zubaidi huyó a los EAU. El 9 de enero de 2026 se anunció en Riad la disolución del STC, que sus portavoces en el exterior rechazan; el sentimiento secesionista persiste con manifestaciones.",
+    "resumen": "El Consejo de Transición del Sur (STC), separatista y apoyado por los EAU, tomó en diciembre de 2025 Hadramaut, Mahra y el palacio presidencial de Adén, pero fuerzas respaldadas por Arabia Saudí recuperaron el sur y su líder Aidarous al-Zubaidi huyó a los EAU. El 9 de enero de 2026 se anunció en Riad la disolución del STC, que sus mandos en Yemen y en el exterior rechazan; antiguas unidades del STC combaten ahora junto al Gobierno contra los hutíes, y el sentimiento secesionista persiste con manifestaciones en Adén.",
     "geometria": "ADM1: ‘Adan Governorate; ADM1: Lahij Governorate; ADM1: Ad Dali' Governorate; ADM1: Abyan Governorate; ADM1: Shabwah Governorate; ADM1: Hadhramaut; ADM1: Al Mahrah Governorate; ADM1: Socotra",
     "fuentes": [
      {
       "titulo": "Al Jazeera: Yemeni southern separatists in Riyadh announce disputed disbanding of STC (09/01/2026)",
       "url": "https://aljazeera.com/news/2026/1/9/yemens-separatist-southern-transitional-council-announces-its-dissolution"
+     },
+     {
+      "titulo": "Al Jazeera: Yemen – maps show 10 years of changing control (20/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control"
      },
      {
       "titulo": "Stimson Center: Saudi Arabia takes full control of Yemen's south",
@@ -1037,7 +1141,24 @@
  },
  {
   "iso": "ae",
-  "regiones": []
+  "regiones": [
+   {
+    "id": "tunb-y-abu-musa",
+    "nombre": "Islas Tunb Mayor, Tunb Menor y Abu Musa",
+    "tipo": "disputada",
+    "controla": "Irán",
+    "reclama": "Emiratos Árabes Unidos",
+    "desde": "1971",
+    "resumen": "Islas de la entrada del estrecho de Ormuz que Irán tomó en 1971, la víspera de la independencia de los EAU, que las reclaman con el respaldo del Consejo de Cooperación del Golfo y de la Liga Árabe.",
+    "geometria": "punto: 26.26,55.30; punto: 26.24,55.14; punto: 25.87,55.03",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Abu Musa",
+      "url": "https://en.wikipedia.org/wiki/Abu_Musa"
+     }
+    ]
+   }
+  ]
  },
  {
   "iso": "qa",

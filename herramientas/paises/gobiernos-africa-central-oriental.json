@@ -1,0 +1,990 @@
+[
+ {
+  "iso": "cf",
+  "nombre": "República Centroafricana",
+  "sistema": "República presidencialista",
+  "resumen": "Faustin-Archange Touadéra gobierna desde 2016 y, tras un referéndum de 2023 que suprimió el límite de mandatos, fue reelegido en las elecciones del 28 de diciembre de 2025, boicoteadas por parte de la oposición. Su seguridad depende de los paramilitares rusos (Africa Corps, antes Wagner) y de la misión de la ONU (MINUSCA). Los acuerdos de N'Djamena de 2025 llevaron a la disolución de la UPC y las 3R, pero persisten milicias como la Azande Ani Kpi Gbe en el sureste y la inestabilidad ligada a la guerra de Sudán en el noreste. Félix Moloua fue reconducido como primer ministro en mayo de 2026.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Faustin-Archange Touadéra",
+    "partido": "Movimiento Corazones Unidos (MCU)",
+    "ideologia": "Oficialismo, nacionalismo",
+    "desde": "2016-03-30",
+    "wiki": "es:Faustin-Archange Touadéra",
+    "info": "Reelegido en diciembre de 2025 para un tercer mandato, posible tras la reforma constitucional de 2023."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Félix Moloua",
+    "partido": "Movimiento Corazones Unidos (MCU)",
+    "ideologia": "Oficialismo",
+    "desde": "2022-02-07",
+    "wiki": "es:Félix Moloua",
+    "info": "Dimitió tras la investidura presidencial y fue reconducido; su tercer gobierno se nombró el 21 de mayo de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores, de la Francofonía y de los Centroafricanos en el Exterior",
+    "nombre": "Sylvie Baïpo-Temon",
+    "partido": "Independiente",
+    "ideologia": "Oficialismo",
+    "desde": "2018-12-12",
+    "wiki": "en:Sylvie Baïpo-Temon"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional y Reconstrucción del Ejército",
+    "nombre": "Claude Rameaux Bireau",
+    "partido": "Independiente",
+    "ideologia": "Oficialismo",
+    "desde": "2021-06-23"
+   },
+   {
+    "cargo": "Ministro del Interior y de Seguridad Pública",
+    "nombre": "Bienvenu Zokoué",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata (exdirector general de la Policía)",
+    "desde": "2026-05-21"
+   },
+   {
+    "cargo": "Ministro de Economía, Plan y Cooperación Internacional",
+    "nombre": "Marc Mandaba",
+    "partido": "Movimiento Corazones Unidos (MCU)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-05-21"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Radio Ndeke Luka: Centrafrique, le gouvernement Moloua 3 est nommé (05/2026)",
+    "url": "https://www.radiondekeluka.org/100544-centrafrique-le-gouvernement-moloua-3-est-nomme"
+   },
+   {
+    "titulo": "Tchadinfos: Faustin-Archange Touadéra nomme un nouveau gouvernement, plusieurs poids lourds reconduits (23/05/2026)",
+    "url": "https://tchadinfos.com/2026/05/23/centrafrique-faustin-archange-touadera-nomme-un-nouveau-gouvernement-plusieurs-poids-lourds-reconduits/"
+   },
+   {
+    "titulo": "allAfrica: Centrafrique, victoire de Faustin-Archange Touadéra (06/01/2026)",
+    "url": "https://fr.allafrica.com/stories/202601060120.html"
+   }
+  ]
+ },
+ {
+  "iso": "cg",
+  "nombre": "República del Congo",
+  "sistema": "República presidencialista",
+  "resumen": "Denis Sassou-Nguesso, que ya gobernó de 1979 a 1992, volvió al poder en 1997 tras una guerra civil y fue reelegido en marzo de 2026 para un nuevo mandato de cinco años, en unas elecciones sin rival de peso. Anatole Collinet Makosso fue reconducido como primer ministro y formó un gobierno ampliado el 24 de abril de 2026. El país depende del petróleo y arrastra una pesada deuda; el conflicto del Pool con los ninjas del pastor Ntumi terminó con el alto el fuego de 2017.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Denis Sassou-Nguesso",
+    "partido": "Partido Congoleño del Trabajo (PCT)",
+    "ideologia": "Oficialismo; antes marxismo-leninismo",
+    "desde": "1997-10-25",
+    "wiki": "es:Denis Sassou-Nguesso",
+    "info": "Presidente también entre 1979 y 1992. Reelegido en marzo de 2026 para su quinto mandato desde 2002."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Anatole Collinet Makosso",
+    "partido": "Partido Congoleño del Trabajo (PCT)",
+    "ideologia": "Oficialismo",
+    "desde": "2021-05-12",
+    "wiki": "es:Anatole Collinet Makosso",
+    "info": "Reconducido el 23 de abril de 2026 tras la reelección de Sassou-Nguesso."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores, Francofonía y Congoleños en el Exterior",
+    "nombre": "Constant Boukounda",
+    "partido": "Partido Congoleño del Trabajo (PCT)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-04-24",
+    "info": "Sustituyó a Jean-Claude Gakosso, jefe de la diplomacia desde 2015."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Raymond Zéphirin Mboulou",
+    "partido": "Partido Congoleño del Trabajo (PCT)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-04-24",
+    "wiki": "en:Raymond Mboulou",
+    "info": "Hasta entonces viceprimer ministro; antes, ministro del Interior durante más de una década."
+   },
+   {
+    "cargo": "Ministro del Interior y de la Descentralización",
+    "nombre": "Jean Olessongo Ondaye",
+    "partido": "Partido Congoleño del Trabajo (PCT)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-04-24"
+   },
+   {
+    "cargo": "Ministro de Finanzas y Presupuesto",
+    "nombre": "Christian Yoka",
+    "partido": "Partido Congoleño del Trabajo (PCT)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-04-24"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "APA News: Congo, Anatole Collinet Makosso reconduit à la tête du gouvernement (04/2026)",
+    "url": "https://fr.apanews.net/news/congo-anatole-collinet-makosso-reconduit-un-gouvernement-de-37-membres-forme/"
+   },
+   {
+    "titulo": "Top243news: Denis Sassou-Nguesso dévoile la nouvelle équipe gouvernementale (26/04/2026)",
+    "url": "https://top243news.com/2026/04/26/rcdenis-sassou-nguesso-devoile-la-nouvelle-equipe-gouvernementale/"
+   },
+   {
+    "titulo": "allAfrica: Congo-Brazzaville, un nouveau gouvernement sans véritable nouveauté a pris ses fonctions (08/05/2026)",
+    "url": "https://fr.allafrica.com/stories/202605080138.html"
+   }
+  ]
+ },
+ {
+  "iso": "ga",
+  "nombre": "Gabón",
+  "sistema": "República presidencialista (sin primer ministro desde 2025)",
+  "resumen": "El general Brice Clotaire Oligui Nguema tomó el poder en el golpe del 30 de agosto de 2023, que acabó con 56 años de dinastía Bongo. Tras una nueva constitución presidencialista aprobada en referéndum en noviembre de 2024, ganó las presidenciales de abril de 2025 con más del 90 % de los votos y su partido, la Unión Democrática de los Constructores (UDB), dominó las legislativas de septiembre de 2025. El cargo de primer ministro desapareció; un vicepresidente del Gobierno coordina el gabinete, remodelado por última vez el 11 de octubre de 2026. En 2025 la CIJ dio a Guinea Ecuatorial las islas de Mbañe, Cocoteros y Conga, que Gabón ocupaba desde 1972.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Brice Clotaire Oligui Nguema",
+    "partido": "Unión Democrática de los Constructores (UDB)",
+    "ideologia": "Oficialismo, nacionalismo",
+    "desde": "2023-08-30",
+    "wiki": "es:Brice Oligui",
+    "info": "Presidente de la transición tras el golpe de 2023; elegido en abril de 2025 e investido el 3 de mayo de 2025 para un mandato de siete años."
+   },
+   {
+    "cargo": "Vicepresidente del Gobierno",
+    "nombre": "Hermann Immongault",
+    "partido": "Unión Democrática de los Constructores (UDB)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-01-01",
+    "wiki": "en:Hermann Immongault",
+    "info": "Coordina la acción del gabinete, papel equivalente al de un jefe de Gobierno; antes fue ministro del Interior (2023-2026)."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores y Cooperación",
+    "nombre": "Marie-Edith Tassyla-Ye-Doumbeneny",
+    "partido": "Independiente",
+    "ideologia": "Oficialismo",
+    "desde": "2025-05-05"
+   },
+   {
+    "cargo": "Ministra de Estado de Defensa Nacional",
+    "nombre": "Brigitte Onkanowa",
+    "partido": "Independiente (militar)",
+    "ideologia": "Oficialismo",
+    "desde": "2024-01-17",
+    "wiki": "en:Brigitte Onkanowa"
+   },
+   {
+    "cargo": "Ministro del Interior, Seguridad y Descentralización",
+    "nombre": "Edgard Moukoumbi",
+    "partido": "Unión Democrática de los Constructores (UDB)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-10-11"
+   },
+   {
+    "cargo": "Ministro de Economía, Finanzas, Deuda y Participaciones",
+    "nombre": "Thierry Minko",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-10-11"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Gabonclic: Remaniement du gouvernement porté à 33 membres dont huit nouveaux visages (11/10/2026)",
+    "url": "https://gabonclic.info/gabon-remaniement-du-gouvernement-porte-a-33-membres-dont-huit-nouveaux-visages/"
+   },
+   {
+    "titulo": "Gabonactu: Remaniement du gouvernement, 31 membres (01/01/2026)",
+    "url": "https://gabonactu.com/blog/2026/01/01/remaniement-du-gouvernement-31-membres-30-ministres-des-bleus-et-des-caciques/"
+   },
+   {
+    "titulo": "Wikipedia: Brice Oligui Nguema",
+    "url": "https://es.wikipedia.org/wiki/Brice_Oligui"
+   }
+  ]
+ },
+ {
+  "iso": "gq",
+  "nombre": "Guinea Ecuatorial",
+  "sistema": "República presidencialista de partido dominante",
+  "resumen": "Teodoro Obiang Nguema, en el poder desde el golpe de 1979, es el jefe de Estado en ejercicio más longevo del mundo; fue reelegido en 2022 con el 95 % de los votos. Su hijo Teodoro Nguema Obiang Mangue, «Teodorín», es vicepresidente y se le considera su sucesor. El 16 de junio de 2026 el gobierno dimitió en bloque después de que el vicepresidente le reprochara haber cumplido apenas el 10 % de sus objetivos; Obiang reconduyó al primer ministro Manuel Osa Nsue Nsua y remodeló el gabinete. Desde enero de 2026 la capital política es Ciudad de la Paz (Djibloho), en el interior. En 2025 la CIJ le dio la razón frente a Gabón sobre las islas de Mbañe, Cocoteros y Conga.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Teodoro Obiang Nguema Mbasogo",
+    "partido": "Partido Democrático de Guinea Ecuatorial (PDGE)",
+    "ideologia": "Oficialismo, partido dominante",
+    "desde": "1979-08-03",
+    "wiki": "es:Teodoro Obiang Nguema",
+    "info": "Llegó al poder derrocando a su tío Francisco Macías. Reelegido en noviembre de 2022 para su sexto mandato."
+   },
+   {
+    "cargo": "Vicepresidente de la República (encargado de Defensa y Seguridad)",
+    "nombre": "Teodoro Nguema Obiang Mangue",
+    "partido": "Partido Democrático de Guinea Ecuatorial (PDGE)",
+    "ideologia": "Oficialismo",
+    "desde": "2016-06-22",
+    "wiki": "es:Teodoro Nguema Obiang",
+    "info": "Hijo del presidente. Condenado en Francia por malversación (caso de los «bienes mal adquiridos»)."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Manuel Osa Nsue Nsua",
+    "partido": "Partido Democrático de Guinea Ecuatorial (PDGE)",
+    "ideologia": "Oficialismo",
+    "desde": "2024-08-16",
+    "info": "Exdirectivo bancario; su gobierno dimitió el 16 de junio de 2026 y él fue reconducido el 19 de junio."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación",
+    "nombre": "Simeón Oyono Esono Angüe",
+    "partido": "Partido Democrático de Guinea Ecuatorial (PDGE)",
+    "ideologia": "Oficialismo",
+    "desde": "2018",
+    "wiki": "en:Simeón Oyono Esono Angüe",
+    "info": "Firmó con Gabón en julio de 2026 el acuerdo para aplicar el fallo de la CIJ sobre Mbañe."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Africanews: Government of Equatorial Guinea submits collective resignation (17/06/2026)",
+    "url": "https://www.africanews.com/amp/2026/06/17/government-of-equatorial-guinea-submits-collective-resignation/"
+   },
+   {
+    "titulo": "Financial Afrik: Guinée équatoriale, le Premier ministre reconduit malgré un bilan jugé insuffisant (22/06/2026)",
+    "url": "https://www.financialafrik.com/2026/06/22/guinee-equatoriale-le-premier-ministre-reconduit-malgre-un-bilan-juge-insuffisant/"
+   },
+   {
+    "titulo": "allAfrica: Djibloho devient officiellement la nouvelle capitale politique (05/01/2026)",
+    "url": "https://fr.allafrica.com/stories/202601050129.html"
+   }
+  ]
+ },
+ {
+  "iso": "st",
+  "nombre": "Santo Tomé y Príncipe",
+  "sistema": "República semipresidencialista",
+  "resumen": "Democracia parlamentaria estable desde 1991. En enero de 2025 el presidente Carlos Vila Nova destituyó al primer ministro Patrice Trovoada, líder de su propio partido, y nombró a Américo Ramos. En las legislativas del 27 de septiembre de 2026 el MLSTP fue el más votado (24 de 55 escaños), pero la ADI de Ramos (23) pactó con la coalición MCI-PS/PUN (6) y el presidente reconduyó a Ramos, que tomó posesión en noviembre; el MLSTP recurrió el nombramiento ante el Tribunal Constitucional. La isla de Príncipe es región autónoma.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Carlos Vila Nova",
+    "partido": "Acción Democrática Independiente (ADI)",
+    "ideologia": "Centroderecha, populismo",
+    "desde": "2021-10-02",
+    "wiki": "es:Carlos Vila Nova",
+    "info": "Elegido en septiembre de 2021; en noviembre de 2026 reconduyó a Américo Ramos pese a que el MLSTP fue el partido más votado."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Américo Ramos",
+    "partido": "Acción Democrática Independiente (ADI)",
+    "ideologia": "Centroderecha",
+    "desde": "2025-01-14",
+    "wiki": "es:Américo Ramos",
+    "info": "Reconducido tras las legislativas de septiembre de 2026; su XX Gobierno se nombró el 19 de noviembre de 2026. Preside la ADI."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Diplomacia, Cooperación y Diáspora",
+    "nombre": "Esterline Gonçalves Género",
+    "partido": "Independiente",
+    "ideologia": "Oficialismo",
+    "desde": "2026-11-19"
+   },
+   {
+    "cargo": "Ministro de Defensa y Seguridad Nacional",
+    "nombre": "Olinto Paquete",
+    "partido": "Acción Democrática Independiente (ADI)",
+    "ideologia": "Centroderecha",
+    "desde": "2026-11-19"
+   },
+   {
+    "cargo": "Ministro de Justicia, Asuntos Parlamentarios y Descentralización",
+    "nombre": "Wilfred Viegas Moniz",
+    "partido": "Acción Democrática Independiente (ADI)",
+    "ideologia": "Centroderecha",
+    "desde": "2026-11-19"
+   },
+   {
+    "cargo": "Ministro de Finanzas, Estrategia y Administración Pública",
+    "nombre": "Hélio Silva Vaz de Almeida",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-11-19"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Forbes África Lusófona: Novo Governo são-tomense mantém três ministros e integra novas figuras políticas (19/11/2026)",
+    "url": "https://forbesafricalusofona.com/novo-governo-sao-tomense-mantem-tres-ministros-e-integra-novas-figuras-politicas/"
+   },
+   {
+    "titulo": "RSTP: TC confirma vitória do MLSTP nas legislativas (06/10/2026)",
+    "url": "https://rstp.st/2026/10/06/eleicoes26-tc-confirma-vitoria-do-mlstp-nas-legislativas-americo-barros-espera-ser-nomeado-pm"
+   },
+   {
+    "titulo": "Observador: ADI e MCI-PS/PUN assinam acordo para sustentar próximo Governo (07/10/2026)",
+    "url": "https://observador.pt/2026/10/07/adi-e-mci-ps-pun-assinam-acordo-para-sustentar-proximo-governo-em-sao-tome-e-principe/"
+   }
+  ]
+ },
+ {
+  "iso": "ss",
+  "nombre": "Sudán del Sur",
+  "sistema": "República presidencialista (gobierno provisional en funciones)",
+  "resumen": "Salva Kiir gobierna desde la independencia de 2011. El acuerdo de paz de 2018 con Riek Machar se derrumbó en 2025: tras el ataque del Ejército Blanco a Nasir, Machar fue detenido y desde septiembre de 2025 se le juzga en Yuba por traición, asesinato y crímenes contra la humanidad; el juicio sigue abierto en diciembre de 2026. El 22 de septiembre de 2026 Kiir disolvió el gobierno de unidad, cesó a los cinco vicepresidentes y nombró un gabinete en funciones. Las primeras elecciones generales, previstas para el 22 de diciembre de 2026, se aplazaron al 11 de febrero de 2027. Los combates con el SPLA-IO siguen en Jonglei y Alto Nilo.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Salva Kiir Mayardit",
+    "partido": "Movimiento de Liberación del Pueblo de Sudán (SPLM)",
+    "ideologia": "Nacionalismo sursudanés, oficialismo",
+    "desde": "2011-07-09",
+    "wiki": "es:Salva Kiir Mayardit",
+    "info": "Presidente del Sudán meridional autónomo desde 2005. Las vicepresidencias están vacantes desde que las suprimió el 22 de septiembre de 2026."
+   },
+   {
+    "cargo": "Líder del SPLM-IO (oposición armada; primer vicepresidente cesado, juzgado en Yuba)",
+    "nombre": "Riek Machar",
+    "partido": "Movimiento de Liberación del Pueblo de Sudán en la Oposición (SPLM-IO)",
+    "ideologia": "Oposición, federalismo",
+    "desde": "2013-12-15",
+    "wiki": "es:Riek Machar",
+    "info": "Detenido desde marzo de 2025 y suspendido como primer vicepresidente; cesado definitivamente en septiembre de 2026. Se le juzga junto a otros siete acusados por el ataque a la guarnición de Nasir."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores y Cooperación Internacional (en funciones)",
+    "nombre": "Cecilia Adut Manyok",
+    "partido": "Movimiento de Liberación del Pueblo de Sudán (SPLM)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-09-22"
+   },
+   {
+    "cargo": "Ministro de Defensa y Asuntos de Veteranos (en funciones)",
+    "nombre": "Ayor Akuoch Anok",
+    "partido": "Movimiento de Liberación del Pueblo de Sudán (SPLM)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-09-22"
+   },
+   {
+    "cargo": "Ministro del Interior (en funciones)",
+    "nombre": "Rizik Zakariah Hassan",
+    "partido": "Movimiento de Liberación del Pueblo de Sudán (SPLM)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-09-22"
+   },
+   {
+    "cargo": "Ministro de Finanzas y Planificación (en funciones)",
+    "nombre": "Athian Diing Athian",
+    "partido": "Movimiento de Liberación del Pueblo de Sudán (SPLM)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-09-22"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Radio Tamazuj: Kiir dissolves government, appoints caretaker administration (22/09/2026)",
+    "url": "https://www.radiotamazuj.org/en/news/article/kiir-dissolves-government-appoints-caretaker-administration"
+   },
+   {
+    "titulo": "Al Jazeera: South Sudan's Kiir dissolves government ahead of first national elections (23/09/2026)",
+    "url": "https://www.aljazeera.com/news/2026/9/23/south-sudan-dissolves-government-ahead-of-first-ever-national-elections"
+   },
+   {
+    "titulo": "Rio Times: South Sudan's Machar says he is in a cell, not house arrest (18/12/2026)",
+    "url": "https://riotimesonline.com/south-sudan-machar-says-he-is-in-a-cell-not-house-arrest"
+   },
+   {
+    "titulo": "Wikipedia: 2026 in South Sudan",
+    "url": "https://en.wikipedia.org/wiki/2026_in_South_Sudan"
+   }
+  ]
+ },
+ {
+  "iso": "et",
+  "nombre": "Etiopía",
+  "sistema": "República federal parlamentaria",
+  "resumen": "Abiy Ahmed, primer ministro desde 2018 y Nobel de la Paz en 2019, ganó con su Partido de la Prosperidad las elecciones generales de 2026, y el parlamento lo reeligió el 5 de octubre de 2026 para otros cinco años; su nuevo gabinete, el «Gobierno de Medemer», se aprobó el 8 de octubre. El país está de nuevo en guerra: en septiembre de 2026 el TPLF, Fano, el Ejército de Liberación Oromo y otros grupos formaron la Alianza por la Supervivencia (Tsimdo) para derrocarlo. El ejército federal recuperó Mekele y el centro de Tigray en octubre, Abiy instauró un gobierno interino de seis meses en la región y Etiopía y Eritrea, a la que acusa de apoyar a los rebeldes, rompieron relaciones e intercambian ataques en la frontera.",
+  "lideres": [
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Abiy Ahmed",
+    "partido": "Partido de la Prosperidad",
+    "ideologia": "Medemer (sincretismo), nacionalismo panetíope, liberalismo económico",
+    "desde": "2018-04-02",
+    "wiki": "es:Abiy Ahmed Ali",
+    "info": "Premio Nobel de la Paz 2019 por la paz con Eritrea. Reelegido por el parlamento el 5 de octubre de 2026."
+   },
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Taye Atske Selassie",
+    "partido": "Partido de la Prosperidad",
+    "ideologia": "Oficialismo",
+    "desde": "2024-10-07",
+    "wiki": "es:Taye Atske Selassie",
+    "info": "Cargo ceremonial elegido por el parlamento; antes fue ministro de Asuntos Exteriores."
+   },
+   {
+    "cargo": "Viceprimer ministro",
+    "nombre": "Temesgen Tiruneh",
+    "partido": "Partido de la Prosperidad",
+    "ideologia": "Oficialismo",
+    "desde": "2024-02-08",
+    "wiki": "en:Temesgen Tiruneh",
+    "info": "Exjefe de los servicios de inteligencia (NISS) y expresidente de la región de Amhara; confirmado en el gabinete de octubre de 2026."
+   },
+   {
+    "cargo": "Presidente del TPLF (rebelde; la federación lo considera ilegal)",
+    "nombre": "Debretsion Gebremichael",
+    "partido": "Frente Popular de Liberación de Tigray (TPLF)",
+    "ideologia": "Nacionalismo tigriño, izquierda",
+    "desde": "2017-11",
+    "wiki": "es:Debretsion Gebremichael",
+    "info": "Repuesto al frente de Tigray por el TPLF en 2025, encabeza la rebelión que se alió con Fano y el ELO en septiembre de 2026. La junta electoral retiró el registro al partido en mayo de 2025."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Gedion Timothewos",
+    "partido": "Partido de la Prosperidad",
+    "ideologia": "Oficialismo",
+    "desde": "2024-10-18",
+    "wiki": "en:Gedion Timothewos",
+    "info": "Exministro de Justicia; continúa en el gabinete de octubre de 2026."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Mohammed Idris",
+    "partido": "Partido de la Prosperidad",
+    "ideologia": "Oficialismo",
+    "desde": "2026-10-08",
+    "info": "Antes ministro de la Paz, cartera que hace las veces de Interior."
+   },
+   {
+    "cargo": "Ministro de la Paz (equivalente a Interior)",
+    "nombre": "Musa Adem",
+    "partido": "Partido de la Prosperidad",
+    "ideologia": "Oficialismo",
+    "desde": "2026-10-08"
+   },
+   {
+    "cargo": "Ministra de Finanzas",
+    "nombre": "Fitsum Assefa",
+    "partido": "Partido de la Prosperidad",
+    "ideologia": "Oficialismo",
+    "desde": "2026-10-08",
+    "wiki": "en:Fitsum Assefa",
+    "info": "Hasta entonces ministra de Planificación y Desarrollo; sustituye a Ahmed Shide, elegido presidente del parlamento."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "ENA: House of People's Representatives endorses new cabinet appointment (08/10/2026)",
+    "url": "https://www.ena.et/web/eng/w/eng_9707597"
+   },
+   {
+    "titulo": "Al Jazeera: Ethiopia announces instalment of interim government in Tigray (16/10/2026)",
+    "url": "https://www.aljazeera.com/news/2026/10/16/ethiopia-announces-instalment-of-interim-government-in-tigray"
+   },
+   {
+    "titulo": "Dawan Africa: Ethiopia Parliament approves 22-minister cabinet under Abiy (10/2026)",
+    "url": "https://www.dawan.africa/news/ethiopia-parliament-approves-22-minister-cabinet-under-abiy"
+   },
+   {
+    "titulo": "Wikipedia: 2026 Ethiopian offensive",
+    "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+   }
+  ]
+ },
+ {
+  "iso": "er",
+  "nombre": "Eritrea",
+  "sistema": "Estado de partido único (presidencialista, sin constitución en vigor)",
+  "resumen": "Isaias Afwerki gobierna desde la independencia de 1993 sin elecciones, sin parlamento en funcionamiento y sin aplicar la constitución de 1997; el Frente Popular para la Democracia y la Justicia es el único partido permitido y el servicio militar es indefinido. La paz con Etiopía de 2018 se fue enfriando tras la guerra de Tigray y en octubre de 2026 los dos países rompieron relaciones: Adís Abeba acusa a Asmara de apoyar la rebelión del TPLF y de haber metido tropas en Tigray, y desde noviembre hay intercambios de drones y artillería en la frontera, sobre todo en Badme.",
+  "lideres": [
+   {
+    "cargo": "Presidente del Estado y del Consejo de Ministros",
+    "nombre": "Isaias Afwerki",
+    "partido": "Frente Popular para la Democracia y la Justicia (FPDJ)",
+    "ideologia": "Nacionalismo eritreo, partido único",
+    "desde": "1993-05-24",
+    "wiki": "es:Isaias Afwerki",
+    "info": "Jefe del Estado y del Gobierno; dirige el país de hecho desde la liberación de Asmara en 1991."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Osman Saleh Mohammed",
+    "partido": "Frente Popular para la Democracia y la Justicia (FPDJ)",
+    "ideologia": "Partido único",
+    "desde": "2007-04-01",
+    "wiki": "en:Osman Saleh"
+   },
+   {
+    "cargo": "Ministro de Información",
+    "nombre": "Yemane Gebremeskel",
+    "partido": "Frente Popular para la Democracia y la Justicia (FPDJ)",
+    "ideologia": "Partido único",
+    "desde": "2014-01-01",
+    "wiki": "en:Yemane Gebremeskel",
+    "info": "Portavoz habitual del Gobierno. El Ministerio de Defensa no tiene titular desde 2014."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: 2026 Ethiopian offensive",
+    "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+   },
+   {
+    "titulo": "CFR Global Conflict Tracker: Conflict in Ethiopia",
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ethiopia"
+   },
+   {
+    "titulo": "Wikipedia: Politics of Eritrea",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Eritrea"
+   }
+  ]
+ },
+ {
+  "iso": "dj",
+  "nombre": "Yibuti",
+  "sistema": "República presidencialista",
+  "resumen": "Ismaïl Omar Guelleh gobierna desde 1999. En noviembre de 2025 el parlamento suprimió el límite de edad de 75 años para presentarse, lo que le permitió ganar en abril de 2026 un sexto mandato frente a una oposición marginada. Abdoulkader Kamil Mohamed sigue como primer ministro y el 17 de mayo de 2026 se nombró un gobierno de 26 ministros. El país vive de su puerto, del corredor comercial con Etiopía y de las bases militares de Francia, EE. UU., China, Japón e Italia. Eritrea controla desde 2017 Ras Doumeira, que Yibuti reclama.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Ismaïl Omar Guelleh",
+    "partido": "Agrupación Popular por el Progreso (RPP), dentro de la Unión por la Mayoría Presidencial",
+    "ideologia": "Oficialismo",
+    "desde": "1999-05-08",
+    "wiki": "es:Ismail Omar Guelleh",
+    "info": "Reelegido en abril de 2026 para su sexto mandato tras suprimirse el límite de edad."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Abdoulkader Kamil Mohamed",
+    "partido": "Agrupación Popular por el Progreso (RPP)",
+    "ideologia": "Oficialismo",
+    "desde": "2013-04-01",
+    "wiki": "es:Abdoulkader Kamil Mohamed",
+    "info": "Reconducido en mayo de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional, portavoz del Gobierno",
+    "nombre": "Abdoulkader Houssein Omar",
+    "partido": "Agrupación Popular por el Progreso (RPP)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-05-17",
+    "wiki": "en:Abdoulkader Houssein Omar"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Hassan Omar Mohamed Bourhan",
+    "partido": "Agrupación Popular por el Progreso (RPP)",
+    "ideologia": "Oficialismo",
+    "desde": "2021-05-25"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Omar Abdi Said",
+    "partido": "Agrupación Popular por el Progreso (RPP)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-05-17"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas, encargado de la Industria",
+    "nombre": "Ilyas Moussa Dawaleh",
+    "partido": "Agrupación Popular por el Progreso (RPP)",
+    "ideologia": "Oficialismo",
+    "desde": "2011-05-12",
+    "wiki": "en:Ilyas Moussa Dawaleh"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Africanews: President Guelleh names new 26-member cabinet including 8 women (18/05/2026)",
+    "url": "https://www.africanews.com/2026/05/18/president-guelleh-names-new-26-member-cabinet-including-8-women/"
+   },
+   {
+    "titulo": "Dawan Africa: Djibouti's Guelleh appoints new cabinet in key ministry reshuffle (05/2026)",
+    "url": "https://www.dawan.africa/news/djiboutis-guelleh-appoints-new-cabinet-in-key-ministry-reshuffle"
+   },
+   {
+    "titulo": "Présidence de la République de Djibouti: Installation du nouveau gouvernement djiboutien",
+    "url": "https://www.presidence.dj/article/installation-du-nouveau-gouvernement-djiboutien-186"
+   }
+  ]
+ },
+ {
+  "iso": "ke",
+  "nombre": "Kenia",
+  "sistema": "República presidencialista",
+  "resumen": "William Ruto ganó las presidenciales de 2022 y gobierna con un gabinete de base amplia que, tras las protestas de la generación Z contra la ley de finanzas en 2024, incorporó a figuras del ODM de Raila Odinga, fallecido en octubre de 2025. Las elecciones generales son en agosto de 2027 y la oposición se agrupa en torno a Kalonzo Musyoka y el exvicepresidente Rigathi Gachagua, destituido en 2024. Kenia lideró la misión multinacional de apoyo a la seguridad en Haití y mantiene tropas en Somalia frente a Al Shabab.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "William Ruto",
+    "partido": "Alianza Democrática Unida (UDA)",
+    "ideologia": "Populismo, conservadurismo",
+    "desde": "2022-09-13",
+    "wiki": "es:William Ruto",
+    "info": "Jefe del Estado y del Gobierno. Optará a la reelección en agosto de 2027."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Kithure Kindiki",
+    "partido": "Alianza Democrática Unida (UDA)",
+    "ideologia": "Oficialismo",
+    "desde": "2024-11-01",
+    "wiki": "en:Kithure Kindiki",
+    "info": "Sustituyó a Rigathi Gachagua, destituido por el parlamento en octubre de 2024."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Secretario principal del Gabinete y de Asuntos Exteriores",
+    "nombre": "Musalia Mudavadi",
+    "partido": "Congreso Nacional Amani (ANC), fusionado con la UDA",
+    "ideologia": "Oficialismo",
+    "desde": "2023-10-23",
+    "wiki": "en:Musalia Mudavadi",
+    "info": "Secretario principal del Gabinete desde 2022 y responsable de Exteriores desde octubre de 2023."
+   },
+   {
+    "cargo": "Secretaria del Gabinete de Defensa",
+    "nombre": "Soipan Tuya",
+    "partido": "Alianza Democrática Unida (UDA)",
+    "ideologia": "Oficialismo",
+    "desde": "2024-08-08",
+    "wiki": "en:Soipan Tuya"
+   },
+   {
+    "cargo": "Secretario del Gabinete del Interior y Administración Nacional",
+    "nombre": "Kipchumba Murkomen",
+    "partido": "Alianza Democrática Unida (UDA)",
+    "ideologia": "Oficialismo",
+    "desde": "2024-12-20",
+    "wiki": "en:Kipchumba Murkomen"
+   },
+   {
+    "cargo": "Secretario del Gabinete del Tesoro y Planificación Económica",
+    "nombre": "John Mbadi",
+    "partido": "Movimiento Democrático Naranja (ODM)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2024-08-08",
+    "wiki": "en:John Mbadi",
+    "info": "Uno de los ministros del ODM que entraron en el gabinete de base amplia en 2024."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Kenya",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Kenya"
+   },
+   {
+    "titulo": "Wikipedia: Kithure Kindiki",
+    "url": "https://en.wikipedia.org/wiki/Kithure_Kindiki"
+   }
+  ]
+ },
+ {
+  "iso": "ug",
+  "nombre": "Uganda",
+  "sistema": "República presidencialista",
+  "resumen": "Yoweri Museveni, en el poder desde 1986, ganó en enero de 2026 su séptimo mandato frente a Bobi Wine, en unas elecciones con corte de internet y detenciones de opositores que la oposición rechazó como fraudulentas. Juró el cargo en mayo y el 26 de mayo de 2026 nombró un gabinete que mantiene a Jessica Alupo como vicepresidenta y a Robinah Nabbanja como primera ministra; su hijo, el general Muhoozi Kainerugaba, es jefe de las Fuerzas de Defensa y aspirante a sucederle. Uganda tiene tropas en el este de la RDC contra las ADF y en Sudán del Sur en apoyo de Salva Kiir.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Yoweri Museveni",
+    "partido": "Movimiento de Resistencia Nacional (NRM)",
+    "ideologia": "Oficialismo, conservadurismo, panafricanismo",
+    "desde": "1986-01-29",
+    "wiki": "es:Yoweri Museveni",
+    "info": "Reelegido el 15 de enero de 2026 para su séptimo mandato; el límite de edad se suprimió en 2017."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Jessica Alupo",
+    "partido": "Movimiento de Resistencia Nacional (NRM)",
+    "ideologia": "Oficialismo",
+    "desde": "2021-06-21",
+    "wiki": "en:Jessica Alupo",
+    "info": "Confirmada en el gabinete de mayo de 2026."
+   },
+   {
+    "cargo": "Primera ministra",
+    "nombre": "Robinah Nabbanja",
+    "partido": "Movimiento de Resistencia Nacional (NRM)",
+    "ideologia": "Oficialismo",
+    "desde": "2021-06-14",
+    "wiki": "es:Robinah Nabbanja",
+    "info": "Confirmada en el gabinete de mayo de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Adonia Ayebare",
+    "partido": "Independiente",
+    "ideologia": "Oficialismo (diplomático)",
+    "desde": "2026-05-26",
+    "wiki": "en:Adonia Ayebare",
+    "info": "Antes embajador ante la ONU."
+   },
+   {
+    "cargo": "Ministro de Defensa y Asuntos de Veteranos",
+    "nombre": "Kiryowa Kiwanuka",
+    "partido": "Movimiento de Resistencia Nacional (NRM)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-05-26",
+    "wiki": "en:Kiryowa Kiwanuka",
+    "info": "Antes fiscal general."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Ephraim Kamuntu",
+    "partido": "Movimiento de Resistencia Nacional (NRM)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-05-26",
+    "wiki": "en:Ephraim Kamuntu"
+   },
+   {
+    "cargo": "Ministro de Finanzas, Planificación y Desarrollo Económico",
+    "nombre": "Henry Musasizi",
+    "partido": "Movimiento de Resistencia Nacional (NRM)",
+    "ideologia": "Oficialismo",
+    "desde": "2026-05-26",
+    "wiki": "en:Henry Musasizi",
+    "info": "Sustituye a Matia Kasaija, titular desde 2015."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Pulse Uganda: Museveni names new cabinet; Nabbanja, Alupo, Janet stay (26/05/2026)",
+    "url": "https://www.pulse.ug/story/museveni-names-new-cabinet-nabbanja-alupo-janet-stay-katumba-wamala-kasaija-nankabirwa-out-2026052617424443479"
+   },
+   {
+    "titulo": "Daily Monitor: Museveni unveils new Cabinet, retains Nabbanja, Alupo and Janet (26/05/2026)",
+    "url": "https://www.monitor.co.ug/uganda/news/national/museveni-unveils-new-cabinet-retains-nabbanja-alupo-and-janet-in-key-reshuffle-5474810"
+   }
+  ]
+ },
+ {
+  "iso": "rw",
+  "nombre": "Ruanda",
+  "sistema": "República presidencialista",
+  "resumen": "Paul Kagame dirige el país desde el fin del genocidio de 1994, primero como vicepresidente y hombre fuerte y desde 2000 como presidente; en julio de 2024 fue reelegido con el 99 % de los votos. Ruanda combina un fuerte crecimiento económico con un férreo control político. Los expertos de la ONU lo acusan de apoyar con tropas al M23 en el este de la RDC; pese a los Acuerdos de Washington firmados con Kinshasa en 2025, la tensión continúa. Justin Nsengiyumva es primer ministro desde julio de 2025.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Paul Kagame",
+    "partido": "Frente Patriótico Ruandés (FPR)",
+    "ideologia": "Oficialismo, desarrollismo autoritario",
+    "desde": "2000-04-22",
+    "wiki": "es:Paul Kagame",
+    "info": "Reelegido en julio de 2024 para un cuarto mandato de cinco años, permitido por la reforma constitucional de 2015."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Justin Nsengiyumva",
+    "partido": "Frente Patriótico Ruandés (FPR)",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-07-23",
+    "wiki": "es:Justin Nsengiyumva",
+    "info": "Economista, exgobernador adjunto del Banco Nacional de Ruanda; sustituyó a Édouard Ngirente."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Olivier Nduhungirehe",
+    "partido": "Frente Patriótico Ruandés (FPR)",
+    "ideologia": "Oficialismo",
+    "desde": "2023-12-12",
+    "wiki": "en:Olivier Nduhungirehe"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Juvénal Marizamunda",
+    "partido": "Independiente",
+    "ideologia": "Oficialismo",
+    "desde": "2023-06-05",
+    "wiki": "en:Juvenal Marizamunda"
+   },
+   {
+    "cargo": "Ministro de Finanzas y Planificación Económica",
+    "nombre": "Yusuf Murangwa",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2024-08-19"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Rwanda",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Rwanda"
+   },
+   {
+    "titulo": "Wikipedia: Justin Nsengiyumva",
+    "url": "https://es.wikipedia.org/wiki/Justin_Nsengiyumva"
+   }
+  ]
+ },
+ {
+  "iso": "bi",
+  "nombre": "Burundi",
+  "sistema": "República presidencialista",
+  "resumen": "Évariste Ndayishimiye, del CNDD-FDD, heredero de la antigua guerrilla hutu, gobierna desde 2020. En las legislativas de junio de 2025 su partido obtuvo todos los escaños electivos, y en agosto de 2025 nombró primer ministro a Nestor Ntahontuye. El país, uno de los más pobres del mundo, sufre escasez de combustible y divisas. Sus tropas combaten en el este de la RDC junto al ejército congoleño contra el M23, y la frontera con Ruanda, al que acusa de apoyar a los rebeldes, sigue cerrada. Las presidenciales están previstas para 2027.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Évariste Ndayishimiye",
+    "partido": "Consejo Nacional para la Defensa de la Democracia–Fuerzas para la Defensa de la Democracia (CNDD-FDD)",
+    "ideologia": "Nacionalismo, conservadurismo",
+    "desde": "2020-06-18",
+    "wiki": "es:Évariste Ndayishimiye",
+    "info": "Asumió tras la muerte repentina de Pierre Nkurunziza; su mandato de siete años termina en 2027."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Nestor Ntahontuye",
+    "partido": "Consejo Nacional para la Defensa de la Democracia–Fuerzas para la Defensa de la Democracia (CNDD-FDD)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-08-05",
+    "wiki": "es:Nestor Ntahontuye",
+    "info": "Antes ministro de Finanzas; sustituyó a Gervais Ndirakobuca tras las legislativas de 2025."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación al Desarrollo",
+    "nombre": "Édouard Bizimana",
+    "partido": "Consejo Nacional para la Defensa de la Democracia–Fuerzas para la Defensa de la Democracia (CNDD-FDD)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-08-06",
+    "wiki": "en:Édouard Bizimana"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Nestor Ntahontuye",
+    "url": "https://es.wikipedia.org/wiki/Nestor_Ntahontuye"
+   },
+   {
+    "titulo": "Wikipedia: Government of Burundi",
+    "url": "https://en.wikipedia.org/wiki/Government_of_Burundi"
+   }
+  ]
+ },
+ {
+  "iso": "tz",
+  "nombre": "Tanzania",
+  "sistema": "República presidencialista (unión con Zanzíbar autónomo)",
+  "resumen": "Samia Suluhu Hassan, que sucedió a John Magufuli a su muerte en 2021, fue declarada vencedora de las elecciones del 29 de octubre de 2025 con el 98 % de los votos, sin el principal partido opositor, Chadema, excluido y cuyo líder Tundu Lissu está procesado por traición. Las protestas posteriores fueron reprimidas con un número de muertos que la oposición cifra en centenares o miles, y hubo cortes de internet y toque de queda. El CCM gobierna sin interrupción desde la independencia. Mwigulu Nchemba es primer ministro desde noviembre de 2025. Zanzíbar tiene presidente y gobierno propios.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República",
+    "nombre": "Samia Suluhu Hassan",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Socialismo africano, partido dominante",
+    "desde": "2021-03-19",
+    "wiki": "es:Samia Suluhu",
+    "info": "Primera mujer presidenta del país; reelegida en octubre de 2025 e investida el 3 de noviembre."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Emmanuel Nchimbi",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-11-03",
+    "wiki": "en:Emmanuel Nchimbi",
+    "info": "Exsecretario general del CCM y compañero de fórmula de Samia en 2025."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Mwigulu Nchemba",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-11-13",
+    "wiki": "es:Mwigulu Nchemba",
+    "info": "Antes ministro de Finanzas; sustituyó a Kassim Majaliwa."
+   },
+   {
+    "cargo": "Presidente de Zanzíbar",
+    "nombre": "Hussein Mwinyi",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Oficialismo",
+    "desde": "2020-11-03",
+    "wiki": "en:Hussein Mwinyi",
+    "info": "Reelegido en octubre de 2025; la oposición de ACT-Wazalendo denunció fraude."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación de África Oriental",
+    "nombre": "Mahmoud Thabit Kombo",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Oficialismo",
+    "desde": "2024-07-26",
+    "wiki": "en:Mahmoud Thabit Kombo"
+   },
+   {
+    "cargo": "Ministro de Defensa y Servicio Nacional",
+    "nombre": "Rhimo Nyansaho",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-11-17"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "George Simbachawene",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-11-17",
+    "wiki": "en:George Simbachawene"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Khamis Mussa Omar",
+    "partido": "Chama Cha Mapinduzi (CCM)",
+    "ideologia": "Oficialismo",
+    "desde": "2025-11-17"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "The Citizen: Here is the complete list of Tanzania's new cabinet of 27 ministers and 29 deputies (17/11/2025)",
+    "url": "https://thecitizen.co.tz/tanzania/news/national/here-is-the-complete-list-of-tanzania-s-new-cabinet-of-27-ministers-and-29-deputies-5268016"
+   },
+   {
+    "titulo": "Africanews: Tanzanian president appoints daughter and son-in-law to cabinet (18/11/2025)",
+    "url": "https://www.africanews.com/amp/2025/11/18/tanzanian-president-appoints-daughter-and-son-in-law-to-cabinet/"
+   },
+   {
+    "titulo": "Wikipedia: 2025 Tanzanian general election",
+    "url": "https://en.wikipedia.org/wiki/2025_Tanzanian_general_election"
+   }
+  ]
+ }
+]

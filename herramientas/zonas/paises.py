@@ -132,7 +132,7 @@ for p in lista:
             g = g.union(g.centroid.buffer(0.06))
         regs.append((r, g))
     # Lo que el Gobierno no controla se resta del «estado».
-    fuera = unary_union([g for r, g in regs if r['tipo'] in ('de-facto', 'ocupada', 'ocupa', 'grupos-armados')] or [Point(0, 0).buffer(0)])
+    fuera = unary_union([g for r, g in regs if r['tipo'] in ('de-facto', 'ocupada', 'ocupa', 'controlada', 'grupos-armados')] or [Point(0, 0).buffer(0)])
     estado = base.difference(fuera)
     # En los países grandes se quitan los islotes (los fiordos de Noruega pesarían cientos de KB).
     # En los países enormes (Canadá, EE. UU., Rusia) los miles de islotes del Ártico pesarían megas: fuera los de menos de 300 km².

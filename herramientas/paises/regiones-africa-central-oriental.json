@@ -1,0 +1,443 @@
+[
+ {
+  "iso": "cf",
+  "regiones": [
+   {
+    "id": "haut-mbomou",
+    "nombre": "Alto Mbomou (milicia Azande Ani Kpi Gbe)",
+    "tipo": "grupos-armados",
+    "controla": "Azande Ani Kpi Gbe (AAKG), milicia de autodefensa zande",
+    "reclama": "República Centroafricana",
+    "desde": "2023",
+    "resumen": "La AAKG nació en 2023 para expulsar a la UPC, grupo armado de mayoría peule, de la prefectura del Alto Mbomou. El ejército llegó a reclutar milicianos zande contra los rebeldes, pero la milicia acabó enfrentándose a las fuerzas armadas (FACA) y a sus aliados rusos. Según el Grupo de Expertos de la ONU y la MINUSCA, en 2026 sigue siendo el principal actor armado de la prefectura, con choques en torno a Zemio y Mboki y miles de desplazados.",
+    "geometria": "ADM1: Haut-Mbomou",
+    "fuentes": [
+     {
+      "titulo": "MINUSCA: Rapport mensuel des droits de l'homme, mars 2026",
+      "url": "https://minusca.unmissions.org/sites/default/files/2026-06/DDH%20-%20Rapport%20mensuel%20-%20Mars%202026.pdf"
+     },
+     {
+      "titulo": "Global Centre for the Responsibility to Protect: Central African Republic",
+      "url": "https://www.globalr2p.org/countries/central-african-republic/"
+     }
+    ]
+   },
+   {
+    "id": "vakaga",
+    "nombre": "Vakaga (frontera con Sudán)",
+    "tipo": "grupos-armados",
+    "controla": "Grupos armados locales herederos de la Seleka y actores armados sudaneses; el Estado mantiene Birao",
+    "reclama": "República Centroafricana",
+    "desde": "2023",
+    "resumen": "La prefectura más aislada del país, en la triple frontera con Chad y Sudán, apenas tiene presencia estatal fuera de Birao. La guerra de Sudán ha traído refugiados, tráfico de armas y combatientes sudaneses, y el Grupo de Expertos de la ONU señala la convergencia de grupos armados locales en el noreste y la presión sobre Birao. Los acuerdos de N'Djamena de 2025, que disolvieron la UPC y las 3R, no han cambiado la situación de la zona.",
+    "geometria": "ADM1: Vakaga",
+    "fuentes": [
+     {
+      "titulo": "MINUSCA: Human Rights Monthly Report, March 2026",
+      "url": "https://unsco.unmissions.org/sites/default/files/2026-06/HRD%20-%20Monthly%20Report%20-%20March%202026.pdf"
+     },
+     {
+      "titulo": "ACAPS: Central African Republic",
+      "url": "https://www.acaps.org/en/countries/central-african-republic"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "cg",
+  "regiones": []
+ },
+ {
+  "iso": "ga",
+  "regiones": []
+ },
+ {
+  "iso": "gq",
+  "regiones": [
+   {
+    "id": "mbanie",
+    "nombre": "Mbañe, Cocoteros y Conga",
+    "tipo": "disputada",
+    "controla": "Gabón hasta la aplicación del fallo; soberanía de Guinea Ecuatorial según la CIJ",
+    "reclama": "Guinea Ecuatorial (reconocida por la CIJ); antes también Gabón",
+    "desde": "1972",
+    "resumen": "Gabón ocupó en 1972 la isla de Mbañe, de unas 30 hectáreas, y los islotes de Cocoteros y Conga, en la bahía de Corisco, una zona con petróleo. El 19 de mayo de 2025 la Corte Internacional de Justicia dio la soberanía a Guinea Ecuatorial como heredera del título español de 1968, negó valor a la Convención de Bata de 1974 que invocaba Gabón y ordenó la retirada de su presencia militar. El 28 de julio de 2026 ambos países firmaron en Adís Abeba un acuerdo para aplicar el fallo de forma pacífica; la entrega efectiva sigue en curso.",
+    "geometria": "NE: Mbane Island",
+    "fuentes": [
+     {
+      "titulo": "EFE/Swissinfo: Guinea Ecuatorial y Gabón aplican el fallo de la CIJ sobre tres islas del golfo de Guinea (28/07/2026)",
+      "url": "https://www.swissinfo.ch/spa/guinea-ecuatorial-y-gab%C3%B3n-aplican-el-fallo-de-la-cij-sobre-tres-islas-del-golfo-de-guinea/91812409"
+     },
+     {
+      "titulo": "EFE/Infobae: La CIJ da la razón a Guinea Ecuatorial en la disputa con Gabón por tres islas con petróleo (19/05/2025)",
+      "url": "https://www.infobae.com/espana/agencias/2025/05/19/la-cij-da-la-razon-a-guinea-ecuatorial-en-la-disputa-con-gabon-por-tres-islas-con-petroleo/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "st",
+  "regiones": [
+   {
+    "id": "principe",
+    "nombre": "Región Autónoma de Príncipe",
+    "tipo": "autonoma",
+    "controla": "Gobierno Regional de Príncipe",
+    "reclama": "Santo Tomé y Príncipe",
+    "desde": "1995",
+    "resumen": "La isla de Príncipe, con unos 8000 habitantes, tiene autonomía política desde el 29 de abril de 1995, con una Asamblea Regional y un Gobierno Regional propios elegidos por sus habitantes. Su presidente regional gestiona la administración local, el turismo y la reserva de la biosfera de la UNESCO que cubre toda la isla.",
+    "geometria": "ADM1: Príncipe Province",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Príncipe",
+      "url": "https://es.wikipedia.org/wiki/Isla_de_Pr%C3%ADncipe"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ss",
+  "regiones": [
+   {
+    "id": "spla-io",
+    "nombre": "Zonas del SPLA-IO y el Ejército Blanco (Jonglei, Alto Nilo y Unidad)",
+    "tipo": "grupos-armados",
+    "controla": "Ejército de Liberación del Pueblo de Sudán en la Oposición (SPLA-IO) y milicias nuer del Ejército Blanco",
+    "reclama": "República de Sudán del Sur",
+    "desde": "2025",
+    "resumen": "Tras el ataque del Ejército Blanco a la guarnición de Nasir en marzo de 2025 y la detención de Riek Machar, el acuerdo de paz de 2018 se vino abajo. El ejército, con apoyo de Uganda, recuperó Nasir, pero el SPLA-IO volvió a tomar Akobo en abril de 2026 y Walgak en julio, y domina el campo de los condados nuer de Akobo, Nyirol, Uror y Ulang, además de su feudo tradicional de Panyijiar, en el estado de Unidad. Los bombardeos aéreos del Gobierno sobre estas zonas son frecuentes.",
+    "geometria": "ADM2: Akobo; ADM2: Nyirol; ADM2: Uror; ADM2: Ulang; ADM2: Panyijiar",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Jonglei clashes (2025–present)",
+      "url": "https://en.wikipedia.org/wiki/Jonglei_clashes_(2025%E2%80%93present)"
+     },
+     {
+      "titulo": "Wikipedia: 2026 in South Sudan",
+      "url": "https://en.wikipedia.org/wiki/2026_in_South_Sudan"
+     },
+     {
+      "titulo": "Sudans Post: Machar says bombardments by Ugandan gunship heightened tensions in Nasir (12/2026)",
+      "url": "https://www.sudanspost.com/machar-says-bombardments-by-ugandan-gunship-heightened-tensions-in-nasir/"
+     }
+    ]
+   },
+   {
+    "id": "gran-pibor",
+    "nombre": "Área Administrativa del Gran Pibor",
+    "tipo": "autonoma",
+    "controla": "Administración del Área del Gran Pibor (dominada por los murle)",
+    "reclama": "República de Sudán del Sur",
+    "desde": "2014",
+    "resumen": "Creada en 2014 por el acuerdo de paz con la milicia murle de David Yau Yau, quedó fuera del estado de Jonglei como área administrativa con un administrador jefe nombrado por el presidente. Los ataques y robos de ganado entre murle, lou nuer y dinka son recurrentes.",
+    "geometria": "ADM2: Pibor",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Greater Pibor Administrative Area",
+      "url": "https://en.wikipedia.org/wiki/Greater_Pibor_Administrative_Area"
+     }
+    ]
+   },
+   {
+    "id": "abyei",
+    "nombre": "Abyei",
+    "tipo": "disputada",
+    "controla": "Fuerza Provisional de Seguridad de la ONU para Abyei (UNISFA); administración de facto de Sudán del Sur",
+    "reclama": "Sudán y Sudán del Sur",
+    "desde": "2011",
+    "resumen": "Zona fronteriza rica en petróleo que reclaman Sudán y Sudán del Sur; el referéndum de autodeterminación previsto en el acuerdo de paz de 2005 nunca se celebró. Desde 2011 la vigilan los cascos azules de la UNISFA. Los ngok dinka, mayoritarios y favorables a Sudán del Sur, y los nómadas misseriya, ligados a Sudán, se la disputan con brotes de violencia recurrentes; la guerra de Sudán ha aumentado la presencia de combatientes armados en el norte del territorio.",
+    "geometria": "NE: Abyei",
+    "fuentes": [
+     {
+      "titulo": "ONU: UNISFA – United Nations Interim Security Force for Abyei",
+      "url": "https://peacekeeping.un.org/en/mission/unisfa"
+     },
+     {
+      "titulo": "Wikipedia: Abyei",
+      "url": "https://en.wikipedia.org/wiki/Abyei"
+     }
+    ]
+   },
+   {
+    "id": "ilemi",
+    "nombre": "Triángulo de Ilemi",
+    "tipo": "disputada",
+    "controla": "Kenia",
+    "reclama": "Sudán del Sur (reclamación histórica)",
+    "desde": "1914",
+    "resumen": "Zona semiárida de unos 14 000 km² que la administración colonial británica dejó bajo control de Kenia para proteger a los pastores turkana. Sudán, y después Sudán del Sur, nunca renunció formalmente a ella, aunque Juba no la reclama activamente y en 2019 ambos países acordaron una comisión para delimitar la frontera.",
+    "geometria": "NE: Ilemi Triangle",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Ilemi Triangle",
+      "url": "https://en.wikipedia.org/wiki/Ilemi_Triangle"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "et",
+  "regiones": [
+   {
+    "id": "fano",
+    "nombre": "Zonas rurales de Fano en Amhara",
+    "tipo": "grupos-armados",
+    "controla": "Milicias Fano (Movimiento Nacional Fano de Amhara), integradas en la Alianza por la Supervivencia",
+    "reclama": "República Democrática Federal de Etiopía",
+    "desde": "2023",
+    "resumen": "Las milicias nacionalistas amhara se alzaron en agosto de 2023 tras la orden de disolver las fuerzas especiales regionales. Dominan buena parte del campo de Gojam, Gondar, Wollo y el norte de Shewa, mientras el ejército conserva las ciudades y las carreteras principales. En septiembre de 2026 Fano se unió a la Alianza por la Supervivencia (Tsimdo) con el TPLF y el ELO para derrocar a Abiy Ahmed, y en octubre reclamó la toma de Anchekorer y Meragna.",
+    "geometria": "ADM2: North Gonder; ADM2: South Gonder; ADM2: West Gojam; ADM2: East Gojam; ADM2: Awi/Agew; ADM2: North Wollo; ADM2: North Shewa(R3)",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: 2026 Ethiopian offensive",
+      "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+     },
+     {
+      "titulo": "CFR Global Conflict Tracker: Conflict in Ethiopia",
+      "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ethiopia"
+     }
+    ]
+   },
+   {
+    "id": "elo-wellega",
+    "nombre": "Zonas del Ejército de Liberación Oromo (Wellega)",
+    "tipo": "grupos-armados",
+    "controla": "Ejército de Liberación Oromo (ELO, OLA en inglés), integrado en la Alianza por la Supervivencia",
+    "reclama": "República Democrática Federal de Etiopía",
+    "desde": "2019",
+    "resumen": "El ELO, escindido del Frente de Liberación Oromo en 2018, mantiene una insurgencia en el oeste de Oromía, sobre todo en las zonas de Wellega y Horo Guduru, donde controla áreas rurales y cobra impuestos. Las negociaciones de Tanzania en 2023 fracasaron; en septiembre de 2026 se sumó a la alianza con Fano y el TPLF contra el Gobierno federal.",
+    "geometria": "ADM2: West Wellega; ADM2: Kelem Wellega; ADM2: East Wellega; ADM2: Horo Guduru",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: 2026 Ethiopian offensive",
+      "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+     },
+     {
+      "titulo": "Wikipedia: Oromo Liberation Army",
+      "url": "https://en.wikipedia.org/wiki/Oromo_Liberation_Army"
+     }
+    ]
+   },
+   {
+    "id": "tigray-tdf",
+    "nombre": "Frente de las Fuerzas de Defensa de Tigray (noroeste de Tigray)",
+    "tipo": "grupos-armados",
+    "controla": "Fuerzas de Defensa de Tigray (TDF) leales al TPLF",
+    "reclama": "República Democrática Federal de Etiopía",
+    "desde": "2026",
+    "resumen": "En mayo de 2025 el TPLF, ilegalizado por la junta electoral, desplazó a la administración interina de Getachew Reda y repuso a Debretsion Gebremichael. En septiembre de 2026 lanzó con sus aliados una ofensiva hacia Afar y Amhara; el ejército federal la rechazó, retomó Mekele, Adigrat, Adua y Zalambessa en octubre y Abiy instauró el 16 de octubre un gobierno interino de seis meses para la región. Las TDF se replegaron hacia las montañas del noroeste, junto a la frontera con Eritrea, y en noviembre y diciembre siguen los combates en torno a Sheraro, Aksum y Rama. El trazado es aproximado.",
+    "geometria": "ADM3: Tahtay Adiyabo; ADM3: Laelay Adiyabo; ADM3: Asgede Tsimbila; ADM3: Tahtay Koraro; ADM3: Mereb Leke",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Ethiopia announces instalment of interim government in Tigray (16/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/16/ethiopia-announces-instalment-of-interim-government-in-tigray"
+     },
+     {
+      "titulo": "Critical Threats: Ethiopia War Security Review (08/12/2026)",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review"
+     },
+     {
+      "titulo": "Wikipedia: 2026 Ethiopian offensive",
+      "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+     }
+    ]
+   },
+   {
+    "id": "tigray-occidental",
+    "nombre": "Tigray occidental (Welkait, Tsegede y Humera)",
+    "tipo": "disputada",
+    "controla": "Administración y fuerzas de la región de Amhara",
+    "reclama": "Región de Tigray (y Amhara, que la considera suya)",
+    "desde": "2020",
+    "resumen": "Las fuerzas amhara ocuparon la zona al comienzo de la guerra de Tigray en noviembre de 2020 y la incorporaron de hecho a su región, con la expulsión de cientos de miles de tigriños que la ONU y Human Rights Watch calificaron de limpieza étnica. El acuerdo de Pretoria de 2022 dejaba su estatus a un referéndum que nunca se ha celebrado, y el regreso de los desplazados sigue bloqueado.",
+    "geometria": "ADM2: Western",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Western Tigray",
+      "url": "https://en.wikipedia.org/wiki/Western_Tigray_Zone"
+     },
+     {
+      "titulo": "Wikipedia: Tigray war",
+      "url": "https://en.wikipedia.org/wiki/Tigray_war"
+     }
+    ]
+   },
+   {
+    "id": "irob",
+    "nombre": "Irob (bajo control eritreo)",
+    "tipo": "ocupada",
+    "controla": "Fuerzas Armadas de Eritrea",
+    "reclama": "Etiopía (región de Tigray)",
+    "desde": "2020",
+    "resumen": "El ejército eritreo entró en el distrito fronterizo de Irob durante la guerra de Tigray y, pese al acuerdo de Pretoria de 2022, que exigía la retirada de las fuerzas extranjeras, siguió allí según Crisis Group y las autoridades tigriñas. En octubre de 2026, con la ruptura de relaciones entre Adís Abeba y Asmara, Etiopía denunció nuevas incursiones eritreas en el noreste de Tigray. La situación sobre el terreno es difícil de verificar.",
+    "geometria": "ADM3: Erob",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: 2026 Ethiopian offensive",
+      "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+     },
+     {
+      "titulo": "Wikipedia: Irob (woreda)",
+      "url": "https://en.wikipedia.org/wiki/Irob_(woreda)"
+     }
+    ]
+   },
+   {
+    "id": "badme",
+    "nombre": "Badme",
+    "tipo": "disputada",
+    "controla": "Frente activo entre Etiopía y Eritrea",
+    "reclama": "Eritrea (asignada por la Comisión de Fronteras en 2002) y Etiopía",
+    "desde": "1998",
+    "resumen": "La disputa por esta aldea desencadenó la guerra de 1998-2000, con unos 80 000 muertos. La Comisión de Fronteras de La Haya la asignó a Eritrea en 2002, pero Etiopía no se retiró hasta el acuerdo de paz de 2018. Desde la ruptura de relaciones en octubre de 2026, los dos ejércitos han intercambiado ataques con drones y artillería en la zona.",
+    "geometria": "punto: 14.73,37.80,10",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Badme",
+      "url": "https://en.wikipedia.org/wiki/Badme"
+     },
+     {
+      "titulo": "Wikipedia: 2026 Ethiopian offensive",
+      "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "er",
+  "regiones": [
+   {
+    "id": "badme",
+    "nombre": "Badme",
+    "tipo": "disputada",
+    "controla": "Frente activo entre Eritrea y Etiopía",
+    "reclama": "Eritrea (asignada por la Comisión de Fronteras en 2002) y Etiopía",
+    "desde": "1998",
+    "resumen": "La disputa por esta aldea desencadenó la guerra de 1998-2000. La Comisión de Fronteras de La Haya la asignó a Eritrea en 2002, pero Etiopía no aceptó retirarse hasta el acuerdo de paz de 2018. Desde la ruptura de relaciones en octubre de 2026, los dos ejércitos han intercambiado ataques con drones y artillería en la zona.",
+    "geometria": "punto: 14.73,37.80,10",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Badme",
+      "url": "https://en.wikipedia.org/wiki/Badme"
+     }
+    ]
+   },
+   {
+    "id": "doumeira",
+    "nombre": "Ras Doumeira e isla de Doumeira",
+    "tipo": "disputada",
+    "controla": "Eritrea",
+    "reclama": "Yibuti",
+    "desde": "2008",
+    "resumen": "El promontorio y la isla, a la entrada del estrecho de Bab el Mandeb, provocaron choques entre los dos países en junio de 2008. Catar desplegó una fuerza de interposición en 2010, pero la retiró en 2017 y las tropas eritreas volvieron a ocupar la zona, que Yibuti considera suya.",
+    "geometria": "NE: Doumera Island",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Djiboutian–Eritrean border conflict",
+      "url": "https://en.wikipedia.org/wiki/Djiboutian%E2%80%93Eritrean_border_conflict"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "dj",
+  "regiones": [
+   {
+    "id": "doumeira",
+    "nombre": "Ras Doumeira (controlada por Eritrea)",
+    "tipo": "disputada",
+    "controla": "Eritrea",
+    "reclama": "Yibuti",
+    "desde": "2008",
+    "resumen": "El promontorio y la isla de Doumeira, a la entrada del estrecho de Bab el Mandeb, provocaron choques en junio de 2008. Catar medió y desplegó observadores en 2010, pero los retiró en 2017 y Eritrea volvió a ocupar la zona; Yibuti la reclama ante la ONU y la Unión Africana.",
+    "geometria": "NE: Doumera Island",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Djiboutian–Eritrean border conflict",
+      "url": "https://en.wikipedia.org/wiki/Djiboutian%E2%80%93Eritrean_border_conflict"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ke",
+  "regiones": [
+   {
+    "id": "ilemi",
+    "nombre": "Triángulo de Ilemi",
+    "tipo": "disputada",
+    "controla": "Kenia",
+    "reclama": "Sudán del Sur (reclamación histórica)",
+    "desde": "1914",
+    "resumen": "Zona semiárida de unos 14 000 km² que la administración colonial británica dejó bajo control de Kenia para proteger a los pastores turkana. Sudán, y después Sudán del Sur, nunca renunció formalmente a ella, aunque Juba no la reclama activamente y en 2019 ambos países acordaron una comisión para delimitar la frontera. Etiopía también tuvo pretensiones históricas sobre la zona.",
+    "geometria": "NE: Ilemi Triangle",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Ilemi Triangle",
+      "url": "https://en.wikipedia.org/wiki/Ilemi_Triangle"
+     }
+    ]
+   },
+   {
+    "id": "migingo",
+    "nombre": "Isla de Migingo",
+    "tipo": "disputada",
+    "controla": "Kenia y Uganda (presencia de ambas policías)",
+    "reclama": "Kenia y Uganda",
+    "desde": "2004",
+    "resumen": "Islote rocoso de apenas media hectárea en el lago Victoria, densamente poblado por pescadores atraídos por la perca del Nilo. Kenia lo considera suyo según los mapas coloniales, pero Uganda reclama las aguas que lo rodean y su policía cobra tasas a los pescadores; una comisión conjunta nunca ha zanjado la cuestión.",
+    "geometria": "punto: -0.885,33.95,3",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Migingo Island",
+      "url": "https://en.wikipedia.org/wiki/Migingo_Island"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ug",
+  "regiones": []
+ },
+ {
+  "iso": "rw",
+  "regiones": []
+ },
+ {
+  "iso": "bi",
+  "regiones": []
+ },
+ {
+  "iso": "tz",
+  "regiones": [
+   {
+    "id": "zanzibar",
+    "nombre": "Zanzíbar",
+    "tipo": "autonoma",
+    "controla": "Gobierno Revolucionario de Zanzíbar",
+    "reclama": "República Unida de Tanzania",
+    "desde": "1964",
+    "resumen": "El archipiélago de Unguja y Pemba se unió a Tanganica en 1964 para formar Tanzania, pero conserva presidente, parlamento y gobierno propios para los asuntos no federales. Desde 2020 lo preside Hussein Mwinyi, del CCM, reelegido en octubre de 2025 en unas elecciones que la oposición de ACT-Wazalendo denunció como fraudulentas. La constitución zanzibarí impone un gobierno de unidad nacional con la oposición.",
+    "geometria": "ADM1: Kaskazini Unguja; ADM1: Kusini Unguja; ADM1: Mjini Magharibi; ADM1: Kaskazini Pemba; ADM1: Kusini Pemba",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Zanzíbar",
+      "url": "https://es.wikipedia.org/wiki/Zanz%C3%ADbar"
+     },
+     {
+      "titulo": "Wikipedia: 2025 Zanzibari general election",
+      "url": "https://en.wikipedia.org/wiki/2025_Zanzibari_general_election"
+     }
+    ]
+   }
+  ]
+ }
+]

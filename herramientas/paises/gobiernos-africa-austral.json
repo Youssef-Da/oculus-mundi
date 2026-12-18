@@ -1,0 +1,1031 @@
+[
+ {
+  "iso": "ao",
+  "nombre": "Angola",
+  "sistema": "República presidencialista",
+  "resumen": "El MPLA gobierna Angola desde la independencia de 1975. João Lourenço sucedió a José Eduardo dos Santos en 2017 y fue reelegido en 2022 con el 51 % de los votos, el peor resultado de su partido, frente a la UNITA de Adalberto Costa Júnior. La Constitución le impide un tercer mandato, por lo que no se presentará a las elecciones generales de agosto de 2027; la sucesión dentro del MPLA está abierta. El país depende del petróleo y salió de la OPEP en 2024; las protestas contra la subida del combustible en julio de 2025 dejaron una treintena de muertos.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y jefe del Gobierno",
+    "nombre": "João Lourenço",
+    "partido": "Movimiento Popular de Liberación de Angola (MPLA)",
+    "ideologia": "Socialdemocracia (antes marxismo-leninismo), partido dominante",
+    "desde": "2017-09-26",
+    "wiki": "en:João Lourenço",
+    "info": "Reelegido en 2022; agota su segundo y último mandato en 2027. Presidió la Unión Africana en 2025."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Esperança da Costa",
+    "partido": "Movimiento Popular de Liberación de Angola (MPLA)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2022-09-15",
+    "wiki": "en:Esperança da Costa",
+    "info": "Bióloga y profesora universitaria; primera mujer en la vicepresidencia."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Exteriores",
+    "nombre": "Téte António",
+    "partido": "Movimiento Popular de Liberación de Angola (MPLA)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2020-03",
+    "wiki": "pt:Tete António"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional, Antiguos Combatientes y Veteranos de la Patria",
+    "nombre": "Lúcio Gonçalves Amaral",
+    "partido": "Movimiento Popular de Liberación de Angola (MPLA)",
+    "ideologia": "Socialdemocracia"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Eugénio César Laborinho",
+    "partido": "Movimiento Popular de Liberación de Angola (MPLA)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2019-07-25",
+    "wiki": "en:Eugénio César Laborinho"
+   },
+   {
+    "cargo": "Ministra de Finanzas",
+    "nombre": "Vera Daves de Sousa",
+    "partido": "Movimiento Popular de Liberación de Angola (MPLA)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2019-10-08",
+    "wiki": "en:Vera Daves"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Angola (actualizado el 12/05/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/angola/"
+   },
+   {
+    "titulo": "Wikipedia: João Lourenço",
+    "url": "https://es.wikipedia.org/wiki/Jo%C3%A3o_Louren%C3%A7o"
+   }
+  ]
+ },
+ {
+  "iso": "zm",
+  "nombre": "Zambia",
+  "sistema": "República presidencialista",
+  "resumen": "Hakainde Hichilema llegó al poder en 2021 derrotando a Edgar Lungu y fue reelegido el 13 de agosto de 2026 con cerca del 60 % de los votos. El candidato opositor, Brian Mundubile (38 %), denunció fraude y fue detenido y acusado de traición junto a su compañero de fórmula, Makebi Zulu, por lo que no pudo impugnar el resultado; los observadores señalaron irregularidades, aunque concluyeron que Hichilema habría ganado igualmente. Juró el segundo mandato el 1 de septiembre de 2026 y formó un gabinete de 30 ministerios. La economía depende del cobre y sale de la reestructuración de su deuda.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y jefe del Gobierno",
+    "nombre": "Hakainde Hichilema",
+    "partido": "Partido Unido para el Desarrollo Nacional (UPND)",
+    "ideologia": "Liberalismo económico, centroderecha",
+    "desde": "2021-08-24",
+    "wiki": "es:Hakainde Hichilema",
+    "info": "Reelegido en agosto de 2026 en unas elecciones disputadas; juró su segundo mandato el 1 de septiembre de 2026."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Mutale Nalumango",
+    "partido": "Partido Unido para el Desarrollo Nacional (UPND)",
+    "ideologia": "Liberalismo económico, centroderecha",
+    "desde": "2021-08-24",
+    "wiki": "en:Mutale Nalumango",
+    "info": "Volvió a jurar el cargo el 1 de septiembre de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Mulambo Haimbe",
+    "partido": "Partido Unido para el Desarrollo Nacional (UPND)",
+    "ideologia": "Liberalismo económico, centroderecha",
+    "desde": "2023-12-29",
+    "wiki": "en:Mulambo Haimbe",
+    "info": "Confirmado en el cargo el 14 de septiembre de 2026."
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Ambrose Lufuma",
+    "partido": "Partido Unido para el Desarrollo Nacional (UPND)",
+    "ideologia": "Liberalismo económico, centroderecha",
+    "desde": "2021-09",
+    "wiki": "en:Ambrose Lufuma",
+    "info": "Volvió a jurar el cargo el 28 de octubre de 2026."
+   },
+   {
+    "cargo": "Ministro del Interior y Seguridad Interna",
+    "nombre": "Clement Andeleki",
+    "partido": "Partido Unido para el Desarrollo Nacional (UPND)",
+    "ideologia": "Liberalismo económico, centroderecha",
+    "desde": "2026-10-28"
+   },
+   {
+    "cargo": "Ministro de Finanzas y Planificación Nacional",
+    "nombre": "Situmbeko Musokotwane",
+    "partido": "Partido Unido para el Desarrollo Nacional (UPND)",
+    "ideologia": "Liberalismo económico, centroderecha",
+    "desde": "2021-08-27",
+    "wiki": "en:Situmbeko Musokotwane",
+    "info": "Confirmado en el cargo el 14 de septiembre de 2026; dirigió la reestructuración de la deuda."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Hakainde Hichilema returns as Zambia's president following disputed vote (01/09/2026)",
+    "url": "https://www.aljazeera.com/news/2026/9/1/hakainde-hichilema-returns-as-zambias-president-following-disputed-vote"
+   },
+   {
+    "titulo": "AP/ABC News: Zambia president inaugurated for second term after disputed vote, opposition arrests (09/2026)",
+    "url": "https://abcnews.com/International/wireStory/zambia-president-inaugurated-term-after-disputed-vote-opposition-136113490"
+   },
+   {
+    "titulo": "Africanews: Zambia's Hichilema sworn in for a second term, Mundubile in jail (01/09/2026)",
+    "url": "https://www.africanews.com/2026/09/01/zambias-hichilema-sworn-in-for-a-second-term-mundubile-in-jail/"
+   },
+   {
+    "titulo": "Wikipedia: Cabinet of Zambia",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Zambia"
+   }
+  ]
+ },
+ {
+  "iso": "mw",
+  "nombre": "Malaui",
+  "sistema": "República presidencialista",
+  "resumen": "Peter Mutharika, que ya gobernó entre 2014 y 2020, volvió a la presidencia tras ganar con holgura las elecciones de septiembre de 2025 al presidente saliente, Lazarus Chakwera, castigado por la inflación y la escasez de divisas y de combustible. Juró el 4 de octubre de 2025, a los 85 años. Tiene dos vicepresidentes: Jane Ansah, expresidenta de la comisión electoral, y Enoch Chihana, líder del partido aliado AFORD.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y jefe del Gobierno",
+    "nombre": "Peter Mutharika",
+    "partido": "Partido Democrático Progresista (DPP)",
+    "ideologia": "Liberalismo conservador, centroderecha",
+    "desde": "2025-10-04",
+    "wiki": "es:Peter Mutharika",
+    "info": "Presidente también de 2014 a 2020; venció a Lazarus Chakwera en las elecciones de septiembre de 2025."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Jane Ansah",
+    "partido": "Partido Democrático Progresista (DPP)",
+    "ideologia": "Liberalismo conservador, centroderecha",
+    "desde": "2025-10-04",
+    "wiki": "en:Jane Ansah",
+    "info": "Exjueza del Supremo; presidía la comisión electoral en las elecciones de 2019, anuladas por los tribunales."
+   },
+   {
+    "cargo": "Segundo vicepresidente",
+    "nombre": "Enoch Chihana",
+    "partido": "Alianza por la Democracia (AFORD)",
+    "ideologia": "Federalismo, regionalismo del norte",
+    "desde": "2025-10-05",
+    "wiki": "en:Enoch Chihana"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "George Chaponda",
+    "partido": "Partido Democrático Progresista (DPP)",
+    "ideologia": "Liberalismo conservador, centroderecha",
+    "desde": "2025-10-05",
+    "wiki": "en:George Chaponda"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Feston Kaupa",
+    "partido": "Partido Democrático Progresista (DPP)",
+    "ideologia": "Liberalismo conservador, centroderecha"
+   },
+   {
+    "cargo": "Ministro de Seguridad Interior",
+    "nombre": "Peter Mukhito",
+    "partido": "Partido Democrático Progresista (DPP)",
+    "ideologia": "Liberalismo conservador, centroderecha",
+    "wiki": "en:Peter Mukhito",
+    "info": "Exinspector general de la Policía."
+   },
+   {
+    "cargo": "Ministro de Finanzas, Planificación Económica y Desarrollo",
+    "nombre": "Joseph Mwanamvekha",
+    "partido": "Partido Democrático Progresista (DPP)",
+    "ideologia": "Liberalismo conservador, centroderecha",
+    "desde": "2025-10-05",
+    "wiki": "en:Joseph Mwanamveka"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Malawi (actualizado el 25/08/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/malawi/"
+   },
+   {
+    "titulo": "Wikipedia: Peter Mutharika",
+    "url": "https://es.wikipedia.org/wiki/Peter_Mutharika"
+   }
+  ]
+ },
+ {
+  "iso": "mz",
+  "nombre": "Mozambique",
+  "sistema": "República semipresidencialista",
+  "resumen": "El FRELIMO gobierna desde la independencia de 1975. Daniel Chapo ganó las elecciones de octubre de 2024 con el 65 % de los votos, según los resultados oficiales, que la oposición y los observadores consideraron fraudulentos; las protestas convocadas por Venâncio Mondlane dejaron más de 300 muertos entre octubre de 2024 y enero de 2025. Chapo juró el 15 de enero de 2025 y abrió después un diálogo político con los partidos. En el norte, la insurgencia del Estado Islámico en Cabo Delgado volvió a crecer en 2026 y retrasa el megaproyecto de gas natural licuado de TotalEnergies.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Daniel Chapo",
+    "partido": "Frente de Liberación de Mozambique (FRELIMO)",
+    "ideologia": "Socialdemocracia (antes marxismo-leninismo), partido dominante",
+    "desde": "2025-01-15",
+    "wiki": "es:Daniel Chapo",
+    "info": "Exgobernador de Inhambane; primer presidente nacido después de la independencia."
+   },
+   {
+    "cargo": "Primera ministra",
+    "nombre": "Maria Benvinda Levi",
+    "partido": "Frente de Liberación de Mozambique (FRELIMO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-01-17",
+    "info": "Exjueza y exministra de Justicia."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores y Cooperación",
+    "nombre": "Maria Manuela Lucas",
+    "partido": "Frente de Liberación de Mozambique (FRELIMO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-01-17",
+    "wiki": "en:Maria Manuela Lucas"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Cristóvão Chume",
+    "partido": "Frente de Liberación de Mozambique (FRELIMO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2022-03",
+    "info": "General; ya era ministro con Filipe Nyusi y Chapo lo mantuvo."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Paulo Chachine",
+    "partido": "Frente de Liberación de Mozambique (FRELIMO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-01"
+   },
+   {
+    "cargo": "Ministra de Economía y Finanzas",
+    "nombre": "Carla Louveira",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-01"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "AIM: Chapo cria novos ministérios e extingue outros (17/01/2025)",
+    "url": "https://aimnews.org/2025/01/17/chapo-cria-novos-ministerios-e-extingue-outros"
+   },
+   {
+    "titulo": "RTP: Antiga juíza e ministra Maria Benvinda Levi nomeada primeira-ministra de Moçambique (01/2025)",
+    "url": "https://www.rtp.pt/noticias/mundo/antiga-juiza-e-ministra-maria-benvinda-levi-nomeada-primeira-ministra-de-mocambique_n1628224"
+   },
+   {
+    "titulo": "AllAfrica: Mozambique: Chapo Fires Education Minister (16/10/2026)",
+    "url": "https://allafrica.com/stories/202610160024.html"
+   },
+   {
+    "titulo": "Wikipedia: Cabinet of Mozambique",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Mozambique"
+   }
+  ]
+ },
+ {
+  "iso": "zw",
+  "nombre": "Zimbabue",
+  "sistema": "República presidencialista (partido dominante)",
+  "resumen": "Emmerson Mnangagwa llegó al poder en noviembre de 2017 tras el golpe militar que derrocó a Robert Mugabe y fue reelegido en 2018 y 2023 en elecciones criticadas por los observadores. En julio de 2026 promulgó la reforma constitucional n.º 3, aprobada por la mayoría de dos tercios del ZANU-PF sin referéndum: prorroga hasta 2030 el mandato actual del presidente, el Parlamento y los ayuntamientos, alarga los mandatos futuros a siete años y hace que el presidente lo elija el Parlamento y no las urnas. La oposición la llamó «la muerte de la democracia» y la ha recurrido ante el Tribunal Constitucional. El vicepresidente Constantino Chiwenga, artífice del golpe de 2017, aspiraba a sucederle en 2028.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y jefe del Gobierno",
+    "nombre": "Emmerson Mnangagwa",
+    "partido": "Unión Nacional Africana de Zimbabue-Frente Patriótico (ZANU-PF)",
+    "ideologia": "Nacionalismo africano, autoritarismo de partido dominante",
+    "desde": "2017-11-24",
+    "wiki": "es:Emmerson Mnangagwa",
+    "info": "La reforma constitucional de julio de 2026 prorroga su mandato, que vencía en 2028, hasta 2030."
+   },
+   {
+    "cargo": "Vicepresidente primero",
+    "nombre": "Constantino Chiwenga",
+    "partido": "Unión Nacional Africana de Zimbabue-Frente Patriótico (ZANU-PF)",
+    "ideologia": "Nacionalismo africano",
+    "desde": "2017-12-28",
+    "wiki": "es:Constantino Chiwenga",
+    "info": "General retirado; dirigió el golpe de 2017 contra Mugabe."
+   },
+   {
+    "cargo": "Vicepresidente segundo",
+    "nombre": "Kembo Mohadi",
+    "partido": "Unión Nacional Africana de Zimbabue-Frente Patriótico (ZANU-PF)",
+    "ideologia": "Nacionalismo africano",
+    "desde": "2023-09-08",
+    "wiki": "en:Kembo Mohadi",
+    "info": "Ya ocupó el cargo entre 2017 y 2021, cuando dimitió por un escándalo."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Comercio Internacional",
+    "nombre": "Amon Murwira",
+    "partido": "Unión Nacional Africana de Zimbabue-Frente Patriótico (ZANU-PF)",
+    "ideologia": "Nacionalismo africano",
+    "desde": "2024-10-15",
+    "wiki": "en:Amon Murwira"
+   },
+   {
+    "cargo": "Ministra de Defensa",
+    "nombre": "Oppah Muchinguri-Kashiri",
+    "partido": "Unión Nacional Africana de Zimbabue-Frente Patriótico (ZANU-PF)",
+    "ideologia": "Nacionalismo africano",
+    "desde": "2018-09-11",
+    "wiki": "en:Oppah Muchinguri-Kashiri",
+    "info": "Presidenta nacional del ZANU-PF."
+   },
+   {
+    "cargo": "Ministro del Interior y Patrimonio Cultural",
+    "nombre": "Kazembe Kazembe",
+    "partido": "Unión Nacional Africana de Zimbabue-Frente Patriótico (ZANU-PF)",
+    "ideologia": "Nacionalismo africano",
+    "desde": "2019-11-08",
+    "wiki": "en:Kazembe Kazembe"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Mthuli Ncube",
+    "partido": "Unión Nacional Africana de Zimbabue-Frente Patriótico (ZANU-PF)",
+    "ideologia": "Tecnócrata, liberalismo económico",
+    "desde": "2018-09-10",
+    "wiki": "en:Mthuli Ncube",
+    "info": "Economista; el ministerio se reorganizó en octubre de 2026 y él siguió al frente."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Zimbabwe's Senate approves amendment extending presidential term (24/06/2026)",
+    "url": "https://www.aljazeera.com/news/2026/6/24/zimbabwes-senate-approves-amendment-extending-presidential-term"
+   },
+   {
+    "titulo": "AllAfrica: Zimbabwe Opposition Slams Constitutional Amendment Act No. 3 As 'Death of Democracy', Vows Court Challenge (08/07/2026)",
+    "url": "https://allafrica.com/stories/202607080041.html"
+   },
+   {
+    "titulo": "CIA: World Leaders, Zimbabwe (actualizado el 14/10/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/zimbabwe/"
+   }
+  ]
+ },
+ {
+  "iso": "bw",
+  "nombre": "Botsuana",
+  "sistema": "República parlamentaria con presidente ejecutivo",
+  "resumen": "En las elecciones de octubre de 2024 la coalición Paraguas para el Cambio Democrático (UDC) de Duma Boko acabó con 58 años de gobierno ininterrumpido del Partido Democrático de Botsuana (BDP) desde la independencia. El Parlamento elige al presidente. El Gobierno de Boko afronta la crisis del mercado de diamantes, que hundió los ingresos públicos y obligó a declarar en 2025 una emergencia sanitaria por falta de medicamentos.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y jefe del Gobierno",
+    "nombre": "Duma Boko",
+    "partido": "Paraguas para el Cambio Democrático (UDC) / Frente Nacional de Botsuana (BNF)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-11-01",
+    "wiki": "es:Duma Boko",
+    "info": "Abogado formado en Harvard; primer presidente que no procede del BDP."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Ndaba Gaolathe",
+    "partido": "Alianza para los Progresistas (AP), dentro de la UDC",
+    "ideologia": "Liberalismo progresista",
+    "desde": "2024-11-07",
+    "wiki": "en:Ndaba Gaolathe",
+    "info": "También ministro de Finanzas desde el 11 de noviembre de 2024."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Internacionales",
+    "nombre": "Phenyo Butale",
+    "partido": "Alianza para los Progresistas (AP), dentro de la UDC",
+    "ideologia": "Liberalismo progresista",
+    "desde": "2024-11-11",
+    "wiki": "en:Phenyo Butale"
+   },
+   {
+    "cargo": "Ministro de la Presidencia, Defensa y Seguridad",
+    "nombre": "Moeti Mohwasa",
+    "partido": "Frente Nacional de Botsuana (BNF), dentro de la UDC",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-11-18",
+    "wiki": "en:Moeti Mohwasa"
+   },
+   {
+    "cargo": "Ministro de Trabajo e Interior",
+    "nombre": "Pius Mokgware",
+    "partido": "Paraguas para el Cambio Democrático (UDC)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "info": "General retirado del ejército."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Ndaba Gaolathe",
+    "partido": "Alianza para los Progresistas (AP), dentro de la UDC",
+    "ideologia": "Liberalismo progresista",
+    "desde": "2024-11-11",
+    "wiki": "en:Ndaba Gaolathe",
+    "info": "Lo compagina con la vicepresidencia."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Botswana (actualizado el 20/05/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/botswana/"
+   },
+   {
+    "titulo": "Wikipedia: Duma Boko",
+    "url": "https://es.wikipedia.org/wiki/Duma_Boko"
+   }
+  ]
+ },
+ {
+  "iso": "na",
+  "nombre": "Namibia",
+  "sistema": "República semipresidencialista",
+  "resumen": "La SWAPO gobierna desde la independencia de 1990. Netumbo Nandi-Ndaitwah ganó las elecciones de noviembre de 2024 con el 57 % de los votos y el 21 de marzo de 2025 se convirtió en la primera mujer presidenta del país; con Lucia Witbooi como vicepresidenta, las dos máximas magistraturas están en manos de mujeres. La oposición, encabezada por los Patriotas Independientes por el Cambio (IPC), denunció irregularidades en la votación.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República",
+    "nombre": "Netumbo Nandi-Ndaitwah",
+    "partido": "Organización Popular de África del Sudoeste (SWAPO)",
+    "ideologia": "Socialdemocracia, nacionalismo de izquierda",
+    "desde": "2025-03-21",
+    "wiki": "es:Netumbo Nandi-Ndaitwah",
+    "info": "Primera mujer presidenta de Namibia; fue ministra de Exteriores y vicepresidenta."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Lucia Witbooi",
+    "partido": "Organización Popular de África del Sudoeste (SWAPO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-03-22",
+    "wiki": "en:Lucia Witbooi"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Elijah Ngurare",
+    "partido": "Organización Popular de África del Sudoeste (SWAPO)",
+    "ideologia": "Socialdemocracia, nacionalismo de izquierda",
+    "desde": "2025-03-21",
+    "wiki": "en:Elijah Ngurare"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Relaciones Internacionales y Comercio",
+    "nombre": "Selma Ashipala-Musavyi",
+    "partido": "Organización Popular de África del Sudoeste (SWAPO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-03-21",
+    "wiki": "en:Selma Ashipala-Musavyi"
+   },
+   {
+    "cargo": "Ministro de Defensa y Asuntos de Veteranos",
+    "nombre": "Frans Kapofi",
+    "partido": "Organización Popular de África del Sudoeste (SWAPO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2021-04-22",
+    "wiki": "en:Frans Kapofi"
+   },
+   {
+    "cargo": "Ministra del Interior, Inmigración y Seguridad",
+    "nombre": "Lucia Iipumbu",
+    "partido": "Organización Popular de África del Sudoeste (SWAPO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-03-21",
+    "wiki": "en:Lucia Iipumbu"
+   },
+   {
+    "cargo": "Ministra de Finanzas y Gestión de Ayudas Sociales",
+    "nombre": "Ericah Shafudah",
+    "partido": "Organización Popular de África del Sudoeste (SWAPO)",
+    "ideologia": "Socialdemocracia",
+    "desde": "2025-03-21"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Namibia (actualizado el 15/04/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/namibia/"
+   },
+   {
+    "titulo": "Wikipedia: Netumbo Nandi-Ndaitwah",
+    "url": "https://es.wikipedia.org/wiki/Netumbo_Nandi-Ndaitwah"
+   }
+  ]
+ },
+ {
+  "iso": "za",
+  "nombre": "Sudáfrica",
+  "sistema": "República parlamentaria con presidente ejecutivo",
+  "resumen": "En las elecciones de mayo de 2024 el Congreso Nacional Africano (ANC) perdió por primera vez la mayoría absoluta (40 %) y Cyril Ramaphosa formó un Gobierno de Unidad Nacional con la Alianza Democrática (DA), de centroderecha liberal, el Partido de la Libertad Inkatha y otras siete formaciones. La coalición ha sobrevivido a choques sobre el presupuesto y la ley de expropiación de tierras. El ministro de Policía, Senzo Mchunu, fue apartado en julio de 2025 por presuntos vínculos con redes criminales, investigados por la comisión Madlanga, y en abril de 2026 se suspendió también al jefe de la policía; el ejército se desplegó en 2026 contra las bandas del Cabo Occidental. Las próximas generales son en 2029.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y jefe del Gobierno",
+    "nombre": "Cyril Ramaphosa",
+    "partido": "Congreso Nacional Africano (ANC)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2018-02-15",
+    "wiki": "es:Cyril Ramaphosa",
+    "info": "Reelegido por el Parlamento en junio de 2024 al frente del Gobierno de Unidad Nacional."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Paul Mashatile",
+    "partido": "Congreso Nacional Africano (ANC)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2023-03-07",
+    "wiki": "en:Paul Mashatile"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Relaciones Internacionales y Cooperación",
+    "nombre": "Ronald Lamola",
+    "partido": "Congreso Nacional Africano (ANC)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-07-03",
+    "wiki": "en:Ronald Lamola"
+   },
+   {
+    "cargo": "Ministra de Defensa y Veteranos Militares",
+    "nombre": "Angie Motshekga",
+    "partido": "Congreso Nacional Africano (ANC)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-07-03",
+    "wiki": "en:Angie Motshekga"
+   },
+   {
+    "cargo": "Ministro de Policía (interino)",
+    "nombre": "Firoz Cachalia",
+    "partido": "Congreso Nacional Africano (ANC)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2025-08-01",
+    "wiki": "en:Firoz Cachalia",
+    "info": "Profesor de Derecho; sustituye a Senzo Mchunu, apartado en julio de 2025."
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Leon Schreiber",
+    "partido": "Alianza Democrática (DA)",
+    "ideologia": "Liberalismo, centroderecha",
+    "desde": "2024-07-03",
+    "wiki": "en:Leon Schreiber"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Enoch Godongwana",
+    "partido": "Congreso Nacional Africano (ANC)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2021-08-05",
+    "wiki": "en:Enoch Godongwana"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, South Africa (actualizado el 07/07/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/south-africa/"
+   },
+   {
+    "titulo": "Daily Maverick: President appoints General Puleng Dimpane as acting police commissioner to join acting police minister (23/04/2026)",
+    "url": "https://www.dailymaverick.co.za/article/2026-04-23-president-appoints-general-puleng-dimpane-as-acting-police-commissioner-to-join-acting-police-minister/"
+   },
+   {
+    "titulo": "SAnews: Professor Firoz Cachalia sworn in as Minister of Police",
+    "url": "https://www.sanews.gov.za/node/76377"
+   }
+  ]
+ },
+ {
+  "iso": "ls",
+  "nombre": "Lesoto",
+  "sistema": "Monarquía parlamentaria",
+  "resumen": "El rey Letsie III es jefe de Estado con funciones ceremoniales. Sam Matekane, empresario minero que fundó la Revolución por la Prosperidad (RFP) pocos meses antes, ganó las elecciones de octubre de 2022 y gobierna en coalición. El país, enclavado en Sudáfrica, sufrió en 2025 los aranceles de Estados Unidos sobre su industria textil, que llevaron a declarar el estado de catástrofe por el desempleo; la reforma constitucional para limitar los golpes de Estado y la politización del ejército sigue en marcha.",
+  "lideres": [
+   {
+    "cargo": "Rey",
+    "nombre": "Letsie III",
+    "partido": "Independiente",
+    "ideologia": "Monarquía",
+    "desde": "1996-02-07",
+    "wiki": "es:Letsie III de Lesoto",
+    "info": "Reinó también entre 1990 y 1995."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Sam Matekane",
+    "partido": "Revolución por la Prosperidad (RFP)",
+    "ideologia": "Liberalismo económico, populismo empresarial",
+    "desde": "2022-10-28",
+    "wiki": "es:Sam Matekane",
+    "info": "También ministro de Defensa y Seguridad Nacional."
+   },
+   {
+    "cargo": "Viceprimera ministra",
+    "nombre": "Nthomeng Majara",
+    "partido": "Revolución por la Prosperidad (RFP)",
+    "ideologia": "Liberalismo económico",
+    "desde": "2022-10-28",
+    "wiki": "en:Nthomeng Majara",
+    "info": "Expresidenta del Tribunal Supremo."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Relaciones Internacionales",
+    "nombre": "Limpho Tau",
+    "partido": "Revolución por la Prosperidad (RFP)",
+    "ideologia": "Liberalismo económico"
+   },
+   {
+    "cargo": "Ministro de Defensa y Seguridad Nacional",
+    "nombre": "Sam Matekane",
+    "partido": "Revolución por la Prosperidad (RFP)",
+    "ideologia": "Liberalismo económico, populismo empresarial",
+    "wiki": "es:Sam Matekane",
+    "info": "Lo compagina con la jefatura del Gobierno."
+   },
+   {
+    "cargo": "Ministra del Interior y Policía",
+    "nombre": "Voeswa Tsheka",
+    "partido": "Revolución por la Prosperidad (RFP)",
+    "ideologia": "Liberalismo económico"
+   },
+   {
+    "cargo": "Ministro de Finanzas y Planificación del Desarrollo",
+    "nombre": "Retselisitsoe Matlanyane",
+    "partido": "Revolución por la Prosperidad (RFP)",
+    "ideologia": "Liberalismo económico",
+    "desde": "2022-10-28",
+    "info": "Exgobernador del Banco Central de Lesoto."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Lesotho (actualizado el 05/06/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/lesotho/"
+   },
+   {
+    "titulo": "Wikipedia: Sam Matekane",
+    "url": "https://en.wikipedia.org/wiki/Sam_Matekane"
+   }
+  ]
+ },
+ {
+  "iso": "sz",
+  "nombre": "Esuatini",
+  "sistema": "Monarquía absoluta",
+  "resumen": "Mswati III, en el trono desde 1986, es la última monarquía absoluta de África: nombra al primer ministro y a parte del Parlamento, y los partidos no pueden presentarse a las elecciones del sistema tinkhundla, en las que solo compiten candidatos individuales. Las protestas prodemocráticas de 2021 acabaron con decenas de muertos. Russell Dlamini es primer ministro desde las elecciones de 2023. En 2025 el país aceptó recibir a deportados de terceros países enviados por Estados Unidos.",
+  "lideres": [
+   {
+    "cargo": "Rey (Ngwenyama)",
+    "nombre": "Mswati III",
+    "partido": "Independiente",
+    "ideologia": "Monarquía absoluta",
+    "desde": "1986-04-25",
+    "wiki": "es:Mswati III",
+    "info": "Gobierna junto a la reina madre (Ndlovukati) Ntfombi Tfwala."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Russell Dlamini",
+    "partido": "Independiente (sin partidos en el sistema tinkhundla)",
+    "ideologia": "Monarquismo",
+    "desde": "2023-11-07",
+    "wiki": "en:Russell Dlamini"
+   },
+   {
+    "cargo": "Viceprimera ministra",
+    "nombre": "Thulisile Dladla",
+    "partido": "Independiente (sin partidos en el sistema tinkhundla)",
+    "ideologia": "Monarquismo",
+    "desde": "2023-11-13",
+    "wiki": "en:Thuli Dladla"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Pholile Shakantu",
+    "partido": "Independiente (sin partidos en el sistema tinkhundla)",
+    "ideologia": "Monarquismo",
+    "desde": "2023-11"
+   },
+   {
+    "cargo": "Ministra del Interior",
+    "nombre": "Princesa Lindiwe Dlamini",
+    "partido": "Independiente (sin partidos en el sistema tinkhundla)",
+    "ideologia": "Monarquismo",
+    "desde": "2023-11"
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Neal Rijkenberg",
+    "partido": "Independiente (sin partidos en el sistema tinkhundla)",
+    "ideologia": "Monarquismo",
+    "desde": "2018-11",
+    "wiki": "en:Neal Rijkenberg"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Eswatini",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Eswatini"
+   },
+   {
+    "titulo": "Wikipedia: Russell Dlamini",
+    "url": "https://en.wikipedia.org/wiki/Russell_Dlamini"
+   }
+  ]
+ },
+ {
+  "iso": "mg",
+  "nombre": "Madagascar",
+  "sistema": "Gobierno militar de transición",
+  "resumen": "Tras semanas de protestas de la «generación Z» por los cortes de agua y luz, la unidad militar CAPSAT del coronel Michael Randrianirina se puso del lado de los manifestantes y el presidente Andry Rajoelina huyó del país; la Asamblea lo destituyó y el 17 de octubre de 2025 Randrianirina juró como presidente con el aval del Tribunal Constitucional. La Unión Africana suspendió a Madagascar. El coronel preside un Consejo de la Presidencia para la Refundación, prometió un referéndum constitucional y elecciones en un plazo de dos años y en marzo de 2026 destituyó al Gobierno de Herintsalama Rajaonarivelo y nombró primer ministro a Mamitiana Rajaonarison, antiguo jefe del servicio de inteligencia financiera.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y del Consejo de la Presidencia para la Refundación",
+    "nombre": "Michael Randrianirina",
+    "partido": "Militar (sin partido)",
+    "ideologia": "Gobierno militar de transición",
+    "desde": "2025-10-17",
+    "wiki": "es:Michael Randrianirina",
+    "info": "Coronel; llegó al poder con el golpe de octubre de 2025. Promete elecciones antes de finales de 2027."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Mamitiana Rajaonarison",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-03-15",
+    "wiki": "en:Mamitiana Rajaonarison",
+    "info": "Exdirector del Servicio de Inteligencia Financiera (SAMIFIN)."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores",
+    "nombre": "Alice N'Diaye",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2026-03"
+   },
+   {
+    "cargo": "Ministro de las Fuerzas Armadas",
+    "nombre": "Maminirina Ely Razafitombo",
+    "partido": "Militar (sin partido)",
+    "ideologia": "Gobierno militar de transición",
+    "info": "General de división."
+   },
+   {
+    "cargo": "Ministra del Interior y Descentralización",
+    "nombre": "Hanitra Velonjara Tiaray Rakotonandrasana",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata"
+   },
+   {
+    "cargo": "Ministro de Economía y Finanzas",
+    "nombre": "Herinjatovo Ramiarison",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-10",
+    "info": "Economista; se mantuvo en el cargo en el Gobierno de marzo de 2026."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Madagascar (actualizado el 10/08/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/madagascar/"
+   },
+   {
+    "titulo": "Koaci: Madagascar, un nouveau gouvernement largement reconduit (26/03/2026)",
+    "url": "https://www.koaci.com/article/2026/03/26/madagascar/politique/madagascar-un-nouveau-gouvernement-largement-reconduit_195350.html"
+   },
+   {
+    "titulo": "Wikipedia: Michael Randrianirina",
+    "url": "https://en.wikipedia.org/wiki/Michael_Randrianirina"
+   }
+  ]
+ },
+ {
+  "iso": "km",
+  "nombre": "Comoras",
+  "sistema": "República federal presidencialista",
+  "resumen": "Azali Assoumani, que llegó al poder con un golpe en 1999, gobierna de nuevo desde 2016. La reforma constitucional de 2018 eliminó la presidencia rotatoria entre las islas y le permitió presentarse a nuevos mandatos; fue reelegido en 2019 y en enero de 2024 en elecciones que la oposición boicoteó o denunció como fraudulentas, con disturbios mortales. Su hijo Nour El Fath Azali, secretario general del Gobierno con amplias competencias desde 2024, es visto como su posible sucesor. Comoras reclama la isla de Mayotte, administrada por Francia.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la Unión y jefe del Gobierno",
+    "nombre": "Azali Assoumani",
+    "partido": "Convención para la Renovación de las Comoras (CRC)",
+    "ideologia": "Nacionalismo, centroderecha",
+    "desde": "2016-05-26",
+    "wiki": "es:Azali Assoumani",
+    "info": "Gobernó también entre 1999 y 2006. Reelegido en enero de 2024; presidió la Unión Africana en 2023."
+   },
+   {
+    "cargo": "Secretario general del Gobierno",
+    "nombre": "Nour El Fath Azali",
+    "partido": "Convención para la Renovación de las Comoras (CRC)",
+    "ideologia": "Nacionalismo, centroderecha",
+    "desde": "2024-07",
+    "info": "Hijo del presidente; coordina la acción de los ministerios."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Cooperación Internacional",
+    "nombre": "Mbaé Mohamed",
+    "partido": "Independiente",
+    "ideologia": "Diplomático",
+    "desde": "2024-07-09",
+    "wiki": "en:Mohamed Mbaé Chanfiou"
+   },
+   {
+    "cargo": "Ministro del Interior, Descentralización y Administración Territorial",
+    "nombre": "Mohamed Ahmed Assoumani",
+    "partido": "Convención para la Renovación de las Comoras (CRC)",
+    "ideologia": "Nacionalismo, centroderecha"
+   },
+   {
+    "cargo": "Ministro de Finanzas, Presupuesto y Sector Bancario",
+    "nombre": "Moussa Abderemane",
+    "partido": "Convención para la Renovación de las Comoras (CRC)",
+    "ideologia": "Nacionalismo, centroderecha"
+   },
+   {
+    "cargo": "Ministro de Economía, Industria e Inversiones",
+    "nombre": "Moustoifa Hassane Mohamed",
+    "partido": "Convención para la Renovación de las Comoras (CRC)",
+    "ideologia": "Nacionalismo, centroderecha"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Comoros (actualizado el 11/02/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/comoros/"
+   },
+   {
+    "titulo": "Wikipedia: Azali Assoumani",
+    "url": "https://es.wikipedia.org/wiki/Azali_Assoumani"
+   }
+  ]
+ },
+ {
+  "iso": "mu",
+  "nombre": "Mauricio",
+  "sistema": "República parlamentaria",
+  "resumen": "La Alianza del Cambio de Navin Ramgoolam (laboristas y MMM) ganó las 60 circunscripciones en las elecciones de noviembre de 2024. Ramgoolam, primer ministro por tercera vez, asumió también Finanzas, Defensa e Interior. Su socio Paul Bérenger dimitió como viceprimer ministro en marzo de 2026 por sus diferencias con los laboristas y dejó el MMM, que siguió en el Gobierno con Arianne Navarre-Marie como viceprimera ministra. La reclamación de Chagos sigue pendiente porque el tratado de 2025 con el Reino Unido no ha entrado en vigor.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Dharam Gokhool",
+    "partido": "Partido Laborista",
+    "ideologia": "Socialdemocracia",
+    "desde": "2024-12-06",
+    "wiki": "en:Dharam Gokhool",
+    "info": "Cargo ceremonial elegido por la Asamblea Nacional."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Navin Ramgoolam",
+    "partido": "Partido Laborista",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-11-13",
+    "wiki": "es:Navin Ramgoolam",
+    "info": "Primer ministro también en 1995-2000 y 2005-2014. Es además ministro de Finanzas y de Defensa e Interior."
+   },
+   {
+    "cargo": "Viceprimera ministra",
+    "nombre": "Arianne Navarre-Marie",
+    "partido": "Movimiento Militante Mauriciano (MMM)",
+    "ideologia": "Socialismo democrático, centroizquierda",
+    "desde": "2026-05-04",
+    "wiki": "en:Arianne Navarre-Marie",
+    "info": "Sustituyó a Paul Bérenger, que dimitió en marzo de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores, Integración Regional y Comercio Internacional",
+    "nombre": "Ritish Ramful",
+    "partido": "Partido Laborista",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-11-22",
+    "wiki": "en:Ritish Ramful"
+   },
+   {
+    "cargo": "Ministro de Defensa, Interior y Comunicaciones Exteriores",
+    "nombre": "Navin Ramgoolam",
+    "partido": "Partido Laborista",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-11-22",
+    "wiki": "es:Navin Ramgoolam",
+    "info": "Lo compagina con la jefatura del Gobierno."
+   },
+   {
+    "cargo": "Ministro de Finanzas",
+    "nombre": "Navin Ramgoolam",
+    "partido": "Partido Laborista",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2024-11-22",
+    "wiki": "es:Navin Ramgoolam",
+    "info": "Lo compagina con la jefatura del Gobierno."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Cabinet of Mauritius",
+    "url": "https://en.wikipedia.org/wiki/Cabinet_of_Mauritius"
+   },
+   {
+    "titulo": "Wikipedia: Paul Bérenger",
+    "url": "https://en.wikipedia.org/wiki/Paul_B%C3%A9renger"
+   }
+  ]
+ },
+ {
+  "iso": "sc",
+  "nombre": "Seychelles",
+  "sistema": "República presidencialista",
+  "resumen": "Patrick Herminie, de United Seychelles (heredero del partido de France-Albert René que gobernó hasta 2020), ganó la segunda vuelta de octubre de 2025 al presidente Wavel Ramkalawan y juró el 26 de octubre. Es la segunda alternancia pacífica en el país. Herminie asumió también la cartera de Defensa.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y jefe del Gobierno",
+    "nombre": "Patrick Herminie",
+    "partido": "United Seychelles (US)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2025-10-26",
+    "wiki": "es:Patrick Herminie",
+    "info": "Expresidente de la Asamblea Nacional; también ministro de Defensa."
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Sebastien Pillay",
+    "partido": "United Seychelles (US)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2025-10-28",
+    "wiki": "en:Sebastien Pillay"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores y Diáspora",
+    "nombre": "Barry Faure",
+    "partido": "United Seychelles (US)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2025-11-06",
+    "wiki": "en:Barry Faure"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Patrick Herminie",
+    "partido": "United Seychelles (US)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2025-10-26",
+    "wiki": "es:Patrick Herminie",
+    "info": "Lo compagina con la presidencia."
+   },
+   {
+    "cargo": "Ministro de Seguridad Interior y Asuntos Civiles",
+    "nombre": "James Camille",
+    "partido": "United Seychelles (US)",
+    "ideologia": "Socialdemocracia, centroizquierda",
+    "desde": "2025-11"
+   },
+   {
+    "cargo": "Ministro de Finanzas, Planificación Económica, Comercio e Inversión",
+    "nombre": "Pierre Laporte",
+    "partido": "Independiente",
+    "ideologia": "Tecnócrata",
+    "desde": "2025-11",
+    "info": "Exgobernador del Banco Central de Seychelles."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "CIA: World Leaders, Seychelles (actualizado el 18/11/2026)",
+    "url": "https://www.cia.gov/resources/world-leaders/foreign-governments/seychelles/"
+   },
+   {
+    "titulo": "State House: President Herminie inaugurates new cabinet (11/2025)",
+    "url": "https://www.statehouse.gov.sc/news/6619/president-herminie-inaugurates-new-cabinet-with-call-for-service-transparency-and-national-unity"
+   }
+  ]
+ }
+]

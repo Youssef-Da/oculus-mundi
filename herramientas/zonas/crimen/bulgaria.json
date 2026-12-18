@@ -1,0 +1,113 @@
+{
+ "id": "bulgaria",
+ "nombre": "Narcotráfico en Sofía",
+ "nuevo": true,
+ "paises": [
+  "Bulgaria"
+ ],
+ "centro": [
+  23.33,
+  42.69
+ ],
+ "encuadre": [
+  23.2,
+  42.6,
+  23.46,
+  42.76
+ ],
+ "region": "europa",
+ "intensidad": "baja",
+ "terminos": "(Sofia OR Sofía OR София OR Bulgaria OR Bulgarian OR búlgaro OR \"Studentski grad\") (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR disparos OR banda OR narcotráfico OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR armas OR extorsión OR contrabando OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR наркотици OR кокаин OR дилъри OR \"организирана престъпност\" OR стрелба)",
+ "resumen": "Bulgaria es país de tránsito de la cocaína y la heroína hacia el resto de Europa, y en Sofía la policía libró en la primavera de 2026 una campaña contra el menudeo: en abril desarticuló una red de blanqueo con 600.000 euros y casi 70 kg de droga, en mayo incautó más de 1 kg de fentanilo puro cerca del parque Oeste y en junio detuvo a 20 personas en el barrio de Hristo Botev. En diciembre de 2025 la fiscalía acusó al jefe de una comisaría de la capital y a otros policías de pertenecer a un grupo criminal dedicado a incendios, sobornos y tráfico de drogas.",
+ "facciones": [
+  {
+   "id": "studentski",
+   "nombre": "Camellos de discotecas y residencias (Studentski grad)",
+   "color": "#e07b39"
+  },
+  {
+   "id": "fentanilo",
+   "nombre": "Red del fentanilo del parque Oeste",
+   "color": "#c0485a"
+  },
+  {
+   "id": "hristo-botev",
+   "nombre": "Redes de venta de droga de Hristo Botev",
+   "color": "#3d7ea6"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "studentski-grad",
+   "nombre": "Studentski grad (ciudad universitaria)",
+   "faccion": "studentski",
+   "estado": "control",
+   "geometria": "osm: ж.к. Студентски град, София",
+   "cifra": "éxtasis, anfetamina y marihuana incautados (mayo de 2026)",
+   "texto": "La ciudad universitaria, con sus discotecas y residencias, es uno de los principales puntos de venta de droga de Sofía. En febrero de 2025 la policía detuvo allí a «Purko», al que los vecinos señalaban como uno de los mayores camellos de la capital, con cocaína, anfetamina, marihuana, éxtasis y hachís; en mayo de 2026 un control de tráfico en el barrio dio con 35 pastillas de éxtasis, anfetaminas y marihuana.",
+   "fuentes": [
+    {
+     "titulo": "BNT: Detenido en Studentski grad «Purko», uno de los camellos más conocidos de Sofía (20 feb 2025)",
+     "url": "https://bntnews.bg/news/purko-one-of-the-most-notorious-drug-dealers-in-sofia-was-arrested-during-a-police-raid-in-students-39-city-1327712news.html"
+    },
+    {
+     "titulo": "Novinite: Gran alijo de fentanilo en Sofía, más de 1 kg incautado (13 may 2026)",
+     "url": "https://www.novinite.com/view_news.php?id=238497"
+    }
+   ]
+  },
+  {
+   "id": "zapaden-park",
+   "nombre": "Parque Oeste (Zapaden park) y metro Vardar",
+   "faccion": "fentanilo",
+   "estado": "disputada",
+   "geometria": "osm: Западен парк, София",
+   "cifra": ">1 kg de fentanilo puro (13 may. 2026)",
+   "texto": "En mayo de 2026 la policía detuvo a cuatro hombres de entre 40 y 50 años junto a la estación de metro Vardar, con 27 paquetes de polvo blanco y marrón, dentro de una operación que acabó con más de 1 kg de fentanilo puro y más de 10 kg de sustancias de corte incautados en Sofía.",
+   "fuentes": [
+    {
+     "titulo": "Novinite: Gran alijo de fentanilo en Sofía, más de 1 kg incautado (13 may 2026)",
+     "url": "https://www.novinite.com/view_news.php?id=238497"
+    }
+   ]
+  },
+  {
+   "id": "hristo-botev",
+   "nombre": "Barrio de Hristo Botev (Slatina)",
+   "faccion": "hristo-botev",
+   "estado": "disputada",
+   "geometria": "osm: кв. Христо Ботев, София",
+   "cifra": "20 detenidos (5 jun. 2026)",
+   "texto": "Antes del amanecer del 5 de junio de 2026 la policía tomó el barrio de Hristo Botev en una gran operación contra el tráfico de droga y detuvo a 20 personas.",
+   "fuentes": [
+    {
+     "titulo": "Novinite: Redada policial en el barrio de Hristo Botev de Sofía, 20 detenidos (5 jun 2026)",
+     "url": "https://www.novinite.com/articles/150892/Today%27s+Quote"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Las zonas marcan los barrios de Sofía donde la policía ha desarticulado puntos de venta en 2025 y 2026; ninguna red controla un barrio de forma armada.",
+ "fuentes_zonas": [
+  {
+   "titulo": "BNT: Desarticulada una red de blanqueo, 600.000 € y 70 kg de droga incautados (abr 2026)",
+   "url": "https://bntnews.bg/news/money-laundering-ring-disrupted-€600000-70-kg-of-drugs-and-ammunition-seized-1390576news.html"
+  },
+  {
+   "titulo": "Novinite: Gran alijo de fentanilo en Sofía, más de 1 kg incautado (13 may 2026)",
+   "url": "https://www.novinite.com/view_news.php?id=238497"
+  },
+  {
+   "titulo": "BTA: Siete acusados, entre ellos policías, por pertenecer a un grupo criminal en Sofía (dic 2025)",
+   "url": "https://www.bta.bg/en/news/1028329-seven-including-police-officers-charged-over-organized-crime-group"
+  },
+  {
+   "titulo": "Novinite: Redada policial en el barrio de Hristo Botev de Sofía, 20 detenidos (5 jun 2026)",
+   "url": "https://www.novinite.com/articles/150892/Today%27s+Quote"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

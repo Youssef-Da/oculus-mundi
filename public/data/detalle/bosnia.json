@@ -1,0 +1,28 @@
+[
+ {
+  "id": "istocno-novo-sarajevo",
+  "nombre": "Istočno Novo Sarajevo (Lukavica)",
+  "cifra": "2 heridos a tiros en 48 horas (2-3 ago. 2026)",
+  "encuadre": [
+   18.353,
+   43.756,
+   18.477,
+   43.848
+  ],
+  "texto": "El 2 de agosto de 2026 Kosta Pandurević fue herido de bala mientras estaba sentado en su coche con un niño de dos años, que salió ileso; la policía busca como autor a Đorđe Ždrale, jefe de un clan que había salido de la cárcel en 2022. Al día siguiente fue herido Davor Dabić, con antecedentes por tráfico de drogas y vinculado según la prensa al clan rival de Darko Elez. En diciembre de 2025 Pandurević ya había sido atacado en el aparcamiento de un centro de ocio de Istočno Novo Sarajevo.",
+  "fuentes": [
+   {
+    "titulo": "Radio Slobodna Evropa: Dos tiroteos en 48 horas, piden evaluar la seguridad en Sarajevo Este (4 ago 2026)",
+    "url": "https://www.slobodnaevropa.org/a/pucnjava-istocno-sarajevo-kriminalne-grupe/33821761.html"
+   },
+   {
+    "titulo": "tportal: Ajustes de cuentas en Sarajevo Este; un diputado: «Como en la Sinaloa mexicana» (4 ago 2026)",
+    "url": "https://www.tportal.hr/vijesti/clanak/kriminalni-obracuni-u-istocnom-sarajevu-parlamentarac-kao-u-meksickoj-sinaloi-20260804"
+   },
+   {
+    "titulo": "N1: El alcalde de Sarajevo Este pide penas más duras tras los tiroteos entre bandas (ago 2026)",
+    "url": "https://n1info.ba/english/news/east-sarajevo-mayor-calls-for-tougher-sentencing-after-gang-shootings/"
+   }
+  ]
+ }
+]

@@ -85,7 +85,7 @@
 | **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión, protesta y diplomacia (embajadas, treguas, negociaciones, sanciones, cumbres, intercambios de prisioneros). Cada uno se puede ocultar. |
 | **Buscador** | Por país, región, conflicto o ciudad con eventos. |
 | **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. En los focos de crimen organizado, cada barrio con el grupo que lo controla o se lo disputa, una cifra reciente y sus fuentes. En Ucrania, además, lo que ha ganado cada bando en los últimos 30 días y los últimos partes del frente, que llevan al lugar del mapa. |
-| **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia (Sudán, el Sahel, Nigeria, RD Congo, Somalia, Myanmar) o América (Estados Unidos, Canadá, México, el Caribe, Centroamérica y Sudamérica): el territorio que controla su Gobierno, las zonas ocupadas, disputadas (el Esequibo, las Malvinas…), en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…), los territorios y autonomías (Puerto Rico, la Nación Navajo, Nunavut, las zonas zapatistas…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Quebec, Cabilia, Biafra…). |
+| **Fichas de país** | Pulse el nombre de un país de Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, toda África, los países en guerra de Asia (Myanmar) o América (Estados Unidos, Canadá, México, el Caribe, Centroamérica y Sudamérica): el territorio que controla su Gobierno, las zonas ocupadas, disputadas (el Esequibo, las Malvinas…), en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…), los territorios y autonomías (Puerto Rico, la Nación Navajo, Nunavut, las zonas zapatistas…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Quebec, Cabilia, Biafra, Casamance, Ambazonia…). |
 | **Gobiernos** | Desde la ficha de país, «Ver gobierno»: jefes de Estado y de Gobierno y ministros importantes, con foto, partido, ideología y tiempo en el cargo. |
 | **Ficha de evento** | Qué pasó, dónde, cuándo, cuántos eventos hubo en ese punto y enlace a la noticia. |
 | **Nombres palestinos** | Las ciudades y pueblos de la Palestina histórica aparecen con su nombre palestino y el actual entre paréntesis: «Al-Majdal (Ashkelon)», «Isdud (Asdod)», «Bir al-Sab' (Beerseba)». |
@@ -102,8 +102,8 @@
 | 🔴 | **Líbano** | La franja del sur ocupada por Israel y la zona de bombardeos diarios hasta el Litani |
 | 🔴 | **Guerra de Irán** | Los ataques en Irán, Israel y el Golfo |
 | 🟠 | **Libia** | El Gobierno de Unidad Nacional, el Ejército de Haftar y la insurgencia del Fezzan |
-| 🟠 | **Yemen** | Los hutíes y las fuerzas progubernamentales |
-| 🟡 | **Siria** | El Gobierno de Ahmed al-Sharaa, los choques en Suwayda y la ocupación israelí del sur |
+| 🔴 | **Yemen** | Los hutíes, con toda la costa de Al Hudaydah, y las fuerzas progubernamentales; el cerco de Taiz |
+| 🟡 | **Siria** | El Gobierno de Ahmed al-Sharaa, las zonas kurdas en integración, los choques en Suwayda y la ocupación israelí del sur |
 | 🟡 | **Irak** | Las bases turcas del norte y la actividad residual del Estado Islámico |
 
 **Europa**
@@ -159,11 +159,18 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 | 🟡 | **Mánchester y Birmingham** (crímenes) | Moss Side, Handsworth, Castle Vale y Falcon Lodge |
 | 🟡 | **Viena** (crímenes) | Reumannplatz, Arthaberpark, Anton-Kummerer-Park y la estación de Meidling |
 | 🟡 | **Chipre** (crímenes) | Limasol, Lárnaca, Pyla y Ayia Napa |
+| 🟡 | **Hamburgo** (crímenes) | El puerto de Waltershof, St. Pauli y Tonndorf |
+| 🟡 | **Fráncfort** (crímenes) | El Bahnhofsviertel, Sachsenhausen, el Nordend, la Zeil y Offenbach |
+| 🟡 | **Turín** (crímenes) | Barriera di Milano, Volpiano y Brandizzo |
+| 🟡 | **Sofía** (crímenes) | Studentski grad, el parque Oeste y Hristo Botev |
+| 🟡 | **Sarajevo** (crímenes) | Istočno Novo Sarajevo |
+| 🟡 | **Norte de Kosovo** (crímenes) | Mitrovica Norte, Zvečan, Zubin Potok y Leposavić |
 
 **Crimen organizado en América**
 
 | | Foco | Qué muestra el mapa |
 |:-:|---|---|
+| 🔴 | **México** (crímenes) | Los territorios de 14 cárteles, estado por estado y municipio por municipio, cada uno con su color |
 | 🔴 | **Culiacán** (crímenes) | Las sindicaturas de El Salado, Costa Rica, Jesús María y Tepuche, Villa Juárez y la costa de Navolato |
 | 🔴 | **Tijuana** (crímenes) | La Zona Norte, la Obrera, Sánchez Taboada, Los Laureles, Los Valles, la Presa Rural y Valle de las Palmas |
 | 🔴 | **Río de Janeiro** (crímenes) | Alemão, Penha, la Maré, el Complexo de Israel, Rio das Pedras, Gardênia Azul y Muzema |
@@ -176,13 +183,18 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 | | Conflicto | Qué muestra el mapa |
 |:-:|---|---|
 | 🔴 | **Sudán** | El Ejército (SAF), las Fuerzas de Apoyo Rápido (RSF) y el SPLM-N |
-| 🔴 | **Sahel central** | El JNIM y el Estado Islámico en Malí, Burkina Faso y Níger |
-| 🔴 | **Norte de Nigeria** | ISWAP, Boko Haram y las bandas del noroeste |
+| 🔴 | **Sahel central** | El JNIM y el Estado Islámico en Malí, Burkina Faso, Níger y el norte de Benín y Togo |
+| 🔴 | **Norte de Nigeria** | ISWAP, Boko Haram, las bandas del noroeste, Lakurawa y el corredor de Borgu |
 | 🔴 | **Myanmar** | El Ejército de Arakán y la resistencia contra la junta |
-| 🟠 | **Este de RD Congo** | El territorio de la alianza AFC/M23 |
+| 🔴 | **Etiopía** | La guerra de Tigray, el Fano en Amhara y el Ejército de Liberación Oromo |
+| 🟠 | **Este de RD Congo** | El FRN de Kabila y el M23, las ADF en Beni e Ituri y la CODECO |
 | 🟠 | **Somalia** | El área rural dominada por Al Shabab |
+| 🟠 | **Sudán del Sur** | El SPLA-IO, el Ejército Blanco y el NAS |
+| 🟠 | **Cabo Delgado** | La insurgencia del Estado Islámico en el norte de Mozambique |
+| 🟠 | **Camerún** | Las regiones anglófonas (Ambazonia) y Boko Haram e ISWAP en el Extremo Norte |
 | 🟠 | **Haití** | Los barrios y carreteras bajo control de las bandas |
-| 🟡 | **Sáhara Occidental** | La ocupación marroquí y la zona liberada por el Frente Polisario |
+| 🟡 | **República Centroafricana** | La milicia azande AAKG, el LRA y los grupos armados del noreste |
+| 🟡 | **Sáhara Occidental** | El territorio controlado por Marruecos y el controlado por el Frente Polisario |
 
 Fuera de estas zonas, el radar muestra igualmente los eventos de cualquier lugar del mundo.
 

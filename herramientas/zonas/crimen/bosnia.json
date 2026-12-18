@@ -1,0 +1,73 @@
+{
+ "id": "bosnia",
+ "nombre": "Clanes de Sarajevo",
+ "nuevo": true,
+ "paises": [
+  "Bosnia y Herzegovina"
+ ],
+ "centro": [
+  18.4,
+  43.83
+ ],
+ "encuadre": [
+  18.28,
+  43.78,
+  18.52,
+  43.88
+ ],
+ "region": "europa",
+ "intensidad": "baja",
+ "terminos": "(Sarajevo OR Sarajevu OR \"Istočno Sarajevo\" OR \"East Sarajevo\" OR Lukavica OR Bosnia OR BiH OR Ždrale OR Elez) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR disparos OR banda OR narcotráfico OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR armas OR extorsión OR contrabando OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR pucnjava OR ubistvo OR klan OR \"kriminalna grupa\" OR droga OR narkotici OR SIPA)",
+ "resumen": "En Sarajevo Este, la parte serbobosnia de la capital, siguen los tiroteos de la guerra entre los grupos de Darko Elez y Đorđe Ždrale, una de las rivalidades criminales más largas de Bosnia, abierta en 2006: en agosto de 2026 dos hombres resultaron heridos en 48 horas y el presidente de la Cámara de Representantes comparó la ciudad con la Sinaloa mexicana. En el lado federal, la policía del cantón de Sarajevo lanzó en agosto la operación Catering contra una red de tráfico de cocaína, hachís y armas.",
+ "facciones": [
+  {
+   "id": "elez-zdrale",
+   "nombre": "Guerra entre los clanes de Darko Elez y Đorđe Ždrale",
+   "color": "#d1495b"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "istocno-novo-sarajevo",
+   "nombre": "Istočno Novo Sarajevo (Lukavica)",
+   "faccion": "elez-zdrale",
+   "estado": "disputada",
+   "geometria": "osm: Istočno Novo Sarajevo",
+   "cifra": "2 heridos a tiros en 48 horas (2-3 ago. 2026)",
+   "texto": "El 2 de agosto de 2026 Kosta Pandurević fue herido de bala mientras estaba sentado en su coche con un niño de dos años, que salió ileso; la policía busca como autor a Đorđe Ždrale, jefe de un clan que había salido de la cárcel en 2022. Al día siguiente fue herido Davor Dabić, con antecedentes por tráfico de drogas y vinculado según la prensa al clan rival de Darko Elez. En diciembre de 2025 Pandurević ya había sido atacado en el aparcamiento de un centro de ocio de Istočno Novo Sarajevo.",
+   "fuentes": [
+    {
+     "titulo": "Radio Slobodna Evropa: Dos tiroteos en 48 horas, piden evaluar la seguridad en Sarajevo Este (4 ago 2026)",
+     "url": "https://www.slobodnaevropa.org/a/pucnjava-istocno-sarajevo-kriminalne-grupe/33821761.html"
+    },
+    {
+     "titulo": "tportal: Ajustes de cuentas en Sarajevo Este; un diputado: «Como en la Sinaloa mexicana» (4 ago 2026)",
+     "url": "https://www.tportal.hr/vijesti/clanak/kriminalni-obracuni-u-istocnom-sarajevu-parlamentarac-kao-u-meksickoj-sinaloi-20260804"
+    },
+    {
+     "titulo": "N1: El alcalde de Sarajevo Este pide penas más duras tras los tiroteos entre bandas (ago 2026)",
+     "url": "https://n1info.ba/english/news/east-sarajevo-mayor-calls-for-tougher-sentencing-after-gang-shootings/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Solo se marca el municipio de Sarajevo Este donde la prensa sitúa los ataques de la guerra Elez-Ždrale; las redes del lado federal de Sarajevo (operación Catering) no tienen un barrio documentado.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Radio Slobodna Evropa: Dos tiroteos en 48 horas, piden evaluar la seguridad en Sarajevo Este (4 ago 2026)",
+   "url": "https://www.slobodnaevropa.org/a/pucnjava-istocno-sarajevo-kriminalne-grupe/33821761.html"
+  },
+  {
+   "titulo": "tportal: Ajustes de cuentas en Sarajevo Este; un diputado: «Como en la Sinaloa mexicana» (4 ago 2026)",
+   "url": "https://www.tportal.hr/vijesti/clanak/kriminalni-obracuni-u-istocnom-sarajevu-parlamentarac-kao-u-meksickoj-sinaloi-20260804"
+  },
+  {
+   "titulo": "N1: Operación Catering, redadas contra el crimen organizado en los cantones de Sarajevo y Bosnia Central (27 ago 2026)",
+   "url": "https://n1info.ba/english/news/operation-catering-police-raids-across-sarajevo-and-central-bosnia-cantons-target-organized-crime/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

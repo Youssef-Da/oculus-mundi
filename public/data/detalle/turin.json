@@ -1,0 +1,64 @@
+[
+ {
+  "id": "barriera-di-milano",
+  "nombre": "Barriera di Milano: parque y piscinas Sempione",
+  "cifra": "11 detenidos y >200 identificados (15 jul. 2026)",
+  "encuadre": [
+   7.68,
+   45.081,
+   7.71,
+   45.106
+  ],
+  "texto": "El parque Sempione, las antiguas piscinas desalojadas en enero de 2026 y el viejo depósito ferroviario forman el principal mercado de droga al aire libre de Turín. En la operación del 15 de julio de 2026 la policía identificó a más de 200 personas, detuvo a 11 e incautó crack, cocaína, ketamina, heroína y 21.000 pastillas de Rivotril; impuso además 40 órdenes de alejamiento de la zona de vigilancia reforzada.",
+  "fuentes": [
+   {
+    "titulo": "Libero (askanews): Gran operación contra la venta de droga en Turín, 200 identificados y 11 detenidos (15 jul 2026)",
+    "url": "https://www.liberoquotidiano.it/news/tv-news/48558235/maxi-operazione-contro-lo-spaccio-a-torino-200-identificati-11-arresti.amp"
+   },
+   {
+    "titulo": "il Giornale: Gran operativo con perros y drones en el «fortín» de la venta de droga de Turín",
+    "url": "https://www.ilgiornale.it/news/cronaca-nera/maxi-blitz-cani-e-droni-nel-fortino-dello-spaccio-torino-11-2693674.html"
+   }
+  ]
+ },
+ {
+  "id": "volpiano",
+  "nombre": "Volpiano",
+  "cifra": "~8 millones € confiscados (ene. 2024)",
+  "encuadre": [
+   7.731,
+   45.159,
+   7.839,
+   45.226
+  ],
+  "texto": "Sede de uno de los «locali» de la 'ndrangheta más antiguos del Piamonte, que la investigación Platinum-DIA (2021) describió como terminal económica de la familia Agresta de Platì. En enero de 2024 la DIA confiscó a dos hermanos afiliados a este locale empresas, una participación en una sociedad de hostelería, 14 inmuebles y 6 coches por valor de unos 8 millones de euros, en Volpiano y Chivasso.",
+  "fuentes": [
+   {
+    "titulo": "DIA (Dirección de Investigación Antimafia): Confiscados bienes por unos 8 millones de euros a dos hermanos del locale de Volpiano (22 ene 2024)",
+    "url": "https://direzioneinvestigativaantimafia.interno.gov.it/?p=49863"
+   },
+   {
+    "titulo": "Il Giorno: Operación Platinum-DIA contra la 'ndrangheta (2021)",
+    "url": "https://www.ilgiorno.it/cronaca/-ndrangheta-arresti-platinum-dia-95b2de90"
+   }
+  ]
+ },
+ {
+  "id": "brandizzo",
+  "nombre": "Brandizzo",
+  "cifra": "50 años de condena en total (ago. 2026)",
+  "encuadre": [
+   7.809,
+   45.154,
+   7.86,
+   45.192
+  ],
+  "texto": "En agosto de 2026 el tribunal de Ivrea cerró en primera instancia el juicio Echidna con condenas que suman cincuenta años para los afiliados al locale de Brandizzo, que se había introducido en las contratas de mantenimiento de la autopista A32 Turín-Bardonecchia y se dedicaba también a la extorsión, la usura y el cobro de deudas.",
+  "fuentes": [
+   {
+    "titulo": "Il Fatto Quotidiano (Davide Mattiello): La mafia en el Piamonte y el juicio Echidna (25 ago 2026)",
+    "url": "https://www.ilfattoquotidiano.it/2026/08/25/processo-echidna-ndrangheta-piemonte-notizie/8486741/"
+   }
+  ]
+ }
+]

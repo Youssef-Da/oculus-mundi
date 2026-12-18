@@ -18,8 +18,12 @@ golan67 = ne('Golan Heights').union(ne('UNDOF Zone'))
 quneitra_hermon = unidades('SYR', 'ADM2', ['Quneitra', 'Al Fiq', 'Qatana'])
 ocup_2024 = syr.intersection(quneitra_hermon).intersection(golan67.buffer(0.06)).difference(golan67)
 suwayda = unidades('SYR', 'ADM1', ['As-Sweida'])
+# Distritos de mayoría kurda donde, tras la disolución de las FDS (agosto de 2026), la seguridad y la
+# administración local siguen en manos de antiguos cuadros de las FDS y la Asayish, en integración en el Estado.
+kurdos = unidades('SYR', 'ADM2', ['Ain Al Arab', 'Quamishli', 'Al-Malikeyyeh'])
 print('Siria'); escribir(f'{REPO}/siria.geojson', [
-    (syr.difference(golan67).difference(ocup_2024).difference(suwayda), {'faccion': 'gobierno'}),
+    (syr.difference(golan67).difference(ocup_2024).difference(suwayda).difference(kurdos), {'faccion': 'gobierno'}),
+    (kurdos, {'faccion': 'kurdos', 'nota': 'Kobani (Ain al-Arab), Qamishli y Al-Malikiyah (Derik): soberanía de Damasco, seguridad local de antiguos cuadros de las FDS en integración'}),
     (suwayda, {'faccion': 'suwayda', 'estado': 'disputada', 'nota': 'Gobernación de Suwayda'}),
     (golan67, {'faccion': 'israel', 'nota': 'Altos del Golán, ocupados desde 1967 (anexión no reconocida)'}),
     (ocup_2024, {'faccion': 'israel', 'nota': 'Zona de separación de 1974, monte Hermón y franja de Quneitra, ocupados desde diciembre de 2024'}),

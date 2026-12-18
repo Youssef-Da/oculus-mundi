@@ -25,7 +25,10 @@ kivus = unidades('COD', 'ADM1', ['North Kivu', 'South Kivu']).buffer(0.01)
 m23 = unidades('COD', 'ADM2', ['Goma', 'Nyiragongo', 'Rutshuru', 'Masisi', 'Kalehe', 'Kabare', 'Bukavu', 'Walungu', 'Idjwi'], dentro_de=kivus)
 print('RD Congo'); escribir(f'{REPO}/rdcongo.geojson', [
     (m23, {'faccion': 'm23', 'nota': 'Goma, Bukavu, Rutshuru, Masisi, Nyiragongo, Kalehe, Kabare, Walungu e Idjwi'}),
-    (unidades('COD', 'ADM2', ['Uvira', 'Mwenga'], dentro_de=kivus).difference(m23), {'faccion': 'm23', 'estado': 'disputada', 'nota': 'Uvira y Mwenga: frente de Kivu del Sur'}),
+    (unidades('COD', 'ADM2', ['Uvira', 'Mwenga'], dentro_de=kivus).difference(m23), {'faccion': 'm23', 'estado': 'disputada', 'nota': 'Uvira y Mwenga: llanura del Ruzizi (Luvungi), frente de Sange'}),
+    (unidades('COD', 'ADM2', ['Lubero'], dentro_de=kivus), {'faccion': 'm23', 'estado': 'disputada', 'nota': 'Lubero: orilla oeste del lago Eduardo y Bunyatenge'}),
+    (unidades('COD', 'ADM2', ['Beni', 'Oïcha', 'Irumu', 'Mambasa']), {'faccion': 'adf', 'estado': 'disputada', 'nota': 'Beni, Irumu y Mambasa: masacres de las ADF'}),
+    (unidades('COD', 'ADM2', ['Djugu']), {'faccion': 'codeco', 'estado': 'disputada', 'nota': 'Djugu, en Ituri'}),
 ], tolerancia=0.003)
 
 # ---------- Somalia ----------
@@ -41,13 +44,15 @@ borno = unidades('NGA', 'ADM1', ['Borno']).buffer(0.01)
 L = lambda est, ns: unidades('NGA', 'ADM2', ns, dentro_de=unidades('NGA', 'ADM1', [est]).buffer(0.01))
 bandidos = unary_union([unidades('NGA', 'ADM1', ['Zamfara']),
     L('Katsina', ['Faskari', 'Sabuwa', 'Dandume', 'Kankara', 'Dan Musa', 'Safana', 'Batsari', 'Jibia', 'Bakori', 'Funtua', 'Dutsin Ma', 'Matazu', 'Musawa']),
-    L('Sokoto', ['Sabon Birni', 'Isa', 'Goronyo', 'Rabah', 'Wurno', 'Tangaza', 'Gudu', 'Kebbe']),
+    L('Sokoto', ['Sabon Birni', 'Isa', 'Goronyo', 'Rabah', 'Wurno', 'Kebbe']),
     L('Kaduna', ['Birnin Gwari', 'Giwa', 'Kajuru', 'Chikun']),
     L('Niger', ['Shiroro', 'Rafi', 'Mariga', 'Munya', 'Mashegu', 'Rijau', 'Magama'])])
 print('Nigeria'); escribir(f'{REPO}/nigeria.geojson', [
     (L('Borno', ['Abadam', 'Mobbar', 'Kukawa', 'Guzamala', 'Monguno', 'Marte']), {'faccion': 'iswap', 'estado': 'disputada', 'nota': 'Lago Chad y norte de Borno'}),
     (L('Borno', ['Gwoza', 'Bama', 'Konduga', 'Damboa']), {'faccion': 'jas', 'estado': 'disputada', 'nota': 'Bosque de Sambisa y montes Mandara'}),
     (bandidos, {'faccion': 'bandidos', 'estado': 'disputada', 'nota': 'Zamfara y zonas de Katsina, Sokoto, Kaduna y Níger'}),
+    (unary_union([L('Sokoto', ['Tangaza', 'Gudu', 'Silame', 'Binji']), L('Kebbi', ['Arewa Dandi', 'Augie'])]), {'faccion': 'lakurawa', 'estado': 'disputada', 'nota': 'Frontera con Níger: Tangaza, Gudu, Silame, Binji, Arewa y Augie'}),
+    (unary_union([L('Niger', ['Borgu', 'Agwara']), L('Kwara', ['Baruten', 'Kaiama']), L('Kebbi', ['Bagudu'])]), {'faccion': 'kainji', 'estado': 'disputada', 'nota': 'Corredor Borgu–Kainji: parque de Kainji y frontera con Benín'}),
 ], tolerancia=0.004)
 
 # ---------- Haití ----------
@@ -66,6 +71,9 @@ print('Sahel'); escribir(f'{REPO}/sahel.geojson', [
     (mli(['Kidal', 'Abeibara', 'Tessalit', 'Tin-Essako']), {'faccion': 'jnim', 'estado': 'disputada', 'nota': 'Región de Kidal: el FLA y el JNIM en el campo'}),
     (unidades('BFA', 'ADM1', ['Sahel', 'Nord', 'Centre-Nord', 'Est', 'Boucle du Mouhoun']), {'faccion': 'jnim', 'estado': 'disputada', 'nota': 'Norte, este y oeste de Burkina Faso'}),
     (unidades('NER', 'ADM2', ['Téra', 'Torodi', 'Gothèye']), {'faccion': 'jnim', 'estado': 'disputada', 'nota': 'Oeste de Tillabéri, Níger'}),
+    (mli(['Nioro', 'Diema', 'Nara']), {'faccion': 'jnim', 'estado': 'disputada', 'nota': 'Oeste de Malí: Nioro, Diéma y Nara, bloqueo de carreteras'}),
+    (unidades('BEN', 'ADM2', ['Karimama', 'Malanville', 'Banikoara', 'Kerou', 'Tanguieta', 'Materi']), {'faccion': 'jnim', 'estado': 'disputada', 'nota': 'Norte de Benín: parques W y Pendjari'}),
+    (unidades('TGO', 'ADM2', ['Kpendjal']), {'faccion': 'jnim', 'estado': 'disputada', 'nota': 'Kpendjal, en las Sabanas de Togo'}),
     (unary_union([mli(['Menaka', 'Ansongo']), unidades('NER', 'ADM2', ['Ayérou', 'Banibangou', 'Ouallam', 'Abala'])]), {'faccion': 'ei', 'estado': 'disputada', 'nota': 'Ménaka, Ansongo y norte de Tillabéri'}),
 ], tolerancia=0.005, minimo_km2=5)
 

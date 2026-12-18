@@ -1,4 +1,4 @@
-import json, sys
+import json, os, sys, urllib.request
 sys.path.insert(0, '.')
 from shapely.geometry import shape
 from shapely.ops import unary_union
@@ -6,9 +6,21 @@ from zonas_lib import escribir, km2
 from zonas_lib import REPO
 _cache = {}
 
+def descargar_gb(iso, nivel):
+    """Baja a z/gb la capa de geoBoundaries si aún no está."""
+    destino = f'z/gb/{iso}-{nivel}.geojson'
+    if os.path.exists(destino): return destino
+    ua = {'User-Agent': 'oculus-mundi'}
+    meta = json.load(urllib.request.urlopen(urllib.request.Request(f'https://www.geoboundaries.org/api/current/gbOpen/{iso}/{nivel}/', headers=ua), timeout=120))
+    print('descargando', destino)
+    datos = urllib.request.urlopen(urllib.request.Request(meta.get('simplifiedGeometryGeoJSON') or meta['gjDownloadURL'], headers=ua), timeout=300).read()
+    open(destino, 'wb').write(datos)
+    return destino
+
 def capa(iso, nivel):
     k = (iso, nivel)
     if k not in _cache:
+        descargar_gb(iso, nivel)
         _cache[k] = [(f['properties']['shapeName'], shape(f['geometry']).buffer(0)) for f in json.load(open(f'z/gb/{iso}-{nivel}.geojson'))['features']]
     return _cache[k]
 

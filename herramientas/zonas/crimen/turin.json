@@ -1,0 +1,117 @@
+{
+ "id": "turin",
+ "nombre": "'Ndrangheta y droga en Turín",
+ "nuevo": true,
+ "paises": [
+  "Italia"
+ ],
+ "centro": [
+  7.74,
+  45.15
+ ],
+ "encuadre": [
+  7.58,
+  45.03,
+  7.92,
+  45.26
+ ],
+ "region": "europa",
+ "intensidad": "baja",
+ "terminos": "(Torino OR Turín OR Turin OR Volpiano OR Brandizzo OR \"Barriera di Milano\" OR Piemonte) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR disparos OR banda OR narcotráfico OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR armas OR extorsión OR contrabando OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR 'ndrangheta OR ndrangheta OR spaccio OR droga OR cocaina OR estorsione OR arresti OR antimafia)",
+ "resumen": "El Piamonte es la región del norte de Italia con más arraigo de la 'ndrangheta calabresa: cerca de 900 afiliados repartidos en 16 «locali», según el informe de Libera de 2026. En la provincia de Turín la justicia ha confiscado bienes del locale de Volpiano, brazo económico de la familia Agresta de Platì, y en agosto de 2026 el tribunal de Ivrea condenó en el juicio Echidna a los afiliados del locale de Brandizzo, que se habían metido en las obras de la autopista A32. En la ciudad, el barrio de Barriera di Milano es el mayor mercado de droga al aire libre: en julio de 2026 la policía identificó a más de 200 personas y detuvo a 11 en el parque Sempione.",
+ "facciones": [
+  {
+   "id": "volpiano",
+   "nombre": "Locale de Volpiano ('ndrangheta, familia Agresta de Platì)",
+   "color": "#c0392b"
+  },
+  {
+   "id": "brandizzo",
+   "nombre": "Locale de Brandizzo ('ndrangheta, juicio Echidna)",
+   "color": "#6c3483"
+  },
+  {
+   "id": "spaccio",
+   "nombre": "Redes de venta callejera de droga",
+   "color": "#f39c12"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "barriera-di-milano",
+   "nombre": "Barriera di Milano: parque y piscinas Sempione",
+   "faccion": "spaccio",
+   "estado": "control",
+   "geometria": "punto: 45.0935,7.6950,0.9",
+   "cifra": "11 detenidos y >200 identificados (15 jul. 2026)",
+   "texto": "El parque Sempione, las antiguas piscinas desalojadas en enero de 2026 y el viejo depósito ferroviario forman el principal mercado de droga al aire libre de Turín. En la operación del 15 de julio de 2026 la policía identificó a más de 200 personas, detuvo a 11 e incautó crack, cocaína, ketamina, heroína y 21.000 pastillas de Rivotril; impuso además 40 órdenes de alejamiento de la zona de vigilancia reforzada.",
+   "fuentes": [
+    {
+     "titulo": "Libero (askanews): Gran operación contra la venta de droga en Turín, 200 identificados y 11 detenidos (15 jul 2026)",
+     "url": "https://www.liberoquotidiano.it/news/tv-news/48558235/maxi-operazione-contro-lo-spaccio-a-torino-200-identificati-11-arresti.amp"
+    },
+    {
+     "titulo": "il Giornale: Gran operativo con perros y drones en el «fortín» de la venta de droga de Turín",
+     "url": "https://www.ilgiornale.it/news/cronaca-nera/maxi-blitz-cani-e-droni-nel-fortino-dello-spaccio-torino-11-2693674.html"
+    }
+   ]
+  },
+  {
+   "id": "volpiano",
+   "nombre": "Volpiano",
+   "faccion": "volpiano",
+   "estado": "control",
+   "geometria": "osm: Volpiano",
+   "cifra": "~8 millones € confiscados (ene. 2024)",
+   "texto": "Sede de uno de los «locali» de la 'ndrangheta más antiguos del Piamonte, que la investigación Platinum-DIA (2021) describió como terminal económica de la familia Agresta de Platì. En enero de 2024 la DIA confiscó a dos hermanos afiliados a este locale empresas, una participación en una sociedad de hostelería, 14 inmuebles y 6 coches por valor de unos 8 millones de euros, en Volpiano y Chivasso.",
+   "fuentes": [
+    {
+     "titulo": "DIA (Dirección de Investigación Antimafia): Confiscados bienes por unos 8 millones de euros a dos hermanos del locale de Volpiano (22 ene 2024)",
+     "url": "https://direzioneinvestigativaantimafia.interno.gov.it/?p=49863"
+    },
+    {
+     "titulo": "Il Giorno: Operación Platinum-DIA contra la 'ndrangheta (2021)",
+     "url": "https://www.ilgiorno.it/cronaca/-ndrangheta-arresti-platinum-dia-95b2de90"
+    }
+   ]
+  },
+  {
+   "id": "brandizzo",
+   "nombre": "Brandizzo",
+   "faccion": "brandizzo",
+   "estado": "control",
+   "geometria": "osm: Brandizzo",
+   "cifra": "50 años de condena en total (ago. 2026)",
+   "texto": "En agosto de 2026 el tribunal de Ivrea cerró en primera instancia el juicio Echidna con condenas que suman cincuenta años para los afiliados al locale de Brandizzo, que se había introducido en las contratas de mantenimiento de la autopista A32 Turín-Bardonecchia y se dedicaba también a la extorsión, la usura y el cobro de deudas.",
+   "fuentes": [
+    {
+     "titulo": "Il Fatto Quotidiano (Davide Mattiello): La mafia en el Piamonte y el juicio Echidna (25 ago 2026)",
+     "url": "https://www.ilfattoquotidiano.it/2026/08/25/processo-echidna-ndrangheta-piemonte-notizie/8486741/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "La 'ndrangheta del Piamonte no controla barrios a la vista como en Calabria: las zonas marcan los municipios donde la justicia ha probado la sede de un locale. El círculo de Barriera di Milano marca el entorno del parque Sempione.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Libera: Informe sobre las mafias en el Piamonte (2026)",
+   "url": "https://www.libera.it/documenti/schede/2026_piemonte_web.pdf"
+  },
+  {
+   "titulo": "Libero (askanews): Gran operación contra la venta de droga en Turín, 200 identificados y 11 detenidos (15 jul 2026)",
+   "url": "https://www.liberoquotidiano.it/news/tv-news/48558235/maxi-operazione-contro-lo-spaccio-a-torino-200-identificati-11-arresti.amp"
+  },
+  {
+   "titulo": "DIA (Dirección de Investigación Antimafia): Confiscados bienes por unos 8 millones de euros a dos hermanos del locale de Volpiano (22 ene 2024)",
+   "url": "https://direzioneinvestigativaantimafia.interno.gov.it/?p=49863"
+  },
+  {
+   "titulo": "Il Fatto Quotidiano (Davide Mattiello): La mafia en el Piamonte y el juicio Echidna (25 ago 2026)",
+   "url": "https://www.ilfattoquotidiano.it/2026/08/25/processo-echidna-ndrangheta-piemonte-notizie/8486741/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

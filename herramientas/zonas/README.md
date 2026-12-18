@@ -11,7 +11,8 @@ Estos scripts construyen `public/data/zones/*.geojson` con geometría real en lu
 | `mediterraneo.py` | Líbano, Siria, Libia, Irak | geoBoundaries, el Golán y la zona de la UNDOF de Natural Earth, y franjas a distancia de la frontera |
 | `yemen.py` | Yemen | Distritos de geoBoundaries |
 | `resto.py` | Sudán, RD Congo, Somalia, Nigeria, Haití, Sahel, Myanmar | Provincias, distritos y municipios de geoBoundaries |
-| `crimen.py` | Crimen organizado en Europa | Un fichero por foco en `crimen/<id>.json` (grupos y, por zona, grupo, estado, cifra, texto y fuentes). Barrios y municipios de OpenStreetMap (Nominatim) o círculos para los barrios que solo son un punto; `probar_osm.py` prueba las búsquedas antes. Escribe la zona, la sección «zona por zona» (`detalle/<id>.json`) y el resumen, grupos, nota y fuentes en `conflicts.json` |
+| `africa.py` | Etiopía, Sudán del Sur, Cabo Delgado, Camerún, República Centroafricana | Regiones, zonas y distritos de geoBoundaries |
+| `crimen.py` | Crimen organizado (Europa, Oriente Medio y América) | Un fichero por foco en `crimen/<id>.json` (grupos y, por zona, grupo, estado, cifra, texto y fuentes). Barrios y municipios de OpenStreetMap (Nominatim) círculos para los barrios que solo son un punto, o estados y municipios de geoBoundaries (`ADM1: MEX/Sinaloa`, para focos de todo un país como México, con `max_km2`); `probar_osm.py` prueba las búsquedas antes. Escribe la zona, la sección «zona por zona» (`detalle/<id>.json`) y el resumen, grupos, nota y fuentes en `conflicts.json` |
 
 ## Uso
 

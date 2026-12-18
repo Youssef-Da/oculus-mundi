@@ -1,0 +1,60 @@
+[
+ {
+  "id": "puerto-waltershof",
+  "nombre": "Puerto: terminales de contenedores de Waltershof",
+  "cifra": "1,2 t de cannabis en dos contenedores (mayo de 2026)",
+  "encuadre": [
+   9.867,
+   53.509,
+   9.943,
+   53.547
+  ],
+  "texto": "Las terminales de contenedores del puerto de Hamburgo son la vía de entrada de grandes alijos de cocaína sudamericana y de otras drogas. En mayo de 2026 los investigadores interceptaron unos 400 kg y después unos 800 kg de cannabis llegados por mar desde Tailandia entre materiales de construcción; siguieron los contenedores hasta Szczecin y Poznan y detuvieron a ocho sospechosos en Polonia. Hamburgo, Róterdam y Amberes firmaron una alianza para cerrar sus puertos a los narcotraficantes.",
+  "fuentes": [
+   {
+    "titulo": "Volksstimme (dpa): Golpe a una banda, droga por valor de 12 millones de euros descubierta en el puerto (2 jul 2026)",
+    "url": "https://www.volksstimme.de/panorama/drogen-im-wert-von-zwolf-millionen-euro-im-hafen-entdeckt-4278474"
+   },
+   {
+    "titulo": "Ayuntamiento de Hamburgo: Alianza de Hamburgo, Róterdam y Amberes contra el narcotráfico internacional",
+    "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/allianz-von-hamburg-rotterdam-und-antwerpen-gegen-die-internationale-drogenkriminalitaet-3996"
+   }
+  ]
+ },
+ {
+  "id": "st-pauli-lagerstrasse",
+  "nombre": "St. Pauli: Lagerstraße (junto a los recintos feriales)",
+  "cifra": "2 muertos y 1 herido grave (1 sept. 2026)",
+  "encuadre": [
+   9.962,
+   53.556,
+   9.983,
+   53.572
+  ],
+  "texto": "La noche del 1 de septiembre de 2026 dos hombres murieron a tiros y un tercero resultó gravemente herido en un recinto industrial de la Lagerstraße, cerca de los pabellones feriales y de la estación de Sternschanze. Investigan la brigada de homicidios y la unidad de crimen organizado (LKA OK); la policía cree que autor y víctimas se conocían. A finales de junio desconocidos habían lanzado una granada de mano contra otro solar de la misma calle; la policía estudia si hay relación.",
+  "fuentes": [
+   {
+    "titulo": "Volksstimme (dpa): Disparos en un recinto industrial, dos muertos y un herido grave (2 sep 2026)",
+    "url": "https://www.volksstimme.de/panorama/schusse-auf-gewerbehof-zwei-tote-und-ein-schwerverletzter-4312105"
+   }
+  ]
+ },
+ {
+  "id": "tonndorf",
+  "nombre": "Tonndorf (Wandsbek)",
+  "cifra": "1 herido grave a tiros (11 ene. 2023)",
+  "encuadre": [
+   10.094,
+   53.572,
+   10.147,
+   53.602
+  ],
+  "texto": "El 11 de enero de 2023 varios disparos en plena calle de Tonndorf dejaron herido de gravedad al ocupante de un coche. Según el sindicato de policía judicial BDK, la pista llevaba al medio del narcotráfico organizado, como en el asesinato de un joven en una cachimbería el verano anterior; su presidente en Hamburgo habló de «una guerra de la droga que la policía no controla».",
+  "fuentes": [
+   {
+    "titulo": "BDK (Asociación de Policía Judicial alemana): «Hay una guerra de la droga que la policía no controla» (12 ene 2023)",
+    "url": "https://bdk.de/der-bdk/was-wir-tun/aktuelles/es-herrscht-ein-drogenkrieg-ueber-den-die-polizei-keine-kontrolle-hat"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "jalisco",
+  "nombre": "Jalisco",
+  "cifra": "cuna y feudo del CJNG; «el Mencho» abatido en Tapalpa (22 feb 2026)",
+  "encuadre": [
+   -105.699,
+   18.922,
+   -101.507,
+   22.754
+  ],
+  "texto": "Estado natal y centro de mando del CJNG. Nemesio Oseguera «el Mencho» murió el 22 de febrero de 2026 en una operación militar en Tapalpa, lo que provocó bloqueos en una veintena de estados. Según el CTC de West Point y un informe del Gobierno de EE. UU. citado por Mexico News Daily, el grupo no se ha fragmentado a gran escala y mantiene su hegemonía en el estado; los homicidios en Jalisco cayeron cerca de un 40 % en los ocho primeros meses de 2026, lo que se interpreta como un repliegue táctico.",
+  "fuentes": [
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   },
+   {
+    "titulo": "Mexico News Daily: Did the killing of «El Mencho» change the cartel he led? US report offers clues (2026)",
+    "url": "https://mexiconewsdaily.com/news/killing-el-mencho-cartel-cjng/"
+   },
+   {
+    "titulo": "Expansión: Golpe al CJNG: abaten a «El Mencho»; el crimen paraliza 20 estados (23 feb 2026)",
+    "url": "https://politica.expansion.mx/presidencia/2026/02/23/golpe-al-cjng-abaten-a-el-mencho-crimen-paraliza-20-estados"
+   }
+  ]
+ },
+ {
+  "id": "colima",
+  "nombre": "Colima y el puerto de Manzanillo",
+  "cifra": "una de las tasas de homicidio más altas del país",
+  "encuadre": [
+   -114.763,
+   18.335,
+   -103.482,
+   19.517
+  ],
+  "texto": "InSight Crime describe al CJNG como el actor dominante en Colima, sobre todo en el puerto de Manzanillo, por donde entran precursores químicos de Asia. Milenio (noviembre de 2026) recoge que las células que operan en el estado, como Jalipa, Cobra o la Tropa de Alto Impacto, están vinculadas al CJNG; la principal resistencia procede del Cártel Independiente de Colima (Los Mezcales).",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Cártel Jalisco Nueva Generación (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-jalisco-nueva-generacion-cjng/"
+   },
+   {
+    "titulo": "Milenio: Al menos 58 agrupaciones criminales operan en estados de México (nov 2026)",
+    "url": "https://www.milenio.com/policia/al-menos-58-agrupaciones-criminales-operan-en-estados-de-mexico"
+   }
+  ]
+ },
+ {
+  "id": "nayarit",
+  "nombre": "Nayarit",
+  "cifra": "corredor del CJNG hacia Sinaloa",
+  "encuadre": [
+   -106.691,
+   20.599,
+   -103.717,
+   23.088
+  ],
+  "texto": "Según el CTC de West Point (septiembre de 2026), el CJNG y el Cártel de Sinaloa compiten en Nayarit por los corredores de tráfico hacia el norte; en el estado fue detenido en 2026 Audias Flores «el Jardinero», uno de los posibles sucesores del Mencho. El CJNG domina la costa y la capital; células sinaloenses operan en la sierra limítrofe con Durango y Sinaloa.",
+  "fuentes": [
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   },
+   {
+    "titulo": "InSight Crime: Cártel Jalisco Nueva Generación (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-jalisco-nueva-generacion-cjng/"
+   }
+  ]
+ },
+ {
+  "id": "sinaloa-centro",
+  "nombre": "Centro de Sinaloa: Culiacán, Navolato y Elota",
+  "cifra": "más de 3.000 homicidios en el estado desde sep. 2024",
+  "encuadre": [
+   -108.076,
+   23.77,
+   -106.459,
+   25.28
+  ],
+  "texto": "Epicentro de la guerra interna del Cártel de Sinaloa entre Los Mayos (La Mayiza) y Los Chapitos, estallada en septiembre de 2024 tras la captura de Ismael «el Mayo» Zambada. International Crisis Group (julio de 2026) señala que Los Mayos han arrebatado a Los Chapitos gran parte de Culiacán y de sus feudos rurales, aunque la guerra sigue abierta. El detalle por sindicaturas está en el foco «Guerra del Cártel de Sinaloa en Culiacán».",
+  "fuentes": [
+   {
+    "titulo": "KCH/Infobae: Mapa criminal de Sinaloa: 4 facciones y 20 células, según International Crisis Group (10 jul 2026)",
+    "url": "https://kchcomunicacion.com/?p=476609"
+   },
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   }
+  ]
+ },
+ {
+  "id": "sinaloa-sur",
+  "nombre": "Sur de Sinaloa: Mazatlán, Rosario y Escuinapa",
+  "cifra": "la guerra se extendió al sur en 2025-2026",
+  "encuadre": [
+   -106.866,
+   22.807,
+   -105.388,
+   24.379
+  ],
+  "texto": "El CTC de West Point (septiembre de 2026) documenta que la guerra entre facciones se ha desplazado a municipios del sur como Mazatlán y Escuinapa. Los Chapitos, que según Milenio recibieron refuerzos del CJNG desde Nayarit, mantienen presencia en la zona frente a células de Los Mayos. El reparto es inestable y la atribución a Los Chapitos como actor principal es aproximada. (Escuinapa no figura como municipio en la cartografía base y queda dentro de Rosario.)",
+  "fuentes": [
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   },
+   {
+    "titulo": "Milenio: Refuerzos del Mencho desataron ataques de La Mayiza en Sinaloa",
+    "url": "https://www.milenio.com/policia/refuerzos-del-mencho-desataron-ataques-de-la-mayiza-en-sinaloa"
+   },
+   {
+    "titulo": "KCH/Infobae: Mapa criminal de Sinaloa: 4 facciones y 20 células, según International Crisis Group (10 jul 2026)",
+    "url": "https://kchcomunicacion.com/?p=476609"
+   }
+  ]
+ },
+ {
+  "id": "triangulo-dorado",
+  "nombre": "Triángulo Dorado: Badiraguato, Tamazula y la sierra",
+  "cifra": "cuna del clan Guzmán (La Tuna, Badiraguato)",
+  "encuadre": [
+   -108.053,
+   24.274,
+   -106.119,
+   26.147
+  ],
+  "texto": "Sierra entre Sinaloa, Durango y Chihuahua donde se cultivan amapola y marihuana y se ubican laboratorios de metanfetamina. Es el feudo histórico del clan Guzmán, pero International Crisis Group (julio de 2026) describe incursiones de Los Mayos y de células aliadas en antiguos territorios de Los Chapitos, por lo que se considera disputado.",
+  "fuentes": [
+   {
+    "titulo": "KCH/Infobae: Mapa criminal de Sinaloa: 4 facciones y 20 células, según International Crisis Group (10 jul 2026)",
+    "url": "https://kchcomunicacion.com/?p=476609"
+   },
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   }
+  ]
+ },
+ {
+  "id": "zacatecas-centro",
+  "nombre": "Centro y norte de Zacatecas: Fresnillo y la capital",
+  "cifra": "coche bomba contra la policía de Ojocaliente (30 ago 2026)",
+  "encuadre": [
+   -103.883,
+   22.345,
+   -101.463,
+   24.451
+  ],
+  "texto": "Zacatecas es un corredor de drogas hacia EE. UU. y su frontera interna pasa por Fresnillo. Según Milenio, el centro y el norte están bajo influencia del Cártel de Sinaloa (facción de La Mayiza y su aliado Los Cabrera), que se los disputa con el CJNG. La violencia repuntó en 2026: cuerpos colgados de un puente en Pánuco en julio, vídeos del CJNG declarando la guerra a la Mayiza en agosto y un coche bomba en Ojocaliente el 30 de agosto.",
+  "fuentes": [
+   {
+    "titulo": "Milenio: CJNG y La Mayiza se disputan las rutas del tráfico de droga en Zacatecas rumbo a EE. UU.",
+    "url": "https://amp.milenio.com/policia/cjng-la-mayiza-disputan-rutas-trafico-droga-zacatecas"
+   },
+   {
+    "titulo": "N+: Mapa de cárteles en México 2026, estado por estado (jul 2026)",
+    "url": "https://www.nmas.com.mx/seguridad/mapa-carteles-mexico-2026-que-grupos-crimen-organizado-hay-donde-vivo-estado-por-estado/"
+   }
+  ]
+ },
+ {
+  "id": "zacatecas-sur",
+  "nombre": "Sur de Zacatecas: cañones de Tlaltenango y Juchipila",
+  "cifra": "retaguardia del CJNG pegada a Jalisco",
+  "encuadre": [
+   -104.358,
+   21.038,
+   -102.597,
+   23.168
+  ],
+  "texto": "Los cañones del sur, limítrofes con Jalisco, son la zona de implantación del CJNG en Zacatecas, desde donde presiona hacia Fresnillo y la capital, según Milenio y el informe de la DEA de 2025.",
+  "fuentes": [
+   {
+    "titulo": "Milenio: CJNG y La Mayiza se disputan las rutas del tráfico de droga en Zacatecas rumbo a EE. UU.",
+    "url": "https://amp.milenio.com/policia/cjng-la-mayiza-disputan-rutas-trafico-droga-zacatecas"
+   },
+   {
+    "titulo": "DEA: National Drug Threat Assessment 2025 (may 2025)",
+    "url": "https://www.dea.gov/documents/2025/2025-05/2025-05-13/national-drug-threat-assessment"
+   }
+  ]
+ },
+ {
+  "id": "bc-tijuana",
+  "nombre": "Tijuana, Tecate y Rosarito",
+  "cifra": "Baja California: 55 % de las muertes de la rivalidad CJNG-Sinaloa",
+  "encuadre": [
+   -117.304,
+   32.086,
+   -115.87,
+   32.64
+  ],
+  "texto": "Los Mayos del Cártel de Sinaloa (hermanos Arzate) son el actor principal, pero desde mayo de 2026 están en guerra abierta con el CJNG, aliado con el Cártel Arellano Félix, y a la vez sufren una pugna interna entre sus propias células. El detalle por colonias está en el foco «Guerra de cárteles en Tijuana».",
+  "fuentes": [
+   {
+    "titulo": "El Financiero: «Rompen» CJNG y Cártel de Sinaloa en Baja California; comienzan nueva guerra (28 may 2026)",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/05/28/rompen-cjng-y-cartel-de-sinaloa-en-baja-california-comienzan-nueva-guerra-por-el-control-del-estado/"
+   },
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   }
+  ]
+ },
+ {
+  "id": "bc-mexicali",
+  "nombre": "Mexicali y el valle",
+  "cifra": "Los Rusos frente a Los Chapitos",
+  "encuadre": [
+   -115.886,
+   28.573,
+   -112.752,
+   32.723
+  ],
+  "texto": "Mexicali es plaza de Los Rusos, célula ligada a Los Mayos según Milenio (noviembre de 2026). Desde 2025 la guerra interna del Cártel de Sinaloa se ha extendido a Baja California y Sonora, con Los Chapitos intentando arrebatarles el cruce fronterizo y el corredor hacia San Luis Río Colorado.",
+  "fuentes": [
+   {
+    "titulo": "Milenio: Al menos 58 agrupaciones criminales operan en estados de México (nov 2026)",
+    "url": "https://www.milenio.com/policia/al-menos-58-agrupaciones-criminales-operan-en-estados-de-mexico"
+   },
+   {
+    "titulo": "Mexico News Daily: Sinaloa Cartel's internal dispute extends into Sonora, Baja California (ene 2026)",
+    "url": "https://mexiconewsdaily.com/news/sinaloa-cartels-internal-dispute-extends-into-sonora-baja-california"
+   },
+   {
+    "titulo": "Milenio: Los Rusos y Los Chapitos: las aristas de su disputa por San Luis Río Colorado",
+    "url": "https://www.milenio.com/policia/cartel-sinaloa-celulas-disputan-san-luis-rio-colorado"
+   }
+  ]
+ },
+ {
+  "id": "sonora-slrc",
+  "nombre": "San Luis Río Colorado",
+  "cifra": "cruce fronterizo disputado por dos células del cártel",
+  "encuadre": [
+   -115.057,
+   31.487,
+   -113.539,
+   32.498
+  ],
+  "texto": "Milenio describe una disputa entre Los Chapitos y Los Rusos (aliados de Los Mayos) por este cruce fronterizo con Arizona. Una columna de Animal Político sitúa además apoyo del CJNG a Los Chapitos en el municipio.",
+  "fuentes": [
+   {
+    "titulo": "Milenio: Los Rusos y Los Chapitos: las aristas de su disputa por San Luis Río Colorado",
+    "url": "https://www.milenio.com/policia/cartel-sinaloa-celulas-disputan-san-luis-rio-colorado"
+   },
+   {
+    "titulo": "Animal Político: La disputa criminal por Sonora (2026)",
+    "url": "https://www.grupoanimal.mx/opinion/la-disputa-criminal-por-sonora"
+   }
+  ]
+ },
+ {
+  "id": "sonora-caborca",
+  "nombre": "Noroeste de Sonora: Caborca, Altar y Puerto Peñasco",
+  "cifra": "presencia del Cártel de Caborca en 13 municipios",
+  "encuadre": [
+   -114.01,
+   29.288,
+   -111.094,
+   32.119
+  ],
+  "texto": "Base del Cártel de Caborca, vinculado a Rafael Caro Quintero (extraditado a EE. UU. en 2025). InSight Crime describe su resistencia frente a Los Chapitos, que operan en la zona a través de la célula de Los Deltas; una columna de Animal Político (febrero de 2026) le atribuye presencia en 13 municipios del oeste del estado, fuera de las dos grandes alianzas.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Cártel de Caborca resiste a Los Chapitos en Sonora",
+    "url": "https://insightcrime.org/es/noticias/cartel-de-caborca-resiste-a-los-chapitos-en-sonora-mexico/"
+   },
+   {
+    "titulo": "Animal Político: La disputa criminal por Sonora (2026)",
+    "url": "https://www.grupoanimal.mx/opinion/la-disputa-criminal-por-sonora"
+   }
+  ]
+ },
+ {
+  "id": "sonora-centro",
+  "nombre": "Hermosillo, Guaymas y Nogales",
+  "cifra": "Chapitos y CJNG en 26 municipios de Sonora",
+  "encuadre": [
+   -112.618,
+   27.513,
+   -110.049,
+   31.381
+  ],
+  "texto": "Según la prensa sonorense, Los Chapitos, apoyados por el CJNG, operan en una veintena de municipios del estado, con Hermosillo, Guaymas y Nogales como plazas principales; enfrente están Los Salazar, aliados regionales de La Mayiza. Las cifras de municipios varían según la fuente.",
+  "fuentes": [
+   {
+    "titulo": "Animal Político: La disputa criminal por Sonora (2026)",
+    "url": "https://www.grupoanimal.mx/opinion/la-disputa-criminal-por-sonora"
+   },
+   {
+    "titulo": "Mexico News Daily: Sinaloa Cartel's internal dispute extends into Sonora, Baja California (ene 2026)",
+    "url": "https://mexiconewsdaily.com/news/sinaloa-cartels-internal-dispute-extends-into-sonora-baja-california"
+   }
+  ]
+ },
+ {
+  "id": "sonora-sur",
+  "nombre": "Sur de Sonora: Cajeme, Navojoa y Álamos",
+  "cifra": "Los Salazar, presentes en 44 de los 72 municipios de Sonora",
+  "encuadre": [
+   -110.61,
+   26.293,
+   -108.42,
+   28.649
+  ],
+  "texto": "Los Salazar, que se separaron del Cártel de Sinaloa en 2024 y se presentan como Cártel Independiente de Sonora, tienen su feudo en el sur del estado y la sierra limítrofe con Chihuahua. Según Animal Político (2026) mantienen una alianza regional con La Mayiza sin subordinarse a ella, y se enfrentan a Los Chapitos en Cajeme, uno de los municipios con más homicidios del país.",
+  "fuentes": [
+   {
+    "titulo": "Animal Político: Los Salazar, los nuevos actores del narco en México (2026)",
+    "url": "https://grupoanimal.mx/opinion/los-salazar-cartel-independiente-sonora-expansion-mexico"
+   },
+   {
+    "titulo": "Animal Político: La disputa criminal por Sonora (2026)",
+    "url": "https://www.grupoanimal.mx/opinion/la-disputa-criminal-por-sonora"
+   }
+  ]
+ },
+ {
+  "id": "sonora-noreste",
+  "nombre": "Noreste de Sonora: Agua Prieta y la sierra fronteriza",
+  "cifra": "La Línea, en siete municipios de Sonora",
+  "encuadre": [
+   -110.364,
+   29.94,
+   -108.538,
+   31.338
+  ],
+  "texto": "Animal Político (julio de 2026) atribuye a La Línea presencia en siete municipios de Sonora, en la franja fronteriza con Chihuahua, donde disputa el cruce de Agua Prieta a células del Cártel de Sinaloa.",
+  "fuentes": [
+   {
+    "titulo": "Animal Político: El resurgimiento de La Línea del Cártel de Juárez (jul 2026)",
+    "url": "https://grupoanimal.mx/opinion/resurgimiento-la-linea-cartel-juarez"
+   },
+   {
+    "titulo": "Animal Político: La disputa criminal por Sonora (2026)",
+    "url": "https://www.grupoanimal.mx/opinion/la-disputa-criminal-por-sonora"
+   }
+  ]
+ },
+ {
+  "id": "chihuahua-norte",
+  "nombre": "Ciudad Juárez y el centro-norte de Chihuahua",
+  "cifra": "La Línea, en 45 de los 67 municipios de Chihuahua",
+  "encuadre": [
+   -108.952,
+   26.858,
+   -103.966,
+   31.788
+  ],
+  "texto": "La Línea, brazo armado del Cártel de Juárez, ha recuperado fuerza y según Animal Político (julio de 2026) tiene presencia en 45 de los 67 municipios del estado. En Ciudad Juárez se apoya en pandillas como Los Aztecas frente a Los Mexicles y Artistas Asesinos, ligados al Cártel de Sinaloa (Gente Nueva). El detalle de la ciudad está en su propio foco.",
+  "fuentes": [
+   {
+    "titulo": "Animal Político: El resurgimiento de La Línea del Cártel de Juárez (jul 2026)",
+    "url": "https://grupoanimal.mx/opinion/resurgimiento-la-linea-cartel-juarez"
+   },
+   {
+    "titulo": "Milenio: Al menos 58 agrupaciones criminales operan en estados de México (nov 2026)",
+    "url": "https://www.milenio.com/policia/al-menos-58-agrupaciones-criminales-operan-en-estados-de-mexico"
+   }
+  ]
+ },
+ {
+  "id": "chihuahua-sierra-oeste",
+  "nombre": "Sierra Tarahumara occidental: Chínipas, Uruachi y Urique",
+  "cifra": "territorio histórico de Los Salazar",
+  "encuadre": [
+   -109.079,
+   26.806,
+   -107.619,
+   28.374
+  ],
+  "texto": "La sierra limítrofe con Sonora es territorio histórico de Los Salazar, que la disputan a La Línea y a Gente Nueva por el cultivo de amapola y la tala ilegal; Animal Político sitúa ahí el origen de su expansión.",
+  "fuentes": [
+   {
+    "titulo": "Animal Político: Los Salazar, los nuevos actores del narco en México (2026)",
+    "url": "https://grupoanimal.mx/opinion/los-salazar-cartel-independiente-sonora-expansion-mexico"
+   },
+   {
+    "titulo": "Animal Político: El resurgimiento de La Línea del Cártel de Juárez (jul 2026)",
+    "url": "https://grupoanimal.mx/opinion/resurgimiento-la-linea-cartel-juarez"
+   }
+  ]
+ },
+ {
+  "id": "chihuahua-sierra-sur",
+  "nombre": "Sierra Tarahumara sur: Guadalupe y Calvo y Guachochi",
+  "cifra": "desplazamiento forzado (jul. 2026)",
+  "encuadre": [
+   -108.086,
+   25.555,
+   -106.074,
+   27.686
+  ],
+  "texto": "El Gobierno de Chihuahua reconoció en julio de 2026 el desplazamiento forzado en Guadalupe y Calvo por la disputa entre La Línea, la Gente del Mayo Flaco (Los Mayos), Gente Nueva Salgueiro y el grupo de «El Guano». Es la puerta chihuahuense del Triángulo Dorado.",
+  "fuentes": [
+   {
+    "titulo": "Gobierno de Chihuahua: Gabinete estatal da seguimiento a desplazamiento forzado en Guadalupe y Calvo (jul 2026)",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2026-07/Gabinete%20estatal%20da%20seguimiento%20a%20desplazamiento%20forzado%20en%20Guadalupe%20y%20Calvo.pdf"
+   },
+   {
+    "titulo": "Animal Político: El resurgimiento de La Línea del Cártel de Juárez (jul 2026)",
+    "url": "https://grupoanimal.mx/opinion/resurgimiento-la-linea-cartel-juarez"
+   }
+  ]
+ },
+ {
+  "id": "coahuila-norte",
+  "nombre": "Norte de Coahuila: Piedras Negras, Acuña y los Cinco Manantiales",
+  "cifra": "cruces fronterizos del Cártel del Noreste",
+  "encuadre": [
+   -102.91,
+   27.611,
+   -99.839,
+   29.884
+  ],
+  "texto": "InSight Crime sitúa en el norte de Coahuila, junto a Nuevo Laredo, el núcleo territorial del Cártel del Noreste, heredero de Los Zetas, que controla los cruces de Piedras Negras y Acuña. La violencia es baja en comparación con Tamaulipas por la escasa competencia.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Cártel del Noreste (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-noreste/"
+   },
+   {
+    "titulo": "DEA: National Drug Threat Assessment 2025 (may 2025)",
+    "url": "https://www.dea.gov/documents/2025/2025-05/2025-05-13/national-drug-threat-assessment"
+   }
+  ]
+ },
+ {
+  "id": "nuevo-laredo",
+  "nombre": "Nuevo Laredo y el norte de Nuevo León",
+  "cifra": "principal aduana terrestre de México con EE. UU.",
+  "encuadre": [
+   -100.838,
+   26.235,
+   -99.393,
+   27.803
+  ],
+  "texto": "El Cártel del Noreste mantiene un control casi absoluto de Nuevo Laredo y de su cruce fronterizo, el de mayor tráfico comercial entre ambos países, según InSight Crime; su influencia se extiende al norte de Nuevo León por la carretera hacia Monterrey. EE. UU. lo designó organización terrorista en febrero de 2025.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Cártel del Noreste (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-noreste/"
+   },
+   {
+    "titulo": "Animal Político: Tamaulipas, en medio de una guerra de facciones criminales",
+    "url": "https://www.grupoanimal.mx/opinion/tamaulipas-guerra-facciones-criminales"
+   },
+   {
+    "titulo": "DEA: National Drug Threat Assessment 2025 (may 2025)",
+    "url": "https://www.dea.gov/documents/2025/2025-05/2025-05-13/national-drug-threat-assessment"
+   }
+  ]
+ },
+ {
+  "id": "frontera-chica",
+  "nombre": "Frontera Chica de Tamaulipas: Miguel Alemán, Mier y Camargo",
+  "cifra": "frontera interna entre Golfo y Noreste",
+  "encuadre": [
+   -99.774,
+   25.964,
+   -98.517,
+   27.298
+  ],
+  "texto": "La Frontera Chica es la línea de choque entre el Cártel del Noreste, que avanza desde Nuevo Laredo, y la facción Metros del Cártel del Golfo, con base en Reynosa. Ciudad Mier y Guerrero han sufrido desplazamientos por esta guerra.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Cártel del Golfo (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-del-golfo-perfil/"
+   },
+   {
+    "titulo": "InSight Crime: Cártel del Noreste (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-noreste/"
+   },
+   {
+    "titulo": "Animal Político: Tamaulipas, en medio de una guerra de facciones criminales",
+    "url": "https://www.grupoanimal.mx/opinion/tamaulipas-guerra-facciones-criminales"
+   }
+  ]
+ },
+ {
+  "id": "reynosa",
+  "nombre": "Reynosa y Río Bravo",
+  "cifra": "captura de «Metro 9» y bloqueos (abr. 2026)",
+  "encuadre": [
+   -98.589,
+   25.377,
+   -97.846,
+   26.231
+  ],
+  "texto": "Plaza de Los Metros, la facción del Cártel del Golfo que según la DEA se alió con el CJNG frente a Los Mayos y el Noreste. Los Escorpiones y el Cártel del Noreste se la disputan; la captura de «Metro 9» en abril de 2026 provocó bloqueos, quemas de vehículos y balaceras. En enero de 2026 se incautó en Reynosa un arsenal de explosivos y drones de Los Metros.",
+  "fuentes": [
+   {
+    "titulo": "Excélsior: Bloqueos, balaceras e incendios tras la caída de «Metro 9» en Reynosa (27 abr 2026)",
+    "url": "https://www.excelsior.com.mx/nacional/bloqueos-balaceras-e-incendios-tras-caida-metro-9-lider-cartel-golfo-reynosa"
+   },
+   {
+    "titulo": "InSight Crime: El CJNG busca desplazar al Cártel del Golfo en Tamaulipas",
+    "url": "https://insightcrime.org/es/noticias/cjng-busca-desplazar-cartel-golfo-tamaulipas-mexico/"
+   },
+   {
+    "titulo": "InSight Crime: Cártel del Golfo (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-del-golfo-perfil/"
+   }
+  ]
+ },
+ {
+  "id": "matamoros",
+  "nombre": "Matamoros y Valle Hermoso",
+  "cifra": "cuna del Cártel del Golfo",
+  "encuadre": [
+   -97.983,
+   25.038,
+   -97.14,
+   26.074
+  ],
+  "texto": "Matamoros es el núcleo histórico del Cártel del Golfo y hoy lo dominan sus facciones Ciclones y Escorpiones, que según la prensa concentran la mayor parte del poder de una organización que la DEA ya no considera unificada. Las pugnas entre ellas y con Los Metros son frecuentes.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Ciclones, Escorpiones y Zetas Vieja Escuela: la guerra por Tamaulipas",
+    "url": "https://insightcrime.org/es/noticias/ciclones-escorpiones-y-zetas-vieja-escuela-la-guerra-por-tamaulipas/"
+   },
+   {
+    "titulo": "InSight Crime: Cártel del Golfo (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-del-golfo-perfil/"
+   },
+   {
+    "titulo": "Animal Político: Tamaulipas, en medio de una guerra de facciones criminales",
+    "url": "https://www.grupoanimal.mx/opinion/tamaulipas-guerra-facciones-criminales"
+   }
+  ]
+ },
+ {
+  "id": "tamps-centro",
+  "nombre": "Centro de Tamaulipas: San Fernando y Victoria",
+  "cifra": "corredor de la carretera 101/180",
+  "encuadre": [
+   -99.661,
+   23.016,
+   -97.513,
+   25.508
+  ],
+  "texto": "Franja de paso entre la frontera y el sur del estado donde se enfrentan Metros y Escorpiones del Golfo y el Cártel del Noreste, que tiene fuerte presencia en Ciudad Victoria. Es el escenario de la masacre de San Fernando (2010) y sigue siendo una de las rutas de migrantes más peligrosas.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Cártel del Golfo (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-del-golfo-perfil/"
+   },
+   {
+    "titulo": "InSight Crime: Cártel del Noreste (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-noreste/"
+   },
+   {
+    "titulo": "Animal Político: Tamaulipas, en medio de una guerra de facciones criminales",
+    "url": "https://www.grupoanimal.mx/opinion/tamaulipas-guerra-facciones-criminales"
+   }
+  ]
+ },
+ {
+  "id": "tamps-sur",
+  "nombre": "Sur de Tamaulipas: Tampico, Madero y Altamira",
+  "cifra": "puerto de Altamira",
+  "encuadre": [
+   -99.129,
+   22.203,
+   -97.757,
+   23.374
+  ],
+  "texto": "El Financiero, a partir del informe de la DEA de 2025, señala que Los Metros y Los Escorpiones del Cártel del Golfo se disputan las rutas y el puerto de Altamira. El CJNG intenta implantarse desde el norte de Veracruz.",
+  "fuentes": [
+   {
+    "titulo": "El Financiero: Mapa del narco en México 2025: reacomodos tras la guerra de Los Chapitos contra La Mayiza (15 may 2025)",
+    "url": "https://www.elfinanciero.com.mx/nacional/2025/05/15/mapa-del-narco-en-mexico-2025-reacomodos-y-nuevas-alianzas-tras-la-guerra-de-los-chapitos-vs-la-mayiza/"
+   },
+   {
+    "titulo": "DEA: National Drug Threat Assessment 2025 (may 2025)",
+    "url": "https://www.dea.gov/documents/2025/2025-05/2025-05-13/national-drug-threat-assessment"
+   },
+   {
+    "titulo": "InSight Crime: El CJNG busca desplazar al Cártel del Golfo en Tamaulipas",
+    "url": "https://insightcrime.org/es/noticias/cjng-busca-desplazar-cartel-golfo-tamaulipas-mexico/"
+   }
+  ]
+ },
+ {
+  "id": "gto-corredor",
+  "nombre": "Corredor industrial de Guanajuato: Celaya, Salamanca y Villagrán",
+  "cifra": "masacre de 11 personas en un campo de fútbol de Salamanca (ene. 2026)",
+  "encuadre": [
+   -101.464,
+   20.242,
+   -100.465,
+   20.871
+  ],
+  "texto": "Feudo del Cártel de Santa Rosa de Lima, nacido del robo de combustible en la refinería de Salamanca y dirigido desde la cárcel por José Antonio Yépez «el Marro». El CJNG se lo disputa desde 2017: en enero de 2026 una célula del CSRL asesinó a 11 personas en un campo de fútbol de Salamanca y en julio hubo otra masacre en Celaya. El Gobierno federal afirma que el CSRL está debilitado; EE. UU. lo designó organización terrorista en diciembre de 2025.",
+  "fuentes": [
+   {
+    "titulo": "El Financiero: Detienen a líder del Cártel de Santa Rosa de Lima que ordenó la masacre en Salamanca (19 feb 2026)",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/02/19/detienen-a-lider-de-cartel-santa-rosa-de-lima-que-ordeno-masacre-en-salamanca/"
+   },
+   {
+    "titulo": "Infobae: Desarticulan célula del Cártel de Santa Rosa de Lima ligada a extorsión y secuestro en Guanajuato (17 jun 2026)",
+    "url": "https://www.infobae.com/mexico/2026/06/17/desarticulan-celula-del-cartel-de-santa-rosa-de-lima-ligada-a-extorsion-y-secuestro-en-guanajuato/"
+   },
+   {
+    "titulo": "Animal Político: Guanajuato está atrapado en una disputa criminal",
+    "url": "https://grupoanimal.mx/opinion/guanajuato-atrapado-disputa-criminal"
+   }
+  ]
+ },
+ {
+  "id": "gto-oeste",
+  "nombre": "Oeste de Guanajuato: León, Irapuato y Pénjamo",
+  "cifra": "ataque a policías en Pénjamo (mar. 2026)",
+  "encuadre": [
+   -102.101,
+   20.184,
+   -101.138,
+   21.334
+  ],
+  "texto": "El CJNG es la organización con más presencia en el oeste del estado, aunque compite con células del Cártel de Santa Rosa de Lima (Los Escorpiones) y del Cártel de Sinaloa (Los Durango), según Milenio. Pénjamo, frontera con Michoacán, vive una pugna entre varios de estos grupos.",
+  "fuentes": [
+   {
+    "titulo": "Infobae: Qué grupos delictivos operan en Pénjamo tras el ataque a policías (4 mar 2026)",
+    "url": "https://www.infobae.com/mexico/2026/03/04/que-grupos-delictivos-operan-en-penjamo-tras-ataque-a-policias-en-el-que-uno-murio-y-dos-fueron-gravemente-heridos/"
+   },
+   {
+    "titulo": "Milenio: Al menos 58 agrupaciones criminales operan en estados de México (nov 2026)",
+    "url": "https://www.milenio.com/policia/al-menos-58-agrupaciones-criminales-operan-en-estados-de-mexico"
+   },
+   {
+    "titulo": "Animal Político: Guanajuato está atrapado en una disputa criminal",
+    "url": "https://grupoanimal.mx/opinion/guanajuato-atrapado-disputa-criminal"
+   }
+  ]
+ },
+ {
+  "id": "mich-tierra-caliente",
+  "nombre": "Tierra Caliente de Michoacán: Apatzingán, Aguililla y Tepalcatepec",
+  "cifra": "más de 600 minas terrestres localizadas desde nov. 2025",
+  "encuadre": [
+   -103.583,
+   18.307,
+   -101.607,
+   19.439
+  ],
+  "texto": "Frente principal entre el CJNG y Cárteles Unidos, la alianza de Los Viagras, el Cártel de Tepalcatepec de Juan José Farías «el Abuelo» y restos de los Caballeros Templarios, designada organización terrorista por EE. UU. en febrero de 2025. Ambos bandos usan minas terrestres, drones con explosivos y coches bomba; la Defensa ha localizado más de 600 artefactos. El Plan Michoacán, lanzado tras el asesinato del alcalde de Uruapan Carlos Manzo en noviembre de 2025, no ha recuperado el control según Zeta (agosto de 2026).",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Cárteles Unidos (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/carteles-unidos/"
+   },
+   {
+    "titulo": "N+: Minas en Michoacán por pelea con el CJNG; Defensa dice cuáles son las zonas en conflicto",
+    "url": "https://www.nmas.com.mx/michoacan/seguridad/minas-en-michoacan-por-pelea-con-el-cjng-defensa-dice-cuales-son-las-zonas-en-conflicto/"
+   },
+   {
+    "titulo": "Expansión: Plan Michoacán, 57.000 millones contra los cárteles (19 ago 2026)",
+    "url": "https://politica.expansion.mx/mexico/2026/08/19/plan-michoacan-57-mil-mdp-carteles"
+   },
+   {
+    "titulo": "Zeta Tijuana: Fracasa gobierno federal en pacificar Michoacán (ago 2026)",
+    "url": "https://zetatijuana.com/2026/08/fracasa-gobierno-federal-en-pacificar-michoacan/"
+   }
+  ]
+ },
+ {
+  "id": "mich-meseta",
+  "nombre": "Uruapan y Meseta Purépecha",
+  "cifra": "al menos seis grupos operan en Uruapan",
+  "encuadre": [
+   -102.595,
+   19.025,
+   -101.509,
+   19.819
+  ],
+  "texto": "Zona aguacatera donde el CJNG se disputa la extorsión a productores con Los Viagras, los Caballeros Templarios, la Familia Michoacana, Pueblos Unidos y el Cártel de Los Reyes, cuyo líder «R5» fue abatido en agosto de 2026. En mayo de 2026 los enfrentamientos paralizaron la Meseta Purépecha; aquí fue asesinado el alcalde Carlos Manzo.",
+  "fuentes": [
+   {
+    "titulo": "El Financiero: ¿Qué cárteles operan en Michoacán? Tierra Caliente y Uruapan tras el asesinato de Carlos Manzo (2 nov 2025)",
+    "url": "https://www.elfinanciero.com.mx/estados/2025/11/02/que-carteles-operan-en-michoacan-violencia-en-tierra-caliente-crimen-organizado-en-uruapan-asesinato-de-carlos-manzo/"
+   },
+   {
+    "titulo": "Expansión: Plan Michoacán, 57.000 millones contra los cárteles (19 ago 2026)",
+    "url": "https://politica.expansion.mx/mexico/2026/08/19/plan-michoacan-57-mil-mdp-carteles"
+   },
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   }
+  ]
+ },
+ {
+  "id": "mich-zamora",
+  "nombre": "Zamora, Jacona y la Ciénega de Chapala",
+  "cifra": "una de las zonas con más homicidios del país",
+  "encuadre": [
+   -102.96,
+   19.714,
+   -101.942,
+   20.398
+  ],
+  "texto": "Puerta de entrada del CJNG desde Jalisco. Zamora y Jacona registran algunas de las tasas de homicidio más altas de México por la disputa del CJNG con células de Cárteles Unidos y de los Caballeros Templarios, que según mapas citados por la prensa tienen presencia en Zamora, Sahuayo y La Piedad.",
+  "fuentes": [
+   {
+    "titulo": "El Financiero: ¿Qué cárteles operan en Michoacán? Tierra Caliente y Uruapan tras el asesinato de Carlos Manzo (2 nov 2025)",
+    "url": "https://www.elfinanciero.com.mx/estados/2025/11/02/que-carteles-operan-en-michoacan-violencia-en-tierra-caliente-crimen-organizado-en-uruapan-asesinato-de-carlos-manzo/"
+   },
+   {
+    "titulo": "InSight Crime: Cárteles Unidos (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/carteles-unidos/"
+   }
+  ]
+ },
+ {
+  "id": "mich-costa",
+  "nombre": "Costa de Michoacán: Lázaro Cárdenas, Aquila y Coahuayana",
+  "cifra": "puerto de Lázaro Cárdenas",
+  "encuadre": [
+   -103.742,
+   17.911,
+   -101.852,
+   18.897
+  ],
+  "texto": "El CJNG controla gran parte de la costa y la entrada de precursores por el puerto de Lázaro Cárdenas, pero se enfrenta a autodefensas y a Cárteles Unidos en la sierra costera. Janes y el CTC señalan que la competencia por los puertos de Colima y Michoacán es uno de los motores de la violencia.",
+  "fuentes": [
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   },
+   {
+    "titulo": "InSight Crime: Cártel Jalisco Nueva Generación (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-jalisco-nueva-generacion-cjng/"
+   }
+  ]
+ },
+ {
+  "id": "lnfm-tierra-caliente",
+  "nombre": "Tierra Caliente de Guerrero y oriente de Michoacán",
+  "cifra": "EE. UU. acusa a 21 presuntos miembros (nov. 2026)",
+  "encuadre": [
+   -101.545,
+   17.487,
+   -100.051,
+   19.446
+  ],
+  "texto": "Feudo de La Nueva Familia Michoacana, dirigida según las autoridades por los hermanos Johnny y Alfredo Hurtado Olascoaga («el Pez» y «el Fresa»), con base en Arcelia. Cobra cuotas a agricultores, ganaderos y transportistas, y ha usado drones con explosivos contra comunidades rivales. EE. UU. la designó organización terrorista en febrero de 2025 y en noviembre de 2026 acusó a 21 presuntos miembros.",
+  "fuentes": [
+   {
+    "titulo": "Expansión: La Nueva Familia Michoacana, en la mira de EE. UU. (30 nov 2026)",
+    "url": "https://politica.expansion.mx/mexico/2026/11/30/nueva-familia-michoacana-en-mira-estados-unidos"
+   },
+   {
+    "titulo": "InSight Crime: Familia Michoacana (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/familia-michoacana-perfil/"
+   },
+   {
+    "titulo": "El Financiero: Mapa del narco en México 2025: reacomodos tras la guerra de Los Chapitos contra La Mayiza (15 may 2025)",
+    "url": "https://www.elfinanciero.com.mx/nacional/2025/05/15/mapa-del-narco-en-mexico-2025-reacomodos-y-nuevas-alianzas-tras-la-guerra-de-los-chapitos-vs-la-mayiza/"
+   }
+  ]
+ },
+ {
+  "id": "lnfm-edomex",
+  "nombre": "Sur del Estado de México",
+  "cifra": "Operativo Bastión (desde mar. 2025)",
+  "encuadre": [
+   -100.617,
+   18.363,
+   -99.668,
+   19.24
+  ],
+  "texto": "La Nueva Familia Michoacana domina el sur mexiquense, donde cobra «derecho de piso» incluso sobre productos básicos como el pollo o las tortillas. El Operativo Bastión, lanzado en marzo de 2025, ha detenido a decenas de presuntos integrantes y alcaldes sin desmantelar su control.",
+  "fuentes": [
+   {
+    "titulo": "Expansión: Operativo Bastión en Edomex contra la Familia Michoacana (28 mar 2025)",
+    "url": "https://politica.expansion.mx/estados/2025/03/28/autoridades-lanzan-operativo-bastion-en-edomex-contra-la-familia-michoacana"
+   },
+   {
+    "titulo": "Expansión: La Nueva Familia Michoacana, en la mira de EE. UU. (30 nov 2026)",
+    "url": "https://politica.expansion.mx/mexico/2026/11/30/nueva-familia-michoacana-en-mira-estados-unidos"
+   },
+   {
+    "titulo": "InSight Crime: Familia Michoacana (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/familia-michoacana-perfil/"
+   }
+  ]
+ },
+ {
+  "id": "gro-norte",
+  "nombre": "Norte de Guerrero: Taxco, Iguala y Teloloapan",
+  "cifra": "hegemonía de la Familia en Taxco",
+  "encuadre": [
+   -100.105,
+   17.904,
+   -99.045,
+   18.79
+  ],
+  "texto": "La Familia Michoacana mantiene su hegemonía en Taxco y Teloloapan, mientras que en Iguala y Cocula, escenario de la desaparición de los 43 estudiantes de Ayotzinapa, compite con restos de Guerreros Unidos y con Los Tlacos.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Familia Michoacana (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/familia-michoacana-perfil/"
+   },
+   {
+    "titulo": "Animal Político: Manual para entender la guerra entre Los Ardillos y Los Tlacos (2026)",
+    "url": "https://grupoanimal.mx/opinion/manual-para-entender-la-guerra-entre-los-ardillos-y-los-tlacos"
+   }
+  ]
+ },
+ {
+  "id": "gro-chilpancingo",
+  "nombre": "Chilpancingo y el centro de Guerrero",
+  "cifra": "epicentro de la guerra Ardillos-Tlacos",
+  "encuadre": [
+   -100.065,
+   17.018,
+   -99.251,
+   18.04
+  ],
+  "texto": "La capital del estado es el epicentro de la guerra entre Los Ardillos, que controlan la venta de pollo, el transporte y buena parte de la extorsión urbana, y Los Tlacos, que les declararon la guerra por Chilpancingo. Animal Político (2026) la describe como una de las disputas más violentas del país.",
+  "fuentes": [
+   {
+    "titulo": "Animal Político: Manual para entender la guerra entre Los Ardillos y Los Tlacos (2026)",
+    "url": "https://grupoanimal.mx/opinion/manual-para-entender-la-guerra-entre-los-ardillos-y-los-tlacos"
+   },
+   {
+    "titulo": "Milenio: Los Tlacos «declaran la guerra» a Los Ardillos por Chilpancingo",
+    "url": "https://amp.milenio.com/estados/los-tlacos-declaran-la-guerra-a-los-ardillos-por-chilpancingo"
+   },
+   {
+    "titulo": "InSight Crime: Los Ardillos (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/los-ardillos/"
+   }
+  ]
+ },
+ {
+  "id": "gro-montana",
+  "nombre": "Montaña Baja: Chilapa y Quechultenango",
+  "cifra": "feudo de los hermanos Ortega Jiménez",
+  "encuadre": [
+   -99.568,
+   17.135,
+   -98.734,
+   17.966
+  ],
+  "texto": "Quechultenango es la cuna de Los Ardillos, fundados por los hermanos Ortega Jiménez. Tras años de guerra con Los Rojos (escisión de los Beltrán Leyva), se impusieron en Chilapa; según colectivos de búsqueda operan en al menos 20 municipios de tres regiones del estado.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Los Ardillos (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/los-ardillos/"
+   },
+   {
+    "titulo": "Milenio: ¿Quiénes son Los Rojos? Los herederos de los Beltrán Leyva rivales de Los Ardillos",
+    "url": "https://amp.milenio.com/policia/quienes-son-los-rojos-rivales-de-los-ardillos-en-guerrero"
+   },
+   {
+    "titulo": "Animal Político: Manual para entender la guerra entre Los Ardillos y Los Tlacos (2026)",
+    "url": "https://grupoanimal.mx/opinion/manual-para-entender-la-guerra-entre-los-ardillos-y-los-tlacos"
+   }
+  ]
+ },
+ {
+  "id": "gro-sierra",
+  "nombre": "Sierra de Guerrero: Tlacotepec y Chichihualco",
+  "cifra": "Los Tlacos, en 26 municipios de Guerrero",
+  "encuadre": [
+   -100.232,
+   17.395,
+   -99.612,
+   18.553
+  ],
+  "texto": "Los Tlacos (o Cártel de la Sierra) nacieron en Tlacotepec (General Heliodoro Castillo) y dominan la sierra amapolera del centro del estado, entre la Tierra Caliente y Chilpancingo. Animal Político (mayo de 2026) les atribuye presencia en 26 municipios; han combatido a la Familia Michoacana por el control de la sierra.",
+  "fuentes": [
+   {
+    "titulo": "Animal Político: Manual para entender la guerra entre Los Ardillos y Los Tlacos (2026)",
+    "url": "https://grupoanimal.mx/opinion/manual-para-entender-la-guerra-entre-los-ardillos-y-los-tlacos"
+   },
+   {
+    "titulo": "Milenio: Los Tlacos «declaran la guerra» a Los Ardillos por Chilpancingo",
+    "url": "https://amp.milenio.com/estados/los-tlacos-declaran-la-guerra-a-los-ardillos-por-chilpancingo"
+   }
+  ]
+ },
+ {
+  "id": "acapulco",
+  "nombre": "Acapulco y Coyuca de Benítez",
+  "cifra": "quema de transporte y ataques a instalaciones públicas",
+  "encuadre": [
+   -100.316,
+   16.68,
+   -99.47,
+   17.462
+  ],
+  "texto": "El CJNG anunció en 2024 su llegada al puerto con amenazas al Cártel Independiente de Acapulco (CIDA) y a Los Rusos, y desde entonces se ha implantado mediante alianzas con grupos locales. En 2026 las detenciones de operadores del CJNG («Palma», julio) y del CIDA («La Tía», mayo) muestran que la disputa por la extorsión al transporte y al comercio sigue abierta.",
+  "fuentes": [
+   {
+    "titulo": "El Imparcial: Detienen a «Palma», presunto integrante del CJNG en Acapulco (26 jul 2026)",
+    "url": "https://www.elimparcial.com/mexico/2026/07/26/detienen-a-palma-presunto-integrante-del-cjng-en-acapulco-por-el-homicidio-de-un-taxista-en-la-costera-miguel-aleman/"
+   },
+   {
+    "titulo": "Infobae: El CJNG anuncia su llegada a Acapulco con amenazas al CIDA y Los Rusos (19 jun 2024)",
+    "url": "https://www.infobae.com/mexico/2024/06/19/cjng-anuncia-su-llegada-a-acapulco-con-amenazas-al-cida-y-los-rusos-estamos-por-todos-lados/"
+   }
+  ]
+ },
+ {
+  "id": "morelos-oriente",
+  "nombre": "Oriente de Morelos: Cuautla y Yautepec",
+  "cifra": "fuerte repunte de la violencia en 2026",
+  "encuadre": [
+   -99.152,
+   18.56,
+   -98.788,
+   19.004
+  ],
+  "texto": "Morelos está muy fragmentado. Según el CTC de West Point (septiembre de 2026), en Cuautla operan Los Acapulcos, ligados a Guerreros Unidos, y en Yautepec La Nueva Empresa, que compiten por la extorsión tras la detención de líderes locales; la violencia se disparó en 2026. Milenio enumera más de una decena de grupos, entre ellos Los Rojos y Guerreros Unidos.",
+  "fuentes": [
+   {
+    "titulo": "CTC Sentinel (West Point): Pressure and Adaptation: Mexico's Changing Criminal Landscape under Sheinbaum (sep 2026)",
+    "url": "https://ctc.westpoint.edu/pressure-and-adaptation-mexicos-changing-criminal-landscape-under-sheinbaum/"
+   },
+   {
+    "titulo": "Milenio: Al menos 58 agrupaciones criminales operan en estados de México (nov 2026)",
+    "url": "https://www.milenio.com/policia/al-menos-58-agrupaciones-criminales-operan-en-estados-de-mexico"
+   }
+  ]
+ },
+ {
+  "id": "veracruz",
+  "nombre": "Veracruz",
+  "cifra": "célula de «El Tigre» en 30 municipios de Veracruz y Oaxaca",
+  "encuadre": [
+   -98.686,
+   17.133,
+   -93.604,
+   22.476
+  ],
+  "texto": "El CJNG es el actor dominante en el centro y sur del estado, según InSight Crime; en agosto de 2026 fue detenido «El Tigre», jefe de una célula con presencia en al menos 30 municipios de Veracruz y Oaxaca. En el norte operan aún facciones del Cártel del Golfo y restos de Los Zetas, y el Cártel de Sinaloa mantiene presencia en los puertos.",
+  "fuentes": [
+   {
+    "titulo": "Ejecentral: Desarticulan célula del CJNG y detienen a «El Tigre», su presunto líder en Oaxaca y Veracruz (ago 2026)",
+    "url": "https://www.ejecentral.com.mx/nuestro-eje/desarticulan-celula-de-cjng-y-detienen-a-el-tigre-su-presunto-lider-donde-operaba-este-grupo"
+   },
+   {
+    "titulo": "InSight Crime: Cártel Jalisco Nueva Generación (perfil)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-mexico/cartel-jalisco-nueva-generacion-cjng/"
+   },
+   {
+    "titulo": "N+: Mapa de cárteles en México 2026, estado por estado (jul 2026)",
+    "url": "https://www.nmas.com.mx/seguridad/mapa-carteles-mexico-2026-que-grupos-crimen-organizado-hay-donde-vivo-estado-por-estado/"
+   }
+  ]
+ },
+ {
+  "id": "tabasco",
+  "nombre": "Tabasco: Villahermosa y la Chontalpa",
+  "cifra": "oleada de decapitaciones (abr. 2026)",
+  "encuadre": [
+   -94.134,
+   17.309,
+   -92.123,
+   18.655
+  ],
+  "texto": "Tabasco vive desde 2024 una guerra entre el CJNG y La Barredora, el grupo local que dirigía, según la Fiscalía, el exsecretario de Seguridad Hernán Bermúdez Requena, detenido en 2025. En abril de 2026 La Razón contabilizaba nueve decapitados en pocas semanas; el Cártel de Sinaloa conserva una presencia menor en municipios como Cárdenas o Tenosique.",
+  "fuentes": [
+   {
+    "titulo": "La Razón: Sufre Tabasco crisis por choque entre La Barredora y el CJNG (14 abr 2026)",
+    "url": "https://www.razon.com.mx/estados/2026/04/14/sufre-tabasco-crisis-por-choque-entre-la-barredora-y-el-cjng-9-decapitados/"
+   },
+   {
+    "titulo": "Infobae: No solo La Barredora: estos son otros cárteles que operan en Tabasco (18 jul 2025)",
+    "url": "https://www.infobae.com/mexico/2025/07/18/no-solo-la-barredora-estos-son-otros-los-carteles-que-operan-en-tabasco/"
+   }
+  ]
+ },
+ {
+  "id": "chiapas-frontera",
+  "nombre": "Frontera de Chiapas con Guatemala: Frontera Comalapa y la Sierra",
+  "cifra": "cuotas del CJNG por cruzar mercancías desde 2020",
+  "encuadre": [
+   -92.704,
+   15.16,
+   -91.378,
+   16.211
+  ],
+  "texto": "Corredor clave de drogas, armas y migrantes desde Guatemala, disputado desde 2021 por el CJNG y el Cártel de Sinaloa, con miles de desplazados según InSight Crime. El Imparcial (marzo de 2026) describe cómo el CJNG cobra cuotas por cada cargamento que cruza por Frontera Comalapa; en diciembre de 2025 aparecieron narcomantas del Cártel de Sinaloa en Villaflores.",
+  "fuentes": [
+   {
+    "titulo": "El Imparcial: El CJNG impone cuotas en Frontera Comalapa y disputa rutas al Cártel de Sinaloa (15 mar 2026)",
+    "url": "https://www.elimparcial.com/mexico/2026/03/15/desde-el-2020-el-cjng-impone-cuotas-de-50-a-20-mil-pesos-mensuales-por-cruzar-cargamentos-de-mercancia-como-cafe-ropa-o-ganado-en-la-frontera-comalapa-desplaza-familias-y-disputa-rutas-clave-al-cartel-de-sinaloa-en-la-frontera-sur/"
+   },
+   {
+    "titulo": "InSight Crime: La guerra entre el CJNG y el Cártel de Sinaloa por las rutas desde Guatemala desangra Chiapas",
+    "url": "https://insightcrime.org/es/noticias/guerra-cjng-cartel-sinaloa-rutas-trafico-guatemala-desangra-chiapas/"
+   }
+  ]
+ },
+ {
+  "id": "quintana-roo",
+  "nombre": "Cancún y la Riviera Maya",
+  "cifra": "narcomenudeo y extorsión en la zona turística",
+  "encuadre": [
+   -87.999,
+   19.773,
+   -86.706,
+   21.609
+  ],
+  "texto": "Según la Sedena, en Quintana Roo operan el CJNG, células del Cártel de Sinaloa y un remanente del Cártel del Golfo, y el CJNG irrumpió en Cancún a partir de 2017. En la Riviera Maya, la Fiscalía estatal señala en 2026 una disputa entre el CJNG, el Cártel de Sinaloa y el Cártel de Caborca por el narcomenudeo turístico. El dominio del CJNG es el más citado, pero no está consolidado.",
+  "fuentes": [
+   {
+    "titulo": "Diario de Yucatán: Caen criminales en Yucatán, Quintana Roo y Campeche en 2026 (30 nov 2026)",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/30/caen-criminales-yucatan-quintana-roo-campeche-2026-quienes-son-como-operaban.html"
+   },
+   {
+    "titulo": "N+: Mapa de cárteles en México 2026, estado por estado (jul 2026)",
+    "url": "https://www.nmas.com.mx/seguridad/mapa-carteles-mexico-2026-que-grupos-crimen-organizado-hay-donde-vivo-estado-por-estado/"
+   }
+  ]
+ }
+]

@@ -17,7 +17,7 @@ cd ../paises && python3 construir.py          # public/data/paises.json, con las
 cd ../.. && npm test
 ```
 
-Tipos de región: `ocupada`, `ocupa`, `de-facto`, `grupos-armados` (estos cuatro se restan del territorio del Gobierno), `disputada`, `independentista`, `autonoma` y `crimen-organizado` (zonas dominadas por cárteles o mafias donde el Estado sigue presente; no se resta). La sintaxis de `geometria` está al principio de `../zonas/paises.py` (admite límites de geoBoundaries, zonas de conflicto, Natural Earth, polígonos de OpenStreetMap y círculos). En los países de más de 3 millones de km² se simplifica más el trazado y se quitan los islotes y huecos de menos de 300 km².
+Tipos de región: `ocupada`, `ocupa`, `de-facto`, `grupos-armados` y `controlada` (territorio en disputa que el país controla y administra, como el Sáhara Occidental para Marruecos; estos cinco se restan del territorio del Gobierno), `disputada`, `independentista`, `autonoma` y `crimen-organizado` (zonas dominadas por cárteles o mafias donde el Estado sigue presente; no se resta). La sintaxis de `geometria` está al principio de `../zonas/paises.py` (admite límites de geoBoundaries, zonas de conflicto, Natural Earth, polígonos de OpenStreetMap y círculos). En los países de más de 3 millones de km² se simplifica más el trazado y se quitan los islotes y huecos de menos de 300 km².
 
 Los gobiernos cambian: tras unas elecciones o una remodelación, edite `gobiernos-*.json` (y la fecha `actualizado`) y vuelva a ejecutar `construir.py`.
 

@@ -108,7 +108,7 @@ export interface CambioFrente {
   encuadre?: [number, number, number, number];
 }
 
-export type TipoRegion = "de-facto" | "ocupada" | "ocupa" | "disputada" | "independentista" | "autonoma" | "grupos-armados" | "crimen-organizado";
+export type TipoRegion = "de-facto" | "ocupada" | "ocupa" | "controlada" | "disputada" | "independentista" | "autonoma" | "grupos-armados" | "crimen-organizado";
 
 export interface Region {
   id: string;

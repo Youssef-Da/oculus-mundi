@@ -1,0 +1,278 @@
+[
+ {
+  "iso": "ao",
+  "regiones": [
+   {
+    "id": "cabinda",
+    "nombre": "Cabinda",
+    "tipo": "independentista",
+    "controla": "Gobierno de Angola",
+    "reclama": "Frente para la Liberación del Enclave de Cabinda (FLEC-FAC), que proclama la independencia",
+    "desde": "1975",
+    "resumen": "Enclave separado del resto de Angola por una franja de la RD del Congo, de donde sale buena parte del petróleo angoleño. El FLEC, nacido en 1963, rechazó la integración en Angola en 1975 y mantiene desde entonces una guerrilla de baja intensidad en los bosques del Mayombe; el memorando de paz de 2006 solo lo firmó una facción. El ejército angoleño controla el territorio y el FLEC-FAC reivindica emboscadas esporádicas que Luanda casi nunca confirma; las protestas pacíficas independentistas suelen acabar en detenciones.",
+    "geometria": "ADM1: Cabinda",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Conflicto de Cabinda",
+      "url": "https://es.wikipedia.org/wiki/Conflicto_de_Cabinda"
+     },
+     {
+      "titulo": "Wikipedia: Frente para la Liberación del Enclave de Cabinda",
+      "url": "https://es.wikipedia.org/wiki/Frente_para_la_Liberaci%C3%B3n_del_Enclave_de_Cabinda"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "zm",
+  "regiones": []
+ },
+ {
+  "iso": "mw",
+  "regiones": []
+ },
+ {
+  "iso": "mz",
+  "regiones": [
+   {
+    "id": "cabo-delgado",
+    "nombre": "Insurgencia yihadista en Cabo Delgado",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico-Provincia de Mozambique (ISM, conocido localmente como al Shabab), sin control estable del territorio",
+    "reclama": "Mozambique",
+    "desde": "2017",
+    "resumen": "La insurgencia comenzó en octubre de 2017 con el ataque a Mocímboa da Praia y ha causado más de 6.000 muertos y cerca de un millón de desplazados. Las tropas de Ruanda, desplegadas desde 2021 para proteger el proyecto gasístico de TotalEnergies en Palma, recuperaron las ciudades, pero el grupo, con unos 300 combatientes según las estimaciones, se mueve por el campo y los bosques del centro y el norte de la provincia. En 2026 la violencia volvió a crecer: en agosto afectó por primera vez a los 17 distritos de Cabo Delgado, el grupo multiplicó los artefactos explosivos en Macomia y Mocímboa da Praia y, según ACLED, en agosto y septiembre atacó a civiles en Mocímboa, Muidumbe y Macomia y volvió a amenazar Nangade. La zona dibujada son los distritos donde actúa de forma habitual.",
+    "geometria": "ADM2: Macomia; ADM2: Muidumbe; ADM2: Mocimboa Da Praia; ADM2: Meluco; ADM2: Quissanga; ADM2: Nangade; ADM2: Ancuabe",
+    "fuentes": [
+     {
+      "titulo": "ACLED: Mozambique Conflict Monitor, actualización de octubre de 2026",
+      "url": "https://acleddata.com/update/mozambique-conflict-monitor-update-october-2026"
+     },
+     {
+      "titulo": "Al Jazeera: Why northern Mozambique's surging violence is worsening displacement crisis (26/08/2026)",
+      "url": "https://www.aljazeera.com/news/2026/8/26/why-northern-mozambiques-surging-violence-is-worsening-displacement-crisis"
+     },
+     {
+      "titulo": "ACLED: Mozambique Conflict Monitor, actualización del 17 de junio de 2026",
+      "url": "https://acleddata.com/update/mozambique-conflict-monitor-update-17-june-2026"
+     },
+     {
+      "titulo": "Wikipedia: Insurgencia en Cabo Delgado",
+      "url": "https://es.wikipedia.org/wiki/Insurgencia_en_Cabo_Delgado"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "zw",
+  "regiones": []
+ },
+ {
+  "iso": "bw",
+  "regiones": []
+ },
+ {
+  "iso": "na",
+  "regiones": [
+   {
+    "id": "caprivi",
+    "nombre": "Franja de Caprivi (región de Zambeze)",
+    "tipo": "independentista",
+    "controla": "Gobierno de Namibia",
+    "reclama": "Movimiento independentista lozi (Partido Democrático Unido, ilegalizado en 2006)",
+    "desde": "1999",
+    "resumen": "En agosto de 1999 el Ejército de Liberación de Caprivi atacó Katima Mulilo para proclamar la secesión de la franja, poblada sobre todo por lozis; el ataque fracasó y llevó a un macrojuicio por alta traición que se alargó hasta la década de 2010. Namibia ilegalizó en 2006 el Partido Democrático Unido, que defiende la independencia, y en 2013 rebautizó la región como Zambeze. El movimiento está latente y no hay violencia armada; sus dirigentes en el exilio mantienen la reclamación.",
+    "geometria": "ADM1: Caprivi",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Conflicto de Caprivi",
+      "url": "https://es.wikipedia.org/wiki/Conflicto_de_Caprivi"
+     },
+     {
+      "titulo": "Wikipedia: Caprivi conflict",
+      "url": "https://en.wikipedia.org/wiki/Caprivi_conflict"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "za",
+  "regiones": [
+   {
+    "id": "cape-flats",
+    "nombre": "Cape Flats (Ciudad del Cabo)",
+    "tipo": "crimen-organizado",
+    "controla": "Bandas del Cabo (Americans, Hard Livings, Terrible Josters, Mongrels, 28s y otras), ligadas al narcotráfico y a las extorsiones",
+    "reclama": "Sudáfrica",
+    "desde": "1990",
+    "resumen": "Las barriadas de la llanura del Cabo (Mitchells Plain, Manenberg, Hanover Park, Philippi, Bishop Lavis, Elsies River, Delft, Lavender Hill) concentran la mayor parte de los asesinatos por bandas de Sudáfrica: según el monitor de la GI-TOC, la provincia del Cabo Occidental reúne el 86 % de los homicidios atribuidos a bandas del país. Las guerras por el mercado del tik (metanfetamina) y las extorsiones dejan semanas de más de 40 muertos. El Gobierno desplegó el ejército en la operación Prosper desde abril de 2026, con resultados desiguales; a mediados de diciembre de 2026 una nueva guerra de bandas había matado al menos a 32 personas, entre ellas víctimas de balas perdidas en Manenberg y Mitchells Plain.",
+    "geometria": "punto: -34.02,18.58,8; punto: -33.95,18.60,5; punto: -34.07,18.49,3; dentro",
+    "fuentes": [
+     {
+      "titulo": "Daily Maverick: Fear replaces festive cheer on the Cape Flats as gang turf wars escalate (13/12/2026)",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-13-fear-replaces-festive-cheer-on-the-cape-flats-as-gang-turf-wars-escalate/"
+     },
+     {
+      "titulo": "GI-TOC: Western Cape Gang Monitor n.º 11 (12/2026)",
+      "url": "https://globalinitiative.net/wp-content/uploads/2026/12/WC-Gang-monitor-No-11-GI-TOC-December-2026.pdf"
+     },
+     {
+      "titulo": "Daily Maverick: SAPS, SANDF scope gang hotspots as Cape Flats records 23 murders in 11 days (19/03/2026)",
+      "url": "https://www.dailymaverick.co.za/article/2026-03-19-saps-sandf-scope-gang-hotspots-as-cape-flats-records-23-murders-in-11-days/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ls",
+  "regiones": []
+ },
+ {
+  "iso": "sz",
+  "regiones": []
+ },
+ {
+  "iso": "mg",
+  "regiones": [
+   {
+    "id": "islas-dispersas",
+    "nombre": "Islas Dispersas del canal de Mozambique (Gloriosas, Juan de Nova, Europa y Bassas da India)",
+    "tipo": "disputada",
+    "controla": "Francia (Tierras Australes y Antárticas Francesas)",
+    "reclama": "Madagascar",
+    "desde": "1960",
+    "resumen": "Francia separó estos islotes deshabitados de Madagascar poco antes de su independencia en 1960 y conserva en ellos pequeñas guarniciones; su valor está en la enorme zona económica exclusiva del canal de Mozambique, con posibles yacimientos de hidrocarburos. La Asamblea General de la ONU pidió en 1979 que se devolvieran a Madagascar. Una comisión mixta franco-malgache creada en 2019 no ha llegado a un acuerdo; el Gobierno militar de transición mantiene la reclamación.",
+    "geometria": "NE: Glorioso Is.; NE: Juan De Nova I.; NE: Europa Island; NE: Bassas da India",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Islas Dispersas del Océano Índico",
+      "url": "https://es.wikipedia.org/wiki/Islas_Dispersas_del_Oc%C3%A9ano_%C3%8Dndico"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "km",
+  "regiones": [
+   {
+    "id": "mayotte",
+    "nombre": "Mayotte",
+    "tipo": "disputada",
+    "controla": "Francia (departamento de ultramar desde 2011)",
+    "reclama": "Comoras",
+    "desde": "1975",
+    "resumen": "En los referendos de 1974 y 1976 Mayotte votó seguir siendo francesa mientras las otras tres islas se independizaban como Comoras, que la reclama como parte de su territorio. La Asamblea General de la ONU ha condenado varias veces la presencia francesa (resolución 31/4 de 1976) y la Unión Africana apoya a Moroni. La inmigración irregular desde Anjouan y las operaciones francesas de expulsión (Wuambushu en 2023) son la principal fuente de tensión entre los dos Gobiernos.",
+    "geometria": "NE: Mayotte",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Mayotte",
+      "url": "https://es.wikipedia.org/wiki/Mayotte"
+     }
+    ]
+   },
+   {
+    "id": "anjouan",
+    "nombre": "Anjouan (Nzwani)",
+    "tipo": "autonoma",
+    "controla": "Gobierno autónomo de Anjouan, bajo la Unión de las Comoras",
+    "desde": "2001",
+    "resumen": "Isla con gobernador electo dentro de la Unión de las Comoras. Se proclamó independiente en 1997 y el coronel Mohamed Bacar la gobernó al margen de Moroni hasta que una intervención de la Unión Africana y Comoras lo expulsó en marzo de 2008. La reforma constitucional de 2018, que eliminó la presidencia rotatoria entre islas, recortó su autonomía y causó disturbios en Mutsamudu.",
+    "geometria": "ADM1: Anjouan",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Anjouan",
+      "url": "https://es.wikipedia.org/wiki/Anjouan"
+     },
+     {
+      "titulo": "Wikipedia: Invasión de Anjouan de 2008",
+      "url": "https://en.wikipedia.org/wiki/2008_invasion_of_Anjouan"
+     }
+    ]
+   },
+   {
+    "id": "moheli",
+    "nombre": "Mohéli (Mwali)",
+    "tipo": "autonoma",
+    "controla": "Gobierno autónomo de Mohéli, bajo la Unión de las Comoras",
+    "desde": "2001",
+    "resumen": "La isla menor de las Comoras tiene gobernador electo propio. Se sumó a la secesión de Anjouan en 1997 y volvió con el acuerdo de Fomboni de 2001, que creó la Unión de las Comoras con islas autónomas. En 2018 se opuso al fin de la presidencia rotatoria, que en 2021 le habría tocado a un mohelí.",
+    "geometria": "ADM1: Moheli",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Mohéli",
+      "url": "https://es.wikipedia.org/wiki/Moh%C3%A9li"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "mu",
+  "regiones": [
+   {
+    "id": "chagos-mauricio",
+    "nombre": "Archipiélago de Chagos",
+    "tipo": "disputada",
+    "controla": "Reino Unido (Territorio Británico del Océano Índico), con la base militar EE. UU.-británica de Diego García",
+    "reclama": "Mauricio",
+    "desde": "1965",
+    "resumen": "El Reino Unido separó Chagos de Mauricio en 1965 y expulsó a sus habitantes para construir la base de Diego García. La Corte Internacional de Justicia (2019) y la Asamblea General de la ONU dieron la razón a Mauricio. El tratado firmado el 22 de mayo de 2025 reconoce la soberanía mauriciana a cambio de arrendar Diego García 99 años, pero no ha entrado en vigor: la ley británica de aplicación decayó en abril de 2026 y Londres dice que no logra el visto bueno de Washington y busca «rehacer» el acuerdo, que en noviembre de 2026 seguía bloqueado.",
+    "geometria": "NE: Br. Indian Ocean Ter.; NE: Diego Garcia NSF",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: UK-Mauritius Chagos sovereignty deal stalls amid fears of further delays (02/10/2026)",
+      "url": "https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays"
+     },
+     {
+      "titulo": "Wikipedia: Chagos Archipelago sovereignty dispute",
+      "url": "https://en.wikipedia.org/wiki/Chagos_Archipelago_sovereignty_dispute"
+     },
+     {
+      "titulo": "Gobierno británico: Acuerdo entre el Reino Unido y Mauricio sobre Chagos y Diego García (05/2025)",
+      "url": "https://assets.publishing.service.gov.uk/media/682f25afc054883884bff42a/CS_Mauritius_1.2025_Agreement_Chagos_Diego_Garcia.pdf"
+     }
+    ]
+   },
+   {
+    "id": "tromelin",
+    "nombre": "Isla Tromelin",
+    "tipo": "disputada",
+    "controla": "Francia (Islas Dispersas, Tierras Australes y Antárticas Francesas)",
+    "reclama": "Mauricio",
+    "desde": "1976",
+    "resumen": "Islote de 1 km² con una estación meteorológica francesa, célebre por los esclavos malgaches abandonados allí en 1761. Mauricio lo reclama como parte de su territorio desde 1976; un acuerdo de cogestión firmado en 2010 nunca fue ratificado por el Parlamento francés.",
+    "geometria": "NE: Tromelin I.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Isla Tromelin",
+      "url": "https://es.wikipedia.org/wiki/Isla_Tromelin"
+     }
+    ]
+   },
+   {
+    "id": "rodrigues",
+    "nombre": "Rodrigues",
+    "tipo": "autonoma",
+    "controla": "Asamblea Regional de Rodrigues, bajo Mauricio",
+    "desde": "2002",
+    "resumen": "Isla a 560 km al este de Mauricio con unos 45.000 habitantes, mayoritariamente criollos. Desde 2002 tiene una Asamblea Regional y un consejo ejecutivo propios, con competencias en agricultura, pesca, turismo, vivienda y servicios locales.",
+    "geometria": "ADM1: Rodrigues",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Rodrigues",
+      "url": "https://es.wikipedia.org/wiki/Rodrigues"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "sc",
+  "regiones": []
+ }
+]

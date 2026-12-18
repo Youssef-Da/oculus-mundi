@@ -1,0 +1,100 @@
+[
+ {
+  "id": "bahnhofsviertel",
+  "nombre": "Bahnhofsviertel (Kaisertor y Kaiserstraße)",
+  "cifra": "31 edificios registrados; >2 kg de cocaína y >1 kg de crack (nov. 2026)",
+  "encuadre": [
+   8.657,
+   50.098,
+   8.679,
+   50.117
+  ],
+  "texto": "Principal mercado de droga al aire libre de Alemania. El 20 de noviembre de 2026 más de 350 agentes registraron 31 edificios (hoteles, restaurantes, salas de juego y viviendas): según los investigadores, grupos criminales manejaban bares y comercios del barrio mediante testaferros para vender droga y blanquear los beneficios. En el aseo de una tienda había una «cocina de crack». La zona del Kaisertor concentra más de la mitad de las quejas vecinales, según la policía.",
+  "fuentes": [
+   {
+    "titulo": "hessenschau: Gran redada en el Bahnhofsviertel, cae una «cocina de crack» (20 nov 2026)",
+    "url": "https://www.hessenschau.de/panorama/frankfurt-grossrazzia-im-bahnhofsviertel---crackkueche-fliegt-auf-v1,razzia-bahnhofsviertel-106.html"
+   },
+   {
+    "titulo": "hessenschau: Task force en el Bahnhofsviertel, 240 investigaciones por drogas y robos",
+    "url": "https://www.hessenschau.de/panorama/task-force-kaisertor-ueber-240-ermittlungsverfahren-im-frankfurter-bahnhofsviertel-v1%2Cpolizei-bahnhofsviertel-frankfurt-bilanz-100.html"
+   }
+  ]
+ },
+ {
+  "id": "sachsenhausen-sudbahnhof",
+  "nombre": "Sachsenhausen: Mörfelder Landstraße (Südbahnhof)",
+  "cifra": "explosión contra un quiosco (13 sept. 2026)",
+  "encuadre": [
+   8.674,
+   50.091,
+   8.694,
+   50.106
+  ],
+  "texto": "La madrugada del 13 de septiembre de 2026 una explosión arrancó la puerta de un quiosco de la Mörfelder Landstraße, junto a la estación del Sur; la policía detuvo a un sospechoso en las inmediaciones. Forma parte de la serie de ataques que la policía atribuye al crimen organizado y a la «violencia por encargo» con jóvenes reclutados, a menudo menores y a veces venidos del extranjero.",
+  "fuentes": [
+   {
+    "titulo": "hessenschau: Nuevas explosiones en Fráncfort y Offenbach, la policía confirma una detención (13 sep 2026)",
+    "url": "https://www.hessenschau.de/panorama/wieder-explosionen-in-frankfurt-und-offenbach--polizei-bestaetigt-festnahme-v1,explosion-bar-kiosk-100.html"
+   },
+   {
+    "titulo": "hessenschau: Explosiones en Fráncfort y Offenbach, la violencia del narcotráfico alcanza otra dimensión (18 sep 2026)",
+    "url": "https://www.hessenschau.de/panorama/explosionen-in-frankfurt-und-offenbach-gewalt-im-drogenhandel-erreicht-neue-dimension-v1,kriminologin-drogenhandel-explosionen-100.html"
+   }
+  ]
+ },
+ {
+  "id": "nordend-berger-strasse",
+  "nombre": "Nordend: Berger Straße",
+  "cifra": "explosión (17 sept. 2026)",
+  "encuadre": [
+   8.686,
+   50.114,
+   8.709,
+   50.131
+  ],
+  "texto": "El 17 de septiembre de 2026 hubo detonaciones en la Berger Straße y en la Zeil, el cuarto y quinto ataque en pocos días. La fiscalía ve «indicios de peso» de un vínculo con la «violencia por encargo» y el crimen organizado; la criminóloga Britta Bannenberg sospecha del narcotráfico, y el ministro del Interior de Hesse, Roman Poseck, dice que las pistas llevan una y otra vez a los Países Bajos. Fueron detenidos dos adolescentes de 15 y 17 años.",
+  "fuentes": [
+   {
+    "titulo": "hessenschau: Explosiones en Fráncfort y Offenbach, la violencia del narcotráfico alcanza otra dimensión (18 sep 2026)",
+    "url": "https://www.hessenschau.de/panorama/explosionen-in-frankfurt-und-offenbach-gewalt-im-drogenhandel-erreicht-neue-dimension-v1,kriminologin-drogenhandel-explosionen-100.html"
+   }
+  ]
+ },
+ {
+  "id": "zeil",
+  "nombre": "Centro: la Zeil",
+  "cifra": "explosión (17 sept. 2026)",
+  "encuadre": [
+   8.675,
+   50.107,
+   8.694,
+   50.122
+  ],
+  "texto": "Calle comercial del centro, escenario de una de las dos detonaciones del 17 de septiembre de 2026. Sin heridos, pero con daños materiales importantes; la fiscalía la incluye en la serie investigada como violencia por encargo ligada al crimen organizado.",
+  "fuentes": [
+   {
+    "titulo": "hessenschau: Explosiones en Fráncfort y Offenbach, la violencia del narcotráfico alcanza otra dimensión (18 sep 2026)",
+    "url": "https://www.hessenschau.de/panorama/explosionen-in-frankfurt-und-offenbach-gewalt-im-drogenhandel-erreicht-neue-dimension-v1,kriminologin-drogenhandel-explosionen-100.html"
+   }
+  ]
+ },
+ {
+  "id": "offenbach-frankfurter-strasse",
+  "nombre": "Offenbach: Frankfurter Straße",
+  "cifra": "explosión contra un bar (13 sept. 2026)",
+  "encuadre": [
+   8.747,
+   50.097,
+   8.767,
+   50.112
+  ],
+  "texto": "Hacia las 4:45 del 13 de septiembre de 2026 una explosión reventó los cristales de un bar de la Frankfurter Straße, en el centro de Offenbach, y de un café de enfrente; la policía cree que el objetivo era el bar. Pocas horas después estalló el artefacto del quiosco de Sachsenhausen.",
+  "fuentes": [
+   {
+    "titulo": "hessenschau: Nuevas explosiones en Fráncfort y Offenbach, la policía confirma una detención (13 sep 2026)",
+    "url": "https://www.hessenschau.de/panorama/wieder-explosionen-in-frankfurt-und-offenbach--polizei-bestaetigt-festnahme-v1,explosion-bar-kiosk-100.html"
+   }
+  ]
+ }
+]

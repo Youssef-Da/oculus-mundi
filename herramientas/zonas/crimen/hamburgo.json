@@ -1,0 +1,113 @@
+{
+ "id": "hamburgo",
+ "nombre": "Narcotráfico en Hamburgo",
+ "nuevo": true,
+ "paises": [
+  "Alemania"
+ ],
+ "centro": [
+  9.95,
+  53.55
+ ],
+ "encuadre": [
+  9.78,
+  53.46,
+  10.2,
+  53.64
+ ],
+ "region": "europa",
+ "intensidad": "baja",
+ "terminos": "(Hamburg OR Hamburgo OR \"St. Pauli\" OR Waltershof OR Tonndorf OR Billstedt OR Wilhelmsburg) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR disparos OR banda OR narcotráfico OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR armas OR extorsión OR contrabando OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR Schüsse OR Kokain OR Drogenhandel OR Rauschgift OR Bande OR Mordkommission OR Handgranate)",
+ "resumen": "Hamburgo, el mayor puerto de Alemania, es una de las principales puertas de entrada de la cocaína en Europa junto a Amberes y Róterdam, con las que firmó una alianza contra el narcotráfico. En 2026 la aduana interceptó en el puerto más de 1,2 toneladas de cannabis tailandés en dos contenedores de una banda desarticulada en Polonia, y en septiembre dos hombres murieron a tiros en un recinto industrial de St. Pauli donde en junio ya se había lanzado una granada; investiga la unidad de crimen organizado de la policía (LKA OK). El sindicato de policía judicial BDK habla desde 2023 de una «guerra de la droga» en la ciudad.",
+ "facciones": [
+  {
+   "id": "puerto",
+   "nombre": "Redes de narcotráfico del puerto (cocaína y cannabis)",
+   "color": "#2a9d8f"
+  },
+  {
+   "id": "ok-sin-autoria",
+   "nombre": "Crimen organizado sin autoría aclarada (investiga el LKA OK)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "mercado-droga",
+   "nombre": "Bandas del mercado de la droga",
+   "color": "#8e44ad"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "puerto-waltershof",
+   "nombre": "Puerto: terminales de contenedores de Waltershof",
+   "faccion": "puerto",
+   "estado": "disputada",
+   "geometria": "osm: Waltershof, Hamburg",
+   "cifra": "1,2 t de cannabis en dos contenedores (mayo de 2026)",
+   "texto": "Las terminales de contenedores del puerto de Hamburgo son la vía de entrada de grandes alijos de cocaína sudamericana y de otras drogas. En mayo de 2026 los investigadores interceptaron unos 400 kg y después unos 800 kg de cannabis llegados por mar desde Tailandia entre materiales de construcción; siguieron los contenedores hasta Szczecin y Poznan y detuvieron a ocho sospechosos en Polonia. Hamburgo, Róterdam y Amberes firmaron una alianza para cerrar sus puertos a los narcotraficantes.",
+   "fuentes": [
+    {
+     "titulo": "Volksstimme (dpa): Golpe a una banda, droga por valor de 12 millones de euros descubierta en el puerto (2 jul 2026)",
+     "url": "https://www.volksstimme.de/panorama/drogen-im-wert-von-zwolf-millionen-euro-im-hafen-entdeckt-4278474"
+    },
+    {
+     "titulo": "Ayuntamiento de Hamburgo: Alianza de Hamburgo, Róterdam y Amberes contra el narcotráfico internacional",
+     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/allianz-von-hamburg-rotterdam-und-antwerpen-gegen-die-internationale-drogenkriminalitaet-3996"
+    }
+   ]
+  },
+  {
+   "id": "st-pauli-lagerstrasse",
+   "nombre": "St. Pauli: Lagerstraße (junto a los recintos feriales)",
+   "faccion": "ok-sin-autoria",
+   "estado": "disputada",
+   "geometria": "punto: 53.5640,9.9725,0.4",
+   "cifra": "2 muertos y 1 herido grave (1 sept. 2026)",
+   "texto": "La noche del 1 de septiembre de 2026 dos hombres murieron a tiros y un tercero resultó gravemente herido en un recinto industrial de la Lagerstraße, cerca de los pabellones feriales y de la estación de Sternschanze. Investigan la brigada de homicidios y la unidad de crimen organizado (LKA OK); la policía cree que autor y víctimas se conocían. A finales de junio desconocidos habían lanzado una granada de mano contra otro solar de la misma calle; la policía estudia si hay relación.",
+   "fuentes": [
+    {
+     "titulo": "Volksstimme (dpa): Disparos en un recinto industrial, dos muertos y un herido grave (2 sep 2026)",
+     "url": "https://www.volksstimme.de/panorama/schusse-auf-gewerbehof-zwei-tote-und-ein-schwerverletzter-4312105"
+    }
+   ]
+  },
+  {
+   "id": "tonndorf",
+   "nombre": "Tonndorf (Wandsbek)",
+   "faccion": "mercado-droga",
+   "estado": "disputada",
+   "geometria": "osm: Tonndorf, Hamburg",
+   "cifra": "1 herido grave a tiros (11 ene. 2023)",
+   "texto": "El 11 de enero de 2023 varios disparos en plena calle de Tonndorf dejaron herido de gravedad al ocupante de un coche. Según el sindicato de policía judicial BDK, la pista llevaba al medio del narcotráfico organizado, como en el asesinato de un joven en una cachimbería el verano anterior; su presidente en Hamburgo habló de «una guerra de la droga que la policía no controla».",
+   "fuentes": [
+    {
+     "titulo": "BDK (Asociación de Policía Judicial alemana): «Hay una guerra de la droga que la policía no controla» (12 ene 2023)",
+     "url": "https://bdk.de/der-bdk/was-wir-tun/aktuelles/es-herrscht-ein-drogenkrieg-ueber-den-die-polizei-keine-kontrolle-hat"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Hamburgo no tiene barrios bajo control de un grupo: las zonas marcan el puerto por donde entran los alijos y los lugares de tiroteos que la policía o la prensa vinculan al crimen organizado o al narcotráfico. El círculo marca un tramo de calle.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Volksstimme (dpa): Golpe a una banda, droga por valor de 12 millones de euros descubierta en el puerto (2 jul 2026)",
+   "url": "https://www.volksstimme.de/panorama/drogen-im-wert-von-zwolf-millionen-euro-im-hafen-entdeckt-4278474"
+  },
+  {
+   "titulo": "Volksstimme (dpa): Disparos en un recinto industrial, dos muertos y un herido grave (2 sep 2026)",
+   "url": "https://www.volksstimme.de/panorama/schusse-auf-gewerbehof-zwei-tote-und-ein-schwerverletzter-4312105"
+  },
+  {
+   "titulo": "Ayuntamiento de Hamburgo: Alianza de Hamburgo, Róterdam y Amberes contra el narcotráfico internacional",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/senatskanzlei/aktuelles/pressemeldungen/allianz-von-hamburg-rotterdam-und-antwerpen-gegen-die-internationale-drogenkriminalitaet-3996"
+  },
+  {
+   "titulo": "BDK (Asociación de Policía Judicial alemana): «Hay una guerra de la droga que la policía no controla» (12 ene 2023)",
+   "url": "https://bdk.de/der-bdk/was-wir-tun/aktuelles/es-herrscht-ein-drogenkrieg-ueber-den-die-polizei-keine-kontrolle-hat"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "kosovo",
+ "nombre": "Contrabando en el norte de Kosovo",
+ "nuevo": true,
+ "paises": [
+  "Kosovo"
+ ],
+ "centro": [
+  20.78,
+  43.0
+ ],
+ "encuadre": [
+  20.5,
+  42.82,
+  21.0,
+  43.2
+ ],
+ "region": "europa",
+ "intensidad": "baja",
+ "terminos": "(Kosovo OR \"North Mitrovica\" OR Mitrovica OR Mitrovicë OR Zvečan OR Zveçan OR \"Zubin Potok\" OR Leposavić OR Leposaviq OR Banjska OR Radoičić) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR disparos OR banda OR narcotráfico OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR explosión OR granada OR armas OR extorsión OR contrabando OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR krijumčarenje OR kontrabandë OR krim OR \"kriminalna grupa\" OR \"Srpska lista\")",
+ "resumen": "Los cuatro municipios de mayoría serbia del norte de Kosovo (Mitrovica Norte, Zvečan, Zubin Potok y Leposavić) funcionan como zona tampón para el contrabando de mercancías, medicamentos, tabaco, alcohol y drogas desde Serbia por caminos secundarios. Estados Unidos sancionó en 2021 al empresario Zvonko Veselinović y a Milan Radoičić, entonces vicepresidente de Lista Serbia, como cabecillas de una red que sobornaba a agentes para facilitar el contrabando; Radoičić reconoció haber organizado el ataque armado de Banjska de 2023. Entre mayo y septiembre de 2026 la policía kosovar hizo más de 20 operaciones en la zona y detuvo a diez personas.",
+ "facciones": [
+  {
+   "id": "radoicic",
+   "nombre": "Red de Milan Radoičić y Zvonko Veselinović (sancionada por EE. UU.)",
+   "color": "#c0392b"
+  },
+  {
+   "id": "contrabando",
+   "nombre": "Redes de contrabando por rutas alternativas",
+   "color": "#e09f3e"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "mitrovica-norte",
+   "nombre": "Mitrovica Norte",
+   "faccion": "radoicic",
+   "estado": "disputada",
+   "geometria": "osm: Mitrovica e Veriut",
+   "cifra": ">20 operaciones policiales (mayo-sept. 2026)",
+   "texto": "Principal foco del crimen organizado del norte según Global Initiative, que recoge cómo el político asesinado Oliver Ivanović describía a Radoičić como el poder informal de la ciudad; Radoičić fue procesado en 2019 por dirigir al grupo que mató a Ivanović en 2018. En octubre de 2021 una redada contra el contrabando acabó con diez policías heridos. En 2026 Mitrovica Norte vuelve a estar entre los municipios de las operaciones contra el contrabando.",
+   "fuentes": [
+    {
+     "titulo": "Global Initiative (GI-TOC): Política, etnicidad y crimen organizado en el norte de Kosovo (dic 2021)",
+     "url": "https://riskbulletins.globalinitiative.net/see-obs-011/01-politics-ethnicity-organized-crime-in-northern-kosovo.html"
+    },
+    {
+     "titulo": "Radio Slobodna Evropa: Diez detenidos en una operación contra el contrabando en el norte de Kosovo (22 oct 2026)",
+     "url": "https://www.slobodnaevropa.org/a/kosovo-hapsenje-krijumcarenje-/33881618.html"
+    }
+   ]
+  },
+  {
+   "id": "zvecan-banjska",
+   "nombre": "Zvečan y Banjska",
+   "faccion": "contrabando",
+   "estado": "disputada",
+   "geometria": "osm: Opština Zvečan",
+   "cifra": "22 vehículos y >200.000 € en mercancía (oct. 2026)",
+   "texto": "La carretera del paraje de Junak, junto al pueblo de Banjska, donde en septiembre de 2023 un grupo armado serbio mató a un policía kosovar, lleva años usándose para pasar mercancía entre Kosovo y Serbia. Tras el ataque, Kosovo cerró más de 20 caminos alternativos; la investigación de seis meses de la fiscalía de Mitrovica que culminó en octubre de 2026 incautó más de 22 vehículos y mercancía por más de 200.000 euros en los cuatro municipios del norte.",
+   "fuentes": [
+    {
+     "titulo": "Telegrafi: La carretera junto a Banjska, usada para el contrabando",
+     "url": "https://telegrafi.com/en/the-road-past-the-bathhouse-used-for-smuggling/"
+    },
+    {
+     "titulo": "Radio Slobodna Evropa: Diez detenidos en una operación contra el contrabando en el norte de Kosovo (22 oct 2026)",
+     "url": "https://www.slobodnaevropa.org/a/kosovo-hapsenje-krijumcarenje-/33881618.html"
+    }
+   ]
+  },
+  {
+   "id": "zubin-potok",
+   "nombre": "Zubin Potok",
+   "faccion": "contrabando",
+   "estado": "disputada",
+   "geometria": "osm: Opština Zubin Potok",
+   "cifra": "10 detenidos en el norte (oct. 2026)",
+   "texto": "Municipio fronterizo con Serbia por cuyos caminos secundarios entran alimentos, medicamentos sin precinto fiscal, bebidas y textiles de contrabando, según la fiscalía de Mitrovica, que volvió a localizar desde abril de 2026 los puntos y rutas ilegales.",
+   "fuentes": [
+    {
+     "titulo": "Radio Slobodna Evropa: Diez detenidos en una operación contra el contrabando en el norte de Kosovo (22 oct 2026)",
+     "url": "https://www.slobodnaevropa.org/a/kosovo-hapsenje-krijumcarenje-/33881618.html"
+    },
+    {
+     "titulo": "Global Initiative (GI-TOC): Política, etnicidad y crimen organizado en el norte de Kosovo (dic 2021)",
+     "url": "https://riskbulletins.globalinitiative.net/see-obs-011/01-politics-ethnicity-organized-crime-in-northern-kosovo.html"
+    }
+   ]
+  },
+  {
+   "id": "leposavic",
+   "nombre": "Leposavić",
+   "faccion": "contrabando",
+   "estado": "disputada",
+   "geometria": "punto: 43.1036,20.8027,3",
+   "cifra": "10 detenidos en el norte (oct. 2026)",
+   "texto": "El municipio más septentrional, en la frontera con Serbia, es uno de los cuatro focos del contrabando señalados por Global Initiative y por la fiscalía de Mitrovica en la operación de 2026. El círculo marca la ciudad de Leposavić.",
+   "fuentes": [
+    {
+     "titulo": "Radio Slobodna Evropa: Diez detenidos en una operación contra el contrabando en el norte de Kosovo (22 oct 2026)",
+     "url": "https://www.slobodnaevropa.org/a/kosovo-hapsenje-krijumcarenje-/33881618.html"
+    },
+    {
+     "titulo": "Global Initiative (GI-TOC): Política, etnicidad y crimen organizado en el norte de Kosovo (dic 2021)",
+     "url": "https://riskbulletins.globalinitiative.net/see-obs-011/01-politics-ethnicity-organized-crime-in-northern-kosovo.html"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Ningún grupo controla un municipio de forma armada: las zonas marcan los municipios por donde pasan las rutas de contrabando y donde la policía kosovar ha actuado en 2026. El círculo marca la ciudad de Leposavić (el municipio supera los 400 km²).",
+ "fuentes_zonas": [
+  {
+   "titulo": "Global Initiative (GI-TOC): Política, etnicidad y crimen organizado en el norte de Kosovo (dic 2021)",
+   "url": "https://riskbulletins.globalinitiative.net/see-obs-011/01-politics-ethnicity-organized-crime-in-northern-kosovo.html"
+  },
+  {
+   "titulo": "Radio Slobodna Evropa: Diez detenidos en una operación contra el contrabando en el norte de Kosovo (22 oct 2026)",
+   "url": "https://www.slobodnaevropa.org/a/kosovo-hapsenje-krijumcarenje-/33881618.html"
+  },
+  {
+   "titulo": "Telegrafi: La carretera junto a Banjska, usada para el contrabando",
+   "url": "https://telegrafi.com/en/the-road-past-the-bathhouse-used-for-smuggling/"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

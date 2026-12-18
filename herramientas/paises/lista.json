@@ -607,5 +607,260 @@
   "iso3": "URY",
   "nombre": "Uruguay",
   "recortar": false
+ },
+ {
+  "iso": "ao",
+  "iso3": "AGO",
+  "nombre": "Angola",
+  "recortar": false
+ },
+ {
+  "iso": "zm",
+  "iso3": "ZMB",
+  "nombre": "Zambia",
+  "recortar": false
+ },
+ {
+  "iso": "mw",
+  "iso3": "MWI",
+  "nombre": "Malaui",
+  "recortar": false
+ },
+ {
+  "iso": "mz",
+  "iso3": "MOZ",
+  "nombre": "Mozambique",
+  "recortar": false
+ },
+ {
+  "iso": "zw",
+  "iso3": "ZWE",
+  "nombre": "Zimbabue",
+  "recortar": false
+ },
+ {
+  "iso": "bw",
+  "iso3": "BWA",
+  "nombre": "Botsuana",
+  "recortar": false
+ },
+ {
+  "iso": "na",
+  "iso3": "NAM",
+  "nombre": "Namibia",
+  "recortar": false
+ },
+ {
+  "iso": "za",
+  "iso3": "ZAF",
+  "nombre": "Sudáfrica",
+  "recortar": false
+ },
+ {
+  "iso": "ls",
+  "iso3": "LSO",
+  "nombre": "Lesoto",
+  "recortar": false
+ },
+ {
+  "iso": "sz",
+  "iso3": "SWZ",
+  "nombre": "Esuatini",
+  "recortar": false
+ },
+ {
+  "iso": "mg",
+  "iso3": "MDG",
+  "nombre": "Madagascar",
+  "recortar": false
+ },
+ {
+  "iso": "km",
+  "iso3": "COM",
+  "nombre": "Comoras",
+  "recortar": false
+ },
+ {
+  "iso": "mu",
+  "iso3": "MUS",
+  "nombre": "Mauricio",
+  "recortar": false
+ },
+ {
+  "iso": "sc",
+  "iso3": "SYC",
+  "nombre": "Seychelles",
+  "recortar": false
+ },
+ {
+  "iso": "cf",
+  "iso3": "CAF",
+  "nombre": "República Centroafricana",
+  "recortar": false
+ },
+ {
+  "iso": "cg",
+  "iso3": "COG",
+  "nombre": "República del Congo",
+  "recortar": false
+ },
+ {
+  "iso": "ga",
+  "iso3": "GAB",
+  "nombre": "Gabón",
+  "recortar": false
+ },
+ {
+  "iso": "gq",
+  "iso3": "GNQ",
+  "nombre": "Guinea Ecuatorial",
+  "recortar": false
+ },
+ {
+  "iso": "st",
+  "iso3": "STP",
+  "nombre": "Santo Tomé y Príncipe",
+  "recortar": false
+ },
+ {
+  "iso": "ss",
+  "iso3": "SSD",
+  "nombre": "Sudán del Sur",
+  "ne": [
+   "SDS"
+  ],
+  "recortar": false
+ },
+ {
+  "iso": "et",
+  "iso3": "ETH",
+  "nombre": "Etiopía",
+  "recortar": false
+ },
+ {
+  "iso": "er",
+  "iso3": "ERI",
+  "nombre": "Eritrea",
+  "recortar": false
+ },
+ {
+  "iso": "dj",
+  "iso3": "DJI",
+  "nombre": "Yibuti",
+  "recortar": false
+ },
+ {
+  "iso": "ke",
+  "iso3": "KEN",
+  "nombre": "Kenia",
+  "recortar": false
+ },
+ {
+  "iso": "ug",
+  "iso3": "UGA",
+  "nombre": "Uganda",
+  "recortar": false
+ },
+ {
+  "iso": "rw",
+  "iso3": "RWA",
+  "nombre": "Ruanda",
+  "recortar": false
+ },
+ {
+  "iso": "bi",
+  "iso3": "BDI",
+  "nombre": "Burundi",
+  "recortar": false
+ },
+ {
+  "iso": "tz",
+  "iso3": "TZA",
+  "nombre": "Tanzania",
+  "recortar": false
+ },
+ {
+  "iso": "mr",
+  "iso3": "MRT",
+  "nombre": "Mauritania",
+  "recortar": false
+ },
+ {
+  "iso": "sn",
+  "iso3": "SEN",
+  "nombre": "Senegal",
+  "recortar": false
+ },
+ {
+  "iso": "gm",
+  "iso3": "GMB",
+  "nombre": "Gambia",
+  "recortar": false
+ },
+ {
+  "iso": "gw",
+  "iso3": "GNB",
+  "nombre": "Guinea-Bisáu",
+  "recortar": false
+ },
+ {
+  "iso": "gn",
+  "iso3": "GIN",
+  "nombre": "Guinea",
+  "recortar": false
+ },
+ {
+  "iso": "sl",
+  "iso3": "SLE",
+  "nombre": "Sierra Leona",
+  "recortar": false
+ },
+ {
+  "iso": "lr",
+  "iso3": "LBR",
+  "nombre": "Liberia",
+  "recortar": false
+ },
+ {
+  "iso": "ci",
+  "iso3": "CIV",
+  "nombre": "Costa de Marfil",
+  "recortar": false
+ },
+ {
+  "iso": "gh",
+  "iso3": "GHA",
+  "nombre": "Ghana",
+  "recortar": false
+ },
+ {
+  "iso": "tg",
+  "iso3": "TGO",
+  "nombre": "Togo",
+  "recortar": false
+ },
+ {
+  "iso": "bj",
+  "iso3": "BEN",
+  "nombre": "Benín",
+  "recortar": false
+ },
+ {
+  "iso": "cv",
+  "iso3": "CPV",
+  "nombre": "Cabo Verde",
+  "recortar": false
+ },
+ {
+  "iso": "td",
+  "iso3": "TCD",
+  "nombre": "Chad",
+  "recortar": false
+ },
+ {
+  "iso": "cm",
+  "iso3": "CMR",
+  "nombre": "Camerún",
+  "recortar": false
  }
 ]

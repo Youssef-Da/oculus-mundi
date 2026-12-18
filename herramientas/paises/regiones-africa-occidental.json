@@ -1,0 +1,245 @@
+[
+ {
+  "iso": "mr",
+  "regiones": []
+ },
+ {
+  "iso": "sn",
+  "regiones": [
+   {
+    "id": "casamance",
+    "nombre": "Casamance",
+    "tipo": "independentista",
+    "controla": "Gobierno de Senegal",
+    "reclama": "Movimiento de las Fuerzas Democráticas de Casamance (MFDC), que pide la independencia",
+    "desde": "1982",
+    "resumen": "Región del sur de Senegal, separada del resto del país por Gambia, donde el MFDC mantiene desde 1982 la rebelión armada más antigua de África occidental. El conflicto, de baja intensidad desde los años 2000, ha dejado miles de muertos y desplazados. Tras la ofensiva del Ejército de 2022 contra las bases de Salif Sadio en la frontera gambiana, varias facciones firmaron acuerdos de paz en 2022 y 2023 y entregaron armas. El Gobierno impulsa el retorno de desplazados y el desminado; quedan grupos armados residuales en los bosques fronterizos con Guinea-Bisáu.",
+    "geometria": "ADM1: Ziguinchor; ADM1: Sedhiou; ADM1: Kolda",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Casamance conflict",
+      "url": "https://en.wikipedia.org/wiki/Casamance_conflict"
+     },
+     {
+      "titulo": "Wikipedia: Movement of Democratic Forces of Casamance",
+      "url": "https://en.wikipedia.org/wiki/Movement_of_Democratic_Forces_of_Casamance"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "gm",
+  "regiones": []
+ },
+ {
+  "iso": "gw",
+  "regiones": []
+ },
+ {
+  "iso": "gn",
+  "regiones": []
+ },
+ {
+  "iso": "sl",
+  "regiones": [
+   {
+    "id": "yenga",
+    "nombre": "Yenga",
+    "tipo": "disputada",
+    "controla": "Sierra Leona (soberanía reconocida por Guinea en 2012), con presencia intermitente de militares guineanos",
+    "reclama": "Guinea (reclamaciones recurrentes de mandos militares guineanos)",
+    "desde": "1998",
+    "resumen": "Aldea fronteriza del distrito de Kailahun, a orillas del río Moa, que ocuparon tropas guineanas en 1998 durante la guerra civil de Sierra Leona para frenar al RUF y que no abandonaron después. En 2012 los presidentes de ambos países firmaron una declaración que reconoce Yenga como sierraleonesa, pero los incidentes con soldados guineanos se repiten, como los de 2024 y 2025, que obligaron a nuevas reuniones bilaterales y a la mediación de la Unión del Río Mano.",
+    "geometria": "punto: 8.50,-10.33,5",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Yenga",
+      "url": "https://en.wikipedia.org/wiki/Yenga"
+     },
+     {
+      "titulo": "Wikipedia: Guinea–Sierra Leone border",
+      "url": "https://en.wikipedia.org/wiki/Guinea%E2%80%93Sierra_Leone_border"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "lr",
+  "regiones": []
+ },
+ {
+  "iso": "ci",
+  "regiones": []
+ },
+ {
+  "iso": "gh",
+  "regiones": [
+   {
+    "id": "togolandia-occidental",
+    "nombre": "Togolandia Occidental (regiones de Volta y Oti)",
+    "tipo": "independentista",
+    "controla": "Gobierno de Ghana",
+    "reclama": "Homeland Study Group Foundation y su brazo armado, los Western Togoland Restoration Front",
+    "desde": "2017",
+    "resumen": "Antiguo territorio en fideicomiso británico que se unió a Ghana tras el plebiscito de 1956. Un movimiento secesionista sostiene que la unión no fue válida y proclamó en 2020 la «independencia» de Togolandia Occidental; ese año un grupo armado atacó comisarías y bloqueó carreteras en la región de Volta. La policía detuvo a decenas de militantes y el movimiento tiene hoy escaso apoyo y capacidad militar; el Estado controla plenamente la zona.",
+    "geometria": "ADM1: Volta Region; ADM1: Oti Region",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Western Togoland",
+      "url": "https://en.wikipedia.org/wiki/Western_Togoland"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "tg",
+  "regiones": [
+   {
+    "id": "jnim-savanes",
+    "nombre": "Norte de Savanes (Kpendjal)",
+    "tipo": "grupos-armados",
+    "controla": "Presencia y ataques del Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda); el Ejército togolés mantiene bases y estado de emergencia",
+    "reclama": "Gobierno de Togo",
+    "desde": "2022",
+    "resumen": "Desde 2021-2022 el JNIM, llegado desde el este de Burkina Faso, ataca puestos militares y aldeas de la prefectura de Kpendjal, en la frontera con Burkina y Benín. Lomé declaró el estado de emergencia en la región de Savanes en 2022 y lo ha prorrogado; el Gobierno reconoce decenas de soldados y civiles muertos, aunque los datos de ACLED apuntan a una cifra mayor. Miles de personas se han desplazado hacia el sur.",
+    "geometria": "ADM2: Kpendjal",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Containing Militancy in West Africa's Park W (2023)",
+      "url": "https://www.crisisgroup.org/africa/sahel/burkina-faso-niger-benin/310-containing-militancy-west-africas-park-w"
+     },
+     {
+      "titulo": "ACLED: Armed Conflict Location & Event Data",
+      "url": "https://acleddata.com/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "bj",
+  "regiones": [
+   {
+    "id": "jnim-parques-w-pendjari",
+    "nombre": "Parques W y Pendjari y frontera norte",
+    "tipo": "grupos-armados",
+    "controla": "Grupo de Apoyo al Islam y los Musulmanes (JNIM, Al Qaeda), con bases en los parques; Ejército beninés (operación Mirador)",
+    "reclama": "Gobierno de Benín",
+    "desde": "2021",
+    "resumen": "El JNIM usa como retaguardia los parques nacionales W y Pendjari, fronterizos con Burkina Faso y Níger. Desde 2021 ataca puestos del Ejército y de los guardas de African Parks; el 17 de abril de 2025 mató a 54 soldados en el «punto triple» del parque W, el ataque más mortífero sufrido por Benín. Cotonú desplegó unos 3000 militares en la operación Mirador. Las comunas de Karimama, Malanville, Banikoara, Tanguiéta y Matéri concentran la violencia.",
+    "geometria": "ADM2: Karimama; ADM2: Malanville; ADM2: Banikoara; ADM2: Tanguieta; ADM2: Materi",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Containing Militancy in West Africa's Park W (2023)",
+      "url": "https://www.crisisgroup.org/africa/sahel/burkina-faso-niger-benin/310-containing-militancy-west-africas-park-w"
+     },
+     {
+      "titulo": "Wikipedia: Jihadist insurgency in Benin",
+      "url": "https://en.wikipedia.org/wiki/Jihadist_insurgency_in_Benin"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "cv",
+  "regiones": []
+ },
+ {
+  "iso": "td",
+  "regiones": [
+   {
+    "id": "lago-chad",
+    "nombre": "Islas del lago Chad (Boko Haram e ISWAP)",
+    "tipo": "grupos-armados",
+    "controla": "Estado Islámico en África Occidental (ISWAP) y facción Shekau/Bakura de Boko Haram (JAS) en las islas; el Ejército chadiano controla la orilla",
+    "reclama": "Gobierno de Chad",
+    "desde": "2015",
+    "resumen": "Las islas y marismas del lago Chad, en los departamentos de Kaya y Fouli de la provincia de Lac, sirven de refugio a Boko Haram y al ISWAP. Tras el ataque contra la base de Barkaram en octubre de 2024, que mató a unos 40 soldados, Mahamat Déby lanzó la operación Haskanite. Los ataques contra militares, pescadores y desplazados continúan en 2025 y 2026.",
+    "geometria": "ADM2: Kaya; ADM2: Fouli",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Fighting Boko Haram in Chad: Beyond Military Measures",
+      "url": "https://www.crisisgroup.org/africa/central-africa/chad/246-fighting-boko-haram-chad-beyond-military-measures"
+     },
+     {
+      "titulo": "Wikipedia: Boko Haram insurgency",
+      "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
+     }
+    ]
+   },
+   {
+    "id": "tibesti",
+    "nombre": "Tibesti",
+    "tipo": "grupos-armados",
+    "controla": "Comités de autodefensa tubu (Miski), rebeldes del FACT y del CCMSR con bases en el sur de Libia y redes de buscadores de oro; el Ejército solo controla las guarniciones",
+    "reclama": "Gobierno de Chad",
+    "desde": "2018",
+    "resumen": "Macizo desértico en la frontera con Libia, poblado por tubus, donde la fiebre del oro de 2012 (Kouri Bougoudi, Miski) atrajo a miles de buscadores y a grupos armados. En 2018-2019 el comité de autodefensa de Miski se enfrentó al Ejército, que luego negoció. De Libia llegaron las ofensivas del FACT de 2021, en la que murió Idriss Déby, y siguen los choques con el CCMSR y por el oro. El control del Estado se limita a Bardaï, Zouar y algunos puestos.",
+    "geometria": "ADM2: Tibesti Ouest",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Tchad : sortir de la confrontation à Miski (2019)",
+      "url": "https://www.crisisgroup.org/fr/africa/central-africa/chad/274-tchad-sortir-de-la-confrontation-miski"
+     },
+     {
+      "titulo": "Wikipedia: Front for Change and Concord in Chad",
+      "url": "https://en.wikipedia.org/wiki/Front_for_Change_and_Concord_in_Chad"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "cm",
+  "regiones": [
+   {
+    "id": "ambazonia",
+    "nombre": "Regiones anglófonas (Noroeste y Suroeste, «Ambazonia»)",
+    "tipo": "independentista",
+    "controla": "Gobierno de Camerún en las ciudades; milicias separatistas («Amba Boys») en amplias zonas rurales",
+    "reclama": "Movimientos separatistas de la «República Federal de Ambazonia» (gobierno interino en el exilio y grupos armados como las Ambazonia Defence Forces)",
+    "desde": "2017",
+    "resumen": "Las protestas de abogados y profesores anglófonos de 2016 contra la marginación derivaron en 2017 en una guerra entre el Ejército y milicias que proclamaron la independencia de «Ambazonia». El conflicto ha causado más de 6000 muertos y cientos de miles de desplazados, con secuestros, «ciudades muertas» y escuelas cerradas. Los intentos de mediación de Suiza (2019) y Canadá (2023) fracasaron y a diciembre de 2026 los combates continúan.",
+    "geometria": "ADM1: North-West; ADM1: South-West",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Cameroon's Anglophone Crisis",
+      "url": "https://www.crisisgroup.org/africa/central-africa/cameroon"
+     },
+     {
+      "titulo": "Wikipedia: Anglophone Crisis",
+      "url": "https://en.wikipedia.org/wiki/Anglophone_Crisis"
+     },
+     {
+      "titulo": "ACLED: Armed Conflict Location & Event Data",
+      "url": "https://acleddata.com/"
+     }
+    ]
+   },
+   {
+    "id": "extremo-norte-boko-haram",
+    "nombre": "Extremo Norte (Boko Haram e ISWAP)",
+    "tipo": "grupos-armados",
+    "controla": "Facción JAS de Boko Haram (Bakura) e ISWAP, en los montes Mandara y la orilla del lago Chad; el Ejército y los comités de vigilancia controlan las ciudades",
+    "reclama": "Gobierno de Camerún",
+    "desde": "2014",
+    "resumen": "La insurgencia yihadista del noreste de Nigeria se extendió en 2014 a la región camerunesa del Extremo Norte. Los departamentos de Mayo-Sava (Kolofata, Mora), Mayo-Tsanaga y Logone-et-Chari sufren incursiones, secuestros y atentados suicidas; el ISWAP domina la orilla del lago y la JAS los montes Mandara. Camerún participa en la Fuerza Multinacional Mixta, debilitada por la salida de Níger.",
+    "geometria": "ADM2: Mayo-Sava; ADM2: Mayo-Tsanaga; ADM2: Logone-Et-Chari",
+    "fuentes": [
+     {
+      "titulo": "Crisis Group: Cameroon's Far North: A New Chapter in the Fight Against Boko Haram",
+      "url": "https://www.crisisgroup.org/africa/central-africa/cameroon/263-cameroons-far-north-new-chapter-fight-against-boko-haram"
+     },
+     {
+      "titulo": "Wikipedia: Boko Haram insurgency",
+      "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
+     }
+    ]
+   }
+  ]
+ }
+]

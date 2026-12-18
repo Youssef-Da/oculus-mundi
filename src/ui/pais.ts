@@ -6,6 +6,7 @@ export const TIPOS_REGION: { id: TipoRegion | "estado"; nombre: string; color: s
   { id: "estado", nombre: "Bajo control del Gobierno", color: "#d9dee4" },
   { id: "ocupada", nombre: "Ocupada por otro Estado", color: "#d0473c" },
   { id: "ocupa", nombre: "Territorio ajeno que ocupa", color: "#8c2a3c" },
+  { id: "controlada", nombre: "Territorio en disputa bajo su control", color: "#c4875a" },
   { id: "de-facto", nombre: "Independiente de facto", color: "#a66bd6" },
   { id: "grupos-armados", nombre: "En manos de grupos armados", color: "#e0812f" },
   { id: "crimen-organizado", nombre: "Dominada por el crimen organizado", color: "#d6609e" },
