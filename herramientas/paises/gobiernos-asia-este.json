@@ -1,0 +1,304 @@
+[
+ {
+  "iso": "cn",
+  "nombre": "China",
+  "sistema": "República popular de partido único (Partido Comunista de China)",
+  "resumen": "Xi Jinping concentra desde 2012 la jefatura del Partido, del Estado y del Ejército, y en 2023 empezó un tercer mandato sin límite tras la reforma constitucional de 2018. China reclama Taiwán, que no controla, y mantiene disputas territoriales con India (Aksai Chin y Arunachal Pradesh), Japón (islas Senkaku/Diaoyu) y varios vecinos en el mar de la China Meridional, donde ocupa las islas Paracelso. La ONU documentó en 2022 detenciones masivas de uigures en Xinjiang que «pueden constituir crímenes contra la humanidad»; Pekín lo niega.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República y secretario general del PCCh",
+    "nombre": "Xi Jinping",
+    "partido": "Partido Comunista de China (PCCh)",
+    "ideologia": "Socialismo con características chinas, nacionalismo",
+    "desde": "2013-03-14",
+    "wiki": "es:Xi Jinping",
+    "info": "Secretario general desde noviembre de 2012 y presidente de la Comisión Militar Central."
+   },
+   {
+    "cargo": "Primer ministro del Consejo de Estado (jefe de Gobierno)",
+    "nombre": "Li Qiang",
+    "partido": "Partido Comunista de China (PCCh)",
+    "ideologia": "Socialismo con características chinas",
+    "desde": "2023-03-11",
+    "wiki": "es:Li Qiang",
+    "info": "Número dos del Comité Permanente del Politburó."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Wang Yi",
+    "partido": "Partido Comunista de China (PCCh)",
+    "ideologia": "Socialismo con características chinas",
+    "desde": "2023-07-25",
+    "wiki": "es:Wang Yi",
+    "info": "Ya lo fue de 2013 a 2022; volvió tras la destitución de Qin Gang."
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Dong Jun",
+    "partido": "Partido Comunista de China (PCCh)",
+    "ideologia": "Militar",
+    "desde": "2023-12-29",
+    "wiki": "es:Dong Jun"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of China",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_China"
+   },
+   {
+    "titulo": "ACNUDH: evaluación de derechos humanos en Xinjiang (31/08/2022)",
+    "url": "https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region"
+   }
+  ]
+ },
+ {
+  "iso": "tw",
+  "nombre": "Taiwán",
+  "sistema": "República semipresidencialista (República de China); la República Popular China reclama la isla",
+  "resumen": "Taiwán se gobierna por separado de China continental desde 1949 y es una democracia multipartidista desde los años noventa, pero solo una docena de Estados la reconocen. Lai Ching-te (Partido Democrático Progresista) ganó las presidenciales de enero de 2024, aunque su partido perdió la mayoría en el Yuan Legislativo, dominado por el Kuomintang y el Partido Popular de Taiwán. Pekín, que considera la isla una provincia rebelde, multiplica las maniobras militares a su alrededor.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Lai Ching-te",
+    "partido": "Partido Democrático Progresista (PDP)",
+    "ideologia": "Centroizquierda, identidad taiwanesa",
+    "desde": "2024-05-20",
+    "wiki": "en:Lai Ching-te",
+    "info": "Vicepresidente de 2020 a 2024 y antes primer ministro."
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Hsiao Bi-khim",
+    "partido": "Partido Democrático Progresista (PDP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2024-05-20",
+    "wiki": "en:Hsiao Bi-khim"
+   },
+   {
+    "cargo": "Presidente del Yuan Ejecutivo (primer ministro)",
+    "nombre": "Cho Jung-tai",
+    "partido": "Partido Democrático Progresista (PDP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2024-05-20",
+    "wiki": "en:Cho Jung-tai"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Lin Chia-lung",
+    "partido": "Partido Democrático Progresista (PDP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2024-05-20",
+    "wiki": "en:Lin Chia-lung"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Wellington Koo",
+    "partido": "Partido Democrático Progresista (PDP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2024-05-20",
+    "wiki": "en:Wellington Koo"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Taiwan",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Taiwan"
+   },
+   {
+    "titulo": "Wikipedia: Political status of Taiwan",
+    "url": "https://en.wikipedia.org/wiki/Political_status_of_Taiwan"
+   }
+  ]
+ },
+ {
+  "iso": "jp",
+  "nombre": "Japón",
+  "sistema": "Monarquía parlamentaria",
+  "resumen": "Sanae Takaichi, del ala derecha del Partido Liberal Democrático, se convirtió en octubre de 2025 en la primera mujer al frente del Gobierno, en coalición con el Partido de la Innovación de Japón tras la salida de Komeito. En las elecciones anticipadas de febrero de 2026 su coalición logró una amplia mayoría y el Parlamento la reeligió. Su programa: más gasto militar, revisión de la Constitución pacifista y firmeza ante China, que respondió con presiones comerciales a sus declaraciones sobre Taiwán.",
+  "lideres": [
+   {
+    "cargo": "Emperador (jefe de Estado)",
+    "nombre": "Naruhito",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2019-05-01",
+    "wiki": "es:Naruhito"
+   },
+   {
+    "cargo": "Primera ministra",
+    "nombre": "Sanae Takaichi",
+    "partido": "Partido Liberal Democrático (PLD)",
+    "ideologia": "Conservadurismo, nacionalismo",
+    "desde": "2025-10-21",
+    "wiki": "es:Sanae Takaichi",
+    "info": "Reelegida por la Dieta tras su victoria en las elecciones de febrero de 2026."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Toshimitsu Motegi",
+    "partido": "Partido Liberal Democrático (PLD)",
+    "ideologia": "Conservadurismo",
+    "desde": "2025-10-21",
+    "wiki": "es:Toshimitsu Motegi"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Shinjirō Koizumi",
+    "partido": "Partido Liberal Democrático (PLD)",
+    "ideologia": "Conservadurismo",
+    "desde": "2025-10-21",
+    "wiki": "es:Shinjirō Koizumi"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "AP: Takaichi reelected as Japan's prime minister (02/2026)",
+    "url": "https://www.smdailyjournal.com/news/world/takaichi-reelected-as-japans-prime-minister-with-a-goal-of-pushing-to-the-right/article_f832a0a5-8204-5e6c-ae9f-5041d9c779f5.html"
+   },
+   {
+    "titulo": "Wikipedia: Sanae Takaichi",
+    "url": "https://en.wikipedia.org/wiki/Sanae_Takaichi"
+   }
+  ]
+ },
+ {
+  "iso": "kr",
+  "nombre": "Corea del Sur",
+  "sistema": "República presidencialista",
+  "resumen": "Lee Jae-myung (Partido Democrático) ganó las elecciones anticipadas de junio de 2025, convocadas tras la destitución de Yoon Suk-yeol por su intento de imponer la ley marcial en diciembre de 2024; Yoon fue condenado después por insurrección. En julio de 2026 Han Seong-sook, antigua directora de Naver, sustituyó a Kim Min-seok como primera ministra, la segunda mujer en el cargo. Lee busca rebajar la tensión con Pyongyang mientras mantiene la alianza con EE. UU.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Lee Jae-myung",
+    "partido": "Partido Democrático de Corea",
+    "ideologia": "Centroizquierda, liberalismo",
+    "desde": "2025-06-04",
+    "wiki": "es:Lee Jae-myung"
+   },
+   {
+    "cargo": "Primera ministra",
+    "nombre": "Han Seong-sook",
+    "partido": "Partido Democrático de Corea",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-07-01",
+    "wiki": "en:Han Seong-sook",
+    "info": "Ministra de Pymes y Startups; confirmada por la Asamblea Nacional el 30 de junio de 2026 sin los votos del Partido del Poder Popular."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Cho Hyun",
+    "partido": "Partido Democrático de Corea",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-07",
+    "wiki": "en:Cho Hyun (diplomat)"
+   },
+   {
+    "cargo": "Ministro de Defensa Nacional",
+    "nombre": "Ahn Gyu-back",
+    "partido": "Partido Democrático de Corea",
+    "ideologia": "Centroizquierda",
+    "desde": "2025-07",
+    "wiki": "en:Ahn Gyu-back"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "The Korea Times: SMEs Minister Han Seong-sook tapped as new PM (07/06/2026)",
+    "url": "https://www.koreatimes.co.kr/southkorea/politics/20260607/smes-minister-han-seong-sook-tapped-as-new-pm"
+   },
+   {
+    "titulo": "Wikipedia: Lee Jae-myung",
+    "url": "https://en.wikipedia.org/wiki/Lee_Jae-myung"
+   }
+  ]
+ },
+ {
+  "iso": "kp",
+  "nombre": "Corea del Norte",
+  "sistema": "Dictadura de partido único (Partido del Trabajo de Corea), régimen hereditario",
+  "resumen": "Kim Jong-un gobierna desde 2011, tercer miembro de su familia al frente del país. El IX Congreso del Partido, en febrero de 2026, renovó a más de la mitad de la cúpula, ascendió a su hermana Kim Yo-jong y aprobó un plan quinquenal hasta 2030. Pyongyang declara a Corea del Sur «Estado hostil», sigue ampliando su arsenal nuclear y de misiles y ha enviado tropas y munición a Rusia para la guerra contra Ucrania.",
+  "lideres": [
+   {
+    "cargo": "Presidente de Asuntos de Estado y secretario general del Partido del Trabajo",
+    "nombre": "Kim Jong-un",
+    "partido": "Partido del Trabajo de Corea",
+    "ideologia": "Juche, songun",
+    "desde": "2011-12-17",
+    "wiki": "es:Kim Jong-un"
+   },
+   {
+    "cargo": "Primer ministro (Gabinete)",
+    "nombre": "Pak Thae-song",
+    "partido": "Partido del Trabajo de Corea",
+    "ideologia": "Juche",
+    "desde": "2024-12",
+    "wiki": "en:Pak Thae-song",
+    "info": "Mantuvo el cargo tras el IX Congreso del Partido."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministra de Asuntos Exteriores",
+    "nombre": "Choe Son-hui",
+    "partido": "Partido del Trabajo de Corea",
+    "ideologia": "Juche",
+    "desde": "2022-06",
+    "wiki": "es:Choe Son-hui"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "38 North: From Party Congress to Supreme People's Assembly (04/2026)",
+    "url": "https://www.38north.org/2026/04/from-party-congress-to-supreme-peoples-assembly-kims-power-consolidation-self-reliance-strategy-and-new-five-year-plan/"
+   },
+   {
+    "titulo": "Wikipedia: Kim Jong Un",
+    "url": "https://en.wikipedia.org/wiki/Kim_Jong_Un"
+   }
+  ]
+ },
+ {
+  "iso": "mn",
+  "nombre": "Mongolia",
+  "sistema": "República semipresidencialista",
+  "resumen": "Democracia parlamentaria encajada entre Rusia y China, de quienes depende para el combustible y las exportaciones de carbón y cobre. El Partido del Pueblo de Mongolia, mayoritario, vive una lucha de facciones: Nyam-Osor Uchral es el tercer primer ministro en menos de un año, elegido en marzo de 2026 como candidato de compromiso tras la dimisión de Gombojav Zandanshatar.",
+  "lideres": [
+   {
+    "cargo": "Presidente",
+    "nombre": "Ukhnaagiin Khürelsükh",
+    "partido": "Partido del Pueblo de Mongolia (PPM)",
+    "ideologia": "Centroizquierda",
+    "desde": "2021-06-25",
+    "wiki": "es:Ukhnaagiin Khürelsükh"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Nyam-Osor Uchral",
+    "partido": "Partido del Pueblo de Mongolia (PPM)",
+    "ideologia": "Centroizquierda",
+    "desde": "2026-03-30",
+    "wiki": "en:Nyam-Osoryn Uchral",
+    "info": "Elegido por el Gran Jural del Estado por 88 votos contra 19."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "WTOP / AP: Mongolia names new prime minister in bid to end legislative deadlock (03/2026)",
+    "url": "https://wtop.com/world/2026/03/mongolia-names-new-prime-minister-in-bid-to-end-legislative-deadlock/"
+   },
+   {
+    "titulo": "Wikipedia: Nyam-Osoryn Uchral",
+    "url": "https://en.wikipedia.org/wiki/Nyam-Osoryn_Uchral"
+   }
+  ]
+ }
+]

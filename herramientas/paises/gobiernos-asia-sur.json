@@ -1,0 +1,344 @@
+[
+ {
+  "iso": "in",
+  "nombre": "India",
+  "sistema": "República parlamentaria federal",
+  "resumen": "Narendra Modi gobierna desde 2014; en las elecciones de 2024 su Partido Popular Indio (BJP) perdió la mayoría absoluta y depende de los aliados de la Alianza Democrática Nacional. El nacionalismo hindú del BJP ha ido acompañado de denuncias de discriminación contra la minoría musulmana. India administra la mayor parte de Cachemira, a la que retiró su autonomía en 2019, y en mayo de 2025 libró una guerra corta con Pakistán tras el atentado de Pahalgam; mantiene además con China la disputa de la frontera himalaya.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República",
+    "nombre": "Droupadi Murmu",
+    "partido": "Partido Popular Indio (BJP)",
+    "ideologia": "Nacionalismo hindú",
+    "desde": "2022-07-25",
+    "wiki": "es:Draupadi Murmu",
+    "info": "Primera presidenta de origen adivasi (pueblos tribales)."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Narendra Modi",
+    "partido": "Partido Popular Indio (BJP)",
+    "ideologia": "Nacionalismo hindú (hindutva), conservadurismo",
+    "desde": "2014-05-26",
+    "wiki": "es:Narendra Modi",
+    "info": "Tercer mandato desde junio de 2024."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Amit Shah",
+    "partido": "Partido Popular Indio (BJP)",
+    "ideologia": "Nacionalismo hindú",
+    "desde": "2019-05-30",
+    "wiki": "en:Amit Shah"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Rajnath Singh",
+    "partido": "Partido Popular Indio (BJP)",
+    "ideologia": "Nacionalismo hindú",
+    "desde": "2019-05-30",
+    "wiki": "es:Rajnath Singh"
+   },
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Subrahmanyam Jaishankar",
+    "partido": "Partido Popular Indio (BJP)",
+    "ideologia": "Nacionalismo hindú",
+    "desde": "2019-05-30",
+    "wiki": "es:Subrahmanyam Jaishankar"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of India",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_India"
+   },
+   {
+    "titulo": "Wikipedia: 2025 India–Pakistan conflict",
+    "url": "https://en.wikipedia.org/wiki/2025_India–Pakistan_conflict"
+   }
+  ]
+ },
+ {
+  "iso": "pk",
+  "nombre": "Pakistán",
+  "sistema": "República parlamentaria federal con fuerte tutela militar",
+  "resumen": "Shehbaz Sharif (Liga Musulmana-N) gobierna desde 2024 en coalición con el Partido Popular, tras unas elecciones marcadas por denuncias de fraude y con el ex primer ministro Imran Khan en prisión. El poder real recae en el Ejército: su jefe, Asim Munir, fue ascendido a mariscal de campo tras la guerra con India de mayo de 2025 y una reforma constitucional lo convirtió en jefe de las Fuerzas de Defensa. El país combate a los talibanes paquistaníes (TTP) en Jaiber Pastunjuá, con choques en la frontera afgana, y a la insurgencia separatista de Baluchistán.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Asif Ali Zardari",
+    "partido": "Partido Popular de Pakistán (PPP)",
+    "ideologia": "Centroizquierda",
+    "desde": "2024-03-10",
+    "wiki": "es:Asif Ali Zardari",
+    "info": "Ya fue presidente de 2008 a 2013."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Shehbaz Sharif",
+    "partido": "Liga Musulmana de Pakistán-N (PML-N)",
+    "ideologia": "Centroderecha, conservadurismo",
+    "desde": "2024-03-04",
+    "wiki": "es:Shehbaz Sharif"
+   },
+   {
+    "cargo": "Jefe de las Fuerzas de Defensa y del Ejército",
+    "nombre": "Asim Munir",
+    "partido": "Sin partido (militar)",
+    "ideologia": "Militar",
+    "desde": "2022-11-29",
+    "wiki": "es:Asim Munir",
+    "info": "Mariscal de campo desde mayo de 2025."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Asuntos Exteriores",
+    "nombre": "Ishaq Dar",
+    "partido": "Liga Musulmana de Pakistán-N (PML-N)",
+    "ideologia": "Centroderecha",
+    "desde": "2024-03-11",
+    "wiki": "en:Ishaq Dar"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Khawaja Asif",
+    "partido": "Liga Musulmana de Pakistán-N (PML-N)",
+    "ideologia": "Centroderecha",
+    "desde": "2024-03-11",
+    "wiki": "en:Khawaja Muhammad Asif"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Pakistan",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Pakistan"
+   },
+   {
+    "titulo": "Wikipedia: Insurgency in Balochistan",
+    "url": "https://en.wikipedia.org/wiki/Insurgency_in_Balochistan"
+   }
+  ]
+ },
+ {
+  "iso": "bd",
+  "nombre": "Bangladés",
+  "sistema": "República parlamentaria",
+  "resumen": "Tras la revuelta estudiantil de 2024 que derribó a Sheikh Hasina, condenada después a muerte en ausencia y refugiada en India, el Gobierno interino de Muhammad Yunus organizó las elecciones de febrero de 2026, sin la Liga Awami. Las ganó el Partido Nacionalista de Bangladés y Tarique Rahman, hijo de la ex primera ministra Khaleda Zia, se convirtió en primer ministro. En agosto de 2026 el Parlamento eligió presidente a Mirza Fakhrul Islam Alamgir, número dos del BNP.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Mirza Fakhrul Islam Alamgir",
+    "partido": "Partido Nacionalista de Bangladés (BNP)",
+    "ideologia": "Centroderecha, nacionalismo bangladesí",
+    "desde": "2026-08-21",
+    "wiki": "en:Mirza Fakhrul Islam Alamgir"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Tarique Rahman",
+    "partido": "Partido Nacionalista de Bangladés (BNP)",
+    "ideologia": "Centroderecha, nacionalismo bangladesí",
+    "desde": "2026-02-17",
+    "wiki": "en:Tarique Rahman",
+    "info": "Volvió del exilio en Londres a finales de 2025."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Deccan Chronicle: Mirza Fakhrul Islam Alamgir sworn in as Bangladesh president (21/08/2026)",
+    "url": "https://www.deccanchronicle.com/world/mirza-fakhrul-islam-alamgir-sworn-in-as-bangladesh-president-1981120"
+   },
+   {
+    "titulo": "Wikipedia: Tarique Rahman",
+    "url": "https://en.wikipedia.org/wiki/Tarique_Rahman"
+   }
+  ]
+ },
+ {
+  "iso": "af",
+  "nombre": "Afganistán",
+  "sistema": "Emirato islámico de los talibanes, no reconocido por casi ningún Estado",
+  "resumen": "Los talibanes gobiernan desde que tomaron Kabul en agosto de 2021. El líder supremo, Haibatulá Ajundzadá, dicta desde Kandahar decretos que han excluido a las niñas de la secundaria y la universidad y a las mujeres de la mayoría de empleos; la Corte Penal Internacional emitió en 2025 órdenes de arresto contra él por persecución de género. Rusia fue en 2025 el primer país en reconocer al Gobierno talibán. La frontera con Pakistán vive choques armados por el refugio que Kabul da a los talibanes paquistaníes.",
+  "lideres": [
+   {
+    "cargo": "Líder supremo (emir)",
+    "nombre": "Haibatulá Ajundzadá",
+    "partido": "Talibanes",
+    "ideologia": "Fundamentalismo islámico (deobandi)",
+    "desde": "2016-05-25",
+    "wiki": "es:Haibatulá Ajundzadá",
+    "info": "Al frente del movimiento desde 2016 y del Estado desde 2021."
+   },
+   {
+    "cargo": "Primer ministro interino",
+    "nombre": "Mohammad Hasan Ajund",
+    "partido": "Talibanes",
+    "ideologia": "Fundamentalismo islámico",
+    "desde": "2021-09-07",
+    "wiki": "es:Mohammad Hasan Akhund"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Amir Khan Muttaqi",
+    "partido": "Talibanes",
+    "ideologia": "Fundamentalismo islámico",
+    "desde": "2021-09-07",
+    "wiki": "en:Amir Khan Muttaqi"
+   },
+   {
+    "cargo": "Ministro del Interior",
+    "nombre": "Sirajuddin Haqqani",
+    "partido": "Talibanes (red Haqqani)",
+    "ideologia": "Fundamentalismo islámico",
+    "desde": "2021-09-07",
+    "wiki": "es:Sirajuddin Haqqani"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Mohammad Yaqoob",
+    "partido": "Talibanes",
+    "ideologia": "Fundamentalismo islámico",
+    "desde": "2021-09-07",
+    "wiki": "en:Mullah Yaqoob",
+    "info": "Hijo del fundador de los talibanes, el mulá Omar."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Islamic Emirate of Afghanistan",
+    "url": "https://en.wikipedia.org/wiki/Islamic_Emirate_of_Afghanistan"
+   },
+   {
+    "titulo": "Wikipedia: International Criminal Court investigation in Afghanistan",
+    "url": "https://en.wikipedia.org/wiki/International_Criminal_Court_investigation_in_Afghanistan"
+   }
+  ]
+ },
+ {
+  "iso": "np",
+  "nombre": "Nepal",
+  "sistema": "República parlamentaria federal",
+  "resumen": "Las protestas de la «generación Z» de septiembre de 2025, desatadas por el bloqueo de las redes sociales y reprimidas con más de setenta muertos, tumbaron a K. P. Sharma Oli. Tras un Gobierno interino de la ex presidenta del Supremo Sushila Karki, el Partido Rastriya Swatantra ganó 182 de los 275 escaños en las elecciones del 5 de marzo de 2026 y Balendra Shah, exalcalde de Katmandú y rapero, se convirtió a los 35 años en el primer ministro más joven del país.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Ram Chandra Poudel",
+    "partido": "Congreso Nepalí",
+    "ideologia": "Socialdemocracia",
+    "desde": "2023-03-13",
+    "wiki": "es:Ram Chandra Poudel"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Balendra Shah",
+    "partido": "Partido Rastriya Swatantra (RSP)",
+    "ideologia": "Reformismo, anticorrupción",
+    "desde": "2026-03-27",
+    "wiki": "en:Balendra Shah",
+    "info": "Derrotó en su circunscripción a K. P. Sharma Oli."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: Nepal's youngest premier sworn in (27/03/2026)",
+    "url": "https://www.aljazeera.com/news/2026/3/27/nepals-youngest-premier-sworn-in-after-releasing-new-rap-song-about-unity"
+   },
+   {
+    "titulo": "Wikipedia: 2025 Nepalese Gen Z protests",
+    "url": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests"
+   }
+  ]
+ },
+ {
+  "iso": "lk",
+  "nombre": "Sri Lanka",
+  "sistema": "República semipresidencialista",
+  "resumen": "Anura Kumara Dissanayake, de la izquierdista Poder Popular Nacional, ganó las presidenciales de 2024 y su coalición logró dos tercios del Parlamento ese mismo año, desplazando a las familias políticas tradicionales tras la quiebra de 2022. La economía sigue bajo un programa del FMI. La guerra civil contra los Tigres Tamiles terminó en 2009 y las familias de desaparecidos del norte tamil siguen reclamando justicia.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Anura Kumara Dissanayake",
+    "partido": "Poder Popular Nacional (NPP / JVP)",
+    "ideologia": "Izquierda, socialismo",
+    "desde": "2024-09-23",
+    "wiki": "es:Anura Kumara Dissanayake"
+   },
+   {
+    "cargo": "Primera ministra",
+    "nombre": "Harini Amarasuriya",
+    "partido": "Poder Popular Nacional (NPP)",
+    "ideologia": "Izquierda",
+    "desde": "2024-09-24",
+    "wiki": "en:Harini Amarasuriya"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Anura Kumara Dissanayake",
+    "url": "https://en.wikipedia.org/wiki/Anura_Kumara_Dissanayake"
+   },
+   {
+    "titulo": "Wikipedia: Politics of Sri Lanka",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Sri_Lanka"
+   }
+  ]
+ },
+ {
+  "iso": "bt",
+  "nombre": "Bután",
+  "sistema": "Monarquía constitucional",
+  "resumen": "Reino himalayo que pasó a la monarquía parlamentaria en 2008 por decisión del propio rey. Tshering Tobgay gobierna desde 2024. El país apuesta por la «felicidad nacional bruta» y por la ciudad de Gelephu como polo económico, mientras negocia con China la frontera del norte y del Doklam.",
+  "lideres": [
+   {
+    "cargo": "Rey (Druk Gyalpo)",
+    "nombre": "Jigme Khesar Namgyel Wangchuck",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2006-12-09",
+    "wiki": "es:Jigme Khesar Namgyel Wangchuck"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Tshering Tobgay",
+    "partido": "Partido Democrático Popular (PDP)",
+    "ideologia": "Centro",
+    "desde": "2024-01-28",
+    "wiki": "en:Tshering Tobgay"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Bhutan",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Bhutan"
+   }
+  ]
+ },
+ {
+  "iso": "mv",
+  "nombre": "Maldivas",
+  "sistema": "República presidencialista",
+  "resumen": "Mohamed Muizzu ganó en 2023 con la campaña «India fuera», que logró la retirada de los militares indios, y su partido obtuvo una mayoría aplastante en el Parlamento en 2024. La oposición y la prensa denuncian una deriva autoritaria, con una ley de medios aprobada en 2025. La subida del mar amenaza la existencia misma del archipiélago.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+    "nombre": "Mohamed Muizzu",
+    "partido": "Congreso Nacional del Pueblo (PNC)",
+    "ideologia": "Nacionalismo, conservadurismo",
+    "desde": "2023-11-17",
+    "wiki": "es:Mohamed Muizzu"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Mohamed Muizzu",
+    "url": "https://en.wikipedia.org/wiki/Mohamed_Muizzu"
+   }
+  ]
+ }
+]

@@ -1,0 +1,366 @@
+[
+ {
+  "iso": "cn",
+  "regiones": [
+   {
+    "id": "tibet",
+    "nombre": "Tíbet",
+    "tipo": "autonoma",
+    "controla": "Gobierno de China (Región Autónoma del Tíbet)",
+    "reclama": "Gobierno tibetano en el exilio (Administración Central Tibetana, Dharamsala)",
+    "desde": "1951",
+    "resumen": "Ocupado por el Ejército chino en 1950-1951; tras la revuelta de 1959 el dalái lama huyó a India, donde sigue el Gobierno en el exilio. La «autonomía» es nominal: Pekín controla la vida religiosa, interna a cientos de miles de niños en internados en chino y reclama el derecho a elegir al sucesor del dalái lama, que en 2025 anunció que su reencarnación la reconocerá solo su propia fundación.",
+    "geometria": "ADM1: Tibet Autonomous Region",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Tibet Autonomous Region",
+      "url": "https://en.wikipedia.org/wiki/Tibet_Autonomous_Region"
+     },
+     {
+      "titulo": "Wikipedia: Central Tibetan Administration",
+      "url": "https://en.wikipedia.org/wiki/Central_Tibetan_Administration"
+     }
+    ]
+   },
+   {
+    "id": "xinjiang",
+    "nombre": "Xinjiang (Turquestán Oriental)",
+    "tipo": "autonoma",
+    "controla": "Gobierno de China (Región Autónoma Uigur de Xinjiang)",
+    "reclama": "Movimiento uigur en el exilio (sin control territorial)",
+    "desde": "1955",
+    "resumen": "Tierra de los uigures y otros pueblos túrquicos musulmanes. Desde 2017 China ha internado a más de un millón de personas en campos de «reeducación», según investigadores y la ONU, que en 2022 habló de posibles crímenes contra la humanidad. Pekín lo presenta como lucha antiterrorista y formación profesional.",
+    "geometria": "ADM1: Xinjiang Uyghur Autonomous Region",
+    "fuentes": [
+     {
+      "titulo": "ACNUDH: evaluación de derechos humanos en Xinjiang (31/08/2022)",
+      "url": "https://www.ohchr.org/en/documents/country-reports/ohchr-assessment-human-rights-concerns-xinjiang-uyghur-autonomous-region"
+     },
+     {
+      "titulo": "Wikipedia: Persecution of Uyghurs in China",
+      "url": "https://en.wikipedia.org/wiki/Persecution_of_Uyghurs_in_China"
+     }
+    ]
+   },
+   {
+    "id": "hong-kong",
+    "nombre": "Hong Kong",
+    "tipo": "autonoma",
+    "controla": "Gobierno de la Región Administrativa Especial (bajo Pekín)",
+    "reclama": "—",
+    "desde": "1997",
+    "resumen": "Excolonia británica devuelta en 1997 con la promesa de «un país, dos sistemas» durante cincuenta años. Tras las protestas de 2019, la Ley de Seguridad Nacional de 2020 y la reforma electoral de 2021 acabaron con la oposición y la prensa independiente; el editor Jimmy Lai fue condenado en 2025.",
+    "geometria": "NE: país HKG",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Hong Kong national security law",
+      "url": "https://en.wikipedia.org/wiki/Hong_Kong_national_security_law"
+     }
+    ]
+   },
+   {
+    "id": "macao",
+    "nombre": "Macao",
+    "tipo": "autonoma",
+    "controla": "Gobierno de la Región Administrativa Especial (bajo Pekín)",
+    "reclama": "—",
+    "desde": "1999",
+    "resumen": "Excolonia portuguesa devuelta en 1999, con el mismo estatuto de «un país, dos sistemas»; vive del juego.",
+    "geometria": "NE: país MAC",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Macau",
+      "url": "https://en.wikipedia.org/wiki/Macau"
+     }
+    ]
+   },
+   {
+    "id": "aksai-chin",
+    "nombre": "Aksai Chin",
+    "tipo": "controlada",
+    "controla": "China",
+    "reclama": "India (como parte de Ladakh)",
+    "desde": "1962",
+    "resumen": "Meseta helada por la que pasa la carretera que une Xinjiang con el Tíbet. China la controla desde la guerra de 1962 con India, que la reclama. Los choques del valle de Galwán en 2020 mataron a 20 soldados indios y a un número indeterminado de chinos.",
+    "geometria": "NE: Aksai Chin; NE: Shaksam Valley",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Aksai Chin",
+      "url": "https://en.wikipedia.org/wiki/Aksai_Chin"
+     },
+     {
+      "titulo": "Wikipedia: 2020 China–India skirmishes",
+      "url": "https://en.wikipedia.org/wiki/2020_China–India_skirmishes"
+     }
+    ]
+   },
+   {
+    "id": "paracelso",
+    "nombre": "Islas Paracelso",
+    "tipo": "controlada",
+    "controla": "China",
+    "reclama": "Vietnam y Taiwán",
+    "desde": "1974",
+    "resumen": "China las tomó por la fuerza a Vietnam del Sur en 1974 y las ha militarizado. Es uno de los focos de la disputa del mar de la China Meridional, junto con las Spratly, donde China ha construido islas artificiales con pistas militares.",
+    "geometria": "NE: Paracel Is.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Paracel Islands",
+      "url": "https://en.wikipedia.org/wiki/Paracel_Islands"
+     },
+     {
+      "titulo": "Wikipedia: Territorial disputes in the South China Sea",
+      "url": "https://en.wikipedia.org/wiki/Territorial_disputes_in_the_South_China_Sea"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "in",
+  "regiones": [
+   {
+    "id": "cachemira-india",
+    "nombre": "Jammu y Cachemira y Ladakh",
+    "tipo": "controlada",
+    "controla": "India",
+    "reclama": "Pakistán (y China en parte de Ladakh)",
+    "desde": "1947",
+    "resumen": "La parte de Cachemira que administra India. En 2019 Nueva Delhi le retiró la autonomía del artículo 370, la dividió en dos territorios bajo control federal e impuso un largo bloqueo de comunicaciones. En 2024 volvió a haber elecciones regionales. Tras el atentado contra turistas en Pahalgam en abril de 2025, India y Pakistán libraron cuatro días de ataques con misiles y drones en mayo.",
+    "geometria": "NE: Jammu and Kashmir",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Kashmir conflict",
+      "url": "https://en.wikipedia.org/wiki/Kashmir_conflict"
+     },
+     {
+      "titulo": "Wikipedia: 2025 India–Pakistan conflict",
+      "url": "https://en.wikipedia.org/wiki/2025_India–Pakistan_conflict"
+     }
+    ]
+   },
+   {
+    "id": "arunachal",
+    "nombre": "Arunachal Pradesh",
+    "tipo": "controlada",
+    "controla": "India",
+    "reclama": "China (como «Tíbet del Sur», Zangnan)",
+    "desde": "1962",
+    "resumen": "Estado del nordeste indio que China reclama como parte del Tíbet. Lo ocupó durante la guerra de 1962 y se retiró. Pekín publica periódicamente mapas con nombres chinos para sus localidades.",
+    "geometria": "NE: Arunachal Pradesh",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Arunachal Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Arunachal_Pradesh"
+     },
+     {
+      "titulo": "Wikipedia: McMahon Line",
+      "url": "https://en.wikipedia.org/wiki/McMahon_Line"
+     }
+    ]
+   },
+   {
+    "id": "manipur",
+    "nombre": "Manipur",
+    "tipo": "grupos-armados",
+    "controla": "Gobierno de India (bajo administración directa federal de 2025 a 2026) y milicias étnicas meitei y kuki-zo",
+    "reclama": "—",
+    "desde": "2023-05",
+    "resumen": "Desde mayo de 2023 el enfrentamiento entre la mayoría meitei y la minoría kuki-zo ha dejado más de 250 muertos y unos 60.000 desplazados. El estado quedó partido en zonas étnicas separadas por una «zona de amortiguación» de fuerzas federales.",
+    "geometria": "ADM1: Manipur",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: 2023–2025 Manipur violence",
+      "url": "https://en.wikipedia.org/wiki/2023–2025_Manipur_violence"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "pk",
+  "regiones": [
+   {
+    "id": "cachemira-azad",
+    "nombre": "Azad Cachemira",
+    "tipo": "controlada",
+    "controla": "Pakistán",
+    "reclama": "India",
+    "desde": "1947",
+    "resumen": "La franja occidental de Cachemira que controla Pakistán desde la guerra de 1947, con un Gobierno nominalmente autónomo. Fue blanco de los misiles indios en mayo de 2025.",
+    "geometria": "NE: Azad Kashmir",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Azad Kashmir",
+      "url": "https://en.wikipedia.org/wiki/Azad_Kashmir"
+     }
+    ]
+   },
+   {
+    "id": "gilgit-baltistan",
+    "nombre": "Gilgit-Baltistán",
+    "tipo": "controlada",
+    "controla": "Pakistán",
+    "reclama": "India",
+    "desde": "1947",
+    "resumen": "Territorio montañoso del norte de Cachemira administrado por Pakistán; por él pasa el corredor económico con China.",
+    "geometria": "NE: Gilgit-Baltistan",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Gilgit-Baltistan",
+      "url": "https://en.wikipedia.org/wiki/Gilgit-Baltistan"
+     }
+    ]
+   },
+   {
+    "id": "baluchistan",
+    "nombre": "Baluchistán",
+    "tipo": "independentista",
+    "controla": "Gobierno de Pakistán",
+    "reclama": "Ejército de Liberación de Baluchistán y otros grupos separatistas",
+    "desde": "2004",
+    "resumen": "La provincia más grande y pobre del país, rica en gas y minerales. Grupos separatistas baluches atacan al Ejército, a trabajadores chinos y a trenes, como el secuestro del Jaffar Express en marzo de 2025; las familias denuncian miles de desapariciones forzadas a manos de las fuerzas de seguridad.",
+    "geometria": "ADM1: Balochistan",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Insurgency in Balochistan",
+      "url": "https://en.wikipedia.org/wiki/Insurgency_in_Balochistan"
+     },
+     {
+      "titulo": "Wikipedia: Jaffar Express hijacking",
+      "url": "https://en.wikipedia.org/wiki/Jaffar_Express_hijacking"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "id",
+  "regiones": [
+   {
+    "id": "papua",
+    "nombre": "Papúa Occidental",
+    "tipo": "independentista",
+    "controla": "Gobierno de Indonesia",
+    "reclama": "Movimiento Papúa Libre (OPM) y su brazo armado (TPNPB)",
+    "desde": "1963",
+    "resumen": "Indonesia se anexionó la mitad occidental de Nueva Guinea en 1969 con una consulta a 1.025 delegados escogidos, que los independentistas llaman «Acta sin Elección». La insurgencia papú sigue activa en las tierras altas; decenas de miles de personas están desplazadas y la región está cerrada en gran parte a la prensa extranjera.",
+    "geometria": "ADM1: Papua; ADM1: West Papua",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Papua conflict",
+      "url": "https://en.wikipedia.org/wiki/Papua_conflict"
+     },
+     {
+      "titulo": "Wikipedia: Act of Free Choice",
+      "url": "https://en.wikipedia.org/wiki/Act_of_Free_Choice"
+     }
+    ]
+   },
+   {
+    "id": "aceh",
+    "nombre": "Aceh",
+    "tipo": "autonoma",
+    "controla": "Gobierno de Aceh (autonomía especial)",
+    "reclama": "—",
+    "desde": "2006",
+    "resumen": "La provincia del norte de Sumatra combatió por la independencia hasta el acuerdo de paz de Helsinki de 2005, tras el tsunami. Tiene autonomía propia y aplica la sharía, incluidos castigos con azotes.",
+    "geometria": "ADM1: Aceh",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Aceh",
+      "url": "https://en.wikipedia.org/wiki/Aceh"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ph",
+  "regiones": [
+   {
+    "id": "bangsamoro",
+    "nombre": "Bangsamoro",
+    "tipo": "autonoma",
+    "controla": "Gobierno de la Región Autónoma de Bangsamoro en el Mindanao Musulmán",
+    "reclama": "—",
+    "desde": "2019",
+    "resumen": "Nacida del acuerdo de paz de 2014 entre Manila y el Frente Moro de Liberación Islámica, tras décadas de guerra con más de 120.000 muertos. Las primeras elecciones regionales, previstas para 2025, se aplazaron; persisten grupos armados que rechazan el acuerdo.",
+    "geometria": "ADM1: ARMM",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Bangsamoro",
+      "url": "https://en.wikipedia.org/wiki/Bangsamoro"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "th",
+  "regiones": [
+   {
+    "id": "sur-tailandia",
+    "nombre": "Provincias malayas del sur (Pattani, Yala, Narathiwat)",
+    "tipo": "independentista",
+    "controla": "Gobierno de Tailandia (bajo leyes de excepción)",
+    "reclama": "Barisan Revolusi Nasional (BRN) y otros grupos separatistas malayos",
+    "desde": "2004",
+    "resumen": "La antigua sultanía de Patani, de mayoría malaya y musulmana, vive desde 2004 una insurgencia que ha causado más de 7.000 muertos. Rige la ley marcial y las conversaciones de paz con el BRN avanzan y se rompen periódicamente.",
+    "geometria": "ADM1: Pattani Province; ADM1: Yala Province; ADM1: Narathiwat Province",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: South Thailand insurgency",
+      "url": "https://en.wikipedia.org/wiki/South_Thailand_insurgency"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "jp",
+  "regiones": [
+   {
+    "id": "kuriles",
+    "nombre": "Kuriles del Sur (Territorios del Norte)",
+    "tipo": "disputada",
+    "controla": "Rusia",
+    "reclama": "Japón",
+    "desde": "1945",
+    "resumen": "La Unión Soviética ocupó las cuatro islas más meridionales del archipiélago al final de la Segunda Guerra Mundial y expulsó a sus 17.000 habitantes japoneses. Por esta disputa, Moscú y Tokio no han firmado nunca un tratado de paz.",
+    "geometria": "NE: Kuril Is.",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: Kuril Islands dispute",
+      "url": "https://en.wikipedia.org/wiki/Kuril_Islands_dispute"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "pg",
+  "regiones": [
+   {
+    "id": "bougainville",
+    "nombre": "Bugainvilla",
+    "tipo": "independentista",
+    "controla": "Gobierno Autónomo de Bugainvilla",
+    "reclama": "Gobierno de Papúa Nueva Guinea (soberanía)",
+    "desde": "2005",
+    "resumen": "Tras una guerra civil (1988-1998) desencadenada por la mina de cobre de Panguna, que mató a unas 15.000 personas, Bugainvilla obtuvo autonomía y en 2019 votó por la independencia con un 97,7 %. El acuerdo con Port Moresby prevé que el Parlamento nacional ratifique el resultado; el Gobierno autónomo aspira a la independencia en 2027.",
+    "geometria": "ADM1: Autonomous Region of Bougainville",
+    "fuentes": [
+     {
+      "titulo": "Wikipedia: 2019 Bougainvillean independence referendum",
+      "url": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"
+     },
+     {
+      "titulo": "Wikipedia: Bougainville Civil War",
+      "url": "https://en.wikipedia.org/wiki/Bougainville_Civil_War"
+     }
+    ]
+   }
+  ]
+ }
+]

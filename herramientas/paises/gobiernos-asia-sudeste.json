@@ -1,0 +1,356 @@
+[
+ {
+  "iso": "id",
+  "nombre": "Indonesia",
+  "sistema": "República presidencialista",
+  "resumen": "Prabowo Subianto, exgeneral acusado de abusos en Timor Oriental y de la desaparición de activistas en 1998, gobierna desde octubre de 2024 con Gibran Rakabuming Raka, hijo del anterior presidente Joko Widodo, como vicepresidente. En agosto de 2025 estallaron protestas contra los privilegios de los diputados en las que murieron una decena de personas. En las provincias de Papúa continúa la insurgencia independentista, con desplazamientos de población y denuncias de abusos del Ejército.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+    "nombre": "Prabowo Subianto",
+    "partido": "Gerindra",
+    "ideologia": "Nacionalismo, populismo",
+    "desde": "2024-10-20",
+    "wiki": "es:Prabowo Subianto"
+   },
+   {
+    "cargo": "Vicepresidente",
+    "nombre": "Gibran Rakabuming Raka",
+    "partido": "Independiente (apoyado por Gerindra)",
+    "ideologia": "Populismo",
+    "desde": "2024-10-20",
+    "wiki": "es:Gibran Rakabuming Raka"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Ministro de Asuntos Exteriores",
+    "nombre": "Sugiono",
+    "partido": "Gerindra",
+    "ideologia": "Nacionalismo",
+    "desde": "2024-10-21",
+    "wiki": "en:Sugiono"
+   },
+   {
+    "cargo": "Ministro de Defensa",
+    "nombre": "Sjafrie Sjamsoeddin",
+    "partido": "Sin partido (militar retirado)",
+    "ideologia": "Militar",
+    "desde": "2024-10-21",
+    "wiki": "en:Sjafrie Sjamsoeddin"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Indonesia",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Indonesia"
+   },
+   {
+    "titulo": "Wikipedia: Papua conflict",
+    "url": "https://en.wikipedia.org/wiki/Papua_conflict"
+   }
+  ]
+ },
+ {
+  "iso": "ph",
+  "nombre": "Filipinas",
+  "sistema": "República presidencialista",
+  "resumen": "Ferdinand Marcos Jr., hijo del dictador, gobierna desde 2022. Su alianza con la familia Duterte se rompió: el ex presidente Rodrigo Duterte fue entregado en marzo de 2025 a la Corte Penal Internacional por las ejecuciones de la «guerra contra las drogas», y su hija, la vicepresidenta Sara Duterte, fue sometida a juicio político. Manila choca con China en el mar de la China Meridional y en Mindanao funciona la región autónoma de Bangsamoro, fruto del acuerdo de paz con el Frente Moro.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República (jefe del Estado y del Gobierno)",
+    "nombre": "Ferdinand Marcos Jr.",
+    "partido": "Partido Federal de Filipinas (PFP)",
+    "ideologia": "Centroderecha, populismo",
+    "desde": "2022-06-30",
+    "wiki": "es:Bongbong Marcos"
+   },
+   {
+    "cargo": "Vicepresidenta",
+    "nombre": "Sara Duterte",
+    "partido": "Hugpong ng Pagbabago",
+    "ideologia": "Populismo de derecha",
+    "desde": "2022-06-30",
+    "wiki": "es:Sara Duterte",
+    "info": "Enfrentada al presidente."
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Secretario de Defensa Nacional",
+    "nombre": "Gilberto Teodoro",
+    "partido": "Partido Federal de Filipinas (PFP)",
+    "ideologia": "Centroderecha",
+    "desde": "2023-06-05",
+    "wiki": "en:Gilberto Teodoro"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of the Philippines",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_the_Philippines"
+   },
+   {
+    "titulo": "Wikipedia: Arrest of Rodrigo Duterte",
+    "url": "https://en.wikipedia.org/wiki/Arrest_of_Rodrigo_Duterte"
+   }
+  ]
+ },
+ {
+  "iso": "vn",
+  "nombre": "Vietnam",
+  "sistema": "República socialista de partido único (Partido Comunista de Vietnam)",
+  "resumen": "Tô Lâm, antiguo jefe de la Seguridad Pública, se impuso en la lucha de poder de 2024 como secretario general del Partido, fue reelegido en el XIV Congreso de enero de 2026 y en abril sumó la presidencia de la República, una concentración de cargos al estilo chino. La nueva Asamblea Nacional eligió primer ministro a Lê Minh Hưng, exgobernador del banco central. El régimen sigue encarcelando a periodistas y blogueros críticos.",
+  "lideres": [
+   {
+    "cargo": "Secretario general del PCV y presidente de la República",
+    "nombre": "Tô Lâm",
+    "partido": "Partido Comunista de Vietnam (PCV)",
+    "ideologia": "Marxismo-leninismo, pensamiento de Ho Chi Minh",
+    "desde": "2026-04-07",
+    "wiki": "es:Tô Lâm",
+    "info": "Secretario general desde agosto de 2024; elegido presidente por la Asamblea Nacional el 7 de abril de 2026."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Lê Minh Hưng",
+    "partido": "Partido Comunista de Vietnam (PCV)",
+    "ideologia": "Marxismo-leninismo",
+    "desde": "2026-04-07",
+    "wiki": "en:Lê Minh Hưng",
+    "info": "Sucede a Phạm Minh Chính."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "The Star: Vietnam's To Lam secures presidency, tightens grip on power (08/04/2026)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/08/vietnams-to-lam-secures-presidency-tightens-grip-on-power"
+   },
+   {
+    "titulo": "VietNamNet: Le Minh Hung elected prime minister for 2026-2031 term",
+    "url": "https://vietnamnet.vn/en/le-minh-hung-elected-prime-minister-for-2026-2031-term-2504250.html"
+   }
+  ]
+ },
+ {
+  "iso": "th",
+  "nombre": "Tailandia",
+  "sistema": "Monarquía constitucional con fuerte peso del Ejército y de la Corona",
+  "resumen": "Anutin Charnvirakul (Bhumjaithai) llegó al Gobierno en septiembre de 2025 tras la destitución judicial de Paetongtarn Shinawatra, ganó las elecciones de febrero de 2026 y el nuevo Parlamento lo reeligió en marzo con el apoyo de Pheu Thai. La ley de lesa majestad castiga con cárcel la crítica al rey. En 2025 la disputa fronteriza con Camboya derivó en combates con decenas de muertos, y en las provincias musulmanas del sur continúa la insurgencia malaya.",
+  "lideres": [
+   {
+    "cargo": "Rey (jefe de Estado)",
+    "nombre": "Maha Vajiralongkorn (Rama X)",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2016-10-13",
+    "wiki": "es:Maha Vajiralongkorn"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Anutin Charnvirakul",
+    "partido": "Bhumjaithai",
+    "ideologia": "Conservadurismo, monarquismo",
+    "desde": "2025-09-07",
+    "wiki": "es:Anutin Charnvirakul",
+    "info": "Reelegido por el Parlamento el 19 de marzo de 2026 tras las elecciones del 8 de febrero."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Dawn / AFP: Thailand's new parliament elects Anutin Charnvirakul as prime minister (19/03/2026)",
+    "url": "https://www.dawn.com/news/1983932"
+   },
+   {
+    "titulo": "Wikipedia: South Thailand insurgency",
+    "url": "https://en.wikipedia.org/wiki/South_Thailand_insurgency"
+   }
+  ]
+ },
+ {
+  "iso": "my",
+  "nombre": "Malasia",
+  "sistema": "Monarquía constitucional federal (rey electivo entre nueve sultanes)",
+  "resumen": "Anwar Ibrahim, líder reformista que pasó años en prisión, gobierna desde 2022 al frente de un Gobierno de unidad con su antiguo rival, el UMNO. El rey se elige cada cinco años entre los sultanes de los estados; desde 2024 lo es el sultán Ibrahim de Johor. Las tensiones raciales y religiosas entre la mayoría malaya y las minorías china e india siguen marcando la política.",
+  "lideres": [
+   {
+    "cargo": "Rey (Yang di-Pertuan Agong)",
+    "nombre": "Ibrahim Iskandar",
+    "partido": "Sin partido",
+    "ideologia": "Monarca (sultán de Johor)",
+    "desde": "2024-01-31",
+    "wiki": "es:Ibrahim Ismail de Johor"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Anwar Ibrahim",
+    "partido": "Partido de la Justicia Popular (PKR, Pakatan Harapan)",
+    "ideologia": "Reformismo, centroizquierda",
+    "desde": "2022-11-24",
+    "wiki": "es:Anwar Ibrahim"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Malaysia",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Malaysia"
+   }
+  ]
+ },
+ {
+  "iso": "sg",
+  "nombre": "Singapur",
+  "sistema": "República parlamentaria de partido dominante",
+  "resumen": "El Partido de Acción Popular gobierna sin interrupción desde la independencia de 1965. Lawrence Wong sucedió a Lee Hsien Loong en 2024 y ganó con holgura las elecciones de mayo de 2025. Es un Estado próspero y muy ordenado, con fuertes límites a la libertad de prensa y de protesta y pena de muerte por tráfico de drogas.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Tharman Shanmugaratnam",
+    "partido": "Sin partido (ex-PAP)",
+    "ideologia": "Tecnocracia",
+    "desde": "2023-09-14",
+    "wiki": "es:Tharman Shanmugaratnam"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Lawrence Wong",
+    "partido": "Partido de Acción Popular (PAP)",
+    "ideologia": "Conservadurismo, pragmatismo",
+    "desde": "2024-05-15",
+    "wiki": "es:Lawrence Wong"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Singapore",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Singapore"
+   }
+  ]
+ },
+ {
+  "iso": "kh",
+  "nombre": "Camboya",
+  "sistema": "Monarquía constitucional, en la práctica régimen de partido dominante",
+  "resumen": "Hun Manet heredó en 2023 el cargo de primer ministro de su padre, Hun Sen, que gobernó casi cuatro décadas y sigue presidiendo el Senado y el Partido Popular de Camboya. La oposición fue disuelta y sus líderes encarcelados o exiliados. En 2025 la disputa por varios templos de la frontera con Tailandia acabó en combates con decenas de muertos. El país alberga grandes centros de estafas en línea con trabajadores retenidos a la fuerza.",
+  "lideres": [
+   {
+    "cargo": "Rey (jefe de Estado)",
+    "nombre": "Norodom Sihamoní",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2004-10-29",
+    "wiki": "es:Norodom Sihamoní"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Hun Manet",
+    "partido": "Partido Popular de Camboya (PPC)",
+    "ideologia": "Autoritarismo de partido dominante",
+    "desde": "2023-08-22",
+    "wiki": "es:Hun Manet"
+   },
+   {
+    "cargo": "Presidente del Senado y del PPC",
+    "nombre": "Hun Sen",
+    "partido": "Partido Popular de Camboya (PPC)",
+    "ideologia": "Autoritarismo",
+    "desde": "2024-04-03",
+    "wiki": "es:Hun Sen",
+    "info": "Primer ministro de 1985 a 2023."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Cambodia",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Cambodia"
+   },
+   {
+    "titulo": "Wikipedia: 2025 Cambodia–Thailand border conflict",
+    "url": "https://en.wikipedia.org/wiki/2025_Cambodia–Thailand_border_conflict"
+   }
+  ]
+ },
+ {
+  "iso": "la",
+  "nombre": "Laos",
+  "sistema": "República socialista de partido único (Partido Popular Revolucionario Lao)",
+  "resumen": "Régimen de partido único muy cercano a Vietnam y endeudado con China, que financió el ferrocarril Kunming-Vientián. Thongloun Sisoulith fue reelegido presidente en marzo de 2026. En octubre de 2026 Sonexay Siphandone pasó a presidir la Asamblea Nacional y Saleumxay Kommasith, exministro de Exteriores, se convirtió en primer ministro.",
+  "lideres": [
+   {
+    "cargo": "Secretario general del PPRL y presidente de la República",
+    "nombre": "Thongloun Sisoulith",
+    "partido": "Partido Popular Revolucionario Lao (PPRL)",
+    "ideologia": "Marxismo-leninismo",
+    "desde": "2021-03-22",
+    "wiki": "es:Thongloun Sisoulith"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Saleumxay Kommasith",
+    "partido": "Partido Popular Revolucionario Lao (PPRL)",
+    "ideologia": "Marxismo-leninismo",
+    "desde": "2026-10-05",
+    "wiki": "en:Saleumxay Kommasith",
+    "info": "Ministro de Exteriores de 2016 a 2024 y luego viceprimer ministro."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "The Star: Sonexay Siphandone elected President of Lao National Assembly, Saleumxay Kommasith made Prime Minister (05/10/2026)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/05/sonexay-siphandone-elected-president-of-lao-national-assembly-saleumxay-kommasith-made-prime-minister"
+   }
+  ]
+ },
+ {
+  "iso": "bn",
+  "nombre": "Brunéi",
+  "sistema": "Monarquía absoluta (sultanato)",
+  "resumen": "El sultán Hassanal Bolkiah reina desde 1967 y es a la vez primer ministro, ministro de Defensa, de Finanzas y de Exteriores. El país vive del petróleo y el gas y aplica desde 2019 un código penal basado en la sharía.",
+  "lideres": [
+   {
+    "cargo": "Sultán y primer ministro",
+    "nombre": "Hassanal Bolkiah",
+    "partido": "Sin partido",
+    "ideologia": "Monarquía absoluta islámica",
+    "desde": "1967-10-05",
+    "wiki": "es:Hassanal Bolkiah"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Brunei",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Brunei"
+   }
+  ]
+ },
+ {
+  "iso": "tl",
+  "nombre": "Timor Oriental",
+  "sistema": "República semipresidencialista",
+  "resumen": "Independiente desde 2002 tras la ocupación indonesia (1975-1999), en la que murió hasta una cuarta parte de la población. Dos héroes de la resistencia, José Ramos-Horta (premio Nobel de la Paz) y Xanana Gusmão, ocupan la presidencia y la jefatura del Gobierno. En octubre de 2025 se convirtió en el undécimo miembro de la ASEAN.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "José Ramos-Horta",
+    "partido": "Independiente",
+    "ideologia": "Centro",
+    "desde": "2022-05-20",
+    "wiki": "es:José Ramos-Horta"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Xanana Gusmão",
+    "partido": "Congreso Nacional para la Reconstrucción de Timor (CNRT)",
+    "ideologia": "Centro",
+    "desde": "2023-07-01",
+    "wiki": "es:Xanana Gusmão"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of East Timor",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_East_Timor"
+   }
+  ]
+ }
+]
