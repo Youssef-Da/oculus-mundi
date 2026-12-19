@@ -862,5 +862,280 @@
   "iso3": "CMR",
   "nombre": "Camerún",
   "recortar": false
+ },
+ {
+  "iso": "cn",
+  "iso3": "CHN",
+  "nombre": "China",
+  "ne": [
+   "CHN",
+   "HKG",
+   "MAC"
+  ],
+  "recortar": false
+ },
+ {
+  "iso": "tw",
+  "iso3": "TWN",
+  "nombre": "Taiwán",
+  "recortar": false
+ },
+ {
+  "iso": "jp",
+  "iso3": "JPN",
+  "nombre": "Japón",
+  "recortar": false
+ },
+ {
+  "iso": "kr",
+  "iso3": "KOR",
+  "nombre": "Corea del Sur",
+  "recortar": false
+ },
+ {
+  "iso": "kp",
+  "iso3": "PRK",
+  "nombre": "Corea del Norte",
+  "recortar": false
+ },
+ {
+  "iso": "mn",
+  "iso3": "MNG",
+  "nombre": "Mongolia",
+  "recortar": false
+ },
+ {
+  "iso": "in",
+  "iso3": "IND",
+  "nombre": "India",
+  "recortar": false
+ },
+ {
+  "iso": "pk",
+  "iso3": "PAK",
+  "nombre": "Pakistán",
+  "recortar": false
+ },
+ {
+  "iso": "bd",
+  "iso3": "BGD",
+  "nombre": "Bangladés",
+  "recortar": false
+ },
+ {
+  "iso": "af",
+  "iso3": "AFG",
+  "nombre": "Afganistán",
+  "recortar": false
+ },
+ {
+  "iso": "np",
+  "iso3": "NPL",
+  "nombre": "Nepal",
+  "recortar": false
+ },
+ {
+  "iso": "lk",
+  "iso3": "LKA",
+  "nombre": "Sri Lanka",
+  "recortar": false
+ },
+ {
+  "iso": "bt",
+  "iso3": "BTN",
+  "nombre": "Bután",
+  "recortar": false
+ },
+ {
+  "iso": "mv",
+  "iso3": "MDV",
+  "nombre": "Maldivas",
+  "recortar": false
+ },
+ {
+  "iso": "id",
+  "iso3": "IDN",
+  "nombre": "Indonesia",
+  "recortar": false
+ },
+ {
+  "iso": "ph",
+  "iso3": "PHL",
+  "nombre": "Filipinas",
+  "recortar": false
+ },
+ {
+  "iso": "vn",
+  "iso3": "VNM",
+  "nombre": "Vietnam",
+  "recortar": false
+ },
+ {
+  "iso": "th",
+  "iso3": "THA",
+  "nombre": "Tailandia",
+  "recortar": false
+ },
+ {
+  "iso": "my",
+  "iso3": "MYS",
+  "nombre": "Malasia",
+  "recortar": false
+ },
+ {
+  "iso": "sg",
+  "iso3": "SGP",
+  "nombre": "Singapur",
+  "recortar": false
+ },
+ {
+  "iso": "kh",
+  "iso3": "KHM",
+  "nombre": "Camboya",
+  "recortar": false
+ },
+ {
+  "iso": "la",
+  "iso3": "LAO",
+  "nombre": "Laos",
+  "recortar": false
+ },
+ {
+  "iso": "bn",
+  "iso3": "BRN",
+  "nombre": "Brunéi",
+  "recortar": false
+ },
+ {
+  "iso": "tl",
+  "iso3": "TLS",
+  "nombre": "Timor Oriental",
+  "recortar": false
+ },
+ {
+  "iso": "au",
+  "iso3": "AUS",
+  "nombre": "Australia",
+  "recortar": false
+ },
+ {
+  "iso": "nz",
+  "iso3": "NZL",
+  "nombre": "Nueva Zelanda",
+  "recortar": false
+ },
+ {
+  "iso": "pg",
+  "iso3": "PNG",
+  "nombre": "Papúa Nueva Guinea",
+  "recortar": false
+ },
+ {
+  "iso": "fj",
+  "iso3": "FJI",
+  "nombre": "Fiyi",
+  "recortar": false
+ },
+ {
+  "iso": "sb",
+  "iso3": "SLB",
+  "nombre": "Islas Salomón",
+  "recortar": false
+ },
+ {
+  "iso": "vu",
+  "iso3": "VUT",
+  "nombre": "Vanuatu",
+  "recortar": false
+ },
+ {
+  "iso": "ws",
+  "iso3": "WSM",
+  "nombre": "Samoa",
+  "recortar": false
+ },
+ {
+  "iso": "ki",
+  "iso3": "KIR",
+  "nombre": "Kiribati",
+  "recortar": false
+ },
+ {
+  "iso": "fm",
+  "iso3": "FSM",
+  "nombre": "Estados Federados de Micronesia",
+  "recortar": false
+ },
+ {
+  "iso": "to",
+  "iso3": "TON",
+  "nombre": "Tonga",
+  "recortar": false
+ },
+ {
+  "iso": "mh",
+  "iso3": "MHL",
+  "nombre": "Islas Marshall",
+  "recortar": false
+ },
+ {
+  "iso": "pw",
+  "iso3": "PLW",
+  "nombre": "Palaos",
+  "recortar": false
+ },
+ {
+  "iso": "nr",
+  "iso3": "NRU",
+  "nombre": "Nauru",
+  "recortar": false
+ },
+ {
+  "iso": "tv",
+  "iso3": "TUV",
+  "nombre": "Tuvalu",
+  "recortar": false
+ },
+ {
+  "iso": "bb",
+  "iso3": "BRB",
+  "nombre": "Barbados",
+  "recortar": false
+ },
+ {
+  "iso": "lc",
+  "iso3": "LCA",
+  "nombre": "Santa Lucía",
+  "recortar": false
+ },
+ {
+  "iso": "gd",
+  "iso3": "GRD",
+  "nombre": "Granada",
+  "recortar": false
+ },
+ {
+  "iso": "vc",
+  "iso3": "VCT",
+  "nombre": "San Vicente y las Granadinas",
+  "recortar": false
+ },
+ {
+  "iso": "ag",
+  "iso3": "ATG",
+  "nombre": "Antigua y Barbuda",
+  "recortar": false
+ },
+ {
+  "iso": "dm",
+  "iso3": "DMA",
+  "nombre": "Dominica",
+  "recortar": false
+ },
+ {
+  "iso": "kn",
+  "iso3": "KNA",
+  "nombre": "San Cristóbal y Nieves",
+  "recortar": false
  }
 ]

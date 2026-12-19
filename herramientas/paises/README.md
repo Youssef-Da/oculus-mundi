@@ -1,6 +1,6 @@
 # Fichas de país
 
-Datos de las fichas que se abren al pulsar el nombre de un país con ficha: Europa (Rusia incluida), el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, los países en guerra de África y Asia, América del Norte y el Caribe (91 en total).
+Datos de las fichas que se abren al pulsar el nombre de un país: todos los Estados soberanos del mundo, con Taiwán, Kosovo y Palestina (197 en total).
 
 | Fichero | Qué contiene |
 |---|---|
