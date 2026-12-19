@@ -1,0 +1,418 @@
+[
+ {
+  "iso": "au",
+  "nombre": "Australia",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad), federal",
+  "resumen": "Anthony Albanese (laborista) gobierna desde 2022 y ganó con holgura las elecciones de mayo de 2025. En 2023 los australianos rechazaron en referéndum crear una Voz indígena en el Parlamento. El país se ha atado más a EE. UU. y el Reino Unido con el pacto AUKUS de submarinos nucleares, mientras China sigue siendo su primer cliente.",
+  "lideres": [
+   {
+    "cargo": "Rey de Australia (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Gobernadora general",
+    "nombre": "Sam Mostyn",
+    "partido": "Sin partido",
+    "ideologia": "Representante del monarca",
+    "desde": "2024-07-01",
+    "wiki": "en:Sam Mostyn"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Anthony Albanese",
+    "partido": "Partido Laborista Australiano",
+    "ideologia": "Centroizquierda, socialdemocracia",
+    "desde": "2022-05-23",
+    "wiki": "es:Anthony Albanese"
+   }
+  ],
+  "ministros": [
+   {
+    "cargo": "Viceprimer ministro y ministro de Defensa",
+    "nombre": "Richard Marles",
+    "partido": "Partido Laborista Australiano",
+    "ideologia": "Centroizquierda",
+    "desde": "2022-05-23",
+    "wiki": "en:Richard Marles"
+   },
+   {
+    "cargo": "Ministra de Asuntos Exteriores",
+    "nombre": "Penny Wong",
+    "partido": "Partido Laborista Australiano",
+    "ideologia": "Centroizquierda",
+    "desde": "2022-05-23",
+    "wiki": "es:Penny Wong"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Australia",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Australia"
+   }
+  ]
+ },
+ {
+  "iso": "nz",
+  "nombre": "Nueva Zelanda",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "Christopher Luxon (Partido Nacional) gobierna desde 2023 con ACT y Nueva Zelanda Primero. En las elecciones del 7 de noviembre de 2026 los tres socios se quedaron a un escaño de la mayoría y el pequeño Partido de la Oportunidad tiene la llave; Luxon sigue en funciones mientras negocia. Las políticas del Gobierno sobre el Tratado de Waitangi provocaron en 2024 las mayores protestas maoríes en décadas.",
+  "lideres": [
+   {
+    "cargo": "Rey de Nueva Zelanda (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro (en funciones tras las elecciones de 2026)",
+    "nombre": "Christopher Luxon",
+    "partido": "Partido Nacional",
+    "ideologia": "Centroderecha, conservadurismo",
+    "desde": "2023-11-27",
+    "wiki": "es:Christopher Luxon"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Al Jazeera: New Zealand election results set up tricky talks for conservative incumbent (27/11/2026)",
+    "url": "https://www.aljazeera.com/news/2026/11/27/new-zealand-election-results-set-up-tricky-talks-for-conservative-incumbent"
+   }
+  ]
+ },
+ {
+  "iso": "pg",
+  "nombre": "Papúa Nueva Guinea",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "James Marape gobierna desde 2019. Las elecciones son en 2027. La violencia tribal en las tierras altas, agravada por las armas de fuego, deja cientos de muertos al año. Bugainvilla votó en 2019 por la independencia con un 97,7 % y negocia con Port Moresby su calendario.",
+  "lideres": [
+   {
+    "cargo": "Rey de Papúa Nueva Guinea (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "James Marape",
+    "partido": "Pangu Pati",
+    "ideologia": "Centro",
+    "desde": "2019-05-30",
+    "wiki": "es:James Marape"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Papua New Guinea",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Papua_New_Guinea"
+   },
+   {
+    "titulo": "Wikipedia: 2019 Bougainvillean independence referendum",
+    "url": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"
+   }
+  ]
+ },
+ {
+  "iso": "fj",
+  "nombre": "Fiyi",
+  "sistema": "República parlamentaria",
+  "resumen": "Sitiveni Rabuka, autor de los golpes de Estado de 1987, volvió al poder por las urnas en 2022 y puso fin a 16 años de Frank Bainimarama. Las próximas elecciones deben celebrarse antes de febrero de 2027. La convivencia entre itaukei (indígenas) e indofiyianos sigue siendo el eje de la política.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Naiqama Lalabalavu",
+    "partido": "Sin partido",
+    "ideologia": "Jefe tradicional",
+    "desde": "2024-11-12",
+    "wiki": "en:Naiqama Lalabalavu"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Sitiveni Rabuka",
+    "partido": "Alianza Popular",
+    "ideologia": "Centro",
+    "desde": "2022-12-24",
+    "wiki": "es:Sitiveni Rabuka"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Fiji",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Fiji"
+   }
+  ]
+ },
+ {
+  "iso": "sb",
+  "nombre": "Islas Salomón",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "Jeremiah Manele perdió una moción de censura el 7 de mayo de 2026 y el Parlamento eligió primer ministro a Matthew Wale, hasta entonces líder de la oposición y crítico del acercamiento a China. Su primera visita oficial fue a Australia. El pacto de seguridad firmado con Pekín en 2022 sigue vigente.",
+  "lideres": [
+   {
+    "cargo": "Rey de las Islas Salomón (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Matthew Wale",
+    "partido": "Partido de la Alianza Democrática de las Islas Salomón",
+    "ideologia": "Centro, reformismo",
+    "desde": "2026-05-15",
+    "wiki": "en:Matthew Wale",
+    "info": "Elegido por 26 votos contra 22."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "PINA: Matthew Wale elected Solomon Islands prime minister after 26-22 vote (15/05/2026)",
+    "url": "https://pina.com.fj/2026/05/15/matthew-wale-elected-solomon-islands-prime-minister-after-26-22-vote/"
+   }
+  ]
+ },
+ {
+  "iso": "vu",
+  "nombre": "Vanuatu",
+  "sistema": "República parlamentaria",
+  "resumen": "Jotham Napat es primer ministro desde febrero de 2025, tras unas elecciones anticipadas que buscaban acabar con años de mociones de censura. Vanuatu lidera la campaña que llevó a la Corte Internacional de Justicia a declarar en 2025 que los Estados tienen obligaciones legales frente al cambio climático.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Nikenike Vurobaravu",
+    "partido": "Vanua'aku Pati",
+    "ideologia": "Jefe de Estado",
+    "desde": "2022-07-23",
+    "wiki": "en:Nikenike Vurobaravu"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Jotham Napat",
+    "partido": "Leaders Party",
+    "ideologia": "Centro",
+    "desde": "2025-02-11",
+    "wiki": "en:Jotham Napat"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Jotham Napat",
+    "url": "https://en.wikipedia.org/wiki/Jotham_Napat"
+   }
+  ]
+ },
+ {
+  "iso": "ws",
+  "nombre": "Samoa",
+  "sistema": "República parlamentaria",
+  "resumen": "La'auli Leuatea Schmidt llegó al poder en septiembre de 2025 al frente de FAST, el partido que en 2021 acabó con cuatro décadas de hegemonía del HRPP y del que se había escindido la anterior primera ministra, Fiamē Naomi Mata'afa.",
+  "lideres": [
+   {
+    "cargo": "Jefe de Estado (O le Ao o le Malo)",
+    "nombre": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II",
+    "partido": "Sin partido",
+    "ideologia": "Jefe tradicional",
+    "desde": "2017-07-21",
+    "wiki": "en:Tuimalealiʻifano Vaʻaletoʻa Sualauvi II"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "La'auli Leuatea Schmidt",
+    "partido": "FAST",
+    "ideologia": "Centro",
+    "desde": "2025-09-16",
+    "wiki": "en:Laʻauli Leuatea Schmidt"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Prime Minister of Samoa",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Samoa"
+   }
+  ]
+ },
+ {
+  "iso": "ki",
+  "nombre": "Kiribati",
+  "sistema": "República presidencialista",
+  "resumen": "Atolones que apenas se elevan dos metros sobre el mar. Taneti Maamau, presidente desde 2016, rompió con Taiwán en 2019 para reconocer a China.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe del Estado y del Gobierno)",
+    "nombre": "Taneti Maamau",
+    "partido": "Tobwaan Kiribati",
+    "ideologia": "Centro",
+    "desde": "2016-03-11",
+    "wiki": "en:Taneti Maamau"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Kiribati",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Kiribati"
+   }
+  ]
+ },
+ {
+  "iso": "fm",
+  "nombre": "Estados Federados de Micronesia",
+  "sistema": "República federal asociada libremente a EE. UU.",
+  "resumen": "Federación de cuatro estados insulares ligada a EE. UU. por un Pacto de Libre Asociación renovado en 2023, que da a Washington el control de su defensa a cambio de ayuda económica.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe del Estado y del Gobierno)",
+    "nombre": "Wesley Simina",
+    "partido": "Sin partidos (independiente)",
+    "ideologia": "Centro",
+    "desde": "2023-05-11",
+    "wiki": "en:Wesley Simina"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of the Federated States of Micronesia",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_the_Federated_States_of_Micronesia"
+   }
+  ]
+ },
+ {
+  "iso": "to",
+  "nombre": "Tonga",
+  "sistema": "Monarquía constitucional",
+  "resumen": "Único reino polinesio que nunca fue colonizado. Tras las elecciones de noviembre de 2025, el Parlamento eligió primer ministro a lord Fakafanua, noble de 40 años y antiguo presidente de la Asamblea, el más joven de la historia del país.",
+  "lideres": [
+   {
+    "cargo": "Rey (jefe de Estado)",
+    "nombre": "Tupou VI",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2012-03-18",
+    "wiki": "es:Tupou VI de Tonga"
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Lord Fakafanua",
+    "partido": "Representante de los nobles",
+    "ideologia": "Conservadurismo",
+    "desde": "2025-12-18",
+    "wiki": "en:Fatafehi Fakafānua"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Tonga",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Tonga"
+   }
+  ]
+ },
+ {
+  "iso": "mh",
+  "nombre": "Islas Marshall",
+  "sistema": "República parlamentaria asociada libremente a EE. UU.",
+  "resumen": "EE. UU. probó aquí 67 bombas nucleares entre 1946 y 1958 y sus consecuencias sanitarias y ambientales siguen sin resolverse. Hilda Heine, primera mujer en presidir un Estado insular del Pacífico, volvió al cargo en 2024.",
+  "lideres": [
+   {
+    "cargo": "Presidenta (jefa del Estado y del Gobierno)",
+    "nombre": "Hilda Heine",
+    "partido": "Independiente",
+    "ideologia": "Centro",
+    "desde": "2024-01-03",
+    "wiki": "en:Hilda Heine"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of the Marshall Islands",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_the_Marshall_Islands"
+   }
+  ]
+ },
+ {
+  "iso": "pw",
+  "nombre": "Palaos",
+  "sistema": "República presidencialista asociada libremente a EE. UU.",
+  "resumen": "Surangel Whipps Jr. fue reelegido en 2024. Palaos es uno de los pocos Estados que reconocen a Taiwán y acoge un radar militar estadounidense.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe del Estado y del Gobierno)",
+    "nombre": "Surangel Whipps Jr.",
+    "partido": "Independiente",
+    "ideologia": "Centro",
+    "desde": "2021-01-21",
+    "wiki": "en:Surangel Whipps Jr."
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Palau",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Palau"
+   }
+  ]
+ },
+ {
+  "iso": "nr",
+  "nombre": "Nauru",
+  "sistema": "República parlamentaria",
+  "resumen": "La isla, arrasada por la minería de fosfatos, vive en buena parte de los centros donde Australia retiene a solicitantes de asilo. David Adeang, presidente desde 2023, cambió el reconocimiento de Taiwán por el de China en 2024.",
+  "lideres": [
+   {
+    "cargo": "Presidente (jefe del Estado y del Gobierno)",
+    "nombre": "David Adeang",
+    "partido": "Independiente",
+    "ideologia": "Centro",
+    "desde": "2023-10-30",
+    "wiki": "en:David Adeang"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Politics of Nauru",
+    "url": "https://en.wikipedia.org/wiki/Politics_of_Nauru"
+   }
+  ]
+ },
+ {
+  "iso": "tv",
+  "nombre": "Tuvalu",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "Nueve atolones amenazados por la subida del mar. El tratado Falepili de 2023 permite a parte de su población emigrar a Australia, que a cambio tiene voz sobre su seguridad.",
+  "lideres": [
+   {
+    "cargo": "Rey de Tuvalu (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Feleti Teo",
+    "partido": "Independiente",
+    "ideologia": "Centro",
+    "desde": "2024-02-26",
+    "wiki": "en:Feleti Teo"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Falepili Union",
+    "url": "https://en.wikipedia.org/wiki/Falepili_Union"
+   }
+  ]
+ }
+]

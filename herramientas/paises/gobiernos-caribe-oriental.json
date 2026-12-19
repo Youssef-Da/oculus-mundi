@@ -1,0 +1,218 @@
+[
+ {
+  "iso": "bb",
+  "nombre": "Barbados",
+  "sistema": "República parlamentaria",
+  "resumen": "Barbados dejó de tener al rey británico como jefe de Estado en 2021. Mia Mottley, del Partido Laborista, ganó en febrero de 2026 su tercer mandato con los 30 escaños de la Cámara, como en 2018 y 2022, aunque con una participación de en torno al 42 %. Es una de las voces más escuchadas del Sur global en la financiación climática.",
+  "lideres": [
+   {
+    "cargo": "Presidente de la República",
+    "nombre": "Jeffrey Bostic",
+    "partido": "Sin partido (ex-BLP)",
+    "ideologia": "Jefe de Estado",
+    "desde": "2025-11-30",
+    "wiki": "en:Jeffrey Bostic"
+   },
+   {
+    "cargo": "Primera ministra",
+    "nombre": "Mia Mottley",
+    "partido": "Partido Laborista de Barbados (BLP)",
+    "ideologia": "Centroizquierda, socialdemocracia",
+    "desde": "2018-05-25",
+    "wiki": "es:Mia Mottley"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Jamaica Gleaner: Mottley leads BLP to another clean sweep (12/02/2026)",
+    "url": "https://jamaica-gleaner.com/article/world-news/20260212/mia-mottley-leads-blp-another-clean-sweep-general-election"
+   }
+  ]
+ },
+ {
+  "iso": "lc",
+  "nombre": "Santa Lucía",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "Philip J. Pierre (laborista) gobierna desde 2021 y revalidó la mayoría en diciembre de 2025.",
+  "lideres": [
+   {
+    "cargo": "Rey de Santa Lucía (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Philip J. Pierre",
+    "partido": "Partido Laborista de Santa Lucía",
+    "ideologia": "Centroizquierda",
+    "desde": "2021-07-28",
+    "wiki": "en:Philip J. Pierre"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Philip J. Pierre",
+    "url": "https://en.wikipedia.org/wiki/Philip_J._Pierre"
+   }
+  ]
+ },
+ {
+  "iso": "gd",
+  "nombre": "Granada",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "Dickon Mitchell (Congreso Nacional Democrático) gobierna desde 2022. En 2024 el huracán Beryl arrasó las islas de Carriacou y Pequeña Martinica.",
+  "lideres": [
+   {
+    "cargo": "Rey de Granada (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Dickon Mitchell",
+    "partido": "Congreso Nacional Democrático",
+    "ideologia": "Centroizquierda",
+    "desde": "2022-06-24",
+    "wiki": "en:Dickon Mitchell"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Dickon Mitchell",
+    "url": "https://en.wikipedia.org/wiki/Dickon_Mitchell"
+   }
+  ]
+ },
+ {
+  "iso": "vc",
+  "nombre": "San Vicente y las Granadinas",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "Godwin Friday, del Nuevo Partido Democrático, ganó las elecciones de noviembre de 2025 y acabó con casi 25 años de gobierno de Ralph Gonsalves.",
+  "lideres": [
+   {
+    "cargo": "Rey de San Vicente y las Granadinas (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Godwin Friday",
+    "partido": "Nuevo Partido Democrático (NDP)",
+    "ideologia": "Centroderecha",
+    "desde": "2025-11",
+    "wiki": "en:Godwin Friday"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Godwin Friday",
+    "url": "https://en.wikipedia.org/wiki/Godwin_Friday"
+   }
+  ]
+ },
+ {
+  "iso": "ag",
+  "nombre": "Antigua y Barbuda",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad)",
+  "resumen": "Gaston Browne (Partido Laborista de Antigua) gobierna desde 2014. Barbuda, que el huracán Irma dejó vacía en 2017, se resiste a los proyectos turísticos que el Gobierno impulsa en sus tierras comunales.",
+  "lideres": [
+   {
+    "cargo": "Rey de Antigua y Barbuda (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Gaston Browne",
+    "partido": "Partido Laborista de Antigua y Barbuda",
+    "ideologia": "Centroizquierda",
+    "desde": "2014-06-13",
+    "wiki": "en:Gaston Browne"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Gaston Browne",
+    "url": "https://en.wikipedia.org/wiki/Gaston_Browne"
+   }
+  ]
+ },
+ {
+  "iso": "dm",
+  "nombre": "Dominica",
+  "sistema": "República parlamentaria",
+  "resumen": "Roosevelt Skerrit gobierna desde 2004, uno de los mandatos más largos del Caribe. El programa de ciudadanía por inversión financia buena parte del Estado y ha sido muy criticado.",
+  "lideres": [
+   {
+    "cargo": "Presidenta de la República",
+    "nombre": "Sylvanie Burton",
+    "partido": "Sin partido",
+    "ideologia": "Jefa de Estado",
+    "desde": "2023-10-02",
+    "wiki": "en:Sylvanie Burton",
+    "info": "Primera presidenta de origen kalinago."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Roosevelt Skerrit",
+    "partido": "Partido Laborista de Dominica",
+    "ideologia": "Centroizquierda",
+    "desde": "2004-01-08",
+    "wiki": "en:Roosevelt Skerrit"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Roosevelt Skerrit",
+    "url": "https://en.wikipedia.org/wiki/Roosevelt_Skerrit"
+   }
+  ]
+ },
+ {
+  "iso": "kn",
+  "nombre": "San Cristóbal y Nieves",
+  "sistema": "Monarquía parlamentaria (reino de la Mancomunidad), federal",
+  "resumen": "Terrance Drew, médico y líder del Partido Laborista, gobierna desde 2022. Nieves conserva su propia asamblea y el derecho a separarse.",
+  "lideres": [
+   {
+    "cargo": "Rey de San Cristóbal y Nieves (jefe de Estado)",
+    "nombre": "Carlos III",
+    "partido": "Sin partido",
+    "ideologia": "Monarca",
+    "desde": "2022-09-08",
+    "wiki": "es:Carlos III del Reino Unido",
+    "info": "Representado por un gobernador general."
+   },
+   {
+    "cargo": "Primer ministro",
+    "nombre": "Terrance Drew",
+    "partido": "Partido Laborista de San Cristóbal y Nieves",
+    "ideologia": "Centroizquierda",
+    "desde": "2022-08-06",
+    "wiki": "en:Terrance Drew"
+   }
+  ],
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Terrance Drew",
+    "url": "https://en.wikipedia.org/wiki/Terrance_Drew"
+   }
+  ]
+ }
+]
