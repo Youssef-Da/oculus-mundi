@@ -1,0 +1,809 @@
+{
+ "id": "haiti",
+ "nombre": "Haití",
+ "nuevo": false,
+ "paises": [
+  "Haití"
+ ],
+ "centro": [
+  -72.4,
+  18.8
+ ],
+ "encuadre": [
+  -74.5,
+  18.0,
+  -71.6,
+  20.1
+ ],
+ "region": "america",
+ "intensidad": "media",
+ "max_km2": 400,
+ "terminos": "(Haiti OR Haití OR Haïti OR \"Port-au-Prince\" OR \"Puerto Príncipe\" OR \"Viv Ansanm\" OR Chérizier OR Barbecue OR \"5 Segond\" OR \"5 Segonn\" OR \"Village de Dieu\" OR \"Grand Ravine\" OR \"400 Mawozo\" OR Canaan OR \"Chen Mechan\" OR \"Kraze Baryè\" OR \"Ti Bwa\" OR \"Gran Grif\" OR \"Kokorat San Ras\" OR \"Cité Soleil\" OR Carrefour OR Kenscoff OR Mirebalais OR \"Saut-d'Eau\" OR Artibonite OR Artibonito) (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+ "resumen": "Las bandas armadas, unidas desde 2023 en la coalición Viv Ansanm, controlan cerca del 70 % del área metropolitana de Puerto Príncipe según el Grupo de Expertos de la ONU (septiembre de 2026), frente al 85-90 % de 2025: las operaciones con drones, una empresa militar privada y la Fuerza de Supresión de Bandas recuperaron el Bajo Delmas, Bel-Air y el centro, aunque las bandas vuelven a donde no queda presencia estable. La coalición se fractura: de marzo a julio de 2026 las bandas del antiguo G9 (Cité Soleil) y del antiguo G-Pèp (Croix-des-Bouquets) se enfrentaron por la llanura del Cul-de-Sac con al menos 613 muertos. Fuera de la capital, 400 Mawozo y Canaan dominan Mirebalais y Saut-d'Eau desde 2025, y Gran Grif y Kokorat San Ras siguen masacrando aldeas del bajo Artibonito. En diciembre de 2026 la policía, con tropas salvadoreñas, lanzó una ofensiva sobre Carrefour, feudo de la banda Ti Bwa.",
+ "facciones": [
+  {
+   "id": "delmas6",
+   "nombre": "Delmas 6 (Jimmy Chérizier, «Barbecue»; G9 an Fanmi e Alye)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "boston",
+   "nombre": "Banda de Boston (Mathias Saintil; G9)",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "brooklyn",
+   "nombre": "Banda de Brooklyn (Gabriel Jean-Pierre, «Ti Gabriel»)",
+   "color": "#fed330"
+  },
+  {
+   "id": "pierre6",
+   "nombre": "Banda de Pierre VI («Obama»; G9)",
+   "color": "#fd79a8"
+  },
+  {
+   "id": "terrenoire",
+   "nombre": "Banda de Terre Noire (Jonel Catel; G9)",
+   "color": "#b33771"
+  },
+  {
+   "id": "wharf",
+   "nombre": "Banda de Wharf Jérémie (Monel Félix, «Micanor»; G9)",
+   "color": "#7ed6df"
+  },
+  {
+   "id": "simonpele",
+   "nombre": "Banda de Simon Pelé (Stevenson Albert, «Djouma»)",
+   "color": "#c4e538"
+  },
+  {
+   "id": "tokyo",
+   "nombre": "Banda de Tokyo (Ralph Woodmyr Louissaint, «Chalè»)",
+   "color": "#a0522d"
+  },
+  {
+   "id": "chenmechan",
+   "nombre": "Chen Mechan (Claudy Célestin)",
+   "color": "#20bf6b"
+  },
+  {
+   "id": "canaan",
+   "nombre": "Canaan o «Taliban» (Jeff Larose; G-Pèp)",
+   "color": "#9b59b6"
+  },
+  {
+   "id": "mawozo",
+   "nombre": "400 Mawozo (Wilson Joseph, «Lanmò San Jou»; G-Pèp)",
+   "color": "#3867d6"
+  },
+  {
+   "id": "kraze",
+   "nombre": "Kraze Baryè (Vitel'homme Innocent; G-Pèp)",
+   "color": "#0fb9b1"
+  },
+  {
+   "id": "tibwa",
+   "nombre": "Ti Bwa o Ti Bois (Christ-Roi Chéry, «Chrisla»)",
+   "color": "#dfe6e9"
+  },
+  {
+   "id": "5segond",
+   "nombre": "5 Segonn o Village de Dieu (Johnson André, «Izo»)",
+   "color": "#e84118"
+  },
+  {
+   "id": "grandravine",
+   "nombre": "Grand Ravine (Renel Destina, «Ti Lapli»), con sus células Team Asansè y 103 Zombies",
+   "color": "#8c7ae6"
+  },
+  {
+   "id": "grangrif",
+   "nombre": "Gran Grif o banda de Savien (Luckson Élan)",
+   "color": "#44bd32"
+  },
+  {
+   "id": "kokorat",
+   "nombre": "Kokorat San Ras («Bendjy»)",
+   "color": "#ff9f43"
+  },
+  {
+   "id": "raboteau",
+   "nombre": "Banda de Raboteau (Gonaïves)",
+   "color": "#95a5a6"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "village-de-dieu",
+   "nombre": "Village de Dieu (Puerto Príncipe)",
+   "faccion": "5segond",
+   "estado": "disputada",
+   "geometria": "punto: 18.5376,-72.3504,0.6",
+   "cifra": "feudo de Izo; la policía entró el 1 jun 2026 por primera vez desde 2021",
+   "texto": "Bastión de 5 Segonn, la banda de Johnson André «Izo», sancionado por la ONU. Según el Grupo de Expertos de la ONU (septiembre de 2026), la policía avanzó en marzo de 2026 hacia Village de Dieu y volvió a entrar el 1 de junio con apoyo de drones, pero fue una incursión de pocos días y no una ocupación. El informe de 2025 del Grupo extendía su dominio por el Bicentenaire, Bas Peu de Chose y la calle Saint-Honoré, y por la bahía hasta Lafito y Titanyen.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    }
+   ]
+  },
+  {
+   "id": "martissant",
+   "nombre": "Martissant (Puerto Príncipe)",
+   "faccion": "grandravine",
+   "estado": "disputada",
+   "geometria": "osm: 8e Martissant",
+   "cifra": "la policía volvió a su subcomisaría el 18 mar 2026, abandonada desde 2021",
+   "texto": "Martissant y Grand Ravine son el feudo de la banda de Renel Destina «Ti Lapli». El Grupo de Expertos de la ONU (septiembre de 2026) recoge que la policía alcanzó el 18 de marzo de 2026 su antigua subcomisaría, pero que justo enfrente sigue un puesto de control de la banda; Grand Ravine y 5 Segonn mantienen al menos cinco peajes ilegales en Bolosse. Según el BINUH (abril-junio de 2026), al menos 18 hombres murieron al intentar esquivar los controles de ambas bandas en Fontamara y Martissant.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bel-air",
+   "nombre": "Bel-Air (Puerto Príncipe)",
+   "faccion": "grandravine",
+   "estado": "disputada",
+   "geometria": "punto: 18.5500,-72.3362,0.5",
+   "cifra": "despejado a comienzos de 2026; las bandas han vuelto",
+   "texto": "La policía y la Task Force recuperaron Bel-Air, Nazon y Solino entre finales de 2025 y febrero de 2026, pero según el Grupo de Expertos de la ONU (septiembre de 2026) las bandas han vuelto a ocuparlo por falta de estabilización: Grand Ravine es ahora la que más pesa en varias zonas del barrio, junto a Kempes Sanon (antiguo líder de Les Argentins) y la base Demeplè.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "wharf-jeremie",
+   "nombre": "Wharf Jérémie y La Saline",
+   "faccion": "wharf",
+   "estado": "control",
+   "geometria": "punto: 18.5615,-72.3455,0.6",
+   "cifra": "guerra con Belekou desde junio de 2026",
+   "texto": "El informe de 2025 del Grupo de Expertos atribuye a la banda de Micanor el control de Wharf Jérémie, La Saline y Fort Dimanche. Desde mediados de junio de 2026 se enfrenta a la banda de Belekou, en una guerra que según el Grupo de Expertos (septiembre de 2026) dejó muertos, violaciones y desapariciones y muestra la fractura de Viv Ansanm. El BINUH documentó en 2026 ejecuciones de practicantes del vudú en la zona.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "bas-delmas",
+   "nombre": "Bajo Delmas (Delmas 2 a 18)",
+   "faccion": "delmas6",
+   "estado": "disputada",
+   "geometria": "punto: 18.5560,-72.3300,0.7",
+   "cifra": "recuperado por la policía a comienzos de 2026; quedan elementos residuales",
+   "texto": "Feudo histórico de Jimmy Chérizier «Barbecue», portavoz de Viv Ansanm. Las operaciones policiales con drones y una empresa militar privada recuperaron entre finales de 2025 y febrero de 2026 la franja de Delmas 30 al Bajo Delmas; según el BINUH, desde finales de enero la mayoría de los miembros de Delmas 6 y de Tokyo se refugiaron en Fontamara (Carrefour) y en Village de la Renaissance, y solo quedan elementos residuales que lanzan ataques rápidos. El paradero de Chérizier no se conoce.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "carrefour",
+   "nombre": "Carrefour",
+   "faccion": "tibwa",
+   "estado": "disputada",
+   "geometria": "ADM3: HTI/Carrefour",
+   "cifra": "ofensiva con tropas salvadoreñas desde el 2 dic 2026",
+   "texto": "Desde febrero de 2024 la banda Ti Bwa de «Chrisla» gobierna Carrefour, salvo Mariani, con unas 13 células, cobros en los mercados y peajes; la policía llevaba más de tres años sin pisar la comuna (Grupo de Expertos de la ONU, 2025 y 2026). El 2 de diciembre de 2026 la policía, cientos de soldados salvadoreños y la empresa Vectus Global lanzaron una ofensiva y tomaron la base de guardacostas y una central eléctrica; la OIM contaba más de 2.800 desplazados en la primera semana (AP, Al Jazeera).",
+   "fuentes": [
+    {
+     "titulo": "AP (vía WCAX): Forces snatch critical territory back from Haitian gangs as many celebrate (3 dic 2026)",
+     "url": "https://www.wcax.com/2026/12/03/forces-snatch-critical-territory-back-haitian-gangs-many-celebrate/"
+    },
+    {
+     "titulo": "Al Jazeera: Battle against armed gangs leaves Haitian neighbourhood under siege (11 dic 2026)",
+     "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mariani",
+   "nombre": "Mariani (Carrefour)",
+   "faccion": "grandravine",
+   "estado": "control",
+   "geometria": "punto: 18.5404,-72.4310,1.2",
+   "cifra": "corta la carretera RN2 hacia el sur desde noviembre de 2023",
+   "texto": "Según el Grupo de Expertos de la ONU (septiembre de 2026), Mariani está desde noviembre de 2023 en manos de Team Asansè, la célula de Grand Ravine que dirige Beliose Louis Jeune «Bout Ba»; el bloqueo de la RN2, que une la capital con los cuatro departamentos del sur, dura ya más de dos años.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gressier",
+   "nombre": "Gressier",
+   "faccion": "grandravine",
+   "estado": "disputada",
+   "geometria": "ADM3: HTI/Gressier",
+   "cifra": "55 muertos por Ti Bwa y 103 Zombies en Carrefour y Gressier (abr-jun 2026)",
+   "texto": "Desde mayo de 2024 la célula 103 Zombies de Grand Ravine, de Charlemagne Dorin «Ti Bebe Bougòy», controla Gressier. En mayo de 2026 los vecinos y el ayuntamiento derribaron los muros que cortaban la RN2 y la comisaría reabrió en otro lugar, pero según el Grupo de Expertos de la ONU no ha habido operación policial para reabrir la carretera. El BINUH atribuye a Ti Bwa y a 103 Zombies al menos 55 muertos en Carrefour y Gressier entre abril y junio de 2026.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kenscoff-touraine",
+   "nombre": "Kenscoff: Nouvelle-Touraine",
+   "faccion": "5segond",
+   "estado": "control",
+   "geometria": "osm: Nouvelle Touraine, Kenscoff",
+   "cifra": "90 % de la población huida; las bandas se quedan la mitad de lo que se vende",
+   "texto": "Según el Grupo de Expertos de la ONU (septiembre de 2026), la sección comunal de Nouvelle-Touraine está totalmente bajo control de las bandas desde el 3 de marzo de 2025, sin policía ni Estado; el 90 % de los vecinos ha huido y las bandas exigen la mitad de lo que se vende en los mercados. Dady Paul «Didy», un «general» de Viv Ansanm vinculado a 5 Segonn, controla el repetidor de Téléco.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "kenscoff",
+   "nombre": "Kenscoff: Bongars, Belle Fontaine, Grand-Fond y Sourçailles",
+   "faccion": "5segond",
+   "estado": "disputada",
+   "geometria": "osm: Bongars, Kenscoff; osm: Belle Fontaine, Kenscoff; osm: Grand Fond, Kenscoff; osm: Sourçailles, Kenscoff",
+   "cifra": "al menos 61 muertos en la ofensiva del 4 al 8 jul 2026",
+   "texto": "El Grupo de Expertos de la ONU (septiembre de 2026) cuenta al menos cuatro bandas en Kenscoff (5 Segonn, la de «Didy», una célula de Ti Bwa en Belot y otra de Grand Ravine) y unos 1.500 hombres armados, con presencia persistente en Bongars, Grand Fond, Belle Fontaine y Sourçailles, donde cobran peaje en Kafou Badjo. La ofensiva de Viv Ansanm del 4 al 8 de julio de 2026 mató al menos a 61 vecinos y desplazó a unos 5.800; el centro de la comuna sigue en manos del Estado.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    }
+   ]
+  },
+  {
+   "id": "boston",
+   "nombre": "Boston (Cité Soleil)",
+   "faccion": "boston",
+   "estado": "control",
+   "geometria": "punto: 18.5730,-72.3308,0.45",
+   "cifra": "aliada de Pierre VI y Terre Noire en la guerra de 2026",
+   "texto": "El Grupo de Expertos de la ONU sitúa a la banda de Mathias Saintil en Boston y Carrefour Drouillard. En la guerra de marzo a julio de 2026 por la llanura del Cul-de-Sac formó parte del bloque de Cité Soleil (antiguo G9) junto a Pierre VI, Terre Noire, Belekou y Wharf Jérémie (BINUH).",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    }
+   ]
+  },
+  {
+   "id": "brooklyn",
+   "nombre": "Brooklyn (Cité Soleil)",
+   "faccion": "brooklyn",
+   "estado": "control",
+   "geometria": "punto: 18.5764,-72.3349,0.4",
+   "cifra": "un miembro de la banda en la comisión municipal (mayo 2026)",
+   "texto": "Según el Grupo de Expertos de la ONU (septiembre de 2026), al menos uno de los comisarios municipales de Cité Soleil nombrados el 25 de mayo de 2026 es miembro activo de la banda de Brooklyn de «Ti Gabriel», aliado clave de Jeff Larose (Canaan); el nombramiento avivó la rivalidad con Belekou.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pierre6",
+   "nombre": "Pierre VI y Duvivier (Cité Soleil)",
+   "faccion": "pierre6",
+   "estado": "disputada",
+   "geometria": "punto: 18.6025,-72.3395,0.8",
+   "cifra": "613 muertos en la guerra de la llanura del Cul-de-Sac (6 mar-31 jul 2026)",
+   "texto": "La banda de «Obama» controla Pierre VI y Duvivier. Su peaje en la carretera de Duvivier fue uno de los detonantes de la guerra que desde el 6 de marzo de 2026 la enfrentó, junto a Terre Noire, con Canaan, 400 Mawozo, Chen Mechan y Tokyo: según el BINUH, al menos 613 muertos y 375 heridos hasta el 31 de julio y más de 18.000 desplazados. El 5 de junio las bandas firmaron una tregua con zonas de control repartidas, mediada por empresarios locales.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "terrenoire",
+   "nombre": "Terre Noire (Cité Soleil)",
+   "faccion": "terrenoire",
+   "estado": "disputada",
+   "geometria": "punto: 18.5895,-72.3106,0.6",
+   "cifra": "sigue en choques con Chen Mechan pese a la tregua",
+   "texto": "Feudo de Jonel Catel, fugado de la cárcel en marzo de 2024. Según el Grupo de Expertos de la ONU (septiembre de 2026), Chen Mechan cambió de bando en marzo y se unió a Canaan y 400 Mawozo para quedarse con los territorios de Pierre VI y Terre Noire, y siguió atacando Terre Noire después de la tregua de junio. En enero de 2026 la banda cavó zanjas en Carrefour Vincent contra los blindados y mató a dos vecinos que se opusieron (BINUH).",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    },
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    }
+   ]
+  },
+  {
+   "id": "simon-pele",
+   "nombre": "Simon Pelé",
+   "faccion": "simonpele",
+   "estado": "disputada",
+   "geometria": "punto: 18.5659,-72.3124,0.5",
+   "cifra": "la policía despejó la carretera del aeropuerto a comienzos de 2026",
+   "texto": "La banda de «Djouma» cobraba peajes y saqueaba negocios en la carretera del aeropuerto. Según el Grupo de Expertos de la ONU (septiembre de 2026), las operaciones de comienzos de 2026 recuperaron el eje entre Delmas 19 y Simon Pelé y la subcomisaría de Carrefour Aéroport reabrió el 7 de febrero, aunque la guerra de la llanura del Cul-de-Sac volvió a deteriorar la seguridad en torno al aeropuerto.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "renaissance",
+   "nombre": "Village de la Renaissance",
+   "faccion": "tokyo",
+   "estado": "control",
+   "geometria": "punto: 18.6322,-72.3203,0.8",
+   "cifra": "entregado a Tokyo en la tregua de junio de 2026",
+   "texto": "Expulsada del Bajo Delmas, la banda de «Chalè» se instaló en febrero de 2026 en Village de la Renaissance y montó un peaje, lo que según el BINUH y el Grupo de Expertos de la ONU desencadenó la guerra de la llanura del Cul-de-Sac. En la tregua del 5 de junio la localidad quedó oficialmente para Tokyo.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "chen-mechan",
+   "nombre": "Croix-des-Missions, Santo, Marin y Shada",
+   "faccion": "chenmechan",
+   "estado": "control",
+   "geometria": "punto: 18.5958,-72.2846,1.3; punto: 18.5802,-72.2353,1.0",
+   "cifra": "controla tramos de la RN1",
+   "texto": "Según el BINUH (agosto de 2026) y el Grupo de Expertos de la ONU, la banda de Claudy Célestin controla Croix-des-Missions, Butte Boyer, Marin, Shada y Santo (Croix-des-Bouquets y Tabarre) y tramos de la carretera nacional 1. En marzo de 2026 cambió de alianza y se pasó al bando de Canaan y 400 Mawozo; en marzo disparó contra el muro del aeropuerto.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    }
+   ]
+  },
+  {
+   "id": "canaan",
+   "nombre": "Canaan, Onaville y Bon Repos",
+   "faccion": "canaan",
+   "estado": "control",
+   "geometria": "punto: 18.6600,-72.2910,2.5; punto: 18.6618,-72.2373,1.0; punto: 18.6257,-72.2709,0.7",
+   "cifra": "base de la banda que se expande al Centro y al Artibonito",
+   "texto": "La banda de Jeff Larose, conocida también como «Taliban», domina Canaan, Onaville, Jérusalem, Corail, Lilavois y Bon Repos, al norte de la capital (Grupo de Expertos de la ONU, 2025). Según GI-TOC (marzo de 2026), funciona como una «franquicia» con células lejos de su base, de Montrouis a Mirebalais. En 2026 encabezó, con 400 Mawozo, el bloque de Croix-des-Bouquets (antiguo G-Pèp) en la guerra de la llanura del Cul-de-Sac.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "GI-TOC: Brokers and patrons. Unstitching gangs from Haiti's political fabric (marzo de 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/03/Brokers-and-patrons-Unstitching-gangs-from-Haitis-political-fabric-GI-TOC-March-2026.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "croix-des-bouquets",
+   "nombre": "Croix-des-Bouquets (centro)",
+   "faccion": "mawozo",
+   "estado": "control",
+   "geometria": "punto: 18.5775,-72.2296,2.0",
+   "cifra": "controla la carretera RN8 hacia la frontera dominicana",
+   "texto": "Según el BINUH (agosto de 2026) y el Grupo de Expertos de la ONU, 400 Mawozo controla el centro de Croix-des-Bouquets, Ganthier y Thomazeau y opera en la RN8 que lleva al paso fronterizo de Malpasse-Jimaní. Su jefe, Wilson Joseph «Lanmò San Jou», está sancionado por la ONU. El mapa del Grupo de Expertos (junio de 2026) marca toda esta franja como zona de presencia de grupos armados.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "ganthier",
+   "nombre": "Ganthier: Galette Chambon, el pueblo y Fonds-Parisien (RN8)",
+   "faccion": "mawozo",
+   "estado": "control",
+   "geometria": "osm: Galette Chambon, Ganthier; punto: 18.5320,-72.0679,3; punto: 18.5067,-71.9818,2.5",
+   "cifra": "en la ruta de la RN8 hacia Malpasse",
+   "texto": "El BINUH (agosto de 2026) y el Grupo de Expertos de la ONU (2025) incluyen Ganthier entre las zonas controladas por 400 Mawozo, que opera a lo largo de la RN8 hacia el paso fronterizo de Malpasse-Jimaní. El mapa del Grupo de Expertos de junio de 2026 la marca como zona de presencia de grupos armados.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "thomazeau",
+   "nombre": "Thomazeau",
+   "faccion": "mawozo",
+   "estado": "control",
+   "geometria": "ADM3: HTI/Thomazeau",
+   "cifra": "zona de 400 Mawozo según el BINUH (2026)",
+   "texto": "Según el BINUH (agosto de 2026) y el Grupo de Expertos de la ONU (2025), 400 Mawozo controla Thomazeau, al norte del lago Azuei; Onaville, en el límite con Croix-des-Bouquets, es zona de Canaan.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pernier",
+   "nombre": "Pernier, Torcel y Haut-Tabarre",
+   "faccion": "kraze",
+   "estado": "disputada",
+   "geometria": "punto: 18.5174,-72.2370,1.0",
+   "cifra": "choques con el grupo de autodefensa de Gros Jean",
+   "texto": "El Grupo de Expertos de la ONU (2025) sitúa a Kraze Baryè, la banda de Vitel'homme Innocent, en Torcel, Pernier y Haut-Tabarre. Según el BINUH, en enero de 2026 la banda hirió a dos miembros del grupo de autodefensa de Gros Jean, en Pernier, y en junio mató en Carradeux a dos hombres a los que acusaba de colaborar con la policía; brigadas vecinales y policía le disputan la zona.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    },
+    {
+     "titulo": "GI-TOC: Brokers and patrons. Unstitching gangs from Haiti's political fabric (marzo de 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/03/Brokers-and-patrons-Unstitching-gangs-from-Haitis-political-fabric-GI-TOC-March-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "titanyen",
+   "nombre": "Titanyen y la costa de Cabaret",
+   "faccion": "5segond",
+   "estado": "disputada",
+   "geometria": "punto: 18.7104,-72.3445,3.0",
+   "cifra": "42 civiles muertos en Labodrie (sep 2025)",
+   "texto": "El Grupo de Expertos de la ONU (2025) extiende el dominio de 5 Segonn por la bahía de Puerto Príncipe hasta Source Matelas y Titanyen (comuna de Cabaret). Según GI-TOC (marzo de 2026), una célula local de 5 Segonn mató al menos a 42 civiles en la aldea pesquera de Labodrie en septiembre de 2025, en represalia por la muerte de su jefe. El BINUH describe la presencia de bandas en Cabaret y Arcahaie como esporádica en 2026.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "GI-TOC: Brokers and patrons. Unstitching gangs from Haiti's political fabric (marzo de 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/03/Brokers-and-patrons-Unstitching-gangs-from-Haitis-political-fabric-GI-TOC-March-2026.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "montrouis",
+   "nombre": "Montrouis",
+   "faccion": "canaan",
+   "estado": "disputada",
+   "geometria": "punto: 18.9504,-72.7050,3.0",
+   "cifra": "tomado por Canaan por mar el 17 oct 2025",
+   "texto": "Tras fracasar por tierra contra Arcahaie, los hombres de Canaan desembarcaron en Montrouis y tomaron la localidad el 17 de octubre de 2025, donde instalaron a un comandante afín (GI-TOC, marzo de 2026). Entre el 29 de marzo y el 3 de abril de 2026, Canaan, Gran Grif y Kokorat San Ras atacaron Montrouis, Petite-Rivière y Marchand Dessalines (Grupo de Expertos de la ONU).",
+   "fuentes": [
+    {
+     "titulo": "GI-TOC: Brokers and patrons. Unstitching gangs from Haiti's political fabric (marzo de 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/03/Brokers-and-patrons-Unstitching-gangs-from-Haitis-political-fabric-GI-TOC-March-2026.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "mirebalais",
+   "nombre": "Mirebalais",
+   "faccion": "mawozo",
+   "estado": "disputada",
+   "geometria": "ADM3: HTI/Mirebalais",
+   "cifra": "en manos de 400 Mawozo y Canaan desde el 31 mar 2025",
+   "texto": "400 Mawozo y Canaan tomaron el centro de Mirebalais el 31 de marzo de 2025 para reabrir la RN3 hacia la frontera. Según el BINUH (2026), han levantado barricadas y muros en torno al centro, la mayoría de la población sigue desplazada y hacen incursiones en las secciones de montaña para robar ganado y cosechas; el grupo de autodefensa Back-Up Feray y la policía les disputan la periferia. GI-TOC sitúa también células de 400 Mawozo en Lascahobas.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "GI-TOC: Brokers and patrons. Unstitching gangs from Haiti's political fabric (marzo de 2026)",
+     "url": "https://globalinitiative.net/wp-content/uploads/2026/03/Brokers-and-patrons-Unstitching-gangs-from-Haitis-political-fabric-GI-TOC-March-2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "saut-d-eau",
+   "nombre": "Saut-d'Eau",
+   "faccion": "canaan",
+   "estado": "disputada",
+   "geometria": "ADM3: HTI/Saut d'Eau",
+   "cifra": "cayó poco después de Mirebalais (abril de 2025)",
+   "texto": "Canaan y 400 Mawozo ocupan la localidad desde la primavera de 2025; en julio de 2025 Chérizier, Jeff Larose y «Lanmò San Jou» celebraron allí las fiestas patronales (Grupo de Expertos de la ONU). Según el BINUH, en 2026 las bandas siguen presentes en Saut-d'Eau y la mayoría de la población del centro sigue desplazada.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "petite-riviere",
+   "nombre": "Savien (Petite-Rivière de l'Artibonite)",
+   "faccion": "grangrif",
+   "estado": "disputada",
+   "geometria": "osm: 1re Bas Coursin",
+   "cifra": "95 muertos en ataques coordinados del 29 al 31 mar 2026",
+   "texto": "Savien es el bastión de Gran Grif, la banda de Luckson Élan, sancionada por la ONU como entidad. Entre el 29 de marzo y el 3 de abril de 2026, Gran Grif, Kokorat San Ras y Canaan atacaron 16 localidades de Petite-Rivière, Marchand Dessalines y Montrouis y mataron al menos a 95 vecinos (BINUH, Grupo de Expertos). La coalición de autodefensa de Jean Denis, de «Ti Mépri», con base en la misma comuna, le disputa el terreno.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "pont-sonde",
+   "nombre": "Pont-Sondé y Liancourt",
+   "faccion": "grangrif",
+   "estado": "control",
+   "geometria": "punto: 19.1495,-72.6156,2.5",
+   "cifra": "masacre de Pont-Sondé (3 oct 2024)",
+   "texto": "El Grupo de Expertos de la ONU (2025) atribuye a Gran Grif el control de Savien, Liancourt, Pont-Sondé y Carrefour Paye y de tramos de la RN1 y de la carretera de Pont-Sondé a Mirebalais. En Pont-Sondé la banda cometió en octubre de 2024 la mayor masacre de la crisis.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  },
+  {
+   "id": "verrettes",
+   "nombre": "Verrettes",
+   "faccion": "grangrif",
+   "estado": "disputada",
+   "geometria": "ADM3: HTI/Verrettes",
+   "cifra": "ataques de Gran Grif en abril-junio de 2026",
+   "texto": "El BINUH (abril-junio de 2026) documenta incursiones de Gran Grif en Verrettes, además de en Dessalines, Petite-Rivière y Saint-Marc, contra grupos de autodefensa y campesinos, y la destrucción de molinos de arroz. En 2025 la comuna sufrió también ataques de Canaan y 400 Mawozo llegados desde el Centro (Grupo de Expertos de la ONU).",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    }
+   ]
+  },
+  {
+   "id": "lestere",
+   "nombre": "L'Estère",
+   "faccion": "kokorat",
+   "estado": "disputada",
+   "geometria": "ADM3: HTI/L'Estere",
+   "cifra": "operación policial contra su bastión en mayo de 2026",
+   "texto": "Kokorat San Ras, hoy dirigida por «Bendjy» tras la muerte de su hermano Ferdens Tilus en julio de 2025, tiene su bastión en L'Estère y La Croix Périsse y controla tramos de la RN1 y la RN5 (Grupo de Expertos de la ONU). En mayo de 2026 la policía lanzó una operación contra el bastión; según el BINUH, la banda siguió atacando localidades de L'Estère y Dessalines en el segundo trimestre.",
+   "fuentes": [
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+     "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    }
+   ]
+  },
+  {
+   "id": "raboteau",
+   "nombre": "Raboteau (Gonaïves)",
+   "faccion": "raboteau",
+   "estado": "control",
+   "geometria": "punto: 19.4423,-72.6954,1.0",
+   "cifra": "una de las bandas armadas por el exsenador Youri Latortue, según la ONU",
+   "texto": "El barrio costero de Raboteau, en Gonaïves, da nombre a una banda que el BINUH cita entre las que atacaron localidades del Artibonito en 2026. Según el Grupo de Expertos de la ONU (septiembre de 2026), el exsenador Youri Latortue apoyó con armas a las bandas de Raboteau y de Kokorat San Ras.",
+   "fuentes": [
+    {
+     "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+    },
+    {
+     "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+     "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+    },
+    {
+     "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+     "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Mapa banda por banda a partir de los informes trimestrales y el informe flash del BINUH (2026), los informes finales del Grupo de Expertos de la ONU sobre Haití (S/2025/597, con los perfiles de cada banda, y S/2026/714, con su mapa de junio de 2026), GI-TOC (marzo de 2026), ACAPS y prensa (AP, Al Jazeera) hasta diciembre de 2026. Ningún organismo publica un mapa de control banda por banda: las comunas enteras (Carrefour, Gressier, Thomazeau, Mirebalais, Saut-d'Eau, Verrettes, L'Estère) son el área donde las fuentes sitúan a cada banda, no un dominio de cada calle, y los barrios que en OpenStreetMap son solo un punto se dibujan como círculos aproximados. El reparto de Mirebalais y Saut-d'Eau entre 400 Mawozo y Canaan es una aproximación: las fuentes los citan juntos en ambas. El rayado indica disputa con la policía, grupos de autodefensa u otras bandas. Se omiten por falta de ubicación precisa o de datos recientes las bandas de Belekou (Cité Soleil), Fort Dimanche, Krache Dife, La Saline, Les Argentins y Baz Pilate (debilitadas o expulsadas del centro en 2026), las células de 400 Mawozo en Lascahobas y La Chapelle, la presencia de Kokorat San Ras en Gros Morne y Bassin-Bleu y la zona del Noroeste que marca el mapa de la ONU. Ti Makak fue desmantelada en 2023.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+   "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+  },
+  {
+   "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+   "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+  },
+  {
+   "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+   "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+  },
+  {
+   "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+   "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+  },
+  {
+   "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+   "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+  },
+  {
+   "titulo": "GI-TOC: Brokers and patrons. Unstitching gangs from Haiti's political fabric (marzo de 2026)",
+   "url": "https://globalinitiative.net/wp-content/uploads/2026/03/Brokers-and-patrons-Unstitching-gangs-from-Haitis-political-fabric-GI-TOC-March-2026.pdf"
+  },
+  {
+   "titulo": "AP (vía WCAX): Forces snatch critical territory back from Haitian gangs as many celebrate (3 dic 2026)",
+   "url": "https://www.wcax.com/2026/12/03/forces-snatch-critical-territory-back-haitian-gangs-many-celebrate/"
+  },
+  {
+   "titulo": "Al Jazeera: Battle against armed gangs leaves Haitian neighbourhood under siege (11 dic 2026)",
+   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
+  },
+  {
+   "titulo": "ACAPS: Haiti — Key developments and humanitarian impact of the insecurity in the Artibonite, Centre and Ouest departments (7 may 2026)",
+   "url": "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf"
+  },
+  {
+   "titulo": "Límites: geoBoundaries y OpenStreetMap",
+   "url": "https://www.geoboundaries.org/"
+  }
+ ]
+}

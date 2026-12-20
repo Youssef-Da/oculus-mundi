@@ -1,0 +1,232 @@
+[
+ {
+  "id": "estacion-central",
+  "nombre": "Estación Central",
+  "cifra": "disputada entre el Tren de Aragua y Los Valencianos",
+  "encuadre": [
+   -70.738,
+   -33.487,
+   -70.668,
+   -33.44
+  ],
+  "texto": "Según el testimonio de un miembro del Tren de Aragua recogido por Emol (junio de 2026), la célula Los Mapaches controla la calle Thompson y otra, la de «Carlitos Persa», cobra cuota a ladrones y vendedores de droga en el Persa de Estación Central. El observatorio de la UNAB (marzo de 2026) sitúa aquí también a Los Valencianos, archirrivales del Tren de Aragua, que buscan un control territorial excluyente. La Fiscalía cita la comuna entre las de más extorsiones a pequeños comerciantes.",
+  "fuentes": [
+   {
+    "titulo": "Emol: El mapa del poder del Tren de Aragua en Chile según un testigo (13 jun 2026)",
+    "url": "https://emol.com/noticias/Nacional/2026/06/13/1202537/mapa-poder-tren-aragua-chile.html"
+   },
+   {
+    "titulo": "OCRIT-UNAB: Radiografía de las organizaciones criminales transnacionales en Chile: Los Valencianos (27 mar 2026)",
+    "url": "https://ipp.unab.cl/wp-content/uploads/2026/04/20260327-OCRIT-UNAB_Informe-Radiografia-a-las-principales-organizaciones-criminales-transnacionales-en-Chile_Los-Valencianos-2.pdf"
+   },
+   {
+    "titulo": "Emol: Perfil de las víctimas de secuestros extorsivos según la Fiscalía (5 may 2026)",
+    "url": "https://www.emol.com/noticias/Nacional/2026/05/05/1199110/perfil-victimas-secuestros-extorsivos-fiscalia.html"
+   }
+  ]
+ },
+ {
+  "id": "quinta-normal",
+  "nombre": "Quinta Normal",
+  "cifra": "célula Los Mapaches (testimonio a la PDI, jun 2026)",
+  "encuadre": [
+   -70.727,
+   -33.453,
+   -70.667,
+   -33.404
+  ],
+  "texto": "Un integrante del Tren de Aragua declaró a la PDI, según Emol (junio de 2026), que la célula Los Mapaches controla Quinta Normal y Renca. Es un testimonio de un colaborador, no una conclusión judicial.",
+  "fuentes": [
+   {
+    "titulo": "Emol: El mapa del poder del Tren de Aragua en Chile según un testigo (13 jun 2026)",
+    "url": "https://emol.com/noticias/Nacional/2026/06/13/1202537/mapa-poder-tren-aragua-chile.html"
+   }
+  ]
+ },
+ {
+  "id": "renca",
+  "nombre": "Renca",
+  "cifra": "célula Los Mapaches (testimonio a la PDI, jun 2026)",
+  "encuadre": [
+   -70.786,
+   -33.431,
+   -70.667,
+   -33.377
+  ],
+  "texto": "Según el mismo testimonio recogido por Emol (junio de 2026), Los Mapaches, célula del Tren de Aragua, controlan Renca junto con Quinta Normal. Es un testimonio de un colaborador, no una conclusión judicial.",
+  "fuentes": [
+   {
+    "titulo": "Emol: El mapa del poder del Tren de Aragua en Chile según un testigo (13 jun 2026)",
+    "url": "https://emol.com/noticias/Nacional/2026/06/13/1202537/mapa-poder-tren-aragua-chile.html"
+   }
+  ]
+ },
+ {
+  "id": "santiago-centro",
+  "nombre": "Santiago centro (Cal y Canto, La Vega, Parque Almagro, Persa Biobío)",
+  "cifra": "varias células cobran «vacunas» en el centro (jun 2026)",
+  "encuadre": [
+   -70.696,
+   -33.482,
+   -70.621,
+   -33.423
+  ],
+  "texto": "Emol (junio de 2026) recoge que distintas células del Tren de Aragua cobran por casas tomadas, prostitución y droga desde La Vega Central hasta la Estación Mapocho, en el sector de Parque Almagro y en el Persa Biobío. La UNAB (marzo de 2026) sitúa también a Los Valencianos en la comuna, y la Fiscalía la cita entre las de más extorsiones y secuestros.",
+  "fuentes": [
+   {
+    "titulo": "Emol: El mapa del poder del Tren de Aragua en Chile según un testigo (13 jun 2026)",
+    "url": "https://emol.com/noticias/Nacional/2026/06/13/1202537/mapa-poder-tren-aragua-chile.html"
+   },
+   {
+    "titulo": "OCRIT-UNAB: Radiografía de las organizaciones criminales transnacionales en Chile: Los Valencianos (27 mar 2026)",
+    "url": "https://ipp.unab.cl/wp-content/uploads/2026/04/20260327-OCRIT-UNAB_Informe-Radiografia-a-las-principales-organizaciones-criminales-transnacionales-en-Chile_Los-Valencianos-2.pdf"
+   },
+   {
+    "titulo": "Emol: Perfil de las víctimas de secuestros extorsivos según la Fiscalía (5 may 2026)",
+    "url": "https://www.emol.com/noticias/Nacional/2026/05/05/1199110/perfil-victimas-secuestros-extorsivos-fiscalia.html"
+   }
+  ]
+ },
+ {
+  "id": "bellavista",
+  "nombre": "Barrio Bellavista",
+  "cifra": "cobro a locales nocturnos (jun 2026)",
+  "encuadre": [
+   -70.647,
+   -33.445,
+   -70.622,
+   -33.422
+  ],
+  "texto": "Según el testimonio recogido por Emol (junio de 2026), un grupo del Tren de Aragua encabezado por alias «Yefri» cobra a locales nocturnos regentados por venezolanos en el barrio Bellavista, entre Providencia y Recoleta.",
+  "fuentes": [
+   {
+    "titulo": "Emol: El mapa del poder del Tren de Aragua en Chile según un testigo (13 jun 2026)",
+    "url": "https://emol.com/noticias/Nacional/2026/06/13/1202537/mapa-poder-tren-aragua-chile.html"
+   }
+  ]
+ },
+ {
+  "id": "cerro-chuno",
+  "nombre": "Cerro Chuño (Arica)",
+  "cifra": "34 miembros de Los Gallegos condenados (mar 2025)",
+  "encuadre": [
+   -70.287,
+   -18.489,
+   -70.262,
+   -18.465
+  ],
+  "texto": "Según InSight Crime (2025), Los Gallegos, banda ligada al Tren de Aragua, se consolidaron en 2022 en el campamento de Cerro Chuño, de unos 3.000 vecinos, donde tenían una casa de tortura. Su disputa con la facción escindida Tren del Coro hizo de Arica la capital de los homicidios de Chile en 2022; pese a la condena de 34 miembros en marzo de 2025, el fiscal regional atribuye a ese enfrentamiento un repunte de la violencia en 2025.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Chile enfrenta una violencia extrema de bandas (2025)",
+    "url": "https://insightcrime.org/es/investigaciones/chile-enfrenta-violencia-extrema-bandas/"
+   }
+  ]
+ },
+ {
+  "id": "ercilla",
+  "nombre": "Ercilla",
+  "cifra": "371 hechos de violencia (13 % del total, 2022-2026)",
+  "encuadre": [
+   -72.58,
+   -38.192,
+   -71.98,
+   -37.931
+  ],
+  "texto": "Según el Observatorio del Crimen Organizado y Terrorismo de la Universidad Andrés Bello (julio de 2026), con datos de Carabineros, la provincia de Malleco es el principal foco de violencia de la Macrozona Sur. Ercilla es la comuna con más hechos violentos (371, un 33 % menos que antes de la medida); la Resistencia Mapuche Malleco tiene fuerte arraigo en sectores como Temucuicui. El informe atribuye la mayor actividad reciente a la Resistencia Mapuche Malleco, que aumentó sus atribuciones un 87 % durante el estado de emergencia, mientras bajó la de la CAM y la Weichán Auka Mapu. No es un control territorial pleno: son comunas con ataques reiterados contra faenas forestales, vehículos y policías.",
+  "fuentes": [
+   {
+    "titulo": "OCRIT-UNAB: Cuatro años de Estado de Emergencia en la Macrozona Sur (27 jul 2026)",
+    "url": "https://ipp.unab.cl/wp-content/uploads/2026/07/20260727-OCRIT-UNAB_Informe-Cuatro-anos-Estado-de-Emergencia-en-la-Macrozona-Sur-Nuevo.pdf"
+   },
+   {
+    "titulo": "Cooperativa: Escalada de violencia en Malleco: tres ataques en menos de 24 horas (16 abr 2026)",
+    "url": "https://www.cooperativa.cl/noticias/site/artic/20260416/pags-amp/20260416232849.html"
+   }
+  ]
+ },
+ {
+  "id": "collipulli",
+  "nombre": "Collipulli",
+  "cifra": "369 hechos de violencia (13 %, 2022-2026)",
+  "encuadre": [
+   -72.542,
+   -38.214,
+   -71.689,
+   -37.761
+  ],
+  "texto": "Según el Observatorio del Crimen Organizado y Terrorismo de la Universidad Andrés Bello (julio de 2026), con datos de Carabineros, la provincia de Malleco es el principal foco de violencia de la Macrozona Sur. Collipulli es la segunda comuna con más hechos (369); en abril de 2026 sufrió un nuevo ataque incendiario. El informe atribuye la mayor actividad reciente a la Resistencia Mapuche Malleco, que aumentó sus atribuciones un 87 % durante el estado de emergencia, mientras bajó la de la CAM y la Weichán Auka Mapu. No es un control territorial pleno: son comunas con ataques reiterados contra faenas forestales, vehículos y policías.",
+  "fuentes": [
+   {
+    "titulo": "OCRIT-UNAB: Cuatro años de Estado de Emergencia en la Macrozona Sur (27 jul 2026)",
+    "url": "https://ipp.unab.cl/wp-content/uploads/2026/07/20260727-OCRIT-UNAB_Informe-Cuatro-anos-Estado-de-Emergencia-en-la-Macrozona-Sur-Nuevo.pdf"
+   },
+   {
+    "titulo": "Cooperativa: Escalada de violencia en Malleco: tres ataques en menos de 24 horas (16 abr 2026)",
+    "url": "https://www.cooperativa.cl/noticias/site/artic/20260416/pags-amp/20260416232849.html"
+   }
+  ]
+ },
+ {
+  "id": "victoria",
+  "nombre": "Victoria",
+  "cifra": "261 hechos de violencia (9 %, 2022-2026)",
+  "encuadre": [
+   -72.544,
+   -38.459,
+   -71.922,
+   -38.139
+  ],
+  "texto": "Según el Observatorio del Crimen Organizado y Terrorismo de la Universidad Andrés Bello (julio de 2026), con datos de Carabineros, la provincia de Malleco es el principal foco de violencia de la Macrozona Sur. Victoria suma 261 hechos durante el estado de emergencia y sigue registrando ataques puntuales. El informe atribuye la mayor actividad reciente a la Resistencia Mapuche Malleco, que aumentó sus atribuciones un 87 % durante el estado de emergencia, mientras bajó la de la CAM y la Weichán Auka Mapu. No es un control territorial pleno: son comunas con ataques reiterados contra faenas forestales, vehículos y policías.",
+  "fuentes": [
+   {
+    "titulo": "OCRIT-UNAB: Cuatro años de Estado de Emergencia en la Macrozona Sur (27 jul 2026)",
+    "url": "https://ipp.unab.cl/wp-content/uploads/2026/07/20260727-OCRIT-UNAB_Informe-Cuatro-anos-Estado-de-Emergencia-en-la-Macrozona-Sur-Nuevo.pdf"
+   },
+   {
+    "titulo": "CNN Chile: Cuatro ataques en las últimas horas en la Macrozona Sur",
+    "url": "https://www.cnnchile.com/pais/cuatro-ataques-ultimas-horas-macrozona-sur/"
+   }
+  ]
+ },
+ {
+  "id": "canete",
+  "nombre": "Cañete",
+  "cifra": "265 hechos de violencia (−57,8 %)",
+  "encuadre": [
+   -73.549,
+   -38.135,
+   -73.012,
+   -37.688
+  ],
+  "texto": "En la provincia de Arauco (Biobío), Cañete, Tirúa y Contulmo concentraron la violencia antes del estado de emergencia; la Resistencia Mapuche Lafkenche (RML) reivindicó ataques en la zona y en 2024 se decretó un toque de queda de 76 días tras el asesinato de tres carabineros. Cañete pasó de 628 a 265 denuncias con el estado de emergencia, la mayor caída absoluta. Según la UNAB (julio de 2026), la actividad de la RML cayó un 62,5 % tras la detención de sus líderes entre diciembre de 2024 y junio de 2025.",
+  "fuentes": [
+   {
+    "titulo": "OCRIT-UNAB: Cuatro años de Estado de Emergencia en la Macrozona Sur (27 jul 2026)",
+    "url": "https://ipp.unab.cl/wp-content/uploads/2026/07/20260727-OCRIT-UNAB_Informe-Cuatro-anos-Estado-de-Emergencia-en-la-Macrozona-Sur-Nuevo.pdf"
+   }
+  ]
+ },
+ {
+  "id": "tirua",
+  "nombre": "Tirúa",
+  "cifra": "149 hechos de violencia (−56,3 %)",
+  "encuadre": [
+   -73.534,
+   -38.496,
+   -73.229,
+   -38.109
+  ],
+  "texto": "En la provincia de Arauco (Biobío), Cañete, Tirúa y Contulmo concentraron la violencia antes del estado de emergencia; la Resistencia Mapuche Lafkenche (RML) reivindicó ataques en la zona y en 2024 se decretó un toque de queda de 76 días tras el asesinato de tres carabineros. Tirúa bajó de 341 a 149 denuncias; siguen registrándose disparos contra el retén de Carabineros. Según la UNAB (julio de 2026), la actividad de la RML cayó un 62,5 % tras la detención de sus líderes entre diciembre de 2024 y junio de 2025.",
+  "fuentes": [
+   {
+    "titulo": "OCRIT-UNAB: Cuatro años de Estado de Emergencia en la Macrozona Sur (27 jul 2026)",
+    "url": "https://ipp.unab.cl/wp-content/uploads/2026/07/20260727-OCRIT-UNAB_Informe-Cuatro-anos-Estado-de-Emergencia-en-la-Macrozona-Sur-Nuevo.pdf"
+   },
+   {
+    "titulo": "CNN Chile: Cuatro ataques en las últimas horas en la Macrozona Sur",
+    "url": "https://www.cnnchile.com/pais/cuatro-ataques-ultimas-horas-macrozona-sur/"
+   }
+  ]
+ }
+]

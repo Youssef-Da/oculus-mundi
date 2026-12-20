@@ -1,0 +1,111 @@
+{
+ "id": "paraguay",
+ "nombre": "Grupos criminales de Paraguay",
+ "nuevo": true,
+ "paises": [
+  "Paraguay"
+ ],
+ "centro": [
+  -56.0,
+  -23.4
+ ],
+ "encuadre": [
+  -62.7,
+  -27.7,
+  -54.2,
+  -19.2
+ ],
+ "region": "america",
+ "intensidad": "media",
+ "max_km2": 20000,
+ "terminos": "(PCC OR \"Primer Comando Capital\" OR \"Primeiro Comando da Capital\" OR \"Comando Vermelho\" OR EPP OR \"Ejército del Pueblo Paraguayo\" OR \"Pedro Juan Caballero\" OR Amambay OR Canindeyú OR \"Capitán Bado\" OR \"Salto del Guairá\" OR \"Ciudad del Este\" OR Tacumbú) (narcotráfico OR narco OR sicario OR sicarios OR sicariato OR ejecutado OR asesinato OR homicidio OR balacera OR enfrentamiento OR \"crimen organizado\" OR cocaína OR marihuana OR facción OR detenidos OR allanamiento OR cárcel OR penitenciaría OR motín OR \"drug trafficking\" OR \"organized crime\" OR gang OR facção OR tráfico OR fronteira OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+ "resumen": "Paraguay, primer productor de marihuana de Sudamérica y paso de la cocaína andina hacia Brasil, es retaguardia de las facciones brasileñas. El PCC domina la frontera seca de Amambay desde que asesinó en 2016 al narco Jorge Rafaat en Pedro Juan Caballero, y el Comando Vermelho opera también en la zona con sicarios propios. Ambas organizaciones, con cientos de miembros en las cárceles paraguayas, fueron declaradas terroristas por el Gobierno de Santiago Peña en octubre de 2025, que militarizó Amambay, Canindeyú y Alto Paraná. La guerrilla del EPP, muy menguada, sigue activa en el norte del país.",
+ "facciones": [
+  {
+   "id": "pcc",
+   "nombre": "Primeiro Comando da Capital (PCC)",
+   "color": "#3867d6"
+  },
+  {
+   "id": "cv",
+   "nombre": "Comando Vermelho (CV)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "epp",
+   "nombre": "Ejército del Pueblo Paraguayo (EPP)",
+   "color": "#20bf6b"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "pjc",
+   "nombre": "Pedro Juan Caballero",
+   "faccion": "pcc",
+   "estado": "disputada",
+   "geometria": "ADM2: PRY/Pedro Juan Caballero",
+   "cifra": "sede del PCC en la frontera desde la muerte de Rafaat (2016)",
+   "texto": "El PCC se impuso en Pedro Juan Caballero al matar en 2016 al narcotraficante Jorge Rafaat y desde entonces ha ido sustituyendo a sus jefes en la frontera para conservar el control del tráfico de drogas y armas, según La Política Online. El CV también opera en la ciudad: en octubre de 2026 la policía atribuyó a sicarios del CV llegados de Río de Janeiro un doble asesinato y extendió los allanamientos a Zanja Pytá (ABC Color). Amambay es, con Canindeyú y Alto Paraná, uno de los departamentos militarizados tras la declaración de ambas facciones como terroristas.",
+   "fuentes": [
+    {
+     "titulo": "La Política Online: Cae en Pedro Juan Caballero peligroso jefe del PCC instalado para recuperar el control en la frontera (sep 2024)",
+     "url": "https://www.lapoliticaonline.com/paraguay/seguridad-py/cae-en-pedro-juan-caballero-peligroso-jefe-de-pcc-instalado-para-recuperar-el-control-en-la-frontera/"
+    },
+    {
+     "titulo": "ABC Color: Doble crimen en PJC: Policía descarta al PCC y señala al Comando Vermelho tras allanamientos (21 oct 2026)",
+     "url": "https://www.abc.com.py/policiales/2026/10/21/doble-crimen-en-pjc-policia-descarta-al-pcc-y-senala-al-comando-vermelho-tras-allanamientos/"
+    },
+    {
+     "titulo": "Infobae: El gobierno de Paraguay declaró al Comando Vermelho y al PCC como organizaciones terroristas (30 oct 2025)",
+     "url": "https://www.infobae.com/america/america-latina/2025/10/30/el-gobierno-de-paraguay-declaro-al-comando-vermelho-y-al-pcc-como-organizaciones-terroristas/"
+    },
+    {
+     "titulo": "Correio do Estado: Dominada pelo tráfico, fronteira concentra 21% dos assassinatos (21 oct 2025)",
+     "url": "https://correiodoestado.com.br/noticia/detalhe/dominada-pelo-trafico-fronteira-concentra-21-dos-assassinatos/456238/"
+    }
+   ]
+  },
+  {
+   "id": "ybyrarobana",
+   "nombre": "Ybyrarobaná (Canindeyú)",
+   "faccion": "epp",
+   "estado": "disputada",
+   "geometria": "ADM2: PRY/Ybyrarobana",
+   "cifra": "ataque a un puesto policial en Naranjito: 3 muertos (21 jul 2026)",
+   "texto": "El Gobierno atribuyó al EPP, junto con otro grupo criminal, el ataque del 21 de julio de 2026 al puesto policial de la colonia Naranjito (distrito de Ybyrarobaná), en el que murieron dos suboficiales y un civil; la balística lo vinculó con un ataque de 2025 en el mismo distrito. Los militares del CODI dudan de la autoría y apuntan al narcotráfico local, por lo que la zona se marca como disputada.",
+   "fuentes": [
+    {
+     "titulo": "Última Hora: Gobierno confirma autoría del EPP en brutal ejecución de suboficiales en Canindeyú (23 jul 2026)",
+     "url": "https://www.ultimahora.com/gobierno-confirma-autoria-del-epp-en-brutal-ejecucion-de-suboficiales-en-canindeyu"
+    },
+    {
+     "titulo": "Hoy: Ataque en Naranjito: militares no creen que sea el EPP y apuntan al crimen organizado (23 jul 2026)",
+     "url": "https://www.hoy.com.py/nacionales/2026/07/23/ataque-en-naranjito-militares-no-creen-que-sea-el-epp-y-apuntan-al-crimen-organizado"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Zonas aproximadas por distritos, a partir de prensa paraguaya y brasileña de 2024-2026 (ABC Color, Última Hora, La Nación, Hoy, La Política Online, Correio do Estado). No hay un mapa público de control territorial en Paraguay: solo se pinta Pedro Juan Caballero, donde la presencia del PCC y del CV está documentada, y el distrito del último ataque atribuido al EPP. Se omiten Capitán Bado, Salto del Guairá, Ciudad del Este y los presidios (Tacumbú, Pedro Juan Caballero) por falta de fuentes recientes con detalle territorial, así como la ACA-EP, desactivada desde 2024, y las zonas históricas del EPP en Concepción y San Pedro, sin hechos documentados en 2025-2026.",
+ "fuentes_zonas": [
+  {
+   "titulo": "La Política Online: Cae en Pedro Juan Caballero peligroso jefe del PCC instalado para recuperar el control en la frontera (sep 2024)",
+   "url": "https://www.lapoliticaonline.com/paraguay/seguridad-py/cae-en-pedro-juan-caballero-peligroso-jefe-de-pcc-instalado-para-recuperar-el-control-en-la-frontera/"
+  },
+  {
+   "titulo": "ABC Color: Doble crimen en PJC: Policía descarta al PCC y señala al Comando Vermelho tras allanamientos (21 oct 2026)",
+   "url": "https://www.abc.com.py/policiales/2026/10/21/doble-crimen-en-pjc-policia-descarta-al-pcc-y-senala-al-comando-vermelho-tras-allanamientos/"
+  },
+  {
+   "titulo": "Infobae: El gobierno de Paraguay declaró al Comando Vermelho y al PCC como organizaciones terroristas (30 oct 2025)",
+   "url": "https://www.infobae.com/america/america-latina/2025/10/30/el-gobierno-de-paraguay-declaro-al-comando-vermelho-y-al-pcc-como-organizaciones-terroristas/"
+  },
+  {
+   "titulo": "Última Hora: Gobierno confirma autoría del EPP en brutal ejecución de suboficiales en Canindeyú (23 jul 2026)",
+   "url": "https://www.ultimahora.com/gobierno-confirma-autoria-del-epp-en-brutal-ejecucion-de-suboficiales-en-canindeyu"
+  },
+  {
+   "titulo": "Correio do Estado: Dominada pelo tráfico, fronteira concentra 21% dos assassinatos (21 oct 2025)",
+   "url": "https://correiodoestado.com.br/noticia/detalhe/dominada-pelo-trafico-fronteira-concentra-21-dos-assassinatos/456238/"
+  }
+ ]
+}

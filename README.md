@@ -82,7 +82,8 @@
 |---|---|
 | **Botones de conflictos** | Palestina, Líbano, Libia, Yemen, Irak… arriba, con el resto en el desplegable, ordenados por región: el Mediterráneo y Europa primero. |
 | **Ventana de tiempo** | Últimas 24 h, 48 h o 3 días. |
-| **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, disturbios, detención o represión, protesta y diplomacia (embajadas, treguas, negociaciones, sanciones, cumbres, intercambios de prisioneros). Cada uno se puede ocultar. |
+| **Noticias en el mapa** | Además de los eventos de GDELT, cada noticia de los medios de confianza que trata de algo del radar (protestas y huelgas, disturbios, ciberataques, política y justicia, violencia) aparece en la ciudad o región que nombra su titular, o en la capital si solo nombra el país: las jornadas de protesta en Francia, un ciberataque a Renfe o el regreso de Puigdemont a Girona. |
+| **Tipos de evento** | Masacre, ataque aéreo o con drones, explosión, combate, ataque, ciberataque, disturbios, detención o represión, protesta, diplomacia (embajadas, treguas, negociaciones, sanciones, cumbres, intercambios de prisioneros) y política y justicia (gobiernos, elecciones, tribunales, corrupción). Cada uno se puede ocultar. |
 | **Buscador** | Por país, región, conflicto o ciudad con eventos. |
 | **Zona por zona** | En Ucrania y Palestina, cada óblast y cada gobernación con el porcentaje ocupado, calculado sobre el mapa, y lo ocurrido en 2026. En los focos de crimen organizado, cada barrio con el grupo que lo controla o se lo disputa, una cifra reciente y sus fuentes. En Ucrania, además, lo que ha ganado cada bando en los últimos 30 días y los últimos partes del frente, que llevan al lugar del mapa. |
 | **Fichas de país** | Pulse el nombre de cualquier país del mundo (197 fichas: Europa con Rusia, el Mediterráneo, Oriente Medio, el Cáucaso, Asia central, toda África, toda Asia, Oceanía y toda América): el territorio que controla su Gobierno, las zonas ocupadas, disputadas o controladas en disputa (Cachemira, Aksai Chin, el Esequibo, las Malvinas…), en manos de grupos armados o dominadas por el crimen organizado, las independientes de facto (Transnistria, Chipre del Norte, Abjasia, Somalilandia, la Ucrania ocupada…), los territorios y autonomías (el Tíbet, Xinjiang, Hong Kong, Puerto Rico, la Nación Navajo, Nunavut, las zonas zapatistas…) y los movimientos independentistas (Cataluña, Escocia, Córcega, Flandes, Groenlandia, Quebec, Cabilia, Biafra, Casamance, Ambazonia, Baluchistán, Papúa Occidental, Bugainvilla…). |
@@ -180,8 +181,17 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 | 🔴 | **Tijuana** (crímenes) | La Zona Norte, la Obrera, Sánchez Taboada, Los Laureles, Los Valles, la Presa Rural y Valle de las Palmas |
 | 🔴 | **Río de Janeiro** (crímenes) | Alemão, Penha, la Maré, el Complexo de Israel, Rio das Pedras, Gardênia Azul y Muzema |
 | 🔴 | **Guayaquil** (crímenes) | Pascuales, Bastión Popular, Flor de Bastión, Socio Vivienda, el Suburbio, la Isla Trinitaria, el Guasmo y Durán |
+| 🔴 | **Colombia** (crímenes) | 8 grupos armados, cada uno con su color: el Clan del Golfo, el ELN, las disidencias de Mordisco y Calarcá, la CNEB, las Autodefensas de la Sierra Nevada y los Shottas y Espartanos de Buenaventura |
+| 🔴 | **Brasil** (crímenes) | 12 facciones por estados y municipios: el CV, el PCC, el TCP, las milícias, el BDM, el Sindicato do Crime, Os Manos… |
+| 🔴 | **Ecuador** (crímenes) | Los Lobos, Los Choneros, Los Tiguerones y las disidencias colombianas, cantón por cantón |
+| 🟠 | **Venezuela** (crímenes) | El ELN en Apure, Táchira y Zulia, el Frente Acacio Medina en el Yapacana y los sindicatos del oro de Bolívar |
+| 🟠 | **Perú** (crímenes) | El MPCP en el VRAEM, la minería ilegal de Pataz y La Pampa, Trujillo y el Tren de Aragua en Lima |
+| 🟠 | **Paraguay** (crímenes) | El PCC en Pedro Juan Caballero y el EPP en Canindeyú |
 | 🟠 | **Ciudad Juárez** (crímenes) | El centro, Riberas del Bravo, Urbivilla del Cedro y Bosques de Senecú |
 | 🟠 | **São Paulo** (crímenes) | La Cracolândia, la Favela do Moinho y el puerto de Santos |
+| 🟡 | **Rosario** (crímenes) | Los barrios de Los Monos y Los Menores |
+| 🟡 | **Chile** (crímenes) | El Tren de Aragua en Santiago, Arica y los grupos armados de la Macrozona Sur |
+| 🟡 | **Montevideo** (crímenes) | Los clanes de Cerro Norte, Casabó, Marconi, Casavalle y Villa Española |
 
 **África, Asia y América**
 
@@ -197,7 +207,7 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 | 🟠 | **Sudán del Sur** | El SPLA-IO, el Ejército Blanco y el NAS |
 | 🟠 | **Cabo Delgado** | La insurgencia del Estado Islámico en el norte de Mozambique |
 | 🟠 | **Camerún** | Las regiones anglófonas (Ambazonia) y Boko Haram e ISWAP en el Extremo Norte |
-| 🟠 | **Haití** | Los barrios y carreteras bajo control de las bandas |
+| 🟠 | **Haití** | 18 bandas, cada una con su color: Puerto Príncipe barrio a barrio, la llanura del Cul-de-Sac, el Centro y el Artibonito |
 | 🟡 | **República Centroafricana** | La milicia azande AAKG, los grupos armados del noreste y el 3R en el noroeste |
 | 🟡 | **Sáhara Occidental** | El territorio controlado por Marruecos y el controlado por el Frente Polisario |
 
@@ -233,6 +243,7 @@ Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. 
 |---|---|---|
 | Eventos | [GDELT 2.0 Events](https://www.gdeltproject.org/) | Cada hora, automático |
 | Noticias | Canales RSS de los medios de confianza, en [`medios.json`](public/data/medios.json) | Cada hora, automático |
+| Lugares de las noticias | [GeoNames](https://www.geonames.org/) (ciudades de más de 15.000 habitantes, CC BY 4.0), filtrado con los diccionarios ortográficos de [LibreOffice](https://github.com/LibreOffice/dictionaries) en [`lugares.py`](herramientas/noticias/lugares.py) | Tabla regenerada a mano |
 | Zonas de control | Revisión manual de las fuentes citadas en cada conflicto, dibujadas con [geoBoundaries](https://www.geoboundaries.org/), [OpenStreetMap](https://www.openstreetmap.org/copyright), [Natural Earth](https://www.naturalearthdata.com/), las zonas de Oslo del [Ministerio de Planificación palestino](https://data.humdata.org/dataset/d3a843df-a640-4e9d-b867-8ca974c2aa74) y el frente de [DeepState](https://deepstatemap.live/) | Periódica, con la fecha visible |
 | Nombres palestinos | [Palestine Remembered](https://www.palestineremembered.com/), [Zochrot](https://www.zochrot.org/) y la lista de pueblos despoblados en 1948 | Tabla revisada a mano |
 | Imagen satelital | [Sentinel-2 cloudless](https://s2maps.eu) de EOX (datos de Copernicus Sentinel 2023) | — |
@@ -240,7 +251,7 @@ Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. 
 | Banderas | [flag-icons](https://github.com/lipis/flag-icons) | — |
 
 > [!IMPORTANT]
-> Las zonas de control siguen límites reales (provincias, distritos, barrios, el muro del Sáhara, las zonas de Oslo, la Línea Amarilla, el frente de Ucrania), pero **el reparto entre bandos es una valoración** a partir de las fuentes citadas: donde no hay líneas nítidas se marca la zona como disputada. Los eventos se recogen de forma automática: GDELT extrae lugares y actores de la prensa y comete errores de ubicación y de clasificación. Los filtros quitan buena parte del ruido, pero **cada evento no está verificado uno a uno**. Los titulares de los eventos salen de la dirección de la noticia, en su idioma original.
+> Las zonas de control siguen límites reales (provincias, distritos, barrios, el muro del Sáhara, las zonas de Oslo, la Línea Amarilla, el frente de Ucrania), pero **el reparto entre bandos es una valoración** a partir de las fuentes citadas: donde no hay líneas nítidas se marca la zona como disputada. Los eventos se recogen de forma automática: GDELT extrae lugares y actores de la prensa y comete errores de ubicación y de clasificación. Los filtros quitan buena parte del ruido, pero **cada evento no está verificado uno a uno**. Los titulares de los eventos salen de la dirección de la noticia, en su idioma original. Las noticias de prensa se sitúan por el lugar que nombra el titular: si solo nombra el país, van a su capital.
 
 ## Tecnología
 

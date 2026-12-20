@@ -111,7 +111,12 @@ export function fichaEvento(e: Evento, now: Date, conflicto: Conflicto | null, o
   const f = el("div", `ficha cat-${e.cat}`);
   const cab = el("div", "ficha-cab");
   cab.append(bandera(e.pais, "bandera ficha-bandera"), svgIcono(e.cat, "icono ficha-icono"), el("span", "ficha-cat", etiquetaDe(e.cat)));
-  const meta = el("p", "ficha-meta", `${timeAgo(e.fecha, now)}, ${hora(e.fecha)}` + (e.n > 1 ? `. ${e.n} eventos aquí ese día` : ""));
+  const prensa = e.codigo === "prensa";
+  const meta = el(
+    "p",
+    "ficha-meta",
+    `${timeAgo(e.fecha, now)}, ${hora(e.fecha)}` + (prensa ? ". Noticia de prensa" : e.n > 1 ? `. ${e.n} eventos aquí ese día` : ""),
+  );
   f.append(cab, el("p", "ficha-texto", textoEvento(e)), el("p", "ficha-lugar", lugarDe(e) || "Lugar sin nombre"), meta);
   let medio = "";
   try {
@@ -131,9 +136,11 @@ export function fichaEvento(e: Evento, now: Date, conflicto: Conflicto | null, o
 
 /** Ficha de un lugar con varios grupos de eventos: una lista para elegir cuál abrir. */
 export function fichaPunto(evs: Evento[], now: Date, onSelect: (e: Evento) => void): HTMLElement {
-  const total = evs.reduce((t, e) => t + e.n, 0);
+  const noticias = evs.filter((e) => e.codigo === "prensa").length;
+  const total = evs.reduce((t, e) => t + (e.codigo === "prensa" ? 0 : e.n), 0);
+  const partes = [total ? `${total} ${total === 1 ? "evento" : "eventos"}` : "", noticias ? `${noticias} ${noticias === 1 ? "noticia" : "noticias"}` : ""];
   const f = el("div", "ficha ficha-punto");
-  f.append(el("p", "ficha-texto", `${total} eventos en este lugar`), el("p", "ficha-lugar", (evs[0] && lugarDe(evs[0])) || "Lugar sin nombre"));
+  f.append(el("p", "ficha-texto", `${partes.filter(Boolean).join(" y ")} en este lugar`), el("p", "ficha-lugar", (evs[0] && lugarDe(evs[0])) || "Lugar sin nombre"));
   const lista = el("ul", "ficha-lista");
   for (const e of evs) {
     const b = el("button", `ficha-item cat-${e.cat}`);

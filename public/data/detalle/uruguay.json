@@ -1,0 +1,100 @@
+[
+ {
+  "id": "cerro-norte",
+  "nombre": "Cerro Norte",
+  "cifra": "dos cabecillas de Los Colorados detenidos (dic 2025)",
+  "encuadre": [
+   -56.269,
+   -34.881,
+   -56.244,
+   -34.859
+  ],
+  "texto": "Los Colorados operan en Cerro Norte desde hace años y se disputan el barrio a tiros con el clan de «Betito» Suárez; en agosto de 2024 el Ministerio del Interior intervino el barrio con 100 policías y 23 allanamientos, y la Policía lo describió como «rehén» de la disputa. En diciembre de 2025 fueron detenidos dos cabecillas de Los Colorados por un triple homicidio enmarcado en esa guerra.",
+  "fuentes": [
+   {
+    "titulo": "Montevideo Portal: Los Colorados, la banda narco de Cerro Norte que se disputa con balas el territorio (15 ago 2024)",
+    "url": "https://www.montevideo.com.uy/Noticias/Los-Colorados-la-banda-narco-de-Cerro-Norte-que-se-disputa-con-balas-el-territorio-uc897221"
+   },
+   {
+    "titulo": "Montevideo Portal: Detuvieron a dos cabecillas de Los Colorados, la banda narco que opera en Cerro Norte (2 dic 2025)",
+    "url": "https://www.montevideo.com.uy/Noticias/Detuvieron-a-dos-cabecillas-de-Los-Colorados-la-banda-narco-que-opera-en-Cerro-Norte-uc945180"
+   }
+  ]
+ },
+ {
+  "id": "casabo",
+  "nombre": "Casabó",
+  "cifra": "triple homicidio el 3 oct 2025",
+  "encuadre": [
+   -56.283,
+   -34.895,
+   -56.259,
+   -34.874
+  ],
+  "texto": "El 3 de octubre de 2025 tres hombres fueron baleados desde un auto en Casabó, en la guerra entre Los Colorados y Los Suárez del Cerro, según Montevideo Portal. Las fuentes no precisan qué clan domina el barrio; se pinta como disputado.",
+  "fuentes": [
+   {
+    "titulo": "Montevideo Portal: Detuvieron a dos cabecillas de Los Colorados, la banda narco que opera en Cerro Norte (2 dic 2025)",
+    "url": "https://www.montevideo.com.uy/Noticias/Detuvieron-a-dos-cabecillas-de-Los-Colorados-la-banda-narco-que-opera-en-Cerro-Norte-uc945180"
+   }
+  ]
+ },
+ {
+  "id": "marconi",
+  "nombre": "Marconi y Las Acacias",
+  "cifra": "más de 100 disparos y «operación Dominio» (jun 2026)",
+  "encuadre": [
+   -56.168,
+   -34.848,
+   -56.141,
+   -34.829
+  ],
+  "texto": "Tras la caída de las bandas de «Betito» y «Arce», que dominaban el barrio a fines de 2023, Marconi quedó repartido entre «banditas familiares» con armas semiautomáticas, según la fiscal Adriana Edelman citada por El Observador. En junio de 2026, tras varios días de tiroteos con más de cien disparos, el Gobierno lanzó la «operación Dominio» en Marconi y Las Acacias.",
+  "fuentes": [
+   {
+    "titulo": "El Observador: Marconi, las «banditas familiares» con armas semiautomáticas",
+    "url": "https://www.elobservador.com.uy/nacional/marconi-las-banditas-familiares-armas-semiautomaticas-que-llevan-al-barrio-convivir-la-muerte-y-el-miedo-n5966110/amp"
+   },
+   {
+    "titulo": "El Observador: Operativos en Marconi y Las Acacias tras los tiroteos (5 jun 2026)",
+    "url": "https://www.elobservador.com.uy/nacional/operativos-barrios-marconi-y-las-acacias-tiroteos-negro-dijo-se-mantendran-que-la-tranquilidad-vuelva-la-zona-n6046522"
+   }
+  ]
+ },
+ {
+  "id": "placido-ellauri",
+  "nombre": "Plácido Ellauri y Nuevo Ellauri (Casavalle)",
+  "cifra": "3 heridos en un tiroteo atribuido a bandas del barrio (ago 2026)",
+  "encuadre": [
+   -56.172,
+   -34.84,
+   -56.148,
+   -34.821
+  ],
+  "texto": "La Policía atribuyó el tiroteo del 2 de agosto de 2026 a la salida del Gran Parque Central, con tres heridos, a un ajuste de cuentas entre grupos criminales del sureste de Casavalle, en el entorno de Plácido Ellauri, según El Observador. La tensión arranca de unos homicidios en el complejo de hace casi dos años.",
+  "fuentes": [
+   {
+    "titulo": "El Observador: Tiroteo a la salida del estadio: investigan un ajuste entre bandas de Plácido Ellauri (3 ago 2026)",
+    "url": "https://www.elobservador.com.uy/nacional/tiroteo/tiroteo-la-salida-del-estadio-nacional-descartan-vinculo-las-barras-e-investigan-ajuste-bandas-placido-ellauri-n6052894"
+   }
+  ]
+ },
+ {
+  "id": "villa-espanola",
+  "nombre": "Villa Española",
+  "cifra": "guerra Suárez-Albín reactivada (mar 2025)",
+  "encuadre": [
+   -56.157,
+   -34.878,
+   -56.134,
+   -34.858
+  ],
+  "texto": "Los Suárez de Villa Española, sin relación con los del Cerro, se disputan la venta de drogas con Los Albín desde el asesinato de un joven del clan en noviembre de 2023; según la Policía, Los Suárez recuperaron el control del barrio meses después, pero tras la condena de Gustavo Albín en marzo de 2025 volvieron los tiroteos, según El Observador.",
+  "fuentes": [
+   {
+    "titulo": "El Observador: «Empezamos como antes»: tras la condena de Gustavo Albín volvieron los problemas en Villa Española (11 mar 2025)",
+    "url": "https://www.elobservador.com.uy/nacional/empezamos-como-antes-condena-gustavo-albin-volvieron-los-problemas-villa-espanola-n5988973"
+   }
+  ]
+ }
+]

@@ -119,11 +119,20 @@ const GRAVEDAD = new Map(CATEGORIAS.map((c, i) => [c.id, i]));
 /** Un marcador por lugar: los grupos con las mismas coordenadas se apilarían y no se podrían pulsar. */
 export function agruparPorPunto(evs: Evento[]): Punto[] {
   const puntos = new Map<string, Evento[]>();
-  for (const e of evs) {
-    const k = `${e.lat},${e.lon}`;
+  const poner = (k: string, e: Evento) => {
     const l = puntos.get(k);
     if (l) l.push(e);
     else puntos.set(k, [e]);
+  };
+  // Primero los eventos de GDELT, en su lugar exacto.
+  for (const e of evs) if (e.codigo !== "prensa") poner(`${e.lat},${e.lon}`, e);
+  // Las noticias de prensa van al centro de su ciudad: si hay eventos a menos de ~10 km, se unen a ese marcador para no
+  // tapar uno con otro (el París de GDELT y el de la prensa están a 2 km).
+  const gdelt = [...puntos.entries()].map(([k, l]) => ({ k, lat: l[0].lat, lon: l[0].lon }));
+  for (const e of evs) {
+    if (e.codigo !== "prensa") continue;
+    const cerca = gdelt.find((p) => Math.abs(p.lat - e.lat) < 0.1 && Math.abs(p.lon - e.lon) < 0.1);
+    poner(cerca ? cerca.k : `${e.lat},${e.lon}`, e);
   }
   return [...puntos.values()].map((l) => {
     l.sort((a, b) => (GRAVEDAD.get(a.cat) ?? 9) - (GRAVEDAD.get(b.cat) ?? 9) || b.n - a.n);

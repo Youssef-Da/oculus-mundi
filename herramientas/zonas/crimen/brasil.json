@@ -1,0 +1,606 @@
+{
+ "id": "brasil",
+ "nombre": "Facciones criminales de Brasil",
+ "nuevo": true,
+ "paises": [
+  "Brasil"
+ ],
+ "centro": [
+  -51.9,
+  -12.5
+ ],
+ "encuadre": [
+  -74.0,
+  -33.8,
+  -34.7,
+  5.3
+ ],
+ "region": "america",
+ "intensidad": "alta",
+ "max_km2": 1600000,
+ "terminos": "(PCC OR \"Primeiro Comando da Capital\" OR \"Comando Vermelho\" OR \"Terceiro Comando Puro\" OR \"Bonde do Maluco\" OR Katiara OR \"Guardiões do Estado\" OR \"Sindicato do Crime\" OR \"Bonde dos 40\" OR \"Família Terror do Amapá\" OR \"Primeiro Grupo Catarinense\" OR \"Os Manos\" OR \"Bala na Cara\" OR \"Primeiro Comando de Vitória\" OR milícia OR milícias OR Manaus OR Belém OR Macapá OR Salvador OR Fortaleza OR Natal OR Mossoró OR \"São Luís\" OR Cuiabá OR \"Ponta Porã\" OR \"São Gonçalo\" OR \"Baixada Fluminense\" OR \"Volta Redonda\" OR Florianópolis OR Joinville OR \"Porto Alegre\" OR \"Rio Branco\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+ "resumen": "Brasil tiene, según el estudio de la Abin y el Fórum Brasileiro de Segurança Pública divulgado en noviembre de 2026, 31 organizaciones criminales relevantes. Las dos nacionales son el Primeiro Comando da Capital (PCC), con presencia relevante en 22 unidades de la federación y fuerte en el eje São Paulo-Mato Grosso do Sul-Paraná, y el Comando Vermelho (CV), en 19, que se expande por el Norte y el Nordeste y domina cerca del 90 % de los municipios del Amazonas. Desde el fin de su tregua, en 2025, ambas se disputan rutas y fronteras. En cada estado operan además facciones regionales, aliadas o rivales de las grandes: Bonde do Maluco en Bahia, Sindicato do Crime en Rio Grande do Norte, Bonde dos 40 en Maranhão, Família Terror do Amapá, Primeiro Grupo Catarinense u Os Manos en Rio Grande do Sul. EE. UU. designó al PCC y al CV como organizaciones terroristas en 2026.",
+ "facciones": [
+  {
+   "id": "cv",
+   "nombre": "Comando Vermelho (CV) y aliados locales",
+   "color": "#d1495b"
+  },
+  {
+   "id": "pcc",
+   "nombre": "Primeiro Comando da Capital (PCC)",
+   "color": "#3867d6"
+  },
+  {
+   "id": "tcp",
+   "nombre": "Terceiro Comando Puro (TCP) y antiguos Guardiões do Estado (GDE)",
+   "color": "#20bf6b"
+  },
+  {
+   "id": "milicias",
+   "nombre": "Milícias de Río de Janeiro",
+   "color": "#95a5a6"
+  },
+  {
+   "id": "bdm",
+   "nombre": "Bonde do Maluco (BDM)",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "katiara",
+   "nombre": "Katiara",
+   "color": "#fed330"
+  },
+  {
+   "id": "fta",
+   "nombre": "Família Terror do Amapá (FTA)",
+   "color": "#9b59b6"
+  },
+  {
+   "id": "sdc",
+   "nombre": "Sindicato do Crime (SDC)",
+   "color": "#7ed6df"
+  },
+  {
+   "id": "b40",
+   "nombre": "Bonde dos 40 (B40)",
+   "color": "#b33771"
+  },
+  {
+   "id": "pcv",
+   "nombre": "Primeiro Comando de Vitória (PCV), aliado del CV",
+   "color": "#c4e538"
+  },
+  {
+   "id": "pgc",
+   "nombre": "Primeiro Grupo Catarinense (PGC)",
+   "color": "#0fb9b1"
+  },
+  {
+   "id": "manos",
+   "nombre": "Os Manos y facciones gaúchas (Bala na Cara, V7/Antibala)",
+   "color": "#a0522d"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "amazonas",
+   "nombre": "Amazonas",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "ADM1: BRA/Amazonas",
+   "cifra": "CV en cerca del 90 % de los municipios (Abin/FBSP, nov 2026)",
+   "texto": "Según el estudio de la Abin y el Fórum Brasileiro de Segurança Pública divulgado en noviembre de 2026 (datos de junio de 2025), el CV domina cerca del 90 % de los municipios del Amazonas y consolidó su hegemonía tras la desaparición de la Família do Norte en 2020. El informe Cartografias da Violência na Amazônia (FBSP, noviembre de 2025) sitúa al CV en 6 de los 9 municipios del Alto Solimões, con Tabatinga como puerta de entrada de la cocaína desde Colombia y Perú; el PCC conserva peso en Coari. Manaos es el gran centro logístico de exportación por el río, según GI-TOC (septiembre de 2026).",
+   "fuentes": [
+    {
+     "titulo": "Revista Oeste: Comando Vermelho domina cerca de 90% dos municípios do Amazonas (informe Abin/FBSP, nov 2026)",
+     "url": "https://revistaoeste.com/brasil/comando-vermelho-domina-cerca-de-90-dos-municipios-do-amazonas/"
+    },
+    {
+     "titulo": "SBT News: Facções crescem na Amazônia e colocam 344 cidades sob influência do crime organizado (Cartografias da Violência na Amazônia, FBSP, nov 2025)",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/faccoes-crescem-na-amazonia-e-colocam-344-cidades-sob-influencia-do-crime-organizado-revela-relatorio"
+    },
+    {
+     "titulo": "InfoMoney: Comando Vermelho, PCC, grupo da Venezuela e mais 14 facções estão ativas na Amazônia (FBSP, nov 2025)",
+     "url": "https://www.infomoney.com.br/?p=3110226"
+    },
+    {
+     "titulo": "InSight Crime: la Amazonía brasileña, corredor de cocaína hacia Europa bajo influencia del CV (sep 2026)",
+     "url": "https://insightcrime.org/es/?p=83323"
+    }
+   ]
+  },
+  {
+   "id": "belem",
+   "nombre": "Belém, Ananindeua y Marituba",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "ADM2: BRA/Para/Belém; ADM2: BRA/Ananindeua; ADM2: BRA/Marituba",
+   "cifra": "indicios de facciones en 107 de 144 municipios de Pará (2026)",
+   "texto": "O Liberal (5 de diciembre de 2026) describe el dominio del CV en barrios de la periferia de Belém como Terra Firme, Guamá, Jurunas, Cabanagem, Bengui y Tapanã, y en Ananindeua, Marituba e Icoaraci, donde impone normas a los vecinos. La Policía Civil contaba 786 detenidos por pertenencia a facciones hasta noviembre de 2026. El investigador Aiala Colares advierte de que presencia no equivale a control absoluto de todo el municipio.",
+   "fuentes": [
+    {
+     "titulo": "O Liberal: Comando Vermelho domina áreas da periferia de Belém e impõe regras a moradores (5 dic 2026)",
+     "url": "https://www.oliberal.com/policia/comando-vermelho-domina-areas-da-periferia-de-belem-e-imp-e-regras-a-moradores-1.1201286"
+    },
+    {
+     "titulo": "SBT News: Facções crescem na Amazônia e colocam 344 cidades sob influência do crime organizado (Cartografias da Violência na Amazônia, FBSP, nov 2025)",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/faccoes-crescem-na-amazonia-e-colocam-344-cidades-sob-influencia-do-crime-organizado-revela-relatorio"
+    }
+   ]
+  },
+  {
+   "id": "macapa",
+   "nombre": "Macapá y Santana",
+   "faccion": "fta",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Macapá; ADM2: BRA/Amapa/Santana",
+   "cifra": "Amapá, el estado más violento del país (45,1 muertes violentas por 100.000 hab.)",
+   "texto": "La Família Terror do Amapá, aliada del PCC, disputa el estado con Amigos Para Sempre y el CV, según el UCDP. En agosto de 2026 el TRE del Amapá anuló el acta de un suplente de concejal de Macapá por usar el «dominio territorial» de la FTA en barrios como el Residencial Macapaba. Santana, con el principal puerto fluvial del estado, figura entre las ciudades en disputa en el informe del FBSP, y GI-TOC (septiembre de 2026) sitúa Macapá y Santana bajo la creciente influencia del CV como salida de la cocaína.",
+   "fuentes": [
+    {
+     "titulo": "MPF (PRE-AP): TRE cassa diploma de suplente a vereador em Macapá por uso do domínio territorial da FTA (28 ago 2026)",
+     "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ap/noticias/a-pedido-do-mp-eleitoral-tre-cassa-diploma-e-torna-inelegivel-suplente-a-vereador-em-macapa-ap"
+    },
+    {
+     "titulo": "UCDP: Amigos Para Sempre – Família Terror do Amapá (conflicto no estatal)",
+     "url": "https://ucdp.uu.se/nonstate/17034"
+    },
+    {
+     "titulo": "InfoMoney: Comando Vermelho, PCC, grupo da Venezuela e mais 14 facções estão ativas na Amazônia (FBSP, nov 2025)",
+     "url": "https://www.infomoney.com.br/?p=3110226"
+    },
+    {
+     "titulo": "InSight Crime: la Amazonía brasileña, corredor de cocaína hacia Europa bajo influencia del CV (sep 2026)",
+     "url": "https://insightcrime.org/es/?p=83323"
+    }
+   ]
+  },
+  {
+   "id": "riobranco",
+   "nombre": "Rio Branco",
+   "faccion": "cv",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Acre/Rio Branco",
+   "cifra": "facciones en los 22 municipios de Acre",
+   "texto": "El CV domina la mayor parte de las rutas del narcotráfico de Acre desde 2016 y disputa barrios de la capital al Bonde dos 13, escisión local del PCC, y al propio PCC, según el UCDP. El FBSP registra presencia de facciones en los 22 municipios del estado. No hay un mapa reciente por barrios: el dato de control es anterior a 2026.",
+   "fuentes": [
+    {
+     "titulo": "UCDP: Bonde dos 13, PCC – Comando Vermelho (conflicto no estatal)",
+     "url": "https://ucdp.uu.se/nonstate/17152"
+    },
+    {
+     "titulo": "Portal Amazônia: Pesquisa aponta que todos os municípios do Acre têm presença de facções criminosas",
+     "url": "https://portalamazonia.com/cidadania/pesquisa-acre-faccoes-criminosas/"
+    },
+    {
+     "titulo": "O Povo: Como o PCC e o Comando Vermelho se espalharam pelo Brasil (estudio Abin/FBSP, 26 nov 2026)",
+     "url": "https://www.opovo.com.br/noticias/brasil/2026/11/26/como-o-pcc-e-o-comando-vermelho-se-espalharam-pelo-brasil.html"
+    }
+   ]
+  },
+  {
+   "id": "cuiaba",
+   "nombre": "Cuiabá y Várzea Grande",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "ADM2: BRA/Cuiabá; ADM2: BRA/Mato Grosso/Várzea Grande",
+   "cifra": "CV, la mayor facción del estado (unos 10.000 miembros)",
+   "texto": "La Policía Civil de Mato Grosso describió en 2026 un «gobierno paralelo» del CV en comunidades de la región metropolitana de Cuiabá; según el Ministerio Público, es la mayor facción del estado, con unos 10.000 miembros. La Operación Replay (julio de 2026) apuntó a un patrimonio de 17 millones de reales del grupo en Cuiabá y Várzea Grande.",
+   "fuentes": [
+    {
+     "titulo": "A Tarde: CV impõe governo paralelo e dita regras em bairros dominados (Grande Cuiabá, 2026)",
+     "url": "https://atarde.com.br/policia/cv-impoe-governo-paralelo-e-dita-regras-em-bairros-dominados-1384417"
+    },
+    {
+     "titulo": "Metrópoles: Polícia mira patrimônio de R$ 17 milhões do Comando Vermelho (Operação Replay, jul 2026)",
+     "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/policia-mira-patrimonio-de-r-17-milhoes-do-comando-vermelho"
+    }
+   ]
+  },
+  {
+   "id": "sarare",
+   "nombre": "Tierra indígena Sararé (Conquista D'Oeste)",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "ADM2: BRA/Conquista D'Oeste",
+   "cifra": "el CV cobra tasas al garimpo ilegal",
+   "texto": "Según el informe Cartografias da Violência na Amazônia del FBSP (noviembre de 2025), el CV domina la mayor parte del garimpo ilegal en la tierra indígena Sararé, en Conquista D'Oeste, y cobra tasas por la explotación de oro. Se pinta el municipio entero como aproximación.",
+   "fuentes": [
+    {
+     "titulo": "InfoMoney: Comando Vermelho, PCC, grupo da Venezuela e mais 14 facções estão ativas na Amazônia (FBSP, nov 2025)",
+     "url": "https://www.infomoney.com.br/?p=3110226"
+    }
+   ]
+  },
+  {
+   "id": "ms-interior",
+   "nombre": "Interior de Mato Grosso do Sul",
+   "faccion": "pcc",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Sidrolândia; ADM2: BRA/Maracaju; ADM2: BRA/Rio Brilhante; ADM2: BRA/Nova Andradina; ADM2: BRA/Três Lagoas",
+   "cifra": "405 homicidios hasta el 20 de septiembre de 2026 (332 en 2025)",
+   "texto": "Mato Grosso do Sul es uno de los feudos del PCC en la «Rota Caipira», según la Abin (noviembre de 2026), pero el CV avanza desde Mato Grosso. Correio do Estado (octubre de 2026) recoge ataques atribuidos a la disputa en Sidrolândia (al menos 13 homicidios o intentos desde junio), Nova Andradina, Três Lagoas, Maracaju y Rio Brilhante; un fiscal estima en más de cien los muertos de 2026 por la guerra entre las dos facciones.",
+   "fuentes": [
+    {
+     "titulo": "Correio do Estado: Comando Vermelho avança em MS; o que está por trás da guerra com o PCC (14 oct 2026)",
+     "url": "https://correiodoestado.com.br/cidades/comando-vermelho-avanca-em-ms-o-que-esta-por-tras-da-guerra-com-o-pcc/474733/"
+    },
+    {
+     "titulo": "TNH1: Abin mapeia 31 organizações criminosas no Brasil; PCC foca no exterior e CV avança no Norte e Nordeste (nov 2026)",
+     "url": "https://www.tnh1.com.br/noticia/nid/abin-mapeia-31-organizacoes-criminosas-no-brasil-pcc-foca-no-exterior-e-cv-avanca-no-norte-e-nordeste/"
+    }
+   ]
+  },
+  {
+   "id": "pontapora",
+   "nombre": "Ponta Porã y Coronel Sapucaia",
+   "faccion": "pcc",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Ponta Porã; ADM2: BRA/Coronel Sapucaia",
+   "cifra": "por la ruta de Ponta Porã pasaría más del 60 % de la cocaína que entra en Brasil",
+   "texto": "El PCC se instaló en Ponta Porã tras matar en 2016 al narco Jorge Rafaat en Pedro Juan Caballero, y controla desde entonces la principal ruta de la cocaína, según investigadores citados por Correio do Estado. Con el fin de la tregua con el CV a comienzos de 2025, los homicidios en la frontera subieron un 27 %; Coronel Sapucaia, frente a Capitán Bado, sumó siete asesinatos en julio de 2025.",
+   "fuentes": [
+    {
+     "titulo": "Correio do Estado: Fronteira de MS é por onde passa mais de 60% da cocaína que entra no país (27 jun 2024)",
+     "url": "https://correiodoestado.com.br/cidades/fronteira-de-ms-e-por-onde-passa-mais-de-60-da-cocaina-que-entra-no/432401/"
+    },
+    {
+     "titulo": "Correio do Estado: Dominada pelo tráfico, fronteira concentra 21% dos assassinatos (21 oct 2025)",
+     "url": "https://correiodoestado.com.br/noticia/detalhe/dominada-pelo-trafico-fronteira-concentra-21-dos-assassinatos/456238/"
+    }
+   ]
+  },
+  {
+   "id": "salvador",
+   "nombre": "Salvador",
+   "faccion": "bdm",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Salvador",
+   "cifra": "guerra entre BDM y CV por barrios de la capital",
+   "texto": "El Bonde do Maluco, aliado del PCC y del TCP, controla buena parte de la periferia, el Subúrbio y Cajazeiras, y disputa al CV (que absorbió al Comando da Paz) barrios como Liberdade, Lobato o Tancredo Neves, según Bahia Notícias y el diario Correio (junio de 2026). La alianza BDM-TCP arrebató al CV Vila Verde; la Katiara mantiene enclaves en Valéria y Águas Claras.",
+   "fuentes": [
+    {
+     "titulo": "Bahia Notícias: Facções criminosas remodelam violência na Bahia em meio a disputas territoriais, alianças e transformações internas",
+     "url": "https://www.bahianoticias.com.br/noticia/306484-faccoes-criminosas-remodelam-violencia-na-bahia-em-meio-a-disputas-territoriais-aliancas-e-transformacoes-internas"
+    },
+    {
+     "titulo": "Correio: Das lideranças ao tribunal do crime, o avanço de CV e BDM e a escalada da violência na Bahia (jun 2026)",
+     "url": "https://www.correio24horas.com.br/colunistas/in-seguranca/das-liderancas-ao-tribunal-do-crime-o-avanco-de-cv-e-bdm-e-a-escalada-da-violencia-na-bahia-0626"
+    },
+    {
+     "titulo": "A Tarde: Aliança entre BDM e TCP derruba o CV e assume o controle de Vila Verde",
+     "url": "https://atarde.com.br/bahia/alianca-entre-bdm-e-tcp-derruba-o-cv-e-assume-o-controle-de-vila-verde-1333130"
+    }
+   ]
+  },
+  {
+   "id": "reconcavo",
+   "nombre": "Recôncavo bahiano",
+   "faccion": "katiara",
+   "estado": "control",
+   "geometria": "ADM2: BRA/Bahia/Nazaré; ADM2: BRA/Santo Antônio de Jesus; ADM2: BRA/Maragogipe; ADM2: BRA/Bahia/Vera Cruz",
+   "cifra": "feudo de la Katiara frente al BDM",
+   "texto": "Según Bahia Notícias, la Katiara domina Nazaré, Santo Antônio de Jesus, Maragogipe y Vera Cruz (isla de Itaparica), y hace frente al BDM en el interior del estado.",
+   "fuentes": [
+    {
+     "titulo": "Bahia Notícias: Facções criminosas remodelam violência na Bahia em meio a disputas territoriais, alianças e transformações internas",
+     "url": "https://www.bahianoticias.com.br/noticia/306484-faccoes-criminosas-remodelam-violencia-na-bahia-em-meio-a-disputas-territoriais-aliancas-e-transformacoes-internas"
+    }
+   ]
+  },
+  {
+   "id": "fortaleza",
+   "nombre": "Fortaleza y Maracanaú",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "ADM2: BRA/Fortaleza; ADM2: BRA/Maracanaú",
+   "cifra": "dominio casi total del CV desde la caída de la GDE (sep 2025)",
+   "texto": "Tras el anuncio de septiembre de 2025 de que los Guardiões do Estado se integraban en el TCP, la GDE desapareció de la región metropolitana y el CV pasó a dominar casi toda Fortaleza, según O Povo (febrero y septiembre de 2026). El único foco de enfrentamiento en la capital es la Grande Messejana (Cajazeiras, Messejana, Parque Iracema), donde resiste la «Massa Carcerária». En Maracanaú la policía detuvo en enero de 2026 a un jefe local que consolidaba el dominio del CV.",
+   "fuentes": [
+    {
+     "titulo": "O Povo (Lucas Barbosa): Facções no Ceará, há um ano o CV se expandia e a GDE acabava (15 sep 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/09/15/faccoes-no-ceara-ha-um-ano-o-cv-se-expandia-e-a-gde-acabava.html"
+    },
+    {
+     "titulo": "O Povo (Lucas Barbosa): Políticas públicas ou facções? O que explica a redução dos homicídios no Ceará (18 feb 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/02/18/politicas-publicas-ou-faccoes-o-que-explica-a-reducao-dos-homicidios-no-ceara.html"
+    },
+    {
+     "titulo": "O Povo (Lucas Barbosa): Quadrante Seguro precisa priorizar a Grande Messejana (22 oct 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/10/22/quadrante-seguro-precisa-priorizar-a-grande-messejana-assim-como-outras-politicas-publicas.html"
+    },
+    {
+     "titulo": "O Povo: Suspeito de chefiar o Comando Vermelho em bairros de Maracanaú é preso (18 ene 2026)",
+     "url": "https://www.opovo.com.br/noticias/ceara/maracanau/2026/01/18/amp/suspeito-de-chefiar-o-comando-vermelho-em-bairros-de-maracanau-e-preso.html"
+    }
+   ]
+  },
+  {
+   "id": "caucaia",
+   "nombre": "Caucaia",
+   "faccion": "cv",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Caucaia",
+   "cifra": "punto caliente de la disputa en 2026",
+   "texto": "O Povo (enero de 2026) señala Caucaia, junto con la Grande Messejana, como la zona de la región metropolitana de Fortaleza donde la disputa entre facciones exige más atención en 2026, con el CV como grupo predominante.",
+   "fuentes": [
+    {
+     "titulo": "O Povo (Lucas Barbosa): Disputa entre facções: Caucaia e Grande Messejana merecem atenção redobrada em 2026 (28 ene 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/01/28/disputa-entre-faccoes-caucaia-e-grande-messejana-merecem-atencao-redobrada-em-2026.html"
+    },
+    {
+     "titulo": "O Povo (Lucas Barbosa): Facções no Ceará, há um ano o CV se expandia e a GDE acabava (15 sep 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/09/15/faccoes-no-ceara-ha-um-ano-o-cv-se-expandia-e-a-gde-acabava.html"
+    }
+   ]
+  },
+  {
+   "id": "ibiapaba",
+   "nombre": "Serra da Ibiapaba",
+   "faccion": "tcp",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Tianguá; ADM2: BRA/Ubajara; ADM2: BRA/Ibiapina; ADM2: BRA/São Benedito; ADM2: BRA/Guaraciaba do Norte; ADM2: BRA/Carnaubal; ADM2: BRA/Croatá; ADM2: BRA/Viçosa do Ceará",
+   "cifra": "último reducto del TCP en Ceará",
+   "texto": "Según O Povo (septiembre y octubre de 2026), la actuación del TCP en Ceará ha quedado reducida a municipios de la Serra da Ibiapaba, una zona disputada por tres facciones donde han subido los homicidios.",
+   "fuentes": [
+    {
+     "titulo": "O Povo (Lucas Barbosa): Facções no Ceará, há um ano o CV se expandia e a GDE acabava (15 sep 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/09/15/faccoes-no-ceara-ha-um-ano-o-cv-se-expandia-e-a-gde-acabava.html"
+    },
+    {
+     "titulo": "O Povo (Lucas Barbosa): Quadrante Seguro precisa priorizar a Grande Messejana (22 oct 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/10/22/quadrante-seguro-precisa-priorizar-a-grande-messejana-assim-como-outras-politicas-publicas.html"
+    }
+   ]
+  },
+  {
+   "id": "cariri-sobral",
+   "nombre": "Cariri y Sobral",
+   "faccion": "cv",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Juazeiro do Norte; ADM2: BRA/Crato; ADM2: BRA/Barbalha; ADM2: BRA/Sobral",
+   "cifra": "el PCC, principal rival del CV en el interior de Ceará",
+   "texto": "O Povo (septiembre de 2026) identifica al PCC como el principal antagonista del CV en el interior de Ceará, sobre todo en la región del Cariri y en municipios como Sobral. La Abin (noviembre de 2026) describe un PCC asentado en el interior del Nordeste en puntos logísticos del tráfico.",
+   "fuentes": [
+    {
+     "titulo": "O Povo (Lucas Barbosa): Facções no Ceará, há um ano o CV se expandia e a GDE acabava (15 sep 2026)",
+     "url": "https://mais.opovo.com.br/colunistas/lucas-barbosa/2026/09/15/faccoes-no-ceara-ha-um-ano-o-cv-se-expandia-e-a-gde-acabava.html"
+    },
+    {
+     "titulo": "TNH1: Abin mapeia 31 organizações criminosas no Brasil; PCC foca no exterior e CV avança no Norte e Nordeste (nov 2026)",
+     "url": "https://www.tnh1.com.br/noticia/nid/abin-mapeia-31-organizacoes-criminosas-no-brasil-pcc-foca-no-exterior-e-cv-avanca-no-norte-e-nordeste/"
+    }
+   ]
+  },
+  {
+   "id": "natal",
+   "nombre": "Natal",
+   "faccion": "sdc",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Natal",
+   "cifra": "el Sindicato del Crimen pierde terreno ante el CV",
+   "texto": "El Sindicato do Crime, escisión potiguar del PCC aliada después del CV, sigue siendo la facción mayoritaria del estado, pero informes del Ministerio Público de Rio Grande do Norte describen su debilitamiento y la expansión territorial del CV, que ya no se conforma con ser aliado. En mayo de 2026 la justicia procesó a 25 miembros de la cúpula del SDC.",
+   "fuentes": [
+    {
+     "titulo": "Agora RN: Sindicato perde força e CV ocupa espaço no RN (MPRN)",
+     "url": "https://agorarn.com.br/policia/sindicato-perde-forca-ecv-ocupa-espaco-no-rn/"
+    },
+    {
+     "titulo": "Agora RN: Leviatã II prende 5 e mira Comando Vermelho em Mossoró (ago 2026)",
+     "url": "https://agorarn.com.br/?p=2396461"
+    }
+   ]
+  },
+  {
+   "id": "mossoro",
+   "nombre": "Mossoró y Baraúna",
+   "faccion": "sdc",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Mossoró; ADM2: BRA/Rio Granda do Norte/Baraúna",
+   "cifra": "Operación Leviatã II contra la expansión del CV (ago 2026)",
+   "texto": "La Operación Leviatã II (agosto de 2026) apuntó a la expansión del CV en Mossoró y Baraúna, territorio del Sindicato do Crime; el Ministerio Público relaciona la disputa con el aumento de muertes violentas en la ciudad.",
+   "fuentes": [
+    {
+     "titulo": "Agora RN: Leviatã II prende 5 e mira Comando Vermelho em Mossoró (ago 2026)",
+     "url": "https://agorarn.com.br/?p=2396461"
+    },
+    {
+     "titulo": "Agora RN: Sindicato perde força e CV ocupa espaço no RN (MPRN)",
+     "url": "https://agorarn.com.br/policia/sindicato-perde-forca-ecv-ocupa-espaco-no-rn/"
+    }
+   ]
+  },
+  {
+   "id": "saoluis",
+   "nombre": "Grande São Luís",
+   "faccion": "b40",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/São Luís; ADM2: BRA/São José de Ribamar; ADM2: BRA/Paço do Lumiar; ADM2: BRA/Raposa",
+   "cifra": "Maranhão, único estado amazónico donde subieron los homicidios en 2024",
+   "texto": "El Bonde dos 40 ha sido durante años la facción que controla la región metropolitana de São Luís, según O Imparcial (abril de 2026), y está enfrentado con el CV y con el PCM, fuerte en el interior. En junio de 2026 una operación desarticuló un núcleo del CV que extorsionaba a vecinos de São Luís.",
+   "fuentes": [
+    {
+     "titulo": "O Imparcial: Operação Atlas mira facção e cumpre dezenas de mandados na Grande São Luís (abr 2026)",
+     "url": "https://oimparcial.com.br/noticias/2026/04/video-operacao-atlas-mira-faccao-e-cumpre-dezenas-de-mandados-na-grande-sao-luis/"
+    },
+    {
+     "titulo": "O Imparcial: Operação prende integrantes do Comando Vermelho em São Luís; grupo extorquia moradores (jun 2026)",
+     "url": "https://oimparcial.com.br/noticias/2026/06/operacao-prende-integrantes-do-comando-vermelho-em-sao-luis-grupo-extorquia-moradores/"
+    },
+    {
+     "titulo": "UCDP: Bonde dos 40 – Comando Vermelho (conflicto no estatal)",
+     "url": "https://ucdp.uu.se/nonstate/17428"
+    }
+   ]
+  },
+  {
+   "id": "niteroi",
+   "nombre": "Niterói y São Gonçalo",
+   "faccion": "cv",
+   "estado": "control",
+   "geometria": "ADM2: BRA/Niterói; ADM2: BRA/São Gonçalo",
+   "cifra": "mancha casi continua del CV al otro lado de la bahía",
+   "texto": "El mapa de grupos armados de GENI-UFF y Fogo Cruzado, recogido por Band (octubre de 2025), muestra al CV como facción predominante en Niterói y São Gonçalo, en una mancha casi continua. En el conjunto de la región metropolitana, el CV controla la mayor población bajo dominio armado.",
+   "fuentes": [
+    {
+     "titulo": "Band: Mapa da guerra, análise revela domínio do Comando Vermelho no Rio de Janeiro (oct 2025)",
+     "url": "https://www.band.com.br/noticias/brasil-urgente/ultimas/mapa-da-guerra-analise-revela-dominio-do-comando-vermelho-no-rio-de-janeiro-202510281846"
+    },
+    {
+     "titulo": "SBT News: Maior facção do Rio expande controle territorial, enquanto milícia perde força (Mapa Histórico dos Grupos Armados, GENI-UFF y Fogo Cruzado, 4 dic 2025)",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/maior-faccao-do-rio-expande-controle-territorial-enquanto-milicia-perde-forca-mostra-estudo"
+    }
+   ]
+  },
+  {
+   "id": "baixada",
+   "nombre": "Baixada Fluminense (Duque de Caxias, Nova Iguaçu, Belford Roxo)",
+   "faccion": "milicias",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Duque de Caxias; ADM2: BRA/Nova Iguaçu; ADM2: BRA/Belford Roxo",
+   "cifra": "milicias en retroceso, CV y TCP al ataque",
+   "texto": "Según Band (octubre de 2025), las milicias ejercen su control más profundo sobre la vida cotidiana y la política local en municipios como Duque de Caxias, Nova Iguaçu y Belford Roxo, pero el estudio de GENI-UFF y Fogo Cruzado (diciembre de 2025) muestra que retroceden desde 2020 frente al CV; el TCP concentra en la Baixada buena parte de sus áreas.",
+   "fuentes": [
+    {
+     "titulo": "Band: CV, ADA, TCP e Liga da Justiça: mosaico do crime no RJ gera disputa sangrenta (oct 2025)",
+     "url": "https://www.band.com.br/noticias/cv-ada-tcp-e-liga-da-justica-mosaico-do-crime-no-rj-gera-disputa-sangrenta-202510291347"
+    },
+    {
+     "titulo": "SBT News: Maior facção do Rio expande controle territorial, enquanto milícia perde força (Mapa Histórico dos Grupos Armados, GENI-UFF y Fogo Cruzado, 4 dic 2025)",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/maior-faccao-do-rio-expande-controle-territorial-enquanto-milicia-perde-forca-mostra-estudo"
+    }
+   ]
+  },
+  {
+   "id": "voltaredonda",
+   "nombre": "Volta Redonda",
+   "faccion": "tcp",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Volta Redonda",
+   "cifra": "ofensiva del CV desde el 25 de octubre de 2026",
+   "texto": "Unos 40 hombres del CV llegados del Complexo da Penha lanzaron el 25 de octubre de 2026 una ofensiva contra el Complexo da Vila Brasília, en manos del TCP; la violencia alcanzó 14 barrios, con tres muertos, y seis policías militares son investigados por facilitar la entrada del grupo, según Diário do Rio.",
+   "fuentes": [
+    {
+     "titulo": "Diário do Rio: Comando Vermelho avança sobre território rival em Volta Redonda e leva guerra do tráfico ao Sul Fluminense (3 nov 2026)",
+     "url": "https://diariodorio.com/seguranca/2026/11/03/comando-vermelho-avanca-sobre-territorio-rival-em-volta-redonda-e-leva-guerra-do-trafico-ao-sul-fluminense.html"
+    }
+   ]
+  },
+  {
+   "id": "grandevitoria",
+   "nombre": "Gran Vitória",
+   "faccion": "pcv",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Vitória; ADM2: BRA/Vila Velha; ADM2: BRA/Serra; ADM2: BRA/Cariacica",
+   "cifra": "el PCV, principal organización de Espírito Santo",
+   "texto": "Según el levantamiento de Folha de S.Paulo publicado en abril de 2026, la principal organización de Espírito Santo es el Primeiro Comando de Vitória, aliado del CV, que le aporta droga y logística; traficantes rivales se han acercado al TCP, y el PCC actúa de forma estructurada en el estado desde 2017. Se pinta la región metropolitana como aproximación.",
+   "fuentes": [
+    {
+     "titulo": "Jornal de Brasília (Folhapress): Alianças entre facções criminosas já atingem 17 estados; TCP se expande com apoio do PCC (13 abr 2026)",
+     "url": "https://jornaldebrasilia.com.br/noticias/brasil/aliancas-entre-faccoes-criminosas-ja-atingem-17-estados-tcp-se-expande-com-apoio-do-pcc/"
+    },
+    {
+     "titulo": "Brasil Paralelo: Mapa das facções, veja todos os grupos que atuam no Brasil (27 nov 2025)",
+     "url": "https://www.brasilparalelo.com.br/noticias/mapa-das-faccoes-veja-todos-os-grupos-que-atuam-no-brasil"
+    }
+   ]
+  },
+  {
+   "id": "florianopolis",
+   "nombre": "Gran Florianópolis",
+   "faccion": "pgc",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Florianópolis; ADM2: BRA/São José; ADM2: BRA/Palhoça",
+   "cifra": "PGC: entre 6.000 y 10.000 miembros en el estado",
+   "texto": "El Primeiro Grupo Catarinense, aliado del CV, domina el tráfico en Santa Catarina, pero según InSight Crime no ejerce control social pleno en la capital, donde el PCC controla al menos dos favelas. Gazeta do Povo documenta enfrentamientos armados entre PGC y PCC en el centro y el norte de Florianópolis.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Santa Catarina, Brasil (perfil, act. sep 2023)",
+     "url": "https://insightcrime.org/es/noticias-crimen-organizado-brasil/santa-catarina-brasil/"
+    },
+    {
+     "titulo": "Gazeta do Povo: Guerra de facções em cidade do Sul tem tiroteios e veículos incendiados (PGC x PCC en Florianópolis)",
+     "url": "https://www.gazetadopovo.com.br/republica/guerra-faccoes-cidade-sul-tiroteios-veiculos-incendiados/"
+    }
+   ]
+  },
+  {
+   "id": "sc-pcc",
+   "nombre": "Joinville y oeste catarinense",
+   "faccion": "pcc",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Joinville; ADM2: BRA/Chapecó; ADM2: BRA/São Miguel do Oeste; ADM2: BRA/Dionísio Cerqueira",
+   "cifra": "megaoperación contra el PCC: 151 órdenes de prisión (1 jul 2026)",
+   "texto": "InSight Crime sitúa en Joinville y Chapecó los principales bastiones del PCC en Santa Catarina, estado dominado por el PGC. La megaoperación del Gaeco del 1 de julio de 2026 describió la expansión del PCC en la frontera con Paraguay y Argentina (Chapecó, São Miguel do Oeste, Dionísio Cerqueira) y su presencia en Joinville por la cercanía a los puertos.",
+   "fuentes": [
+    {
+     "titulo": "IstoÉ: Polícia de SC deflagra megaoperação contra PCC em seis estados (1 jul 2026)",
+     "url": "https://istoe.com.br/megaoperacao-combate-pcc-em-seis-estados-diz-mpsc"
+    },
+    {
+     "titulo": "InSight Crime: Santa Catarina, Brasil (perfil, act. sep 2023)",
+     "url": "https://insightcrime.org/es/noticias-crimen-organizado-brasil/santa-catarina-brasil/"
+    }
+   ]
+  },
+  {
+   "id": "portoalegre",
+   "nombre": "Porto Alegre y Alvorada",
+   "faccion": "manos",
+   "estado": "disputada",
+   "geometria": "ADM2: BRA/Porto Alegre; ADM2: BRA/Rio Grande do Sul/Alvorada",
+   "cifra": "8 muertos en una noche (15-16 nov 2026)",
+   "texto": "En Rio Grande do Sul no arraigan las facciones nacionales: el tráfico lo reparten grupos locales como Os Manos, la mayor, Bala na Cara y la coalición Antibala/V7, que se disputan las periferias de Porto Alegre, según SBT (noviembre de 2025) y Extra Classe. La noche del 15 al 16 de noviembre de 2026 una guerra entre dos facciones dejó ocho muertos en Mário Quintana, Rubem Berta y otros barrios de la zona norte y en Alvorada. No hay un mapa actual por barrios.",
+   "fuentes": [
+    {
+     "titulo": "Boca: Oito mortos em ataques a tiros em Porto Alegre e Alvorada (17 nov 2026)",
+     "url": "https://boca.com.br/seguranca/oito-mortos-em-ataques-a-tiros-em-porto-alegre-e-alvorada"
+    },
+    {
+     "titulo": "SBT News: Facções nacionais não criam raízes no Rio Grande do Sul, mas grupos locais mantêm alianças e disputas (1 nov 2025)",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/faccoes-nacionais-nao-criam-raizes-no-rio-grande-do-sul-mas-grupos-locais-mantem-aliancas-e-disputas-por-territorio"
+    },
+    {
+     "titulo": "Extra Classe: Quem são as facções e por que estão em guerra em Porto Alegre (may 2022)",
+     "url": "https://www.extraclasse.org.br/justica/2022/05/nova-guerra-de-faccoes-leva-tensao-e-morte-a-periferia/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Reparto aproximado por municipios (y, en el caso del Amazonas, por estado), a partir del estudio Abin/FBSP de noviembre de 2026, el informe Cartografias da Violência na Amazônia del FBSP, GI-TOC, InSight Crime, el mapa de grupos armados de GENI-UFF y Fogo Cruzado, el UCDP y prensa brasileña de 2025-2026. Ningún organismo publica un mapa oficial municipio por municipio: el color indica el grupo con más peso y el rayado, que otro u otros se lo disputan; pintar un municipio entero no significa que la facción controle todo su territorio. Se omiten los municipios de Río de Janeiro y São Paulo, que tienen foco propio, y estados donde no se encontró un reparto territorial documentado (Pernambuco, Paraíba, Alagoas, Piauí, Goiás, Distrito Federal, Minas Gerais, Paraná, Rondônia, Roraima, Tocantins, Sergipe y el estado de São Paulo fuera de la capital), así como facciones sin territorio localizable en las fuentes (Bonde dos 13, Okaida, Família Monstro, PCM, Massa Carcerária).",
+ "fuentes_zonas": [
+  {
+   "titulo": "O Povo: Como o PCC e o Comando Vermelho se espalharam pelo Brasil (estudio Abin/FBSP, 26 nov 2026)",
+   "url": "https://www.opovo.com.br/noticias/brasil/2026/11/26/como-o-pcc-e-o-comando-vermelho-se-espalharam-pelo-brasil.html"
+  },
+  {
+   "titulo": "TNH1: Abin mapeia 31 organizações criminosas no Brasil; PCC foca no exterior e CV avança no Norte e Nordeste (nov 2026)",
+   "url": "https://www.tnh1.com.br/noticia/nid/abin-mapeia-31-organizacoes-criminosas-no-brasil-pcc-foca-no-exterior-e-cv-avanca-no-norte-e-nordeste/"
+  },
+  {
+   "titulo": "Revista Oeste: Comando Vermelho domina cerca de 90% dos municípios do Amazonas (informe Abin/FBSP, nov 2026)",
+   "url": "https://revistaoeste.com/brasil/comando-vermelho-domina-cerca-de-90-dos-municipios-do-amazonas/"
+  },
+  {
+   "titulo": "SBT News: Facções crescem na Amazônia e colocam 344 cidades sob influência do crime organizado (Cartografias da Violência na Amazônia, FBSP, nov 2025)",
+   "url": "https://sbtnews.sbt.com.br/noticia/brasil/faccoes-crescem-na-amazonia-e-colocam-344-cidades-sob-influencia-do-crime-organizado-revela-relatorio"
+  },
+  {
+   "titulo": "InSight Crime: la Amazonía brasileña, corredor de cocaína hacia Europa bajo influencia del CV (sep 2026)",
+   "url": "https://insightcrime.org/es/?p=83323"
+  },
+  {
+   "titulo": "SBT News: Maior facção do Rio expande controle territorial, enquanto milícia perde força (Mapa Histórico dos Grupos Armados, GENI-UFF y Fogo Cruzado, 4 dic 2025)",
+   "url": "https://sbtnews.sbt.com.br/noticia/brasil/maior-faccao-do-rio-expande-controle-territorial-enquanto-milicia-perde-forca-mostra-estudo"
+  },
+  {
+   "titulo": "Jornal de Brasília (Folhapress): Alianças entre facções criminosas já atingem 17 estados; TCP se expande com apoio do PCC (13 abr 2026)",
+   "url": "https://jornaldebrasilia.com.br/noticias/brasil/aliancas-entre-faccoes-criminosas-ja-atingem-17-estados-tcp-se-expande-com-apoio-do-pcc/"
+  },
+  {
+   "titulo": "Brasil Paralelo: Mapa das facções, veja todos os grupos que atuam no Brasil (27 nov 2025)",
+   "url": "https://www.brasilparalelo.com.br/noticias/mapa-das-faccoes-veja-todos-os-grupos-que-atuam-no-brasil"
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+[
+ {
+  "id": "catatumbo",
+  "nombre": "Catatumbo (Norte de Santander)",
+  "cifra": "más de 80.000 desplazados y 200 muertos en 18 meses de guerra",
+  "encuadre": [
+   -73.582,
+   7.99,
+   -72.469,
+   9.295
+  ],
+  "texto": "El ELN lanzó en enero de 2025 una ofensiva contra el Frente 33 de las disidencias (EMBF de Calarcá) y, según InSight Crime, se ha quedado con la mayor parte de su antiguo territorio, aunque los combates siguen. Noticias RCN contaba en julio de 2026 más de 80.000 desplazados y más de 200 muertos, 167 de ellos civiles. Los choques y las restricciones humanitarias se concentran en Tibú, El Tarra, Teorama, Convención y Hacarí (EUAA, abril de 2026).",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   },
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.2.1 Catatumbo (Norte de Santander) (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/321-catatumbo-norte-de-santander"
+   },
+   {
+    "titulo": "Noticias RCN: Catatumbo completa 18 meses de guerra entre ELN y disidencias (16 jul 2026)",
+    "url": "https://www.noticiasrcn.com/colombia/catatumbo-18-meses-de-guerra-entre-eln-y-disidencias-1041286"
+   },
+   {
+    "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+    "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "arauca",
+  "nombre": "Arauca",
+  "cifra": "«riesgo extremo» según la Defensoría; Tame, 24 homicidios en 2025",
+  "encuadre": [
+   -72.371,
+   6.063,
+   -69.758,
+   7.108
+  ],
+  "texto": "El ELN (Frente de Guerra Oriental, con el Frente Domingo Laín Sáenz en Tame, Fortul, Arauquita y Saravena) es el actor dominante y libra desde 2022 una guerra con las disidencias del Estado Mayor Central de Iván Mordisco. La Defensoría del Pueblo emitió en 2025 una alerta temprana por riesgo extremo en los siete municipios del departamento. En octubre de 2026 el presidente Abelardo de la Espriella ordenó una «ofensiva total» contra el ELN tras un bloqueo en la vía Tame-Arauca.",
+  "fuentes": [
+   {
+    "titulo": "Cambio: Ejército y ELN se enfrentan en zona rural de Arauquita; murió alias Cuto (jul 2026)",
+    "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/7/ejercito-y-eln-se-enfrentan-en-zona-rural-de-arauquita-murio-alias-cuto"
+   },
+   {
+    "titulo": "Noticias RCN: Presidente ordenó «ofensiva total» contra el ELN tras bloqueo con tractomula en Arauca (oct 2026)",
+    "url": "https://www.noticiasrcn.com/colombia/presidente-ordeno-ofensiva-total-contra-el-eln-tras-bloqueo-con-tractomula-en-su-visita-a-arauca-1073250"
+   },
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.2.4 Arauca (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/324-arauca"
+   }
+  ]
+ },
+ {
+  "id": "cauca-norte",
+  "nombre": "Norte y centro del Cauca",
+  "cifra": "24 acciones violentas en una semana y un atentado con 22 muertos (abril de 2026)",
+  "encuadre": [
+   -76.921,
+   2.544,
+   -76.048,
+   3.291
+  ],
+  "texto": "Feudo del Bloque Occidental Jaime Martínez del Estado Mayor Central (EMC) de Iván Mordisco. Según Indepaz (mayo de 2026), el Frente Jaime Martínez se ha expandido por el norte y el centro del Cauca y le pisa áreas a la columna Dagoberto Ramos, que controla la zona indígena del nororiente y el enclave de marihuana. Entre el 24 y el 30 de abril de 2026 hubo 24 acciones violentas en el Cauca, entre ellas un atentado con explosivos que mató a 22 personas, y el EMC pidió perdón por la masacre de Cajibío; en octubre siguieron los ataques en Caloto, Corinto y Padilla.",
+  "fuentes": [
+   {
+    "titulo": "Indepaz (Camilo González Posso): La guerra total fracasó en el Cauca… y la Paz Total en veremos (1 may 2026)",
+    "url": "https://indepaz.org.co/wp-content/uploads/2026/05/La-guerra-total-fracaso-en-el-Cauca.pdf"
+   },
+   {
+    "titulo": "Diario Occidente: Ataques en el Cauca, crisis de seguridad (1 oct 2026)",
+    "url": "https://occidente.co/regionales/cauca/ataques-en-el-cauca-crisis-de-seguridad/"
+   },
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   }
+  ]
+ },
+ {
+  "id": "micay",
+  "nombre": "Cañón del Micay y sur del Cauca",
+  "cifra": "unas 30.000 ha de coca bajo control de las disidencias en el Cauca",
+  "encuadre": [
+   -77.407,
+   1.931,
+   -76.705,
+   2.831
+  ],
+  "texto": "El Frente Carlos Patiño (EMC) domina el cañón del Micay, con El Plateado (Argelia) como centro, pese a las operaciones Perseo del Ejército desde octubre de 2024. Indepaz (mayo de 2026) señala que la coca, los laboratorios y las rutas se han ampliado hacia la parte alta del río Plateado bajo dominio de los frentes Carlos Patiño y Franco Benavides. El Tiempo describe un «estado de hecho» del Carlos Patiño en Patía y El Tambo, con control nocturno y extorsión.",
+  "fuentes": [
+   {
+    "titulo": "Indepaz (Camilo González Posso): La guerra total fracasó en el Cauca… y la Paz Total en veremos (1 may 2026)",
+    "url": "https://indepaz.org.co/wp-content/uploads/2026/05/La-guerra-total-fracaso-en-el-Cauca.pdf"
+   },
+   {
+    "titulo": "El Tiempo: Control nocturno, extorsión y miedo: el frente Carlos Patiño consolida un estado de hecho en Patía y El Tambo",
+    "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/control-nocturno-extorsion-y-miedo-el-frente-carlos-patino-consolida-un-estado-de-hecho-en-patia-y-el-tambo-3468169"
+   },
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   }
+  ]
+ },
+ {
+  "id": "guaviare",
+  "nombre": "Guaviare y Puerto Lleras",
+  "cifra": "48 muertos en un solo combate entre disidencias (26 de mayo de 2026)",
+  "encuadre": [
+   -73.668,
+   0.651,
+   -69.991,
+   3.502
+  ],
+  "texto": "Según la Defensoría, el Bloque Amazonas del EMC de Iván Mordisco ha tenido un dominio hegemónico en San José del Guaviare y El Retorno, pero el Estado Mayor de Bloques y Frente (EMBF) de Calarcá avanza en zonas estratégicas. El 26 de mayo de 2026 un ataque de hombres de Mordisco contra unos 100 de Calarcá en la vereda La Siberia (San José del Guaviare) dejó 48 muertos, entre ellos 11 menores reclutados. La disputa gira en torno a la trocha Tomachipán-Cumare y los corredores hacia el Inírida; InSight Crime la extiende a Calamar y a Puerto Lleras (Meta).",
+  "fuentes": [
+   {
+    "titulo": "El País (Cali): Lo que hay detrás de la sangrienta guerra entre Iván Mordisco y Calarcá en el Guaviare (7 jun 2026)",
+    "url": "https://www.elpais.com.co/judicial/lo-que-hay-detras-de-la-sangrienta-guerra-entre-ivan-mordisco-y-calarca-en-la-region-del-guaviare-0729.html"
+   },
+   {
+    "titulo": "Vanguardia: Disputa entre disidencias de Iván Mordisco y Calarcá deja al menos 50 muertos en Guaviare (28 may 2026)",
+    "url": "https://www.vanguardia.com/colombia/2026/05/28/disputa-entre-disidencias-de-ivan-mordisco-y-calarca-deja-al-menos-50-muertos-en-guaviare/"
+   },
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   }
+  ]
+ },
+ {
+  "id": "putumayo-norte",
+  "nombre": "Putumayo: cuenca del Caquetá y Puerto Leguízamo",
+  "cifra": "18 muertos en la masacre de Puerto Guzmán (nov 2022)",
+  "encuadre": [
+   -76.77,
+   -0.566,
+   -73.837,
+   1.077
+  ],
+  "texto": "El Frente Carolina Ramírez, integrado en el EMBF de Calarcá, se concentra en el norte y el este del Putumayo, sobre todo en la cuenca del Caquetá (Puerto Leguízamo, Puerto Guzmán y Puerto Caicedo), y se disputa con los Comandos de la Frontera el corredor del río Putumayo. La Defensoría mantiene una alerta temprana por esa disputa. Los datos más recientes que la sitúan aquí son de septiembre de 2025.",
+  "fuentes": [
+   {
+    "titulo": "El Diario (Ecuador): Comandos de la Frontera: origen, expansión y presencia en Colombia y Ecuador (10 sep 2025)",
+    "url": "https://www.eldiario.ec/lamarea/comandos-de-la-frontera-origen-expansion-y-presencia-en-colombia-y-ecuador-20250910/"
+   },
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.1.5 Coordinadora Nacional Ejército Bolivariano (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/315-coordinadora-nacional-ejercito-bolivariano-cneb"
+   }
+  ]
+ },
+ {
+  "id": "putumayo-sur",
+  "nombre": "Bajo Putumayo (frontera con Ecuador)",
+  "cifra": "100 combatientes entregaron armas en Valle del Guamuez (18 jun 2026)",
+  "encuadre": [
+   -77.117,
+   0.215,
+   -75.768,
+   0.666
+  ],
+  "texto": "Los Comandos de la Frontera, núcleo de la Coordinadora Nacional Ejército Bolivariano (CNEB, escindida de la Segunda Marquetalia en 2024), dominan el sur y el oeste del Putumayo, en la cuenca del río Putumayo y la frontera con Ecuador. La CNEB negocia con el Gobierno: entregó material de guerra en Puerto Asís en octubre de 2025 y, según Semana, 100 integrantes dejaron las armas en junio de 2026 en la zona de ubicación temporal de Valle del Guamuez.",
+  "fuentes": [
+   {
+    "titulo": "El Diario (Ecuador): Comandos de la Frontera: origen, expansión y presencia en Colombia y Ecuador (10 sep 2025)",
+    "url": "https://www.eldiario.ec/lamarea/comandos-de-la-frontera-origen-expansion-y-presencia-en-colombia-y-ecuador-20250910/"
+   },
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.1.5 Coordinadora Nacional Ejército Bolivariano (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/315-coordinadora-nacional-ejercito-bolivariano-cneb"
+   },
+   {
+    "titulo": "Semana: 100 hombres de la Coordinadora Nacional Ejército Bolivariano entregaron sus armas en Putumayo (jun 2026)",
+    "url": "https://www.semana.com/nacion/articulo/100-hombres-de-la-coordinadora-nacional-ejercito-bolivariano-entregaron-sus-armas-en-putumayo/202659/"
+   },
+   {
+    "titulo": "RTVC: Gobierno y CNEB acuerdan zonas de ubicación temporal en Nariño y Putumayo",
+    "url": "https://www.rtvcnoticias.com/colombia/gobierno-y-cneb-acuerdan-zonas-de-ubicacion-temporal"
+   }
+  ]
+ },
+ {
+  "id": "narino-pacifico",
+  "nombre": "Tumaco y Roberto Payán (Pacífico nariñense)",
+  "cifra": "zona de ubicación temporal de la CNEB en Roberto Payán",
+  "encuadre": [
+   -79.014,
+   1.184,
+   -78.223,
+   2.459
+  ],
+  "texto": "La Coordinadora Guerrillera del Pacífico, ala nariñense de la CNEB, tiene su zona de ubicación temporal en el área rural de Roberto Payán y en agosto de 2026 un grupo de sus miembros se entregó al Ejército en Tumaco. Pares describe el Pacífico sur como zona de confluencia de disidencias, Clan del Golfo, Comandos de la Frontera y emisarios de carteles mexicanos; la EUAA recoge además la disputa de disidencias y las Autodefensas Unidas de Nariño en Tumaco.",
+  "fuentes": [
+   {
+    "titulo": "RTVC: Gobierno y CNEB acuerdan zonas de ubicación temporal en Nariño y Putumayo",
+    "url": "https://www.rtvcnoticias.com/colombia/gobierno-y-cneb-acuerdan-zonas-de-ubicacion-temporal"
+   },
+   {
+    "titulo": "Diario Libre/EFE: La CNEB entrega tropas en Tumaco, Nariño (3 ago 2026)",
+    "url": "https://www.diariolibre.com/mundo/america-latina/2026/08/03/cneb-entrega-tropas-en-tumaco-narino/3618632"
+   },
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.2.5 Costa del Pacífico: Nariño, Cauca, Valle del Cauca y Chocó (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/325-pacific-coastal-areas-narino-cauca-valle-del-cauca-and-choco"
+   },
+   {
+    "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+    "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "uraba",
+  "nombre": "Urabá antioqueño y Darién chocoano",
+  "cifra": "cuna del Clan del Golfo; zonas de ubicación en Belén de Bajirá y Unguía",
+  "encuadre": [
+   -77.753,
+   6.721,
+   -76.176,
+   8.878
+  ],
+  "texto": "Urabá es el centro del Clan del Golfo, que se hace llamar Ejército Gaitanista de Colombia (EGC) y es el mayor grupo armado del país: Pares lo sitúa en 301 municipios en 2026. Desde allí controla el paso del Darién hacia Panamá y ha avanzado hacia el sur del Chocó a costa del ELN. En la negociación de Doha se pactaron zonas de ubicación temporal en Belén de Bajirá (Riosucio) y Unguía, cuya puesta en marcha se aplazó en 2026.",
+  "fuentes": [
+   {
+    "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+    "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+   },
+   {
+    "titulo": "Asuntos Legales: 527 municipios de Colombia con presencia de grupos armados, según Pares (7 sep 2026)",
+    "url": "https://www.asuntoslegales.com.co/actualidad/527-municipios-de-colombia-con-presencia-de-grupos-armados-segun-pares-4476202"
+   },
+   {
+    "titulo": "El País (Cali): Gobierno Petro y Clan del Golfo acuerdan creación de tres zonas de ubicación temporal (dic 2025)",
+    "url": "https://www.elpais.com.co/colombia/gobierno-petro-y-clan-del-golfo-acuerdan-creacion-de-tres-zonas-de-ubicacion-temporal-0545.html"
+   },
+   {
+    "titulo": "Infobae: Se aplaza la llegada del Clan del Golfo a las zonas de ubicación en Chocó y Córdoba (1 mar 2026)",
+    "url": "https://www.infobae.com/colombia/2026/03/01/se-aplaza-la-llegada-del-clan-del-golfo-a-las-zonas-de-ubicacion-en-choco-y-cordoba/"
+   },
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   }
+  ]
+ },
+ {
+  "id": "cordoba-sur",
+  "nombre": "Sur de Córdoba (Alto Sinú y San Jorge)",
+  "cifra": "zona de ubicación temporal pactada en Tierralta",
+  "encuadre": [
+   -76.519,
+   7.343,
+   -75.325,
+   8.404
+  ],
+  "texto": "Pares sitúa a Córdoba, junto con Urabá y el Bajo Cauca, en el corazón de la expansión del EGC desde 2019. Tierralta fue elegida en las conversaciones de Doha como una de las tres zonas de ubicación temporal del grupo; la llegada de sus miembros, prevista para marzo de 2026, se aplazó por falta de preparación de la zona.",
+  "fuentes": [
+   {
+    "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+    "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+   },
+   {
+    "titulo": "El País (Cali): Gobierno Petro y Clan del Golfo acuerdan creación de tres zonas de ubicación temporal (dic 2025)",
+    "url": "https://www.elpais.com.co/colombia/gobierno-petro-y-clan-del-golfo-acuerdan-creacion-de-tres-zonas-de-ubicacion-temporal-0545.html"
+   },
+   {
+    "titulo": "Infobae: Se aplaza la llegada del Clan del Golfo a las zonas de ubicación en Chocó y Córdoba (1 mar 2026)",
+    "url": "https://www.infobae.com/colombia/2026/03/01/se-aplaza-la-llegada-del-clan-del-golfo-a-las-zonas-de-ubicacion-en-choco-y-cordoba/"
+   }
+  ]
+ },
+ {
+  "id": "bajo-cauca",
+  "nombre": "Bajo Cauca antioqueño",
+  "cifra": "Cáceres, 34 homicidios en 2024; 500 desplazados en El Bagre (2025)",
+  "encuadre": [
+   -75.607,
+   7.225,
+   -74.471,
+   8.206
+  ],
+  "texto": "Zona de oro y coca donde, según la Fundación Ideas para la Paz citada por la EUAA (abril de 2026), el EGC controla la cadena de producción del oro y extorsiona a los mineros. El ELN y los frentes 18 y 36 del EMBF se han aliado para frenar su avance desde la serranía de San Lucas. Cáceres y Tarazá figuran entre los municipios con más homicidios y El Bagre registró 500 desplazados entre enero y septiembre de 2025.",
+  "fuentes": [
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.2.3 Bajo Cauca antioqueño (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/323-lower-cauca-river-region-antioquia"
+   },
+   {
+    "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+    "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+   },
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   }
+  ]
+ },
+ {
+  "id": "sur-bolivar",
+  "nombre": "Sur de Bolívar y serranía de San Lucas",
+  "cifra": "más de 7.000 familias confinadas (agosto de 2025)",
+  "encuadre": [
+   -74.688,
+   6.995,
+   -73.743,
+   8.669
+  ],
+  "texto": "La serranía de San Lucas es un bastión histórico del ELN, que, con facciones del EMBF, intenta contener el avance del Clan del Golfo hacia las minas de oro, según Pares e InSight Crime. La EUAA (abril de 2026) recoge ataques del ELN en San Pablo y desplazamientos forzados en Arenal en 2025, y la Gobernación cifró en más de 7.000 las familias confinadas en agosto de 2025.",
+  "fuentes": [
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.2.2 Sur de Bolívar (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/322-southern-bolivar"
+   },
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   },
+   {
+    "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+    "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "choco-sanjuan",
+  "nombre": "Chocó: subregión del San Juan",
+  "cifra": "1.223 personas confinadas en Sipí (enero-septiembre de 2025)",
+  "encuadre": [
+   -77.535,
+   3.961,
+   -76.282,
+   5.287
+  ],
+  "texto": "InSight Crime describe la subregión del San Juan como el último bastión del ELN en el Chocó, mientras el Clan del Golfo controla gran parte del departamento y avanza hacia el sur desde Urabá. La EUAA recoge desplazamientos en Nóvita y confinamientos en Sipí en 2025; Pares registra que el ELN perdió terreno en el Chocó en 2025.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+    "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+   },
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.2.5 Costa del Pacífico: Nariño, Cauca, Valle del Cauca y Chocó (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/325-pacific-coastal-areas-narino-cauca-valle-del-cauca-and-choco"
+   },
+   {
+    "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+    "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+   }
+  ]
+ },
+ {
+  "id": "sierra-nevada",
+  "nombre": "Sierra Nevada: Santa Marta y Dibulla",
+  "cifra": "de unos 466 a 858 integrantes según inteligencia",
+  "encuadre": [
+   -74.246,
+   10.82,
+   -73.142,
+   11.353
+  ],
+  "texto": "Las Autodefensas Conquistadoras de la Sierra Nevada (ACSN, «Los Pachenca») dominan la vertiente norte de la Sierra y la Troncal del Caribe entre Santa Marta y La Guajira, y controlan la extorsión al turismo y al comercio. Noticias RCN (septiembre de 2026) recoge informes de inteligencia que elevan sus filas a 858 miembros y sitúa las operaciones de la Fuerza Pública en Bonda, Buritaca y la vía a Riohacha; en septiembre de 2026 convocaron un paro armado en Santa Marta.",
+  "fuentes": [
+   {
+    "titulo": "Noticias RCN: ¿Cuánto han crecido las Autodefensas Conquistadoras de la Sierra Nevada y cuáles son sus zonas calientes? (24 sep 2026)",
+    "url": "https://www.noticiasrcn.com/colombia/cuanto-han-crecido-las-autodefensas-conquistadoras-de-la-sierra-nevada-1064456"
+   },
+   {
+    "titulo": "El Tiempo: Extorsión, sicariato y miedo: la lucha entre grupos armados que azota al Magdalena",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/extorsion-sicariato-y-miedo-la-lucha-entre-grupos-armados-que-azota-al-magdalena-3430322"
+   },
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.1.6 Autodefensas Conquistadoras de la Sierra Nevada (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/316-autodefensas-conquistadoras-de-la-sierra-nevada-acsn"
+   }
+  ]
+ },
+ {
+  "id": "magdalena-disputa",
+  "nombre": "Ciénaga, Zona Bananera y Aracataca",
+  "cifra": "combates intermitentes ACSN-Clan del Golfo desde el 17 de febrero de 2026",
+  "encuadre": [
+   -74.489,
+   10.421,
+   -73.538,
+   11.11
+  ],
+  "texto": "Zona de choque entre las ACSN y el Clan del Golfo. El Espectador recoge combates intermitentes entre ambos en el área rural de Aracataca desde el 17 de febrero de 2026, y El Tiempo describe que en Ciénaga y Pueblo Viejo imponen su ley Los Lapeira, afines al EGC, mientras las ACSN dominan la zona rural hacia Fundación. Noticias RCN incluye Ciénaga, Puebloviejo y Zona Bananera en el área de influencia de las ACSN.",
+  "fuentes": [
+   {
+    "titulo": "El Espectador: Pese a pactos de paz total, Clan del Golfo y ACSN combaten en Aracataca (2026)",
+    "url": "https://www.elespectador.com/colombia-20/paz-y-memoria/elecciones-2026-pese-a-pactos-de-paz-total-clan-del-golfo-y-acsn-combaten-en-aracataca-defensoria-pide-corredor-humanitario/"
+   },
+   {
+    "titulo": "El Tiempo: Extorsión, sicariato y miedo: la lucha entre grupos armados que azota al Magdalena",
+    "url": "https://www.eltiempo.com/colombia/otras-ciudades/extorsion-sicariato-y-miedo-la-lucha-entre-grupos-armados-que-azota-al-magdalena-3430322"
+   },
+   {
+    "titulo": "Noticias RCN: ¿Cuánto han crecido las Autodefensas Conquistadoras de la Sierra Nevada y cuáles son sus zonas calientes? (24 sep 2026)",
+    "url": "https://www.noticiasrcn.com/colombia/cuanto-han-crecido-las-autodefensas-conquistadoras-de-la-sierra-nevada-1064456"
+   }
+  ]
+ },
+ {
+  "id": "buenaventura-continente",
+  "nombre": "Buenaventura: zona continental",
+  "cifra": "de 600 a 1.000 miembros de Los Shottas (Pares)",
+  "encuadre": [
+   -77.046,
+   3.842,
+   -76.984,
+   3.904
+  ],
+  "texto": "Según Pares (junio de 2025) citado por la EUAA, Los Shottas dominan la parte continental del casco urbano de Buenaventura y se disputan con Los Espartanos el microtráfico, la extorsión y la salida de droga por el puerto, con «fronteras invisibles» entre barrios. La tregua entre ambas bandas se rompió en febrero de 2025; en enero de ese año los homicidios se concentraron en las comunas 6, 7, 9, 11 y 12, en el continente. No hay datos de 2026 verificados.",
+  "fuentes": [
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.1.7 Bandas de crimen organizado (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/317-organised-crime-gangs"
+   },
+   {
+    "titulo": "Infobae: Alcaldía de Buenaventura pidió intervención del Gobierno por escalada de homicidios (25 ene 2025)",
+    "url": "https://www.infobae.com/colombia/2025/01/25/alcaldia-de-buenaventura-pidio-intervencion-del-gobierno-por-escalada-de-homicidios-por-grupos-criminales/"
+   }
+  ]
+ },
+ {
+  "id": "buenaventura-isla",
+  "nombre": "Buenaventura: isla Cascajal",
+  "cifra": "jefes que operan desde la cárcel",
+  "encuadre": [
+   -77.085,
+   3.869,
+   -77.052,
+   3.898
+  ],
+  "texto": "Los Espartanos dominan la zona insular de Buenaventura (isla Cascajal, donde está el puerto) y parte del continente, con una estructura hermética cuyos jefes operan desde prisión, según Pares citado por la EUAA. La guerra con Los Shottas se reanudó en 2025 tras romperse la tregua mediada por la Iglesia.",
+  "fuentes": [
+   {
+    "titulo": "EUAA: Colombia Country Focus, 3.1.7 Bandas de crimen organizado (abr 2026)",
+    "url": "https://www.euaa.europa.eu/colombia-country-focus/317-organised-crime-gangs"
+   },
+   {
+    "titulo": "Infobae: Alcaldía de Buenaventura pidió intervención del Gobierno por escalada de homicidios (25 ene 2025)",
+    "url": "https://www.infobae.com/colombia/2025/01/25/alcaldia-de-buenaventura-pidio-intervencion-del-gobierno-por-escalada-de-homicidios-por-grupos-criminales/"
+   }
+  ]
+ }
+]

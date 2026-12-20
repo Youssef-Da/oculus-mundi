@@ -1,0 +1,161 @@
+{
+ "id": "uruguay",
+ "nombre": "Clanes narco de Montevideo (Uruguay)",
+ "nuevo": true,
+ "paises": [
+  "Uruguay"
+ ],
+ "centro": [
+  -56.2,
+  -34.87
+ ],
+ "encuadre": [
+  -56.32,
+  -34.93,
+  -56.1,
+  -34.82
+ ],
+ "region": "america",
+ "intensidad": "baja",
+ "max_km2": 10,
+ "terminos": "(Montevideo OR \"Cerro Norte\" OR Casabó OR Marconi OR Casavalle OR \"Las Acacias\" OR \"Plácido Ellauri\" OR \"Villa Española\" OR \"Los Colorados\" OR \"Los Suárez\" OR \"Los Albín\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+ "resumen": "Uruguay tiene una de las tasas de homicidios más altas del Cono Sur, y la mayoría se concentra en la periferia oeste (Cerro) y noreste (Casavalle) de Montevideo. No hay grandes cárteles: la venta de pasta base y cocaína la controlan clanes familiares que se disputan las «bocas» barrio a barrio, con desplazamientos forzados de familias. En 2026 el ministro del Interior, Carlos Negro, ha atribuido el aumento de homicidios a la violencia entre bandas y lanzó en junio la «operación Dominio» en Marconi y Las Acacias tras más de cien disparos en pocos días.",
+ "facciones": [
+  {
+   "id": "colorados",
+   "nombre": "Los Colorados (Cerro Norte)",
+   "color": "#d1495b"
+  },
+  {
+   "id": "suarez-cerro",
+   "nombre": "Clan Suárez de Cerro Norte («Betito» Suárez)",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "suarez-ve",
+   "nombre": "Los Suárez de Villa Española (en guerra con Los Albín)",
+   "color": "#3867d6"
+  },
+  {
+   "id": "familiares",
+   "nombre": "Bandas familiares de Casavalle y Marconi (sin nombre público)",
+   "color": "#20bf6b"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "cerro-norte",
+   "nombre": "Cerro Norte",
+   "faccion": "colorados",
+   "estado": "disputada",
+   "geometria": "punto: -34.8703,-56.2565,0.8",
+   "cifra": "dos cabecillas de Los Colorados detenidos (dic 2025)",
+   "texto": "Los Colorados operan en Cerro Norte desde hace años y se disputan el barrio a tiros con el clan de «Betito» Suárez; en agosto de 2024 el Ministerio del Interior intervino el barrio con 100 policías y 23 allanamientos, y la Policía lo describió como «rehén» de la disputa. En diciembre de 2025 fueron detenidos dos cabecillas de Los Colorados por un triple homicidio enmarcado en esa guerra.",
+   "fuentes": [
+    {
+     "titulo": "Montevideo Portal: Los Colorados, la banda narco de Cerro Norte que se disputa con balas el territorio (15 ago 2024)",
+     "url": "https://www.montevideo.com.uy/Noticias/Los-Colorados-la-banda-narco-de-Cerro-Norte-que-se-disputa-con-balas-el-territorio-uc897221"
+    },
+    {
+     "titulo": "Montevideo Portal: Detuvieron a dos cabecillas de Los Colorados, la banda narco que opera en Cerro Norte (2 dic 2025)",
+     "url": "https://www.montevideo.com.uy/Noticias/Detuvieron-a-dos-cabecillas-de-Los-Colorados-la-banda-narco-que-opera-en-Cerro-Norte-uc945180"
+    }
+   ]
+  },
+  {
+   "id": "casabo",
+   "nombre": "Casabó",
+   "faccion": "suarez-cerro",
+   "estado": "disputada",
+   "geometria": "punto: -34.8843,-56.2709,0.7",
+   "cifra": "triple homicidio el 3 oct 2025",
+   "texto": "El 3 de octubre de 2025 tres hombres fueron baleados desde un auto en Casabó, en la guerra entre Los Colorados y Los Suárez del Cerro, según Montevideo Portal. Las fuentes no precisan qué clan domina el barrio; se pinta como disputado.",
+   "fuentes": [
+    {
+     "titulo": "Montevideo Portal: Detuvieron a dos cabecillas de Los Colorados, la banda narco que opera en Cerro Norte (2 dic 2025)",
+     "url": "https://www.montevideo.com.uy/Noticias/Detuvieron-a-dos-cabecillas-de-Los-Colorados-la-banda-narco-que-opera-en-Cerro-Norte-uc945180"
+    }
+   ]
+  },
+  {
+   "id": "marconi",
+   "nombre": "Marconi y Las Acacias",
+   "faccion": "familiares",
+   "estado": "disputada",
+   "geometria": "osm: Marconi, Montevideo",
+   "cifra": "más de 100 disparos y «operación Dominio» (jun 2026)",
+   "texto": "Tras la caída de las bandas de «Betito» y «Arce», que dominaban el barrio a fines de 2023, Marconi quedó repartido entre «banditas familiares» con armas semiautomáticas, según la fiscal Adriana Edelman citada por El Observador. En junio de 2026, tras varios días de tiroteos con más de cien disparos, el Gobierno lanzó la «operación Dominio» en Marconi y Las Acacias.",
+   "fuentes": [
+    {
+     "titulo": "El Observador: Marconi, las «banditas familiares» con armas semiautomáticas",
+     "url": "https://www.elobservador.com.uy/nacional/marconi-las-banditas-familiares-armas-semiautomaticas-que-llevan-al-barrio-convivir-la-muerte-y-el-miedo-n5966110/amp"
+    },
+    {
+     "titulo": "El Observador: Operativos en Marconi y Las Acacias tras los tiroteos (5 jun 2026)",
+     "url": "https://www.elobservador.com.uy/nacional/operativos-barrios-marconi-y-las-acacias-tiroteos-negro-dijo-se-mantendran-que-la-tranquilidad-vuelva-la-zona-n6046522"
+    }
+   ]
+  },
+  {
+   "id": "placido-ellauri",
+   "nombre": "Plácido Ellauri y Nuevo Ellauri (Casavalle)",
+   "faccion": "familiares",
+   "estado": "disputada",
+   "geometria": "osm: Nuevo Ellauri, Montevideo",
+   "cifra": "3 heridos en un tiroteo atribuido a bandas del barrio (ago 2026)",
+   "texto": "La Policía atribuyó el tiroteo del 2 de agosto de 2026 a la salida del Gran Parque Central, con tres heridos, a un ajuste de cuentas entre grupos criminales del sureste de Casavalle, en el entorno de Plácido Ellauri, según El Observador. La tensión arranca de unos homicidios en el complejo de hace casi dos años.",
+   "fuentes": [
+    {
+     "titulo": "El Observador: Tiroteo a la salida del estadio: investigan un ajuste entre bandas de Plácido Ellauri (3 ago 2026)",
+     "url": "https://www.elobservador.com.uy/nacional/tiroteo/tiroteo-la-salida-del-estadio-nacional-descartan-vinculo-las-barras-e-investigan-ajuste-bandas-placido-ellauri-n6052894"
+    }
+   ]
+  },
+  {
+   "id": "villa-espanola",
+   "nombre": "Villa Española",
+   "faccion": "suarez-ve",
+   "estado": "disputada",
+   "geometria": "punto: -34.8681,-56.1454,0.7",
+   "cifra": "guerra Suárez-Albín reactivada (mar 2025)",
+   "texto": "Los Suárez de Villa Española, sin relación con los del Cerro, se disputan la venta de drogas con Los Albín desde el asesinato de un joven del clan en noviembre de 2023; según la Policía, Los Suárez recuperaron el control del barrio meses después, pero tras la condena de Gustavo Albín en marzo de 2025 volvieron los tiroteos, según El Observador.",
+   "fuentes": [
+    {
+     "titulo": "El Observador: «Empezamos como antes»: tras la condena de Gustavo Albín volvieron los problemas en Villa Española (11 mar 2025)",
+     "url": "https://www.elobservador.com.uy/nacional/empezamos-como-antes-condena-gustavo-albin-volvieron-los-problemas-villa-espanola-n5988973"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Cada zona es un barrio de Montevideo donde la prensa uruguaya (Montevideo Portal, El Observador) sitúa a un clan concreto o una disputa entre bandas; Cerro Norte, Casabó y Villa Española no tienen polígono en OpenStreetMap y se dibujan como un círculo aproximado. Los clanes cambian rápido por detenciones y asesinatos, y varias fuentes son de 2024 y 2025. Se omiten por falta de fuentes concretas otros barrios con violencia (Capra, Borro, La Paloma, Tobogán, Parque Rodó) y los clanes Albín de la zona oeste o Puglia. La mayoría de los vecinos de estos barrios son víctimas, no parte de las bandas.",
+ "fuentes_zonas": [
+  {
+   "titulo": "Montevideo Portal: Los Colorados, la banda narco de Cerro Norte que se disputa con balas el territorio (15 ago 2024)",
+   "url": "https://www.montevideo.com.uy/Noticias/Los-Colorados-la-banda-narco-de-Cerro-Norte-que-se-disputa-con-balas-el-territorio-uc897221"
+  },
+  {
+   "titulo": "Montevideo Portal: Detuvieron a dos cabecillas de Los Colorados, la banda narco que opera en Cerro Norte (2 dic 2025)",
+   "url": "https://www.montevideo.com.uy/Noticias/Detuvieron-a-dos-cabecillas-de-Los-Colorados-la-banda-narco-que-opera-en-Cerro-Norte-uc945180"
+  },
+  {
+   "titulo": "El Observador: Marconi, las «banditas familiares» con armas semiautomáticas",
+   "url": "https://www.elobservador.com.uy/nacional/marconi-las-banditas-familiares-armas-semiautomaticas-que-llevan-al-barrio-convivir-la-muerte-y-el-miedo-n5966110/amp"
+  },
+  {
+   "titulo": "El Observador: Operativos en Marconi y Las Acacias tras los tiroteos (5 jun 2026)",
+   "url": "https://www.elobservador.com.uy/nacional/operativos-barrios-marconi-y-las-acacias-tiroteos-negro-dijo-se-mantendran-que-la-tranquilidad-vuelva-la-zona-n6046522"
+  },
+  {
+   "titulo": "El Observador: Tiroteo a la salida del estadio: investigan un ajuste entre bandas de Plácido Ellauri (3 ago 2026)",
+   "url": "https://www.elobservador.com.uy/nacional/tiroteo/tiroteo-la-salida-del-estadio-nacional-descartan-vinculo-las-barras-e-investigan-ajuste-bandas-placido-ellauri-n6052894"
+  },
+  {
+   "titulo": "El Observador: «Empezamos como antes»: tras la condena de Gustavo Albín volvieron los problemas en Villa Española (11 mar 2025)",
+   "url": "https://www.elobservador.com.uy/nacional/empezamos-como-antes-condena-gustavo-albin-volvieron-los-problemas-villa-espanola-n5988973"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

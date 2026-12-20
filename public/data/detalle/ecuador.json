@@ -1,0 +1,204 @@
+[
+ {
+  "id": "esmeraldas",
+  "nombre": "Esmeraldas (cantón)",
+  "cifra": "cárcel y barrios bajo Los Tiguerones; ~3.000-4.000 miembros en los barrios según la Policía (2022)",
+  "encuadre": [
+   -79.839,
+   0.562,
+   -79.404,
+   1.052
+  ],
+  "texto": "La Policía atribuye a Los Tiguerones el control de la cárcel y de barrios de la ciudad de Esmeraldas, donde cobran extorsiones a casi todos los comercios junto con Los Gánsters. En junio de 2026 una operación en el sector 15 de Marzo detuvo a su presunto cabecilla, alias Fernandito, y desmontó dos casas desde las que, según la Policía, se ejercía «control territorial» sobre Codesa, 15 de Marzo y Propicia.",
+  "fuentes": [
+   {
+    "titulo": "El Diario: Alias Fernandito, señalado como cabecilla de Los Tiguerones, fue aprehendido en Esmeraldas (10 jun 2026)",
+    "url": "https://www.eldiario.ec/centro/alias-fernandito-senalado-como-cabecilla-de-los-tiguerones-fue-aprehendido-en-esmeraldas-10062026/"
+   },
+   {
+    "titulo": "Primicias: Tiguerones tienen el control en Esmeraldas, según jefe policial (2022)",
+    "url": "https://primicias.ec/noticias/sucesos/esmeraldas-inseguridad-tiguerones-control-policia"
+   }
+  ]
+ },
+ {
+  "id": "sanlorenzo",
+  "nombre": "San Lorenzo (frontera con Colombia)",
+  "cifra": "al menos 6 muertos en un fin de semana (dic 2025)",
+  "encuadre": [
+   -78.991,
+   0.492,
+   -78.423,
+   1.458
+  ],
+  "texto": "Expreso describía en diciembre de 2025 una guerra por los barrios de San Lorenzo (La Siate, Nuevo San Lorenzo, La Carbonera, Ciudadela K5) entre la red de Willy Estacio, «Popeye», ligada a Los Tiguerones, y estructuras de disidencias colombianas; el Ejército incautó cascos con emblemas del Frente Oliver Sinisterra. Según el Ministerio del Interior (diciembre de 2025), ese frente lidera la minería ilegal en Esmeraldas.",
+  "fuentes": [
+   {
+    "titulo": "Expreso: Violencia en Esmeraldas por territorio: ¿qué está pasando en San Lorenzo? (29 dic 2025)",
+    "url": "https://www.expreso.ec/actualidad/politica/violencia-en-esmeraldas-que-esta-pasando-en-san-lorenzo-269254.html"
+   },
+   {
+    "titulo": "Primicias: Así se reparten la minería ilegal en Ecuador: Los Lobos, Comandos de la Frontera y el Frente Óliver Sinisterra (12 dic 2025)",
+    "url": "https://www.primicias.ec/economia/grupos-armados-criminales-lideran-mineria-ilegal-ecuador-puntos-criticos-111645/"
+   }
+  ]
+ },
+ {
+  "id": "manta",
+  "nombre": "Manta y Jaramijó",
+  "cifra": "Manta y Portoviejo concentran la mayor parte de las muertes violentas de Manabí",
+  "encuadre": [
+   -80.917,
+   -1.138,
+   -80.529,
+   -0.922
+  ],
+  "texto": "Antiguo bastión de Los Choneros, hoy en guerra abierta con Los Lobos y su facción Los Pepes, aliada del CJNG, que según fuentes militares citadas por Primicias (octubre de 2025) desplazaron a Los Choneros de Manta y Jaramijó. En abril de 2026 la disputa seguía activa; las cárceles de la provincia siguen dominadas por Los Choneros.",
+  "fuentes": [
+   {
+    "titulo": "Primicias: Los Lobos desplazan a Los Choneros y se expanden por 17 de las 24 provincias (27 oct 2025)",
+    "url": "https://www.primicias.ec/seguridad/lobos-desplazan-choneros-expanden-ecuador-traves-alianzas-delictivas-17-24-provincias-107975/"
+   },
+   {
+    "titulo": "Primicias: Los Lobos se expanden y atacan los últimos bastiones de Los Choneros en Manabí (18 abr 2026)",
+    "url": "https://www.primicias.ec/seguridad/lobos-expansion-ataques-ultimos-bastiones-choneros-narcotrafico-manabi-120670/"
+   }
+  ]
+ },
+ {
+  "id": "portoviejo",
+  "nombre": "Portoviejo",
+  "cifra": "foco de la guerra junto con Manta (2026)",
+  "encuadre": [
+   -80.589,
+   -1.205,
+   -80.007,
+   -0.794
+  ],
+  "texto": "La capital de Manabí es, con Manta, el centro de la guerra entre Los Lobos y Los Choneros, según Primicias (abril de 2026), con ataques como el que mató a dos hermanos en San Pablo el 15 de abril. El 8 de enero de 2026 se trasladaron 345 presos de Jipijapa a la cárcel de El Rodeo, en Portoviejo.",
+  "fuentes": [
+   {
+    "titulo": "Primicias: Los Lobos se expanden y atacan los últimos bastiones de Los Choneros en Manabí (18 abr 2026)",
+    "url": "https://www.primicias.ec/seguridad/lobos-expansion-ataques-ultimos-bastiones-choneros-narcotrafico-manabi-120670/"
+   }
+  ]
+ },
+ {
+  "id": "bastioneschoneros",
+  "nombre": "Olmedo, Puerto López, Junín y Bolívar (Calceta)",
+  "cifra": "cinco cabezas colgadas en una playa de Puerto López (11 ene 2026)",
+  "encuadre": [
+   -80.876,
+   -1.716,
+   -79.868,
+   -0.801
+  ],
+  "texto": "Primicias identificaba en abril de 2026 estos cantones como los últimos bastiones de Los Choneros en Manabí, ahora atacados por Los Lobos. En Puerto López aparecieron cinco cabezas colgadas en una playa el 11 de enero de 2026, y Calceta sufrió muertes violentas los días 8, 9 y 10 de abril.",
+  "fuentes": [
+   {
+    "titulo": "Primicias: Los Lobos se expanden y atacan los últimos bastiones de Los Choneros en Manabí (18 abr 2026)",
+    "url": "https://www.primicias.ec/seguridad/lobos-expansion-ataques-ultimos-bastiones-choneros-narcotrafico-manabi-120670/"
+   }
+  ]
+ },
+ {
+  "id": "losrios",
+  "nombre": "Los Ríos: Quevedo, Babahoyo, Mocache, Vinces, Ventanas y Quinsaloma",
+  "cifra": "319 homicidios y 11 masacres en enero-abril de 2026 (toda la provincia)",
+  "encuadre": [
+   -79.882,
+   -2.137,
+   -79.197,
+   -0.938
+  ],
+  "texto": "Los Ríos fue la provincia más violenta de Ecuador en 2025 (130 homicidios por 100.000 habitantes) por la guerra entre Los Lobos, apoyados por los R7, y Los Choneros, aliados de Los Pájaros Locos. Una fuente militar citada por la prensa sitúa la actividad diaria de los grupos en estos seis cantones, con Quevedo y Babahoyo como puntos calientes; ninguno de los dos bandos domina, y en agosto de 2026 la Policía atribuía a la disputa el asesinato de cuatro personas en el sur de la provincia.",
+  "fuentes": [
+   {
+    "titulo": "Primicias: Ataques en Los Ríos en medio de la disputa entre Los Choneros y Los Lobos (16 ago 2026)",
+    "url": "https://www.primicias.ec/sucesos/ataques-losrios-disputa-choneros-lobos-crimen-organizado-130416/"
+   },
+   {
+    "titulo": "Expreso: La violencia extrema persiste en Los Ríos (2026)",
+    "url": "https://www.expreso.ec/ecuador/violencia-extrema-persiste-rios-claves-281508.html"
+   },
+   {
+    "titulo": "Primicias: Los Ríos, la provincia más peligrosa de Ecuador por la guerra entre Choneros y Lobos (2025)",
+    "url": "https://www.primicias.ec/seguridad/rios-provincia-peligrosa-ecuador-guerra-choneros-lobos-110969/"
+   }
+  ]
+ },
+ {
+  "id": "machala",
+  "nombre": "Machala (El Oro)",
+  "cifra": "atentados con explosivos sobre todo en El Oro (2026)",
+  "encuadre": [
+   -80.038,
+   -3.44,
+   -79.838,
+   -3.188
+  ],
+  "texto": "Según ACLED (diciembre de 2025), en El Oro operan tres facciones de la misma organización: Los Lobos, Espejo y Sao Box, y Los Lobos usan los puertos de Guayas y El Oro para sacar cocaína a Europa. En julio de 2026 hubo allanamientos en Machala contra la red de minería ilegal ligada a Los Lobos, y el ministro del Interior vinculó explosivos de esa red con atentados registrados principalmente en El Oro.",
+  "fuentes": [
+   {
+    "titulo": "Primicias: Las guerras territoriales de Los Lobos, de sur a norte de la Costa (ACLED, Vigilancia de conflictos 2026; 21 dic 2025)",
+    "url": "https://www.primicias.ec/seguridad/guerras-territoriales-lobos-sur-norte-costa-ecuador-violencia-criminal-112146/"
+   },
+   {
+    "titulo": "Primicias: Los Lobos desplazan a Los Choneros y se expanden por 17 de las 24 provincias (27 oct 2025)",
+    "url": "https://www.primicias.ec/seguridad/lobos-desplazan-choneros-expanden-ecuador-traves-alianzas-delictivas-17-24-provincias-107975/"
+   },
+   {
+    "titulo": "El Comercio: ¿Por qué Ponce Enríquez es clave para la minería ilegal de Los Lobos tras la captura de Baldor Bermeo? (jul 2026)",
+    "url": "https://www.elcomercio.com/actualidad/seguridad/ponce-enriquez-clave-mineria-ilegal-captura-baldor-bermeo/"
+   }
+  ]
+ },
+ {
+  "id": "ponceenriquez",
+  "nombre": "Camilo Ponce Enríquez (minas de oro)",
+  "cifra": "cantón con la mayor tasa de homicidios de Ecuador en 2024",
+  "encuadre": [
+   -79.767,
+   -3.141,
+   -79.442,
+   -2.784
+  ],
+  "texto": "Informes policiales citados por Primicias y El Comercio señalan que Los Lobos tomaron el control de la minería de oro ilegal del cantón, intimidando a concesionarios. Su exalcalde, Elías Baldor Bermeo, fue detenido el 28 de julio de 2026 como presunto principal financista de Los Lobos; las Fuerzas Armadas siguieron cerrando bocaminas en febrero y marzo de 2026.",
+  "fuentes": [
+   {
+    "titulo": "El Comercio: ¿Por qué Ponce Enríquez es clave para la minería ilegal de Los Lobos tras la captura de Baldor Bermeo? (jul 2026)",
+    "url": "https://www.elcomercio.com/actualidad/seguridad/ponce-enriquez-clave-mineria-ilegal-captura-baldor-bermeo/"
+   },
+   {
+    "titulo": "Teleamazonas: Exalcalde de Ponce Enríquez, señalado como financista de Los Lobos (jul 2026)",
+    "url": "https://www.teleamazonas.com/actualidad/noticias/seguridad/exalcalde-ponce-enriquez-financista-lobos-123900/"
+   },
+   {
+    "titulo": "Primicias: Así se reparten la minería ilegal en Ecuador: Los Lobos, Comandos de la Frontera y el Frente Óliver Sinisterra (12 dic 2025)",
+    "url": "https://www.primicias.ec/economia/grupos-armados-criminales-lideran-mineria-ilegal-ecuador-puntos-criticos-111645/"
+   }
+  ]
+ },
+ {
+  "id": "urcuqui",
+  "nombre": "Urcuquí (Buenos Aires, Imbabura)",
+  "cifra": "minería ilegal de oro en los ríos Verde y La Florida",
+  "encuadre": [
+   -78.54,
+   0.368,
+   -78.114,
+   0.788
+  ],
+  "texto": "El Ministerio del Interior atribuía en diciembre de 2025 a Los Lobos la minería ilegal de Buenos Aires, en Imbabura; Primicias sitúa sus operaciones en los ríos Verde y La Florida, en Urcuquí, donde fueron capturados presuntos miembros en 2024.",
+  "fuentes": [
+   {
+    "titulo": "Primicias: Así se reparten la minería ilegal en Ecuador: Los Lobos, Comandos de la Frontera y el Frente Óliver Sinisterra (12 dic 2025)",
+    "url": "https://www.primicias.ec/economia/grupos-armados-criminales-lideran-mineria-ilegal-ecuador-puntos-criticos-111645/"
+   },
+   {
+    "titulo": "Primicias: Los Lobos desplazan a Los Choneros y se expanden por 17 de las 24 provincias (27 oct 2025)",
+    "url": "https://www.primicias.ec/seguridad/lobos-desplazan-choneros-expanden-ecuador-traves-alianzas-delictivas-17-24-provincias-107975/"
+   }
+  ]
+ }
+]

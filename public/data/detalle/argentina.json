@@ -1,0 +1,170 @@
+[
+ {
+  "id": "las-flores",
+  "nombre": "Las Flores",
+  "cifra": "29 allanamientos y 11 detenidos (ene 2026)",
+  "encuadre": [
+   -60.669,
+   -33.031,
+   -60.647,
+   -33.005
+  ],
+  "texto": "En enero de 2026 la Policía Federal hizo 29 allanamientos contra puntos de venta vinculados a Los Monos en el barrio Las Flores, en el sur de la ciudad, con once detenidos y droga valorada en más de 65 millones de pesos. La investigación arrancó por un triple homicidio del 23 de diciembre de 2025 ligado a la disputa territorial por la venta de droga. El informe de la Fundación Finint (2024) situaba también aquí a Los Picudos.",
+  "fuentes": [
+   {
+    "titulo": "La Capital: Amplio operativo contra Los Monos: 29 allanamientos con 11 detenidos en Las Flores (16 ene 2026)",
+    "url": "https://www.lacapital.com.ar/policiales/amplio-operativo-contra-los-monos-29-allanamientos-11-detenidos-las-flores-n10240276.html"
+   },
+   {
+    "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+    "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+   }
+  ]
+ },
+ {
+  "id": "triangulo",
+  "nombre": "Triángulo Moderno",
+  "cifra": "territorio de Los Monos disputado con Alvarado (informe Finint, 2024)",
+  "encuadre": [
+   -60.715,
+   -32.975,
+   -60.687,
+   -32.955
+  ],
+  "texto": "El relevamiento de la Fundación Finint publicado por La Capital en marzo de 2024 situaba a Los Monos en Triángulo Moderno y Godoy, en disputa con el clan de Esteban Alvarado. Es el dato por barrio más reciente disponible; desde entonces la violencia ha bajado mucho y el reparto puede haber cambiado.",
+  "fuentes": [
+   {
+    "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+    "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+   }
+  ]
+ },
+ {
+  "id": "empalme-ludueña",
+  "nombre": "Empalme Graneros y Ludueña",
+  "cifra": "más de 60 homicidios entre 2022 y marzo de 2023",
+  "encuadre": [
+   -60.718,
+   -32.943,
+   -60.667,
+   -32.904
+  ],
+  "texto": "Según el informe de la Fundación Finint (2024), Los Monos tenían presencia en Empalme Graneros y Ludueña, donde también vendía droga la red de «el Peruano» Rodríguez Granthon; fueron los barrios con más homicidios de la ciudad, con más de 60 entre 2022 y el primer trimestre de 2023. Linda con la zona noroeste donde se han consolidado Los Menores.",
+  "fuentes": [
+   {
+    "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+    "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+   }
+  ]
+ },
+ {
+  "id": "7-septiembre",
+  "nombre": "7 de Septiembre",
+  "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+  "encuadre": [
+   -60.744,
+   -32.92,
+   -60.721,
+   -32.904
+  ],
+  "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+    "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+   },
+   {
+    "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+    "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+   }
+  ]
+ },
+ {
+  "id": "hostal-del-sol",
+  "nombre": "Hostal del Sol",
+  "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+  "encuadre": [
+   -60.76,
+   -32.913,
+   -60.743,
+   -32.898
+  ],
+  "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+    "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+   },
+   {
+    "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+    "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+   }
+  ]
+ },
+ {
+  "id": "stella-maris",
+  "nombre": "Stella Maris",
+  "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+  "encuadre": [
+   -60.753,
+   -32.924,
+   -60.743,
+   -32.913
+  ],
+  "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+    "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+   },
+   {
+    "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+    "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+   }
+  ]
+ },
+ {
+  "id": "emaus",
+  "nombre": "Emaús",
+  "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+  "encuadre": [
+   -60.741,
+   -32.924,
+   -60.725,
+   -32.909
+  ],
+  "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+    "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+   },
+   {
+    "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+    "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+   }
+  ]
+ },
+ {
+  "id": "bombacha",
+  "nombre": "Villa La Bombacha",
+  "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+  "encuadre": [
+   -60.758,
+   -32.923,
+   -60.741,
+   -32.908
+  ],
+  "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+    "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+   },
+   {
+    "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+    "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+   }
+  ]
+ }
+]

@@ -736,31 +736,144 @@
     "intensidad": "media",
     "region": "america",
     "tipo": "guerra",
-    "resumen": "Las bandas armadas, agrupadas en la coalición Viv Ansanm, controlan gran parte de Puerto Príncipe y del valle del Artibonito. En diciembre de 2026 la Fuerza de Supresión de Bandas, con tropas salvadoreñas, lanzó una ofensiva en el suroeste de la capital con cientos de muertos.",
+    "resumen": "Las bandas armadas, unidas desde 2023 en la coalición Viv Ansanm, controlan cerca del 70 % del área metropolitana de Puerto Príncipe según el Grupo de Expertos de la ONU (septiembre de 2026), frente al 85-90 % de 2025: las operaciones con drones, una empresa militar privada y la Fuerza de Supresión de Bandas recuperaron el Bajo Delmas, Bel-Air y el centro, aunque las bandas vuelven a donde no queda presencia estable. La coalición se fractura: de marzo a julio de 2026 las bandas del antiguo G9 (Cité Soleil) y del antiguo G-Pèp (Croix-des-Bouquets) se enfrentaron por la llanura del Cul-de-Sac con al menos 613 muertos. Fuera de la capital, 400 Mawozo y Canaan dominan Mirebalais y Saut-d'Eau desde 2025, y Gran Grif y Kokorat San Ras siguen masacrando aldeas del bajo Artibonito. En diciembre de 2026 la policía, con tropas salvadoreñas, lanzó una ofensiva sobre Carrefour, feudo de la banda Ti Bwa.",
     "facciones": [
       {
-        "id": "bandas",
-        "nombre": "Bandas armadas (Viv Ansanm y otras)",
-        "color": "#c08a45"
+        "id": "delmas6",
+        "nombre": "Delmas 6 (Jimmy Chérizier, «Barbecue»; G9 an Fanmi e Alye)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "boston",
+        "nombre": "Banda de Boston (Mathias Saintil; G9)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "brooklyn",
+        "nombre": "Banda de Brooklyn (Gabriel Jean-Pierre, «Ti Gabriel»)",
+        "color": "#fed330"
+      },
+      {
+        "id": "pierre6",
+        "nombre": "Banda de Pierre VI («Obama»; G9)",
+        "color": "#fd79a8"
+      },
+      {
+        "id": "terrenoire",
+        "nombre": "Banda de Terre Noire (Jonel Catel; G9)",
+        "color": "#b33771"
+      },
+      {
+        "id": "wharf",
+        "nombre": "Banda de Wharf Jérémie (Monel Félix, «Micanor»; G9)",
+        "color": "#7ed6df"
+      },
+      {
+        "id": "simonpele",
+        "nombre": "Banda de Simon Pelé (Stevenson Albert, «Djouma»)",
+        "color": "#c4e538"
+      },
+      {
+        "id": "tokyo",
+        "nombre": "Banda de Tokyo (Ralph Woodmyr Louissaint, «Chalè»)",
+        "color": "#a0522d"
+      },
+      {
+        "id": "chenmechan",
+        "nombre": "Chen Mechan (Claudy Célestin)",
+        "color": "#20bf6b"
+      },
+      {
+        "id": "canaan",
+        "nombre": "Canaan o «Taliban» (Jeff Larose; G-Pèp)",
+        "color": "#9b59b6"
+      },
+      {
+        "id": "mawozo",
+        "nombre": "400 Mawozo (Wilson Joseph, «Lanmò San Jou»; G-Pèp)",
+        "color": "#3867d6"
+      },
+      {
+        "id": "kraze",
+        "nombre": "Kraze Baryè (Vitel'homme Innocent; G-Pèp)",
+        "color": "#0fb9b1"
+      },
+      {
+        "id": "tibwa",
+        "nombre": "Ti Bwa o Ti Bois (Christ-Roi Chéry, «Chrisla»)",
+        "color": "#dfe6e9"
+      },
+      {
+        "id": "5segond",
+        "nombre": "5 Segonn o Village de Dieu (Johnson André, «Izo»)",
+        "color": "#e84118"
+      },
+      {
+        "id": "grandravine",
+        "nombre": "Grand Ravine (Renel Destina, «Ti Lapli»), con sus células Team Asansè y 103 Zombies",
+        "color": "#8c7ae6"
+      },
+      {
+        "id": "grangrif",
+        "nombre": "Gran Grif o banda de Savien (Luckson Élan)",
+        "color": "#44bd32"
+      },
+      {
+        "id": "kokorat",
+        "nombre": "Kokorat San Ras («Bendjy»)",
+        "color": "#ff9f43"
+      },
+      {
+        "id": "raboteau",
+        "nombre": "Banda de Raboteau (Gonaïves)",
+        "color": "#95a5a6"
       }
     ],
     "terminos": "(Haiti OR Haití OR Haïti OR Port-au-Prince) (gang OR gangs OR bandas OR \"Port-au-Prince\" OR \"Puerto Príncipe\" OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataque OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
-    "zonas_actualizadas": "2026-12-16",
+    "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
       {
-        "titulo": "Al Jazeera: asedio en Carrefour, 11 dic 2026",
+        "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2026/714 (8 sep 2026)",
+        "url": "https://www.ecoi.net/en/file/local/2145929/n2619603.pdf"
+      },
+      {
+        "titulo": "Grupo de Expertos de la ONU sobre Haití: informe final S/2025/597, anexo 4 (perfiles de bandas, julio de 2025)",
+        "url": "https://www.ecoi.net/en/file/local/2131803/n2522479.pdf"
+      },
+      {
+        "titulo": "BINUH: Flash report — Intensification of gang violence in the Plaine du Cul-de-Sac and Cité Soleil, marzo-julio de 2026 (ago 2026)",
+        "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Flash%20Report%20-%20Intensification%20of%20Gang%20Violence%20in%20the%20Plaine%20du%20Cul-de-Sac%20Area%20and%20Cit%C3%A9%20Soleil%20%28March%20-%20July%202026%29_1.pdf"
+      },
+      {
+        "titulo": "BINUH: Rapport trimestriel sur la situation des droits de l'homme en Haïti, avril-juin 2026 (25 ago 2026)",
+        "url": "https://binuh.unmissions.org/sites/default/files/2026-08/Q2%202026%20-%20FR-V3.pdf"
+      },
+      {
+        "titulo": "BINUH: Informe trimestral sobre derechos humanos en Haití, enero-marzo de 2026 (8 may 2026)",
+        "url": "https://binuh.unmissions.org/sites/default/files/2026-05/Q1%202026%20-%20ENGLISH.pdf"
+      },
+      {
+        "titulo": "GI-TOC: Brokers and patrons. Unstitching gangs from Haiti's political fabric (marzo de 2026)",
+        "url": "https://globalinitiative.net/wp-content/uploads/2026/03/Brokers-and-patrons-Unstitching-gangs-from-Haitis-political-fabric-GI-TOC-March-2026.pdf"
+      },
+      {
+        "titulo": "AP (vía WCAX): Forces snatch critical territory back from Haitian gangs as many celebrate (3 dic 2026)",
+        "url": "https://www.wcax.com/2026/12/03/forces-snatch-critical-territory-back-haitian-gangs-many-celebrate/"
+      },
+      {
+        "titulo": "Al Jazeera: Battle against armed gangs leaves Haitian neighbourhood under siege (11 dic 2026)",
         "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege"
       },
       {
-        "titulo": "Jamaica Observer: casi 300 muertos en nueve días",
-        "url": "https://www.jamaicaobserver.com/2026/12/15/nearly-300-killed-nine-days-haiti-gangs-crackdown-un/"
+        "titulo": "ACAPS: Haiti — Key developments and humanitarian impact of the insecurity in the Artibonite, Centre and Ouest departments (7 may 2026)",
+        "url": "https://www.acaps.org/fileadmin/Data_Product/Main_media/20260507_ACAPS_Haiti_-_____Key_developments_and_humanitarian_impact_of_the_insecurity_in_the_Artibonite__Centre__and_Ouest_departments____.pdf"
       },
       {
-        "titulo": "Límites: geoBoundaries",
+        "titulo": "Límites: geoBoundaries y OpenStreetMap",
         "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "Por municipios. El control de las bandas no tiene fronteras nítidas: las zonas marcan los municipios donde dominan barrios y carreteras."
+    "nota_zonas": "Mapa banda por banda a partir de los informes trimestrales y el informe flash del BINUH (2026), los informes finales del Grupo de Expertos de la ONU sobre Haití (S/2025/597, con los perfiles de cada banda, y S/2026/714, con su mapa de junio de 2026), GI-TOC (marzo de 2026), ACAPS y prensa (AP, Al Jazeera) hasta diciembre de 2026. Ningún organismo publica un mapa de control banda por banda: las comunas enteras (Carrefour, Gressier, Thomazeau, Mirebalais, Saut-d'Eau, Verrettes, L'Estère) son el área donde las fuentes sitúan a cada banda, no un dominio de cada calle, y los barrios que en OpenStreetMap son solo un punto se dibujan como círculos aproximados. El reparto de Mirebalais y Saut-d'Eau entre 400 Mawozo y Canaan es una aproximación: las fuentes los citan juntos en ambas. El rayado indica disputa con la policía, grupos de autodefensa u otras bandas. Se omiten por falta de ubicación precisa o de datos recientes las bandas de Belekou (Cité Soleil), Fort Dimanche, Krache Dife, La Saline, Les Argentins y Baz Pilate (debilitadas o expulsadas del centro en 2026), las células de 400 Mawozo en Lascahobas y La Chapelle, la presencia de Kokorat San Ras en Gros Morne y Bassin-Bleu y la zona del Noroeste que marca el mapa de la ONU. Ti Makak fue desmantelada en 2023."
   },
   {
     "id": "somalia",
@@ -5062,6 +5175,713 @@
       {
         "titulo": "Límites: geoBoundaries",
         "url": "https://www.geoboundaries.org/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "argentina",
+    "nombre": "Bandas narco de Rosario (Argentina)",
+    "paises": [
+      "Argentina"
+    ],
+    "centro": [
+      -60.68,
+      -32.94
+    ],
+    "encuadre": [
+      -60.8,
+      -33.02,
+      -60.6,
+      -32.86
+    ],
+    "intensidad": "baja",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(Rosario OR \"Los Monos\" OR \"Los Menores\" OR \"Clan Alvarado\" OR Cantero OR \"Empalme Graneros\" OR Ludueña OR \"Las Flores\" OR \"Triángulo Moderno\" OR \"Villa Gobernador Gálvez\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Rosario, el principal puerto agroexportador de Argentina, fue durante una década la ciudad más violenta del país por la guerra del narcomenudeo entre Los Monos, el clan de Esteban Alvarado y decenas de bandas barriales. Desde 2024 el plan provincial y federal de saturación policial y control de cárceles ha hundido los homicidios: 66 en el departamento Rosario entre enero y septiembre de 2026, la cifra más baja desde 2014 según el Observatorio de Seguridad Pública. Las bandas siguen activas pero fragmentadas: Los Menores, escisión enfrentada a Los Monos, se han consolidado en el noroeste de la ciudad, y Los Monos conservan puntos de venta en el sur y el oeste.",
+    "facciones": [
+      {
+        "id": "monos",
+        "nombre": "Los Monos (clan Cantero) y células aliadas",
+        "color": "#d1495b"
+      },
+      {
+        "id": "menores",
+        "nombre": "Los Menores",
+        "color": "#3867d6"
+      }
+    ],
+    "nota_zonas": "Cada zona es un barrio de Rosario donde la prensa o InSight Crime sitúan a una banda concreta. El reparto barrio por barrio más completo es el de la Fundación Finint (marzo de 2024), que contaba 15 jefes o agrupaciones y ningún dueño absoluto de un territorio; se usa solo para Los Monos y se señala su fecha. Se omiten por falta de datos recientes el clan Alvarado (sin barrios asignados en las fuentes), «Tata» Medina, Los Picudos, Los Romero y las bandas menores, así como el narco en el conurbano bonaerense, Villa Gobernador Gálvez y la frontera norte (Salta), donde las fuentes consultadas describen rutas de tráfico, no control territorial. Los homicidios en Rosario han caído a mínimos desde 2014; la mayoría de los vecinos de estos barrios no tiene relación con las bandas.",
+    "fuentes_zonas": [
+      {
+        "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+        "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+      },
+      {
+        "titulo": "La Capital: Amplio operativo contra Los Monos: 29 allanamientos con 11 detenidos en Las Flores (16 ene 2026)",
+        "url": "https://www.lacapital.com.ar/policiales/amplio-operativo-contra-los-monos-29-allanamientos-11-detenidos-las-flores-n10240276.html"
+      },
+      {
+        "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+        "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+      },
+      {
+        "titulo": "Observatorio de Seguridad Pública de Santa Fe: informe de homicidios enero-septiembre 2026",
+        "url": "https://www.santafe.gob.ar/ms/wp-content/uploads/sites/46/2026/10/26.9-Informe-HOMICIDIOS-Enero-Septiembre-2026-1.pdf"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "chile",
+    "nombre": "Grupos criminales y armados de Chile",
+    "paises": [
+      "Chile"
+    ],
+    "centro": [
+      -71.0,
+      -28.0
+    ],
+    "encuadre": [
+      -74.5,
+      -39.0,
+      -68.5,
+      -17.5
+    ],
+    "intensidad": "baja",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(\"Tren de Aragua\" OR \"Los Valencianos\" OR \"Los Mapaches\" OR \"Los Gallegos\" OR \"Tren del Coro\" OR \"Coordinadora Arauco Malleco\" OR \"Resistencia Mapuche\" OR \"Weichán Auka Mapu\" OR \"Macrozona Sur\" OR \"Estación Central\" OR \"Quinta Normal\" OR Renca OR \"Cerro Chuño\" OR Ercilla OR Collipulli OR Tirúa OR Cañete) (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Chile, uno de los países menos violentos de América Latina, ha visto llegar desde 2018 bandas transnacionales como el Tren de Aragua, que se asentó primero en el norte (Arica, Iquique) y luego en comunas del centro y poniente de Santiago, con extorsiones, secuestros y casas de tortura. Le disputan territorio otras bandas venezolanas como Los Valencianos. En la Macrozona Sur (Biobío y La Araucanía), grupos radicalizados mapuches como la Coordinadora Arauco Malleco, la Resistencia Mapuche Malleco o la Resistencia Mapuche Lafkenche protagonizan ataques contra faenas forestales y policías, aunque los hechos violentos han caído con el estado de emergencia vigente desde mayo de 2022: los atentados contra contratistas forestales bajaron de 104 en 2022 a 10 en 2026, según Emol.",
+    "facciones": [
+      {
+        "id": "tda",
+        "nombre": "Tren de Aragua y células afines (Los Mapaches y otras)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "gallegos",
+        "nombre": "Los Gallegos (banda ligada al Tren de Aragua)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "malleco",
+        "nombre": "Grupos radicalizados mapuches de Malleco (Resistencia Mapuche Malleco, CAM, Weichán Auka Mapu)",
+        "color": "#20bf6b"
+      },
+      {
+        "id": "arauco",
+        "nombre": "Grupos radicalizados mapuches de Arauco (Resistencia Mapuche Lafkenche, CAM)",
+        "color": "#3867d6"
+      }
+    ],
+    "nota_zonas": "En Santiago, cada zona es una comuna o barrio donde la prensa, la Fiscalía o el observatorio de la UNAB sitúan a una banda concreta; buena parte del detalle procede del testimonio de un colaborador del Tren de Aragua a la PDI publicado por Emol en junio de 2026, y se indica así. En la Macrozona Sur se pintan, rayadas, las cinco comunas con más hechos violentos según Carabineros (2022-2026) y el grupo al que el observatorio de la UNAB atribuye más actividad en cada provincia: no es un control territorial como el de una banda, sino una zona de ataques reiterados, y la inmensa mayoría de la población mapuche no tiene relación con estos grupos. Se omiten por falta de datos comuna a comuna Iquique y Alto Hospicio (presencia documentada del Tren de Aragua desde 2021 pero sin control territorial reciente descrito), Maipú, Puente Alto y La Florida (facción Las Águilas, según The Clinic, cuyo artículo no se pudo consultar), las bandas chilenas de poblaciones como La Legua o Bajos de Mena, Los Valencianos fuera del centro, y las células de Valparaíso, Concepción y Puerto Montt.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Emol: El mapa del poder del Tren de Aragua en Chile según un testigo (13 jun 2026)",
+        "url": "https://emol.com/noticias/Nacional/2026/06/13/1202537/mapa-poder-tren-aragua-chile.html"
+      },
+      {
+        "titulo": "OCRIT-UNAB: Radiografía de las organizaciones criminales transnacionales en Chile: Los Valencianos (27 mar 2026)",
+        "url": "https://ipp.unab.cl/wp-content/uploads/2026/04/20260327-OCRIT-UNAB_Informe-Radiografia-a-las-principales-organizaciones-criminales-transnacionales-en-Chile_Los-Valencianos-2.pdf"
+      },
+      {
+        "titulo": "InSight Crime: Chile enfrenta una violencia extrema de bandas (2025)",
+        "url": "https://insightcrime.org/es/investigaciones/chile-enfrenta-violencia-extrema-bandas/"
+      },
+      {
+        "titulo": "OCRIT-UNAB: Cuatro años de Estado de Emergencia en la Macrozona Sur (27 jul 2026)",
+        "url": "https://ipp.unab.cl/wp-content/uploads/2026/07/20260727-OCRIT-UNAB_Informe-Cuatro-anos-Estado-de-Emergencia-en-la-Macrozona-Sur-Nuevo.pdf"
+      },
+      {
+        "titulo": "Emol: Contratistas forestales registran menos hechos de violencia (4 dic 2026)",
+        "url": "https://emol.com/noticias/Nacional/2026/12/04/1219051/contratistas-forestales-menos-hechos-violencia.html"
+      },
+      {
+        "titulo": "Límites: geoBoundaries",
+        "url": "https://www.geoboundaries.org/"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "uruguay",
+    "nombre": "Clanes narco de Montevideo (Uruguay)",
+    "paises": [
+      "Uruguay"
+    ],
+    "centro": [
+      -56.2,
+      -34.87
+    ],
+    "encuadre": [
+      -56.32,
+      -34.93,
+      -56.1,
+      -34.82
+    ],
+    "intensidad": "baja",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(Montevideo OR \"Cerro Norte\" OR Casabó OR Marconi OR Casavalle OR \"Las Acacias\" OR \"Plácido Ellauri\" OR \"Villa Española\" OR \"Los Colorados\" OR \"Los Suárez\" OR \"Los Albín\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Uruguay tiene una de las tasas de homicidios más altas del Cono Sur, y la mayoría se concentra en la periferia oeste (Cerro) y noreste (Casavalle) de Montevideo. No hay grandes cárteles: la venta de pasta base y cocaína la controlan clanes familiares que se disputan las «bocas» barrio a barrio, con desplazamientos forzados de familias. En 2026 el ministro del Interior, Carlos Negro, ha atribuido el aumento de homicidios a la violencia entre bandas y lanzó en junio la «operación Dominio» en Marconi y Las Acacias tras más de cien disparos en pocos días.",
+    "facciones": [
+      {
+        "id": "colorados",
+        "nombre": "Los Colorados (Cerro Norte)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "suarez-cerro",
+        "nombre": "Clan Suárez de Cerro Norte («Betito» Suárez)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "suarez-ve",
+        "nombre": "Los Suárez de Villa Española (en guerra con Los Albín)",
+        "color": "#3867d6"
+      },
+      {
+        "id": "familiares",
+        "nombre": "Bandas familiares de Casavalle y Marconi (sin nombre público)",
+        "color": "#20bf6b"
+      }
+    ],
+    "nota_zonas": "Cada zona es un barrio de Montevideo donde la prensa uruguaya (Montevideo Portal, El Observador) sitúa a un clan concreto o una disputa entre bandas; Cerro Norte, Casabó y Villa Española no tienen polígono en OpenStreetMap y se dibujan como un círculo aproximado. Los clanes cambian rápido por detenciones y asesinatos, y varias fuentes son de 2024 y 2025. Se omiten por falta de fuentes concretas otros barrios con violencia (Capra, Borro, La Paloma, Tobogán, Parque Rodó) y los clanes Albín de la zona oeste o Puglia. La mayoría de los vecinos de estos barrios son víctimas, no parte de las bandas.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Montevideo Portal: Los Colorados, la banda narco de Cerro Norte que se disputa con balas el territorio (15 ago 2024)",
+        "url": "https://www.montevideo.com.uy/Noticias/Los-Colorados-la-banda-narco-de-Cerro-Norte-que-se-disputa-con-balas-el-territorio-uc897221"
+      },
+      {
+        "titulo": "Montevideo Portal: Detuvieron a dos cabecillas de Los Colorados, la banda narco que opera en Cerro Norte (2 dic 2025)",
+        "url": "https://www.montevideo.com.uy/Noticias/Detuvieron-a-dos-cabecillas-de-Los-Colorados-la-banda-narco-que-opera-en-Cerro-Norte-uc945180"
+      },
+      {
+        "titulo": "El Observador: Marconi, las «banditas familiares» con armas semiautomáticas",
+        "url": "https://www.elobservador.com.uy/nacional/marconi-las-banditas-familiares-armas-semiautomaticas-que-llevan-al-barrio-convivir-la-muerte-y-el-miedo-n5966110/amp"
+      },
+      {
+        "titulo": "El Observador: Operativos en Marconi y Las Acacias tras los tiroteos (5 jun 2026)",
+        "url": "https://www.elobservador.com.uy/nacional/operativos-barrios-marconi-y-las-acacias-tiroteos-negro-dijo-se-mantendran-que-la-tranquilidad-vuelva-la-zona-n6046522"
+      },
+      {
+        "titulo": "El Observador: Tiroteo a la salida del estadio: investigan un ajuste entre bandas de Plácido Ellauri (3 ago 2026)",
+        "url": "https://www.elobservador.com.uy/nacional/tiroteo/tiroteo-la-salida-del-estadio-nacional-descartan-vinculo-las-barras-e-investigan-ajuste-bandas-placido-ellauri-n6052894"
+      },
+      {
+        "titulo": "El Observador: «Empezamos como antes»: tras la condena de Gustavo Albín volvieron los problemas en Villa Española (11 mar 2025)",
+        "url": "https://www.elobservador.com.uy/nacional/empezamos-como-antes-condena-gustavo-albin-volvieron-los-problemas-villa-espanola-n5988973"
+      },
+      {
+        "titulo": "Límites: OpenStreetMap",
+        "url": "https://www.openstreetmap.org/copyright"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "colombia",
+    "nombre": "Grupos armados y criminales de Colombia",
+    "paises": [
+      "Colombia"
+    ],
+    "centro": [
+      -74.0,
+      5.5
+    ],
+    "encuadre": [
+      -79.2,
+      -4.3,
+      -66.8,
+      12.6
+    ],
+    "intensidad": "alta",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(ELN OR \"Clan del Golfo\" OR \"Ejército Gaitanista\" OR EGC OR \"Iván Mordisco\" OR Mordisco OR Calarcá OR \"Estado Mayor Central\" OR \"Estado Mayor de Bloques\" OR \"Segunda Marquetalia\" OR \"Comandos de la Frontera\" OR \"Coordinadora Nacional Ejército Bolivariano\" OR \"Carolina Ramírez\" OR \"Jaime Martínez\" OR \"Dagoberto Ramos\" OR \"Carlos Patiño\" OR \"Frente 33\" OR \"Autodefensas Conquistadoras\" OR Pachenca OR Shottas OR Espartanos OR disidencias OR Catatumbo OR Tibú OR Arauca OR Cauca OR \"El Plateado\" OR Guaviare OR Putumayo OR Tumaco OR Urabá OR \"Bajo Cauca\" OR \"Sur de Bolívar\" OR Chocó OR Buenaventura OR \"Sierra Nevada\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Colombia vive su peor ciclo de violencia armada desde el acuerdo de paz de 2016. Según Pares (septiembre de 2026), hay grupos armados en 527 de los 1.123 municipios: el Clan del Golfo o Ejército Gaitanista (EGC) en 301, las disidencias de las FARC en 204 y el ELN en 156. Las disidencias están partidas entre el Estado Mayor Central (EMC) de Iván Mordisco, en guerra abierta con el Estado, y el Estado Mayor de Bloques y Frente (EMBF) de Calarcá, que negocia con el Gobierno; ambas se enfrentan en el Guaviare. El ELN combate desde enero de 2025 al Frente 33 en el Catatumbo, con más de 80.000 desplazados. La «paz total» de Gustavo Petro dejó procesos abiertos con el EGC, la CNEB y otros grupos; Abelardo de la Espriella, presidente desde agosto de 2026, ha ordenado ofensivas contra el ELN.",
+    "facciones": [
+      {
+        "id": "egc",
+        "nombre": "Clan del Golfo / Ejército Gaitanista de Colombia (EGC, antes AGC)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "eln",
+        "nombre": "Ejército de Liberación Nacional (ELN)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "emc",
+        "nombre": "Estado Mayor Central (EMC) de Iván Mordisco: Bloque Occidental Jaime Martínez (frentes Jaime Martínez, Dagoberto Ramos, Carlos Patiño) y Bloque Amazonas",
+        "color": "#3867d6"
+      },
+      {
+        "id": "embf",
+        "nombre": "Estado Mayor de Bloques y Frente (EMBF) de Calarcá: frentes 33, 36, Carolina Ramírez, Isaías Carvajal y otros",
+        "color": "#20bf6b"
+      },
+      {
+        "id": "cneb",
+        "nombre": "Coordinadora Nacional Ejército Bolivariano (CNEB): Comandos de la Frontera y Coordinadora Guerrillera del Pacífico",
+        "color": "#9b59b6"
+      },
+      {
+        "id": "acsn",
+        "nombre": "Autodefensas Conquistadoras de la Sierra Nevada (ACSN, «Los Pachenca»)",
+        "color": "#fed330"
+      },
+      {
+        "id": "shottas",
+        "nombre": "Los Shottas (Buenaventura)",
+        "color": "#fd79a8"
+      },
+      {
+        "id": "espartanos",
+        "nombre": "Los Espartanos (Buenaventura)",
+        "color": "#7ed6df"
+      }
+    ],
+    "nota_zonas": "Reparto aproximado por municipios a partir del Balance de grupos armados 2025 de la Fundación Paz & Reconciliación (Pares), del Colombia Country Focus de la Agencia de Asilo de la UE (EUAA, abril de 2026, que recoge alertas tempranas de la Defensoría del Pueblo), de InSight Crime, Indepaz y prensa colombiana de 2025-2026. Ningún organismo publica un mapa oficial de control y Pares advierte de que presencia no equivale a control: el color indica el grupo con más peso en cada zona y el rayado, que otro u otros se la disputan. Se pintan solo los municipios donde las fuentes sitúan al grupo; en municipios muy extensos (Guaviare, Arauca, Putumayo) el control se ejerce sobre todo en zonas rurales y corredores fluviales, no en las cabeceras. Se omiten por falta de datos municipales recientes: el norte de Antioquia (Frente 36 del EMBF frente al EGC), el sur del Valle y Jamundí (Frente 57 de Yair Bermúdez y Jaime Martínez), el Comuneros del Sur en Nariño (en proceso de paz), la Segunda Marquetalia residual, el corredor Cesar-La Guajira, Vichada y la presencia urbana de bandas en Medellín (La Oficina), Barranquilla (Los Costeños y Los Pepes), Cúcuta o Cali. Los datos de Putumayo y Buenaventura son de 2025.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Fundación Paz & Reconciliación (Pares): Balance de grupos armados 2025 (dic 2025)",
+        "url": "https://www.pares.com.co/wp-content/uploads/2025/12/Balance-de-grupos-armados-2.pdf"
+      },
+      {
+        "titulo": "Asuntos Legales: 527 municipios de Colombia con presencia de grupos armados, según Pares (7 sep 2026)",
+        "url": "https://www.asuntoslegales.com.co/actualidad/527-municipios-de-colombia-con-presencia-de-grupos-armados-segun-pares-4476202"
+      },
+      {
+        "titulo": "EUAA: Colombia Country Focus, 3.1.1 Autodefensas Gaitanistas de Colombia (abr 2026)",
+        "url": "https://www.euaa.europa.eu/colombia-country-focus/311-autodefensas-gaitanistas-de-colombia-agc"
+      },
+      {
+        "titulo": "InSight Crime: Grandes grupos criminales se disputan corredores clave en Colombia (feb 2025, act. 27 feb 2026)",
+        "url": "https://insightcrime.org/es/noticias/grandes-grupos-criminales-se-disputan-corredores-clave-en-colombia/"
+      },
+      {
+        "titulo": "Indepaz (Camilo González Posso): La guerra total fracasó en el Cauca… y la Paz Total en veremos (1 may 2026)",
+        "url": "https://indepaz.org.co/wp-content/uploads/2026/05/La-guerra-total-fracaso-en-el-Cauca.pdf"
+      },
+      {
+        "titulo": "Noticias RCN: Catatumbo completa 18 meses de guerra entre ELN y disidencias (16 jul 2026)",
+        "url": "https://www.noticiasrcn.com/colombia/catatumbo-18-meses-de-guerra-entre-eln-y-disidencias-1041286"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "venezuela",
+    "nombre": "Grupos armados y criminales de Venezuela",
+    "paises": [
+      "Venezuela"
+    ],
+    "centro": [
+      -66.5,
+      6.8
+    ],
+    "encuadre": [
+      -73.5,
+      0.6,
+      -59.8,
+      12.3
+    ],
+    "intensidad": "media",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(ELN OR \"Frente 33\" OR \"Segunda Marquetalia\" OR \"Acacio Medina\" OR disidencias OR \"Tren de Aragua\" OR \"Niño Guerrero\" OR \"Las Claritas\" OR Petrica OR sindicato OR sindicatos OR \"Arco Minero\" OR Yapacana OR \"El Callao\" OR Tumeremo OR Apure OR Táchira OR Zulia OR Amazonas OR \"Tren del Llano\" OR megabanda OR megabandas OR colectivos) (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Tras la captura de Nicolás Maduro por EE. UU. el 3 de enero de 2026, el Gobierno interino de Delcy Rodríguez mantiene una relación ambigua con los grupos armados que operaban con la tolerancia del chavismo. El ELN, presente en 8 de los 24 estados y con su retaguardia en Zulia, Táchira, Apure y Amazonas, sufrió el 30 de octubre de 2026 el primer bombardeo venezolano en su contra, en Apure. Las disidencias de las FARC (Segunda Marquetalia, Frente Acacio Medina, Frente 33) están debilitadas y replegadas hacia la frontera. En el Arco Minero del Orinoco (Bolívar), sindicatos armados controlan las minas de oro; el de Las Claritas acoge a los restos del Tren de Aragua tras la intervención de Tocorón.",
+    "facciones": [
+      {
+        "id": "eln",
+        "nombre": "Ejército de Liberación Nacional (ELN)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "acacio",
+        "nombre": "Frente Acacio Medina y Segunda Marquetalia (disidencias de las FARC)",
+        "color": "#20bf6b"
+      },
+      {
+        "id": "claritas",
+        "nombre": "Sindicato de Las Claritas y restos del Tren de Aragua",
+        "color": "#d1495b"
+      },
+      {
+        "id": "sindicatos",
+        "nombre": "Sindicatos y «sistemas» mineros del Arco Minero",
+        "color": "#9b59b6"
+      }
+    ],
+    "nota_zonas": "Reparto aproximado a partir de los perfiles de InSight Crime (actualizados en 2026), el Venezuela Country Focus de la Agencia de Asilo de la UE (EUAA, julio de 2026, que recoge a Crisis Group y Transparencia Venezuela) y prensa de 2026. Las fuentes nombran estados más que municipios: en Apure, Táchira y Zulia se pintan los municipios fronterizos donde se sitúan los hechos citados, y el control se ejerce sobre todo en zonas rurales y pasos de frontera. Se omiten por falta de datos verificados en 2026: la presencia del ELN en Bolívar, Barinas, Anzoátegui y Guárico; el Tren del Llano (entre Guárico y Miranda); las bandas de Caracas (Cota 905, Petare), desarticuladas o sin control territorial documentado tras las operaciones de 2021-2023; el Tren de Aragua fuera de Las Claritas; los colectivos, y otros sindicatos mineros (Tumeremo, El Dorado, Guasipati) cuyo reparto actual no consta.",
+    "fuentes_zonas": [
+      {
+        "titulo": "InSight Crime: ELN en Venezuela (perfil, act. 2 jul 2026)",
+        "url": "https://insightcrime.org/es/venezuela-organized-crime-news/eln-en-venezuela/"
+      },
+      {
+        "titulo": "InSight Crime: FARC en Venezuela (disidencias; ene 2026, act. 14 ago 2026)",
+        "url": "https://insightcrime.org/es/venezuela-organized-crime-news/farc-en-venezuela/"
+      },
+      {
+        "titulo": "EUAA: Venezuela Country Focus, 2.1.4 ELN (jul 2026)",
+        "url": "https://www.euaa.europa.eu/venezuela-country-focus/214-eln"
+      },
+      {
+        "titulo": "EUAA: Venezuela Country Focus, 2.1.3 Pranes, sindicatos y sistemas (jul 2026)",
+        "url": "https://www.euaa.europa.eu/venezuela-country-focus/213-pranes-sindicatos-and-sistemas"
+      },
+      {
+        "titulo": "InSight Crime: Bolívar, nuevo santuario para el Tren de Aragua (ago 2025, act. 14 ene 2026)",
+        "url": "https://insightcrime.org/es/investigaciones/bolivar-nuevo-santuario-para-tren-de-aragua/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "ecuador",
+    "nombre": "Grupos criminales de Ecuador",
+    "paises": [
+      "Ecuador"
+    ],
+    "centro": [
+      -78.8,
+      -1.6
+    ],
+    "encuadre": [
+      -81.1,
+      -5.0,
+      -75.2,
+      1.5
+    ],
+    "intensidad": "alta",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(\"Los Lobos\" OR \"Los Choneros\" OR Tiguerones OR \"Los Lagartos\" OR \"Chone Killers\" OR \"Los Pepes\" OR Esmeraldas OR Manabí OR Manta OR Portoviejo OR \"Los Ríos\" OR Quevedo OR Babahoyo OR Machala OR \"El Oro\" OR \"Ponce Enríquez\" OR \"San Lorenzo\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Ecuador, con la tasa de homicidios más alta de América Latina por tercer año, vive una guerra entre bandas que ya no se limita a Guayaquil. Los Lobos, el grupo más poderoso del país y aliado del CJNG, han desplazado a Los Choneros de buena parte de su bastión de Manabí y extienden sus guerras por la Costa, de El Oro a Esmeraldas; ACLED les atribuía en 2025 violencia en al menos siete provincias. Los Ríos fue en 2025 la provincia más violenta (130 homicidios por 100.000 habitantes) por la disputa entre Lobos y Choneros, y Los Lobos controlan además minas de oro ilegales en Ponce Enríquez (Azuay) e Imbabura. En Esmeraldas mandan Los Tiguerones, con disidencias colombianas en la frontera. El país está en régimen de «conflicto armado interno» contra estas bandas desde enero de 2024.",
+    "facciones": [
+      {
+        "id": "lobos",
+        "nombre": "Los Lobos (y facciones como Los Pepes, Espejo o Sao Box; aliados: R7, Latin Kings)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "choneros",
+        "nombre": "Los Choneros (y aliados locales como Los Pájaros Locos)",
+        "color": "#3867d6"
+      },
+      {
+        "id": "tiguerones",
+        "nombre": "Los Tiguerones",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "fos",
+        "nombre": "Frente Oliver Sinisterra y otras disidencias colombianas de las FARC",
+        "color": "#20bf6b"
+      }
+    ],
+    "nota_zonas": "Reparto aproximado por cantones a partir de ACLED, InSight Crime, el Ministerio del Interior y la prensa ecuatoriana (Primicias, Expreso, El Comercio, El Diario) de 2025-2026. Ningún organismo publica un mapa de control: el color indica el grupo con más peso y el rayado, que otro se lo disputa. El cantón de Guayaquil y el casco urbano de Durán tienen su propio foco (Los Lagartos, Chone Killers y Latin Kings se ven allí) y no se repiten aquí. Se omiten, por falta de datos de control a escala de cantón, la expansión de Los Lobos en la Sierra (Cuenca, Quito), la minería ilegal de Zaruma y Portovelo, la Amazonía norte (Comandos de la Frontera en Sucumbíos, Orellana y Carchi) y Santo Domingo de los Tsáchilas, donde Lobos y R7 chocan según ACLED. La gran mayoría de los vecinos de estas zonas son víctimas de las extorsiones, no parte de las bandas.",
+    "fuentes_zonas": [
+      {
+        "titulo": "Primicias: Las guerras territoriales de Los Lobos, de sur a norte de la Costa (ACLED, Vigilancia de conflictos 2026; 21 dic 2025)",
+        "url": "https://www.primicias.ec/seguridad/guerras-territoriales-lobos-sur-norte-costa-ecuador-violencia-criminal-112146/"
+      },
+      {
+        "titulo": "Primicias: Los Lobos desplazan a Los Choneros y se expanden por 17 de las 24 provincias (27 oct 2025)",
+        "url": "https://www.primicias.ec/seguridad/lobos-desplazan-choneros-expanden-ecuador-traves-alianzas-delictivas-17-24-provincias-107975/"
+      },
+      {
+        "titulo": "Primicias: Los Lobos se expanden y atacan los últimos bastiones de Los Choneros en Manabí (18 abr 2026)",
+        "url": "https://www.primicias.ec/seguridad/lobos-expansion-ataques-ultimos-bastiones-choneros-narcotrafico-manabi-120670/"
+      },
+      {
+        "titulo": "Primicias: Ataques en Los Ríos en medio de la disputa entre Los Choneros y Los Lobos (16 ago 2026)",
+        "url": "https://www.primicias.ec/sucesos/ataques-losrios-disputa-choneros-lobos-crimen-organizado-130416/"
+      },
+      {
+        "titulo": "Primicias: Así se reparten la minería ilegal en Ecuador: Los Lobos, Comandos de la Frontera y el Frente Óliver Sinisterra (12 dic 2025)",
+        "url": "https://www.primicias.ec/economia/grupos-armados-criminales-lideran-mineria-ilegal-ecuador-puntos-criticos-111645/"
+      },
+      {
+        "titulo": "ACLED: Aumenta la presión sobre el Gobierno de Ecuador para que controle la violencia del crimen",
+        "url": "https://acleddata.com/es/report/aumenta-la-presion-sobre-el-gobierno-de-ecuador-para-que-controle-la-violencia-del-crimen"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "peru",
+    "nombre": "Grupos criminales de Perú",
+    "paises": [
+      "Perú"
+    ],
+    "centro": [
+      -75.0,
+      -9.2
+    ],
+    "encuadre": [
+      -81.4,
+      -18.4,
+      -68.6,
+      0.0
+    ],
+    "intensidad": "media",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(VRAEM OR \"Sendero Luminoso\" OR \"Militarizado Partido Comunista\" OR \"Quispe Palomino\" OR Vizcatán OR Pataz OR \"Los Pulpos\" OR \"La Jauría\" OR \"Tren de Aragua\" OR \"Comandos de la Frontera\" OR \"La Pampa\" OR \"Madre de Dios\" OR Trujillo OR \"Puente Piedra\" OR Putumayo) (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Perú no tiene grandes cárteles que dominen regiones enteras, pero sí economías criminales con control territorial en zonas concretas. En el VRAEM sobreviven los restos de Sendero Luminoso, el Militarizado Partido Comunista del Perú de los Quispe Palomino, que viven de proteger el narcotráfico. La minería ilegal de oro alimenta bandas armadas en Pataz (La Libertad), donde las Fuerzas Armadas mantienen un comando unificado desde 2025, y en La Pampa (Madre de Dios). En Lima y Trujillo la extorsión a transportistas y comercios, con atentados con explosivos, es el principal problema: el Tren de Aragua y bandas locales como Los Pulpos y La Jauría son los grupos más citados. En la frontera del río Putumayo actúan disidentes colombianos de los Comandos de la Frontera.",
+    "facciones": [
+      {
+        "id": "mpcp",
+        "nombre": "Militarizado Partido Comunista del Perú (MPCP, restos de Sendero Luminoso)",
+        "color": "#c0392b"
+      },
+      {
+        "id": "pataz",
+        "nombre": "Bandas de la minería ilegal de Pataz (La Gran Alianza, Los Parqueros de Pataz y otras)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "pulpos",
+        "nombre": "Los Pulpos (rivales: La Jauría y Los Pepes)",
+        "color": "#9b59b6"
+      },
+      {
+        "id": "tda",
+        "nombre": "Tren de Aragua (facciones en Lima)",
+        "color": "#fed330"
+      },
+      {
+        "id": "cdf",
+        "nombre": "Comandos de la Frontera (disidencia de las FARC)",
+        "color": "#20bf6b"
+      },
+      {
+        "id": "guardianes",
+        "nombre": "Los Guardianes de la Pampa",
+        "color": "#7ed6df"
+      }
+    ],
+    "nota_zonas": "Zonas concretas (distritos o provincias) donde la Policía, las Fuerzas Armadas, InSight Crime o la prensa sitúan a un grupo con 2025-2026 como referencia; no hay en Perú un reparto territorial comparable al de México o Colombia. El color indica el grupo con más peso y el rayado, que hay otros en disputa. En Lima y Trujillo la extorsión la ejercen decenas de bandas pequeñas: se pintan solo los distritos donde la Policía ha desarticulado facciones con nombre. Se omiten, por falta de datos de control: el resto del VRAEM (clanes del narcotráfico sin grupo dominante documentado), el Trapecio amazónico, el Callao, Piura y Tumbes, y la presencia del Comando Vermelho en Madre de Dios. El dato de las siete bandas de Pataz es de 2023.",
+    "fuentes_zonas": [
+      {
+        "titulo": "InSight Crime: Sendero Luminoso (perfil, act. 28 sep 2026)",
+        "url": "https://insightcrime.org/es/noticias-crimen-organizado-peru/sendero-luminoso-perfil/"
+      },
+      {
+        "titulo": "El Peruano: Pataz: en un año el CUPAZ ha generado pérdidas por S/ 249 millones a la minería ilegal (21 may 2026)",
+        "url": "https://elperuano.pe/noticia/296236-pataz-en-un-ano-el-cupaz-ha-generado-perdidas-por-s-249-millones-a-la-mineria-ilegal"
+      },
+      {
+        "titulo": "El Peruano: Comando unificado PNP asesta nuevo golpe a La Jauría y Los Pulpos en La Libertad (20 oct 2026)",
+        "url": "https://elperuano.pe/noticia/307256-comando-unificado-pnp-asesta-nuevo-golpe-a-la-jauria-y-los-pulpos-en-la-libertad"
+      },
+      {
+        "titulo": "El Peruano: Golpe a la extorsión: Policía desarticula en Lima Sur banda vinculada al Tren de Aragua (28 dic 2025)",
+        "url": "https://elperuano.pe/noticia/285995-golpe-a-la-extorsion-policia-desarticula-en-lima-sur-banda-vinculada-al-tren-de-aragua"
+      },
+      {
+        "titulo": "El Peruano: Fuerzas combinadas hacen retroceder a grupo criminal transnacional en la frontera con Colombia (27 sep 2026)",
+        "url": "https://elperuano.pe/noticia/305593-fuerzas-combinadas-hacen-retroceder-a-grupo-criminal-transnacional-en-la-frontera-con-colombia"
+      },
+      {
+        "titulo": "Mongabay: Perú: extorsiones y asesinatos en La Pampa, que devasta los bosques (feb 2026)",
+        "url": "https://es.mongabay.com/2026/02/peru-extorsiones-asesinatos-devasta-bosques-la-pampa/"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "brasil",
+    "nombre": "Facciones criminales de Brasil",
+    "paises": [
+      "Brasil"
+    ],
+    "centro": [
+      -51.9,
+      -12.5
+    ],
+    "encuadre": [
+      -74.0,
+      -33.8,
+      -34.7,
+      5.3
+    ],
+    "intensidad": "alta",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(PCC OR \"Primeiro Comando da Capital\" OR \"Comando Vermelho\" OR \"Terceiro Comando Puro\" OR \"Bonde do Maluco\" OR Katiara OR \"Guardiões do Estado\" OR \"Sindicato do Crime\" OR \"Bonde dos 40\" OR \"Família Terror do Amapá\" OR \"Primeiro Grupo Catarinense\" OR \"Os Manos\" OR \"Bala na Cara\" OR \"Primeiro Comando de Vitória\" OR milícia OR milícias OR Manaus OR Belém OR Macapá OR Salvador OR Fortaleza OR Natal OR Mossoró OR \"São Luís\" OR Cuiabá OR \"Ponta Porã\" OR \"São Gonçalo\" OR \"Baixada Fluminense\" OR \"Volta Redonda\" OR Florianópolis OR Joinville OR \"Porto Alegre\" OR \"Rio Branco\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Brasil tiene, según el estudio de la Abin y el Fórum Brasileiro de Segurança Pública divulgado en noviembre de 2026, 31 organizaciones criminales relevantes. Las dos nacionales son el Primeiro Comando da Capital (PCC), con presencia relevante en 22 unidades de la federación y fuerte en el eje São Paulo-Mato Grosso do Sul-Paraná, y el Comando Vermelho (CV), en 19, que se expande por el Norte y el Nordeste y domina cerca del 90 % de los municipios del Amazonas. Desde el fin de su tregua, en 2025, ambas se disputan rutas y fronteras. En cada estado operan además facciones regionales, aliadas o rivales de las grandes: Bonde do Maluco en Bahia, Sindicato do Crime en Rio Grande do Norte, Bonde dos 40 en Maranhão, Família Terror do Amapá, Primeiro Grupo Catarinense u Os Manos en Rio Grande do Sul. EE. UU. designó al PCC y al CV como organizaciones terroristas en 2026.",
+    "facciones": [
+      {
+        "id": "cv",
+        "nombre": "Comando Vermelho (CV) y aliados locales",
+        "color": "#d1495b"
+      },
+      {
+        "id": "pcc",
+        "nombre": "Primeiro Comando da Capital (PCC)",
+        "color": "#3867d6"
+      },
+      {
+        "id": "tcp",
+        "nombre": "Terceiro Comando Puro (TCP) y antiguos Guardiões do Estado (GDE)",
+        "color": "#20bf6b"
+      },
+      {
+        "id": "milicias",
+        "nombre": "Milícias de Río de Janeiro",
+        "color": "#95a5a6"
+      },
+      {
+        "id": "bdm",
+        "nombre": "Bonde do Maluco (BDM)",
+        "color": "#e09f3e"
+      },
+      {
+        "id": "katiara",
+        "nombre": "Katiara",
+        "color": "#fed330"
+      },
+      {
+        "id": "fta",
+        "nombre": "Família Terror do Amapá (FTA)",
+        "color": "#9b59b6"
+      },
+      {
+        "id": "sdc",
+        "nombre": "Sindicato do Crime (SDC)",
+        "color": "#7ed6df"
+      },
+      {
+        "id": "b40",
+        "nombre": "Bonde dos 40 (B40)",
+        "color": "#b33771"
+      },
+      {
+        "id": "pcv",
+        "nombre": "Primeiro Comando de Vitória (PCV), aliado del CV",
+        "color": "#c4e538"
+      },
+      {
+        "id": "pgc",
+        "nombre": "Primeiro Grupo Catarinense (PGC)",
+        "color": "#0fb9b1"
+      },
+      {
+        "id": "manos",
+        "nombre": "Os Manos y facciones gaúchas (Bala na Cara, V7/Antibala)",
+        "color": "#a0522d"
+      }
+    ],
+    "nota_zonas": "Reparto aproximado por municipios (y, en el caso del Amazonas, por estado), a partir del estudio Abin/FBSP de noviembre de 2026, el informe Cartografias da Violência na Amazônia del FBSP, GI-TOC, InSight Crime, el mapa de grupos armados de GENI-UFF y Fogo Cruzado, el UCDP y prensa brasileña de 2025-2026. Ningún organismo publica un mapa oficial municipio por municipio: el color indica el grupo con más peso y el rayado, que otro u otros se lo disputan; pintar un municipio entero no significa que la facción controle todo su territorio. Se omiten los municipios de Río de Janeiro y São Paulo, que tienen foco propio, y estados donde no se encontró un reparto territorial documentado (Pernambuco, Paraíba, Alagoas, Piauí, Goiás, Distrito Federal, Minas Gerais, Paraná, Rondônia, Roraima, Tocantins, Sergipe y el estado de São Paulo fuera de la capital), así como facciones sin territorio localizable en las fuentes (Bonde dos 13, Okaida, Família Monstro, PCM, Massa Carcerária).",
+    "fuentes_zonas": [
+      {
+        "titulo": "O Povo: Como o PCC e o Comando Vermelho se espalharam pelo Brasil (estudio Abin/FBSP, 26 nov 2026)",
+        "url": "https://www.opovo.com.br/noticias/brasil/2026/11/26/como-o-pcc-e-o-comando-vermelho-se-espalharam-pelo-brasil.html"
+      },
+      {
+        "titulo": "TNH1: Abin mapeia 31 organizações criminosas no Brasil; PCC foca no exterior e CV avança no Norte e Nordeste (nov 2026)",
+        "url": "https://www.tnh1.com.br/noticia/nid/abin-mapeia-31-organizacoes-criminosas-no-brasil-pcc-foca-no-exterior-e-cv-avanca-no-norte-e-nordeste/"
+      },
+      {
+        "titulo": "Revista Oeste: Comando Vermelho domina cerca de 90% dos municípios do Amazonas (informe Abin/FBSP, nov 2026)",
+        "url": "https://revistaoeste.com/brasil/comando-vermelho-domina-cerca-de-90-dos-municipios-do-amazonas/"
+      },
+      {
+        "titulo": "SBT News: Facções crescem na Amazônia e colocam 344 cidades sob influência do crime organizado (Cartografias da Violência na Amazônia, FBSP, nov 2025)",
+        "url": "https://sbtnews.sbt.com.br/noticia/brasil/faccoes-crescem-na-amazonia-e-colocam-344-cidades-sob-influencia-do-crime-organizado-revela-relatorio"
+      },
+      {
+        "titulo": "InSight Crime: la Amazonía brasileña, corredor de cocaína hacia Europa bajo influencia del CV (sep 2026)",
+        "url": "https://insightcrime.org/es/?p=83323"
+      },
+      {
+        "titulo": "SBT News: Maior facção do Rio expande controle territorial, enquanto milícia perde força (Mapa Histórico dos Grupos Armados, GENI-UFF y Fogo Cruzado, 4 dic 2025)",
+        "url": "https://sbtnews.sbt.com.br/noticia/brasil/maior-faccao-do-rio-expande-controle-territorial-enquanto-milicia-perde-forca-mostra-estudo"
+      },
+      {
+        "titulo": "Jornal de Brasília (Folhapress): Alianças entre facções criminosas já atingem 17 estados; TCP se expande com apoio do PCC (13 abr 2026)",
+        "url": "https://jornaldebrasilia.com.br/noticias/brasil/aliancas-entre-faccoes-criminosas-ja-atingem-17-estados-tcp-se-expande-com-apoio-do-pcc/"
+      },
+      {
+        "titulo": "Brasil Paralelo: Mapa das facções, veja todos os grupos que atuam no Brasil (27 nov 2025)",
+        "url": "https://www.brasilparalelo.com.br/noticias/mapa-das-faccoes-veja-todos-os-grupos-que-atuam-no-brasil"
+      }
+    ],
+    "zonas_actualizadas": "2026-12-20"
+  },
+  {
+    "id": "paraguay",
+    "nombre": "Grupos criminales de Paraguay",
+    "paises": [
+      "Paraguay"
+    ],
+    "centro": [
+      -56.0,
+      -23.4
+    ],
+    "encuadre": [
+      -62.7,
+      -27.7,
+      -54.2,
+      -19.2
+    ],
+    "intensidad": "media",
+    "region": "america",
+    "tipo": "crimen",
+    "terminos": "(PCC OR \"Primer Comando Capital\" OR \"Primeiro Comando da Capital\" OR \"Comando Vermelho\" OR EPP OR \"Ejército del Pueblo Paraguayo\" OR \"Pedro Juan Caballero\" OR Amambay OR Canindeyú OR \"Capitán Bado\" OR \"Salto del Guairá\" OR \"Ciudad del Este\" OR Tacumbú) (narcotráfico OR narco OR sicario OR sicarios OR sicariato OR ejecutado OR asesinato OR homicidio OR balacera OR enfrentamiento OR \"crimen organizado\" OR cocaína OR marihuana OR facción OR detenidos OR allanamiento OR cárcel OR penitenciaría OR motín OR \"drug trafficking\" OR \"organized crime\" OR gang OR facção OR tráfico OR fronteira OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+    "resumen": "Paraguay, primer productor de marihuana de Sudamérica y paso de la cocaína andina hacia Brasil, es retaguardia de las facciones brasileñas. El PCC domina la frontera seca de Amambay desde que asesinó en 2016 al narco Jorge Rafaat en Pedro Juan Caballero, y el Comando Vermelho opera también en la zona con sicarios propios. Ambas organizaciones, con cientos de miembros en las cárceles paraguayas, fueron declaradas terroristas por el Gobierno de Santiago Peña en octubre de 2025, que militarizó Amambay, Canindeyú y Alto Paraná. La guerrilla del EPP, muy menguada, sigue activa en el norte del país.",
+    "facciones": [
+      {
+        "id": "pcc",
+        "nombre": "Primeiro Comando da Capital (PCC)",
+        "color": "#3867d6"
+      },
+      {
+        "id": "cv",
+        "nombre": "Comando Vermelho (CV)",
+        "color": "#d1495b"
+      },
+      {
+        "id": "epp",
+        "nombre": "Ejército del Pueblo Paraguayo (EPP)",
+        "color": "#20bf6b"
+      }
+    ],
+    "nota_zonas": "Zonas aproximadas por distritos, a partir de prensa paraguaya y brasileña de 2024-2026 (ABC Color, Última Hora, La Nación, Hoy, La Política Online, Correio do Estado). No hay un mapa público de control territorial en Paraguay: solo se pinta Pedro Juan Caballero, donde la presencia del PCC y del CV está documentada, y el distrito del último ataque atribuido al EPP. Se omiten Capitán Bado, Salto del Guairá, Ciudad del Este y los presidios (Tacumbú, Pedro Juan Caballero) por falta de fuentes recientes con detalle territorial, así como la ACA-EP, desactivada desde 2024, y las zonas históricas del EPP en Concepción y San Pedro, sin hechos documentados en 2025-2026.",
+    "fuentes_zonas": [
+      {
+        "titulo": "La Política Online: Cae en Pedro Juan Caballero peligroso jefe del PCC instalado para recuperar el control en la frontera (sep 2024)",
+        "url": "https://www.lapoliticaonline.com/paraguay/seguridad-py/cae-en-pedro-juan-caballero-peligroso-jefe-de-pcc-instalado-para-recuperar-el-control-en-la-frontera/"
+      },
+      {
+        "titulo": "ABC Color: Doble crimen en PJC: Policía descarta al PCC y señala al Comando Vermelho tras allanamientos (21 oct 2026)",
+        "url": "https://www.abc.com.py/policiales/2026/10/21/doble-crimen-en-pjc-policia-descarta-al-pcc-y-senala-al-comando-vermelho-tras-allanamientos/"
+      },
+      {
+        "titulo": "Infobae: El gobierno de Paraguay declaró al Comando Vermelho y al PCC como organizaciones terroristas (30 oct 2025)",
+        "url": "https://www.infobae.com/america/america-latina/2025/10/30/el-gobierno-de-paraguay-declaro-al-comando-vermelho-y-al-pcc-como-organizaciones-terroristas/"
+      },
+      {
+        "titulo": "Última Hora: Gobierno confirma autoría del EPP en brutal ejecución de suboficiales en Canindeyú (23 jul 2026)",
+        "url": "https://www.ultimahora.com/gobierno-confirma-autoria-del-epp-en-brutal-ejecucion-de-suboficiales-en-canindeyu"
+      },
+      {
+        "titulo": "Correio do Estado: Dominada pelo tráfico, fronteira concentra 21% dos assassinatos (21 oct 2025)",
+        "url": "https://correiodoestado.com.br/noticia/detalhe/dominada-pelo-trafico-fronteira-concentra-21-dos-assassinatos/456238/"
       }
     ],
     "zonas_actualizadas": "2026-12-20"

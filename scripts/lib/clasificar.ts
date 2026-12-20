@@ -33,6 +33,30 @@ function palabras(lista: string): RegExp {
 }
 
 const VOCABULARIO: Record<Categoria, RegExp> = {
+  ciberataque: palabras(
+    `cyberattack* | cyber attack* | cyber assault* | cyberassault* | hack | hacks | hacked | hacker* | hacking | ransomware | ddos | malware |
+     data breach* | cyber espionage | ciberataque* | ataque informatico | ataques informaticos | ciberdelincuente* | hackeo* | hackea* |
+     ataque hacker | jaqueo* | filtracion masiva | ciberespionaje | ciberseguridad | cyberattaque* | piratage* | pirate* informatique* |
+     cyberangriff* | hackerangriff* | cyberattacco | attacco informatico | attacchi informatici | attacco hacker | ataque cibernetico |
+     ataque informatico | cyberaanval* | hackers | dataangrep | cyberangreb | it angrep | it attack | cyberattacken`,
+  ),
+  politica: palabras(
+    `corruption | corrupt | bribe* | bribery | embezzl* | money laundering | indict* | supreme court | prosecutor* |
+     election* | snap poll | parliament* | government | prime minister | minister | ministers | resign* | no confidence | amnesty | pardon* |
+     exile | coalition | referendum | far right | far left | impeach* |
+     corrupcion | corrupt* | soborno* | cohecho | malversacion | blanqueo | imputad* | tribunal supremo |
+     tribunal constitucional | audiencia nacional | fiscalia | elecciones | electoral* | comicios | parlamento | congreso | senado |
+     gobierno | primer ministro | primera ministra | ministro | ministra | dimision* | dimite | mocion de censura | amnistia | indulto* |
+     exilio | coalicion | investidura | presupuestos | referendum | ultraderecha | extrema derecha | puigdemont | junts | generalitat |
+     moncloa | feijoo | abascal | sanchez | macron | le pen | bardella | melenchon | meloni | merz | starmer | farage | orban | fico |
+     wilders | tusk | erdogan | putin | zelensky | netanyahu | trump |
+     pots de vin | detournement | cour de cassation | elections | legislatives | presidentielle* | assemblee nationale |
+     gouvernement | premier ministre | ministre | demission* | motion de censure | amnistie | extreme droite |
+     corruzione | tangent* | elezioni | governo | dimission* | sfiducia |
+     korruption | bestechung | wahlen | bundestag | regierung | rucktritt | misstrauensvotum |
+     corrupcao | eleicoes | governo | renuncia | corruptie | verkiezingen | regering | kabinet | ontslag |
+     valet | valget | regeringen | regjeringen | riksdagen | folketinget | stortinget`,
+  ),
   masacre: palabras(`massacre* | mass killing* | mass grave* | genocid* | masacre* | matanza* | fosa comun | fosas comunes | massacre | carnage`),
   aereo: palabras(
     `airstrike* | air strike* | air raid* | strike | strikes | drone* | missile strike* | missile attack* | missiles hit | rocket attack* | rocket fire | rockets fired |
@@ -60,7 +84,7 @@ const VOCABULARIO: Record<Categoria, RegExp> = {
      detencion* | arrest* | encarcel* | prision | redada* | represion | interpel* | garde a vue`,
   ),
   protesta: palabras(
-    `protest* | strike | strikes | striking | walkout* | rally | rallies | demonstrat* | marches | marched | marcher* | sit in | general strike | walkout | vigil* | protesta* | manifestacion* |
+    `protest* | strike | strikes | striking | walkout* | rally | rallies | demonstration* | demonstrator* | marched | marchers | sit in | general strike | walkout | vigil | vigils | protesta* | manifestacion* |
      manifestante* | concentracion* | marchas | marcharon | huelga* | cacerolada* | manifestation* | manifestant* | greve*`,
   ),
   diplomacia: palabras(
@@ -95,12 +119,46 @@ const DESCARTE = palabras(
    season | stock* | shares | cancer | illness | disease | combative | anniversary | joke* | wife | fighting for life | fights for life | earnings | dog | cat | zoo | wedding | incendio domestico | accidente de trafico | choque frontal`,
 );
 
-const GRAVEDAD: Categoria[] = ["masacre", "aereo", "explosion", "combate", "ataque", "disturbios", "detencion", "protesta", "diplomacia"];
+/** Categorías que puede confirmar un titular, de más a menos grave. «politica» solo se usa con las noticias de prensa. */
+const GRAVEDAD: Categoria[] = ["masacre", "aereo", "explosion", "combate", "ciberataque", "ataque", "disturbios", "detencion", "protesta", "diplomacia"];
 
 /** Categorías que confirma el titular, de más a menos grave. */
 export function categoriasDelTitular(titulo: string): Categoria[] {
   const t = normalizar(titulo);
+  // Un ciberataque no es un ataque armado («ataque informático», «hackers attack»).
+  if (VOCABULARIO.ciberataque.test(t)) return ["ciberataque"];
   return GRAVEDAD.filter((c) => VOCABULARIO[c].test(t));
+}
+
+const VIOLENCIA = new Set<Categoria>(["masacre", "aereo", "explosion", "combate", "ataque", "detencion"]);
+const HUELGA = / strikes? /g;
+/** «Strike» es huelga con vocabulario laboral; si no, un ataque (Russian strikes, drone strike). */
+const LABORAL = palabras(
+  `worker* | union* | staff | employee* | teacher* | nurse* | doctor* | driver* | pilot* | rail | train* | railway* | port | dock* | pay | wage* |
+   pension* | salary | salaries | general strike | hunger strike | kindergarten | student* | farmer* | miner* | postal | transport`,
+);
+
+/**
+ * Categoría de una noticia de prensa por su titular, o null si no es del radar.
+ * Además de las de los eventos, «politica» (gobiernos, elecciones, tribunales, corrupción). Un hecho violento fuera de una
+ * guerra necesita contexto político o armado, como los eventos. «Strike» sola es una huelga si el titular habla de protesta.
+ */
+export function categoriaDePrensa(titulo: string, enGuerra: boolean): Categoria | null {
+  const t = normalizar(titulo);
+  if (DESCARTE.test(t)) return null;
+  let cats = categoriasDelTitular(titulo);
+  if (cats.includes("aereo") && cats.includes("protesta") && !VOCABULARIO.aereo.test(t.replace(HUELGA, " "))) {
+    // Solo «strike(s)»: huelga o ataque según el resto del titular.
+    const huelga = LABORAL.test(t) || VOCABULARIO.protesta.test(t.replace(HUELGA, " "));
+    cats = cats.filter((c) => c !== (huelga ? "aereo" : "protesta"));
+  }
+  const [primera] = cats;
+  if (primera && VIOLENCIA.has(primera) && !enGuerra && !tieneContexto(titulo)) {
+    // Violencia sin contexto (un suceso local): solo vale si además es una protesta o unos disturbios.
+    return cats.find((c) => c === "protesta" || c === "disturbios") ?? null;
+  }
+  if (primera) return primera;
+  return VOCABULARIO.politica.test(t) ? "politica" : null;
 }
 
 export const tieneContexto = (titulo: string) => CONTEXTO.test(normalizar(titulo));

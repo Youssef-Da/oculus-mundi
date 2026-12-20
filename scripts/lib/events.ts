@@ -159,7 +159,10 @@ export function mergeWindow(prev: Evento[], next: Evento[], now: Date, hours = 7
     if (typeof e?.cat !== "string" || typeof e.n !== "number") continue;
     const g = porId.get(e.id);
     if (!g) porId.set(e.id, { ...e });
-    else {
+    else if (e.codigo === "prensa") {
+      // Una noticia de prensa es siempre un solo evento: vuelve a salir en cada lectura del canal.
+      if (e.fecha > g.fecha) Object.assign(g, e);
+    } else {
       const n = g.n + e.n;
       if (e.fecha > g.fecha) Object.assign(g, e);
       g.n = n;
@@ -179,6 +182,11 @@ export function depurar(evs: Evento[], conflicts: Conflicto[]): Evento[] {
   const out: Evento[] = [];
   for (const e of evs) {
     if (typeof e?.cat !== "string") continue;
+    // Las de prensa ya se clasificaron con su propio criterio al crearlas.
+    if (e.codigo === "prensa") {
+      out.push(e);
+      continue;
+    }
     const enUrl = e.url ? fechaEnUrl(e.url) : null;
     if (enUrl && Date.parse(e.fecha) - enUrl.getTime() > ANTIGUEDAD_MAX) continue;
     const cat = clasificar(e.cat, e.titulo);

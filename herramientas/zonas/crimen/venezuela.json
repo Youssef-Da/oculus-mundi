@@ -1,0 +1,204 @@
+{
+ "id": "venezuela",
+ "nombre": "Grupos armados y criminales de Venezuela",
+ "nuevo": true,
+ "paises": [
+  "Venezuela"
+ ],
+ "centro": [
+  -66.5,
+  6.8
+ ],
+ "encuadre": [
+  -73.5,
+  0.6,
+  -59.8,
+  12.3
+ ],
+ "region": "america",
+ "intensidad": "media",
+ "max_km2": 60000,
+ "terminos": "(ELN OR \"Frente 33\" OR \"Segunda Marquetalia\" OR \"Acacio Medina\" OR disidencias OR \"Tren de Aragua\" OR \"Niño Guerrero\" OR \"Las Claritas\" OR Petrica OR sindicato OR sindicatos OR \"Arco Minero\" OR Yapacana OR \"El Callao\" OR Tumeremo OR Apure OR Táchira OR Zulia OR Amazonas OR \"Tren del Llano\" OR megabanda OR megabandas OR colectivos) (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+ "resumen": "Tras la captura de Nicolás Maduro por EE. UU. el 3 de enero de 2026, el Gobierno interino de Delcy Rodríguez mantiene una relación ambigua con los grupos armados que operaban con la tolerancia del chavismo. El ELN, presente en 8 de los 24 estados y con su retaguardia en Zulia, Táchira, Apure y Amazonas, sufrió el 30 de octubre de 2026 el primer bombardeo venezolano en su contra, en Apure. Las disidencias de las FARC (Segunda Marquetalia, Frente Acacio Medina, Frente 33) están debilitadas y replegadas hacia la frontera. En el Arco Minero del Orinoco (Bolívar), sindicatos armados controlan las minas de oro; el de Las Claritas acoge a los restos del Tren de Aragua tras la intervención de Tocorón.",
+ "facciones": [
+  {
+   "id": "eln",
+   "nombre": "Ejército de Liberación Nacional (ELN)",
+   "color": "#e09f3e"
+  },
+  {
+   "id": "acacio",
+   "nombre": "Frente Acacio Medina y Segunda Marquetalia (disidencias de las FARC)",
+   "color": "#20bf6b"
+  },
+  {
+   "id": "claritas",
+   "nombre": "Sindicato de Las Claritas y restos del Tren de Aragua",
+   "color": "#d1495b"
+  },
+  {
+   "id": "sindicatos",
+   "nombre": "Sindicatos y «sistemas» mineros del Arco Minero",
+   "color": "#9b59b6"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "apure",
+   "nombre": "Apure fronterizo",
+   "faccion": "eln",
+   "estado": "control",
+   "geometria": "ADM2: VEN/Apure/Páez; ADM2: VEN/Apure/Rómulo Gallegos; ADM2: VEN/Apure/Pedro Camejo",
+   "cifra": "bombardeo con al menos 19-23 muertos en Buena Vista del Meta (30 oct 2026)",
+   "texto": "Retaguardia del Frente de Guerra Oriental del ELN, cuyo jefe, alias «Pablito», se presume en Apure según InSight Crime (julio de 2026). En 2022 el ELN, con la Fuerza Armada venezolana, expulsó del estado al Frente 10 de las disidencias; ejerce control social, resuelve disputas y cobra extorsiones a ganaderos. El 30 de octubre de 2026 un bombardeo venezolano, el primero contra el ELN según Fundaredes y con apoyo de inteligencia de EE. UU. según The New York Times, mató al menos a 19 personas en un campamento en Buena Vista del Meta (municipio Pedro Camejo); Fundaredes elevó la cifra a 23.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: ELN en Venezuela (perfil, act. 2 jul 2026)",
+     "url": "https://insightcrime.org/es/venezuela-organized-crime-news/eln-en-venezuela/"
+    },
+    {
+     "titulo": "El País (Cali): 23 cuerpos tras bombardeo al ELN en Venezuela; Fundaredes señala a EE. UU. (nov 2026)",
+     "url": "https://www.elpais.com.co/colombia/23-cuerpos-tras-bombardeo-al-eln-en-venezuela-ong-fundaredes-senala-a-estados-unidos-como-responsable-del-ataque-0539.html"
+    },
+    {
+     "titulo": "Cambio: Bombardeo en Apure contra el ELN en Venezuela (nov 2026)",
+     "url": "https://cambiocolombia.com/poder/articulo/2026/11/bombardeo-apure-eln-venezuela-refugio"
+    },
+    {
+     "titulo": "EUAA: Venezuela Country Focus, 2.1.4 ELN (jul 2026)",
+     "url": "https://www.euaa.europa.eu/venezuela-country-focus/214-eln"
+    }
+   ]
+  },
+  {
+   "id": "tachira",
+   "nombre": "Frontera de Táchira (San Antonio y Ureña)",
+   "faccion": "eln",
+   "estado": "control",
+   "geometria": "ADM2: VEN/Táchira/Bolívar; ADM2: VEN/Táchira/Pedro María Ureña",
+   "cifra": "alcabalas del ELN junto a fuerzas del Estado (Transparencia Venezuela)",
+   "texto": "El ELN expulsó a Los Rastrojos de la frontera tachirense entre 2019 y 2020 y desde entonces regula los pasos ilegales (trochas) hacia Cúcuta. InSight Crime describe emisoras clandestinas, control del reparto de las cajas CLAP y funciones de aduana informal; Transparencia Venezuela halló en 2024 a miembros del ELN en puestos de control informales, a menudo junto a fuerzas de seguridad. El Tren de Aragua le disputa algunos pasos fronterizos (EUAA, julio de 2026).",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: ELN en Venezuela (perfil, act. 2 jul 2026)",
+     "url": "https://insightcrime.org/es/venezuela-organized-crime-news/eln-en-venezuela/"
+    },
+    {
+     "titulo": "EUAA: Venezuela Country Focus, 2.1.4 ELN (jul 2026)",
+     "url": "https://www.euaa.europa.eu/venezuela-country-focus/214-eln"
+    },
+    {
+     "titulo": "EUAA: Venezuela Country Focus, 2.1.2 Megabandas (jul 2026)",
+     "url": "https://www.euaa.europa.eu/venezuela-country-focus/212-megabandas"
+    }
+   ]
+  },
+  {
+   "id": "zulia",
+   "nombre": "Zulia: Perijá y Catatumbo venezolano",
+   "faccion": "eln",
+   "estado": "disputada",
+   "geometria": "ADM2: VEN/Zulia/Jesús María Semprum; ADM2: VEN/Zulia/Catatumbo",
+   "cifra": "salida de cocaína; retaguardia de la guerra del Catatumbo",
+   "texto": "El Frente 33 de las disidencias (EMBF) se asentó de forma permanente en Zulia desde 2021, en la prolongación venezolana del Catatumbo, y choca allí con el ELN y con las fuerzas de seguridad, según InSight Crime (agosto de 2026). El ELN, cuyo bastión es también Zulia, usa la zona como retaguardia logística de su ofensiva contra el Frente 33 en Colombia. La EUAA recoge que ambos grupos controlan escuelas locales.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: FARC en Venezuela (disidencias; ene 2026, act. 14 ago 2026)",
+     "url": "https://insightcrime.org/es/venezuela-organized-crime-news/farc-en-venezuela/"
+    },
+    {
+     "titulo": "InSight Crime: ELN en Venezuela (perfil, act. 2 jul 2026)",
+     "url": "https://insightcrime.org/es/venezuela-organized-crime-news/eln-en-venezuela/"
+    },
+    {
+     "titulo": "EUAA: Venezuela Country Focus, 2.1.4 ELN (jul 2026)",
+     "url": "https://www.euaa.europa.eu/venezuela-country-focus/214-eln"
+    }
+   ]
+  },
+  {
+   "id": "yapacana",
+   "nombre": "Amazonas: cerro Yapacana (Atabapo)",
+   "faccion": "acacio",
+   "estado": "control",
+   "geometria": "osm: Parque Nacional Yapacana",
+   "cifra": "minas repartidas con el ELN por pactos de no agresión",
+   "texto": "El Frente Acacio Medina, aliado de la Segunda Marquetalia, controla los corredores fronterizos y la zona minera del Parque Nacional Cerro Yapacana, en el municipio Atabapo, según InSight Crime (agosto de 2026); también la reparte con el ELN en virtud de pactos de no agresión (Crisis Group, julio de 2025). Su permanencia está en entredicho por las operaciones militares en Amazonas y las tensiones con el ELN tras la muerte de «Zarco Aldinever» en agosto de 2025.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: FARC en Venezuela (disidencias; ene 2026, act. 14 ago 2026)",
+     "url": "https://insightcrime.org/es/venezuela-organized-crime-news/farc-en-venezuela/"
+    },
+    {
+     "titulo": "EUAA: Venezuela Country Focus, 2.1.5 Disidencias de las FARC (jul 2026)",
+     "url": "https://www.euaa.europa.eu/venezuela-country-focus/215-farc-dissidents"
+    },
+    {
+     "titulo": "EUAA: Venezuela Country Focus, 2.1.4 ELN (jul 2026)",
+     "url": "https://www.euaa.europa.eu/venezuela-country-focus/214-eln"
+    }
+   ]
+  },
+  {
+   "id": "las-claritas",
+   "nombre": "Las Claritas, kilómetro 88 (Sifontes, Bolívar)",
+   "faccion": "claritas",
+   "estado": "control",
+   "geometria": "osm: Las Claritas, Bolívar, Venezuela",
+   "cifra": "refugio de los restos del Tren de Aragua tras Tocorón (2023)",
+   "texto": "El sindicato de Las Claritas, uno de los más poderosos del Arco Minero del Orinoco, controla las minas, organiza la extracción y extorsiona a mineros y comerciantes. Según InSight Crime (actualizado en enero de 2026), lo dirige Yohan José Romero, «Johan Petrica», fundador del Tren de Aragua, y allí se refugiaron los restos de la banda tras la intervención de la cárcel de Tocorón. En junio de 2026 SOS Orinoco denunció una operación de la Fuerza Armada con helicópteros entre los kilómetros 33 y 88.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Bolívar, nuevo santuario para el Tren de Aragua (ago 2025, act. 14 ene 2026)",
+     "url": "https://insightcrime.org/es/investigaciones/bolivar-nuevo-santuario-para-tren-de-aragua/"
+    },
+    {
+     "titulo": "InSight Crime: Sindicato de Las Claritas (perfil)",
+     "url": "https://insightcrime.org/es/venezuela-organized-crime-news/sindicato-de-las-claritas/"
+    },
+    {
+     "titulo": "La Patilla: El conflicto minero en Bolívar volvió a escalar tras despliegue militar (9 jun 2026)",
+     "url": "https://lapatilla.com/2026/06/09/el-conflicto-minero-bolivar-volvio-a-escalar-tras-despliegue-militar/"
+    }
+   ]
+  },
+  {
+   "id": "el-callao",
+   "nombre": "El Callao (Bolívar)",
+   "faccion": "sindicatos",
+   "estado": "control",
+   "geometria": "ADM2: VEN/Bolívar/El Callao",
+   "cifra": "los molinos entregan un 20 % del oro; 100 USD al mes por comercio",
+   "texto": "Centro aurífero del Arco Minero del Orinoco, repartido entre «sistemas» y sindicatos armados que cobran a los mineros y comercios. Según Crisis Group (julio de 2025), citado por la EUAA, los comerciantes pagan unos 100 dólares al mes y los molinos de procesamiento entregan el 20 % del oro; los grupos mantienen el control con ejecuciones y obras sociales selectivas. No se ha podido verificar qué banda concreta domina cada mina en 2026.",
+   "fuentes": [
+    {
+     "titulo": "EUAA: Venezuela Country Focus, 2.1.3 Pranes, sindicatos y sistemas (jul 2026)",
+     "url": "https://www.euaa.europa.eu/venezuela-country-focus/213-pranes-sindicatos-and-sistemas"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Reparto aproximado a partir de los perfiles de InSight Crime (actualizados en 2026), el Venezuela Country Focus de la Agencia de Asilo de la UE (EUAA, julio de 2026, que recoge a Crisis Group y Transparencia Venezuela) y prensa de 2026. Las fuentes nombran estados más que municipios: en Apure, Táchira y Zulia se pintan los municipios fronterizos donde se sitúan los hechos citados, y el control se ejerce sobre todo en zonas rurales y pasos de frontera. Se omiten por falta de datos verificados en 2026: la presencia del ELN en Bolívar, Barinas, Anzoátegui y Guárico; el Tren del Llano (entre Guárico y Miranda); las bandas de Caracas (Cota 905, Petare), desarticuladas o sin control territorial documentado tras las operaciones de 2021-2023; el Tren de Aragua fuera de Las Claritas; los colectivos, y otros sindicatos mineros (Tumeremo, El Dorado, Guasipati) cuyo reparto actual no consta.",
+ "fuentes_zonas": [
+  {
+   "titulo": "InSight Crime: ELN en Venezuela (perfil, act. 2 jul 2026)",
+   "url": "https://insightcrime.org/es/venezuela-organized-crime-news/eln-en-venezuela/"
+  },
+  {
+   "titulo": "InSight Crime: FARC en Venezuela (disidencias; ene 2026, act. 14 ago 2026)",
+   "url": "https://insightcrime.org/es/venezuela-organized-crime-news/farc-en-venezuela/"
+  },
+  {
+   "titulo": "EUAA: Venezuela Country Focus, 2.1.4 ELN (jul 2026)",
+   "url": "https://www.euaa.europa.eu/venezuela-country-focus/214-eln"
+  },
+  {
+   "titulo": "EUAA: Venezuela Country Focus, 2.1.3 Pranes, sindicatos y sistemas (jul 2026)",
+   "url": "https://www.euaa.europa.eu/venezuela-country-focus/213-pranes-sindicatos-and-sistemas"
+  },
+  {
+   "titulo": "InSight Crime: Bolívar, nuevo santuario para el Tren de Aragua (ago 2025, act. 14 ene 2026)",
+   "url": "https://insightcrime.org/es/investigaciones/bolivar-nuevo-santuario-para-tren-de-aragua/"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+[
+ {
+  "id": "vizcatan",
+  "nombre": "Vizcatán del Ene (VRAEM)",
+  "cifra": "principal bastión del MPCP; «Camarada Chapo», condenado a perpetua (may 2026)",
+  "encuadre": [
+   -74.37,
+   -12.338,
+   -73.976,
+   -12.059
+  ],
+  "texto": "Según InSight Crime (septiembre de 2026), los restos de Sendero Luminoso están confinados a un corredor del VRAEM entre Junín, Ayacucho y Huancavelica, con su bastión en Vizcatán, bajo la familia Quispe Palomino («Camarada José»). Su principal ingreso es proteger cultivos de coca y escoltar cargamentos de cocaína hacia Brasil y Bolivia; en septiembre de 2026 la operación Pakari detuvo a tres presuntos integrantes.",
+  "fuentes": [
+   {
+    "titulo": "InSight Crime: Sendero Luminoso (perfil, act. 28 sep 2026)",
+    "url": "https://insightcrime.org/es/noticias-crimen-organizado-peru/sendero-luminoso-perfil/"
+   },
+   {
+    "titulo": "InSight Crime: Operativos contra la delincuencia en Perú revelan la resiliencia del negocio de la droga en el VRAEM",
+    "url": "https://insightcrime.org/es/noticias/noticias-del-dia/operativos-contra-delincuencia-peru-revelan-resiliencia-negocio-droga-vraem/"
+   }
+  ]
+ },
+ {
+  "id": "pataz",
+  "nombre": "Provincia de Pataz (La Libertad)",
+  "cifra": "S/ 249 millones de pérdidas a la minería ilegal en un año de comando unificado (may 2026)",
+  "encuadre": [
+   -77.705,
+   -8.537,
+   -76.897,
+   -7.59
+  ],
+  "texto": "La minería ilegal de oro ha llevado a Pataz bandas de Trujillo y extranjeras que se disputan las bocaminas, la extorsión y el sicariato; en 2023 la Policía identificaba siete (La Jauría, Los Pulpos, Tren de Aragua y otras). Desde mayo de 2025 el Comando Unificado Pataz (Fuerzas Armadas y Policía) ha detenido a miembros de La Gran Alianza, Los Parqueros de Pataz, Los Hijos de Celideth y Nueva Generación, y desmontó una mafia que tenía sometida la localidad de Vijus.",
+  "fuentes": [
+   {
+    "titulo": "El Peruano: Pataz: operaciones de las Fuerzas Armadas golpean economías criminales por cerca de S/ 900 mil (2026)",
+    "url": "https://elperuano.pe/noticia/298340-pataz-operaciones-de-las-fuerzas-armadas-golpean-economias-criminales-por-cerca-de-s-900-mil"
+   },
+   {
+    "titulo": "El Peruano: Pataz: en un año el CUPAZ ha generado pérdidas por S/ 249 millones a la minería ilegal (21 may 2026)",
+    "url": "https://elperuano.pe/noticia/296236-pataz-en-un-ano-el-cupaz-ha-generado-perdidas-por-s-249-millones-a-la-mineria-ilegal"
+   },
+   {
+    "titulo": "El Peruano: Comando unificado desarticula mafia criminal vinculada a la minería ilegal en Pataz",
+    "url": "https://elperuano.pe/noticia/280955-comando-unificado-desarticula-mafia-criminal-vinculada-a-la-mineria-ilegal-en-pataz"
+   },
+   {
+    "titulo": "ProActivo / La República: Siete bandas se disputan el control de las minas de oro en Pataz (dic 2023)",
+    "url": "https://proactivo.com.pe/siete-bandas-se-disputan-el-control-de-las-minas-de-oro-en-pataz/"
+   }
+  ]
+ },
+ {
+  "id": "trujillo",
+  "nombre": "Trujillo: La Esperanza y El Milagro (Huanchaco)",
+  "cifra": "atentados con dinamita contra discotecas y autobuses (2026)",
+  "encuadre": [
+   -79.094,
+   -8.092,
+   -79.026,
+   -8.016
+  ],
+  "texto": "Trujillo es la cuna de la extorsión en Perú. En febrero de 2026 la Policía detuvo a cuatro miembros de Los Pulpos que preparaban un atentado con explosivos contra una discoteca y a los que atribuye otros contra negocios y autobuses. En octubre de 2026 detuvo a un presunto miembro de Los Pulpos en Nuevo Jerusalén (La Esperanza) y desmontó una facción de La Jauría en El Milagro (Huanchaco), su principal rival.",
+  "fuentes": [
+   {
+    "titulo": "El Peruano: Comando unificado PNP asesta nuevo golpe a La Jauría y Los Pulpos en La Libertad (20 oct 2026)",
+    "url": "https://elperuano.pe/noticia/307256-comando-unificado-pnp-asesta-nuevo-golpe-a-la-jauria-y-los-pulpos-en-la-libertad"
+   },
+   {
+    "titulo": "El Peruano: Policía Nacional captura a cuatro integrantes de la organización criminal Los Pulpos (10 feb 2026)",
+    "url": "https://elperuano.pe/noticia/288939-policia-nacional-captura-a-cuatro-inntegrantes-de-la-organizacion-criminal-los-pulpos"
+   }
+  ]
+ },
+ {
+  "id": "limasureste",
+  "nombre": "Lima: Ate, Chorrillos y Villa El Salvador",
+  "cifra": "Lima concentra la mayoría de las denuncias por extorsión del país (PNUD, 2026)",
+  "encuadre": [
+   -77.044,
+   -12.257,
+   -76.779,
+   -11.989
+  ],
+  "texto": "En diciembre de 2025 la Policía desarticuló «Los Sanguinarios del Tren», facción del Tren de Aragua en Lima Sur, con intervenciones en Ate, Chorrillos y Villa El Salvador por extorsión y homicidio; en 2026 desmontó otra facción que extorsionaba a transportistas en Lima Este. El Tren de Aragua compite con decenas de bandas locales de extorsión, y no controla estos distritos.",
+  "fuentes": [
+   {
+    "titulo": "El Peruano: Golpe a la extorsión: Policía desarticula en Lima Sur banda vinculada al Tren de Aragua (28 dic 2025)",
+    "url": "https://elperuano.pe/noticia/285995-golpe-a-la-extorsion-policia-desarticula-en-lima-sur-banda-vinculada-al-tren-de-aragua"
+   },
+   {
+    "titulo": "El Peruano: PNP desarticula facción criminal del Tren de Aragua que extorsionaba a transportistas en Lima Este",
+    "url": "https://www.elperuano.pe/noticia/291149-pnp-desarticula-faccion-criminal-del-tren-de-aragua-que-extorsionaba-a-transportistas-en-lima-este"
+   },
+   {
+    "titulo": "PNUD Perú: Propuestas para enfrentar la extorsión (oct 2026, PDF)",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-10/undp-pe-prop-enfrentar_la_extorsion.pdf"
+   }
+  ]
+ },
+ {
+  "id": "puentepiedra",
+  "nombre": "Lima: Puente Piedra",
+  "cifra": "S/ 80 semanales por vehículo de transporte público",
+  "encuadre": [
+   -77.13,
+   -11.954,
+   -77.05,
+   -11.8
+  ],
+  "texto": "En octubre de 2026 la Policía detuvo en Villa Los Olivos (Puente Piedra) a seis venezolanos de «Los Remanentes del Tren de Aragua», acusados de cobrar cupos de 80 soles semanales por vehículo a cuatro empresas de transporte de la ruta de Puente Piedra; les incautó un fusil, una mini Uzi y una granada.",
+  "fuentes": [
+   {
+    "titulo": "El Peruano: Comando unificado PNP desarticula en Puente Piedra a los remanentes del Tren de Aragua (13 oct 2026)",
+    "url": "https://elperuano.pe/noticia/306739-comando-unificado-pnp-desarticula-en-puente-piedra-a-los-remanentes-del-tren-de-aragua"
+   }
+  ]
+ },
+ {
+  "id": "putumayo",
+  "nombre": "Río Putumayo: San Belín de Yaricaya (Teniente Manuel Clavero)",
+  "cifra": "enfrentamiento con militares y policías peruanos (sep 2026)",
+  "encuadre": [
+   -74.56,
+   -0.929,
+   -74.193,
+   -0.562
+  ],
+  "texto": "En septiembre de 2026 militares y policías peruanos se enfrentaron cerca de San Belín de Yaricaya con los Comandos de la Frontera, disidencia de las FARC ligada al narcotráfico y la minería ilegal a ambos lados del río Putumayo. El ministro de Defensa también ha citado la presencia de Los Choneros ecuatorianos en el río.",
+  "fuentes": [
+   {
+    "titulo": "El Peruano: Fuerzas combinadas hacen retroceder a grupo criminal transnacional en la frontera con Colombia (27 sep 2026)",
+    "url": "https://elperuano.pe/noticia/305593-fuerzas-combinadas-hacen-retroceder-a-grupo-criminal-transnacional-en-la-frontera-con-colombia"
+   },
+   {
+    "titulo": "El Mercurio: Militares y policías de Perú se enfrentan con disidentes de las FARC en frontera con Colombia (29 sep 2026)",
+    "url": "https://elmercurio.com.ec/mundo-noticias/2026/09/29/militares-y-policias-de-peru-se-enfrentan-con-disidentes-de-las-farc-en-frontera-con-colombia/"
+   }
+  ]
+ },
+ {
+  "id": "lapampa",
+  "nombre": "La Pampa (Madre de Dios)",
+  "cifra": "1.000 soles semanales de cupo por balsa minera",
+  "encuadre": [
+   -70.116,
+   -13.073,
+   -69.887,
+   -12.85
+  ],
+  "texto": "Mongabay (febrero de 2026) describe La Pampa, junto a la carretera Interoceánica y la Reserva Nacional Tambopata, como uno de los territorios más violentos de la minería de oro ilegal, con cupos, asesinatos y desapariciones. Señala a Los Guardianes de la Pampa, de alias «Chili», y a los Guardianes de la Trocha; en julio de 2026 la Policía detuvo a 21 miembros de Los Guardianes de la Pampa con armas de guerra.",
+  "fuentes": [
+   {
+    "titulo": "Mongabay: Perú: extorsiones y asesinatos en La Pampa, que devasta los bosques (feb 2026)",
+    "url": "https://es.mongabay.com/2026/02/peru-extorsiones-asesinatos-devasta-bosques-la-pampa/"
+   },
+   {
+    "titulo": "El Peruano: Madre de Dios: PNP asesta nuevo golpe a la minería ilegal con 21 detenidos y arsenal de guerra incautado (2026)",
+    "url": "https://elperuano.pe/noticia/299697-madre-de-dios-pnp-asesta-nuevo-golpe-a-la-mineria-ilegal-con-21-detenidos-y-arsenal-de-guerra-incautado"
+   },
+   {
+    "titulo": "RPP: Madre de Dios: detienen a presuntos miembros de 'Los Guardianes de la Pampa'",
+    "url": "https://rpp.pe/peru/actualidad/madre-de-dios-detienen-a-presuntos-miembros-de-los-guardianes-de-la-pampa-en-operativo-contra-la-mineria-ilegal-noticia-1697086"
+   }
+  ]
+ }
+]

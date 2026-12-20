@@ -1,0 +1,204 @@
+{
+ "id": "argentina",
+ "nombre": "Bandas narco de Rosario (Argentina)",
+ "nuevo": true,
+ "paises": [
+  "Argentina"
+ ],
+ "centro": [
+  -60.68,
+  -32.94
+ ],
+ "encuadre": [
+  -60.8,
+  -33.02,
+  -60.6,
+  -32.86
+ ],
+ "region": "america",
+ "intensidad": "baja",
+ "max_km2": 20,
+ "terminos": "(Rosario OR \"Los Monos\" OR \"Los Menores\" OR \"Clan Alvarado\" OR Cantero OR \"Empalme Graneros\" OR Ludueña OR \"Las Flores\" OR \"Triángulo Moderno\" OR \"Villa Gobernador Gálvez\") (cartel OR cártel OR narco OR narcotráfico OR sicario OR sicarios OR balacera OR enfrentamiento OR homicidio OR homicidios OR asesinato OR asesinados OR ejecutados OR \"crimen organizado\" OR desaparecidos OR \"fosa clandestina\" OR extorsión OR detenidos OR fentanilo OR metanfetamina OR \"drug cartel\" OR \"organized crime\" OR gunmen OR killings OR narcotrafic OR narcotrafiquant OR narcotrafiquants OR narchomicide OR \"point de deal\" OR \"points de deal\" OR fusillade OR fusillades OR \"règlement de comptes\" OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR stupéfiants OR cocaïne OR trafiquants OR dealer OR dealers OR kalachnikov OR \"crime organisé\" OR \"criminalité organisée\" OR gang OR gangs OR mafia OR mafieux OR clan OR clans OR explosif OR grenade OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR drugs OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+ "resumen": "Rosario, el principal puerto agroexportador de Argentina, fue durante una década la ciudad más violenta del país por la guerra del narcomenudeo entre Los Monos, el clan de Esteban Alvarado y decenas de bandas barriales. Desde 2024 el plan provincial y federal de saturación policial y control de cárceles ha hundido los homicidios: 66 en el departamento Rosario entre enero y septiembre de 2026, la cifra más baja desde 2014 según el Observatorio de Seguridad Pública. Las bandas siguen activas pero fragmentadas: Los Menores, escisión enfrentada a Los Monos, se han consolidado en el noroeste de la ciudad, y Los Monos conservan puntos de venta en el sur y el oeste.",
+ "facciones": [
+  {
+   "id": "monos",
+   "nombre": "Los Monos (clan Cantero) y células aliadas",
+   "color": "#d1495b"
+  },
+  {
+   "id": "menores",
+   "nombre": "Los Menores",
+   "color": "#3867d6"
+  }
+ ],
+ "zonas": [
+  {
+   "id": "las-flores",
+   "nombre": "Las Flores",
+   "faccion": "monos",
+   "estado": "disputada",
+   "geometria": "osm: Las Flores, Rosario",
+   "cifra": "29 allanamientos y 11 detenidos (ene 2026)",
+   "texto": "En enero de 2026 la Policía Federal hizo 29 allanamientos contra puntos de venta vinculados a Los Monos en el barrio Las Flores, en el sur de la ciudad, con once detenidos y droga valorada en más de 65 millones de pesos. La investigación arrancó por un triple homicidio del 23 de diciembre de 2025 ligado a la disputa territorial por la venta de droga. El informe de la Fundación Finint (2024) situaba también aquí a Los Picudos.",
+   "fuentes": [
+    {
+     "titulo": "La Capital: Amplio operativo contra Los Monos: 29 allanamientos con 11 detenidos en Las Flores (16 ene 2026)",
+     "url": "https://www.lacapital.com.ar/policiales/amplio-operativo-contra-los-monos-29-allanamientos-11-detenidos-las-flores-n10240276.html"
+    },
+    {
+     "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+     "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+    }
+   ]
+  },
+  {
+   "id": "triangulo",
+   "nombre": "Triángulo Moderno",
+   "faccion": "monos",
+   "estado": "disputada",
+   "geometria": "osm: Triángulo, Rosario",
+   "cifra": "territorio de Los Monos disputado con Alvarado (informe Finint, 2024)",
+   "texto": "El relevamiento de la Fundación Finint publicado por La Capital en marzo de 2024 situaba a Los Monos en Triángulo Moderno y Godoy, en disputa con el clan de Esteban Alvarado. Es el dato por barrio más reciente disponible; desde entonces la violencia ha bajado mucho y el reparto puede haber cambiado.",
+   "fuentes": [
+    {
+     "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+     "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+    }
+   ]
+  },
+  {
+   "id": "empalme-ludueña",
+   "nombre": "Empalme Graneros y Ludueña",
+   "faccion": "monos",
+   "estado": "disputada",
+   "geometria": "osm: Empalme Graneros, Rosario; osm: Ludueña, Rosario",
+   "cifra": "más de 60 homicidios entre 2022 y marzo de 2023",
+   "texto": "Según el informe de la Fundación Finint (2024), Los Monos tenían presencia en Empalme Graneros y Ludueña, donde también vendía droga la red de «el Peruano» Rodríguez Granthon; fueron los barrios con más homicidios de la ciudad, con más de 60 entre 2022 y el primer trimestre de 2023. Linda con la zona noroeste donde se han consolidado Los Menores.",
+   "fuentes": [
+    {
+     "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+     "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+    }
+   ]
+  },
+  {
+   "id": "7-septiembre",
+   "nombre": "7 de Septiembre",
+   "faccion": "menores",
+   "estado": "control",
+   "geometria": "osm: 7 de Septiembre, Rosario",
+   "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+   "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+     "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+    },
+    {
+     "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+     "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+    }
+   ]
+  },
+  {
+   "id": "hostal-del-sol",
+   "nombre": "Hostal del Sol",
+   "faccion": "menores",
+   "estado": "control",
+   "geometria": "osm: Hostal del Sol, Rosario",
+   "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+   "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+     "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+    },
+    {
+     "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+     "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+    }
+   ]
+  },
+  {
+   "id": "stella-maris",
+   "nombre": "Stella Maris",
+   "faccion": "menores",
+   "estado": "control",
+   "geometria": "osm: Stella Maris, Rosario",
+   "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+   "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+     "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+    },
+    {
+     "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+     "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+    }
+   ]
+  },
+  {
+   "id": "emaus",
+   "nombre": "Emaús",
+   "faccion": "menores",
+   "estado": "control",
+   "geometria": "punto: -32.9169,-60.7329,0.4",
+   "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+   "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+     "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+    },
+    {
+     "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+     "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+    }
+   ]
+  },
+  {
+   "id": "bombacha",
+   "nombre": "Villa La Bombacha",
+   "faccion": "menores",
+   "estado": "control",
+   "geometria": "punto: -32.9152,-60.7497,0.4",
+   "cifra": "bastión de Los Menores (InSight Crime, 2026)",
+   "texto": "Según InSight Crime (perfil actualizado en septiembre de 2026), Los Menores operan sobre todo en el noroeste de Rosario y tienen sus bastiones en barrios como 7 de Septiembre, Villa La Bombacha, Emaús, Stella Maris y Hostal del Sol. Su principal rival en esa zona son Los Monos. Los allanamientos federales de marzo de 2026 dejaron seis detenidos pero no tocaron el núcleo del grupo; su presunto líder, Matías Gazzani, sigue prófugo.",
+   "fuentes": [
+    {
+     "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+     "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+    },
+    {
+     "titulo": "InSight Crime: Los Menores mantienen su poder en Rosario pese a los operativos (2026)",
+     "url": "https://insightcrime.org/es/noticias/los-menores-mantienen-poder-rosario-pese-operativos-en-contra/"
+    }
+   ]
+  }
+ ],
+ "nota_zonas": "Cada zona es un barrio de Rosario donde la prensa o InSight Crime sitúan a una banda concreta. El reparto barrio por barrio más completo es el de la Fundación Finint (marzo de 2024), que contaba 15 jefes o agrupaciones y ningún dueño absoluto de un territorio; se usa solo para Los Monos y se señala su fecha. Se omiten por falta de datos recientes el clan Alvarado (sin barrios asignados en las fuentes), «Tata» Medina, Los Picudos, Los Romero y las bandas menores, así como el narco en el conurbano bonaerense, Villa Gobernador Gálvez y la frontera norte (Salta), donde las fuentes consultadas describen rutas de tráfico, no control territorial. Los homicidios en Rosario han caído a mínimos desde 2014; la mayoría de los vecinos de estos barrios no tiene relación con las bandas.",
+ "fuentes_zonas": [
+  {
+   "titulo": "InSight Crime: Los Menores (perfil, actualizado el 16 sep 2026)",
+   "url": "https://insightcrime.org/es/sin-categorizar/los-menores/"
+  },
+  {
+   "titulo": "La Capital: Amplio operativo contra Los Monos: 29 allanamientos con 11 detenidos en Las Flores (16 ene 2026)",
+   "url": "https://www.lacapital.com.ar/policiales/amplio-operativo-contra-los-monos-29-allanamientos-11-detenidos-las-flores-n10240276.html"
+  },
+  {
+   "titulo": "La Capital: Cuáles son las bandas narco que operan en los barrios de Rosario (informe Finint, 15 mar 2024)",
+   "url": "https://www.lacapital.com.ar/policiales/cuales-son-las-bandas-narco-que-operan-los-barrios-rosario-n10123577.html"
+  },
+  {
+   "titulo": "Observatorio de Seguridad Pública de Santa Fe: informe de homicidios enero-septiembre 2026",
+   "url": "https://www.santafe.gob.ar/ms/wp-content/uploads/sites/46/2026/10/26.9-Informe-HOMICIDIOS-Enero-Septiembre-2026-1.pdf"
+  },
+  {
+   "titulo": "Límites: OpenStreetMap",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ]
+}

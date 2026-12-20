@@ -1,0 +1,54 @@
+[
+ {
+  "id": "pjc",
+  "nombre": "Pedro Juan Caballero",
+  "cifra": "sede del PCC en la frontera desde la muerte de Rafaat (2016)",
+  "encuadre": [
+   -56.318,
+   -23.351,
+   -55.652,
+   -22.266
+  ],
+  "texto": "El PCC se impuso en Pedro Juan Caballero al matar en 2016 al narcotraficante Jorge Rafaat y desde entonces ha ido sustituyendo a sus jefes en la frontera para conservar el control del tráfico de drogas y armas, según La Política Online. El CV también opera en la ciudad: en octubre de 2026 la policía atribuyó a sicarios del CV llegados de Río de Janeiro un doble asesinato y extendió los allanamientos a Zanja Pytá (ABC Color). Amambay es, con Canindeyú y Alto Paraná, uno de los departamentos militarizados tras la declaración de ambas facciones como terroristas.",
+  "fuentes": [
+   {
+    "titulo": "La Política Online: Cae en Pedro Juan Caballero peligroso jefe del PCC instalado para recuperar el control en la frontera (sep 2024)",
+    "url": "https://www.lapoliticaonline.com/paraguay/seguridad-py/cae-en-pedro-juan-caballero-peligroso-jefe-de-pcc-instalado-para-recuperar-el-control-en-la-frontera/"
+   },
+   {
+    "titulo": "ABC Color: Doble crimen en PJC: Policía descarta al PCC y señala al Comando Vermelho tras allanamientos (21 oct 2026)",
+    "url": "https://www.abc.com.py/policiales/2026/10/21/doble-crimen-en-pjc-policia-descarta-al-pcc-y-senala-al-comando-vermelho-tras-allanamientos/"
+   },
+   {
+    "titulo": "Infobae: El gobierno de Paraguay declaró al Comando Vermelho y al PCC como organizaciones terroristas (30 oct 2025)",
+    "url": "https://www.infobae.com/america/america-latina/2025/10/30/el-gobierno-de-paraguay-declaro-al-comando-vermelho-y-al-pcc-como-organizaciones-terroristas/"
+   },
+   {
+    "titulo": "Correio do Estado: Dominada pelo tráfico, fronteira concentra 21% dos assassinatos (21 oct 2025)",
+    "url": "https://correiodoestado.com.br/noticia/detalhe/dominada-pelo-trafico-fronteira-concentra-21-dos-assassinatos/456238/"
+   }
+  ]
+ },
+ {
+  "id": "ybyrarobana",
+  "nombre": "Ybyrarobaná (Canindeyú)",
+  "cifra": "ataque a un puesto policial en Naranjito: 3 muertos (21 jul 2026)",
+  "encuadre": [
+   -55.377,
+   -24.555,
+   -54.918,
+   -24.108
+  ],
+  "texto": "El Gobierno atribuyó al EPP, junto con otro grupo criminal, el ataque del 21 de julio de 2026 al puesto policial de la colonia Naranjito (distrito de Ybyrarobaná), en el que murieron dos suboficiales y un civil; la balística lo vinculó con un ataque de 2025 en el mismo distrito. Los militares del CODI dudan de la autoría y apuntan al narcotráfico local, por lo que la zona se marca como disputada.",
+  "fuentes": [
+   {
+    "titulo": "Última Hora: Gobierno confirma autoría del EPP en brutal ejecución de suboficiales en Canindeyú (23 jul 2026)",
+    "url": "https://www.ultimahora.com/gobierno-confirma-autoria-del-epp-en-brutal-ejecucion-de-suboficiales-en-canindeyu"
+   },
+   {
+    "titulo": "Hoy: Ataque en Naranjito: militares no creen que sea el EPP y apuntan al crimen organizado (23 jul 2026)",
+    "url": "https://www.hoy.com.py/nacionales/2026/07/23/ataque-en-naranjito-militares-no-creen-que-sea-el-epp-y-apuntan-al-crimen-organizado"
+   }
+  ]
+ }
+]

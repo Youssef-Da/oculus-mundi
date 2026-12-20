@@ -37,6 +37,16 @@ export const ICONOS: Record<Categoria, Parte[]> = {
   ],
   // Edificio con columnas: una embajada.
   diplomacia: [{ d: "M12 2 L22 7 V9 H2 V7 Z M4 10 H7 V18 H4 Z M10.5 10 H13.5 V18 H10.5 Z M17 10 H20 V18 H17 Z M2 19 H22 V22 H2 Z", modo: "relleno" }],
+  // Rayo dentro de una pantalla: un ataque informático.
+  ciberataque: [
+    { d: "M2 4 H22 V17 H2 Z M9 21 H15 M12 17 V21", modo: "linea" },
+    { d: "M13.5 6 L8.5 11.5 H11.5 L10 15.5 L15.5 9.5 H12.5 Z", modo: "relleno" },
+  ],
+  // Balanza: la política y los tribunales.
+  politica: [
+    { d: "M12 3 V20 M7 21 H17 M4 6 H20", modo: "linea" },
+    { d: "M4 7 L1.5 13 A2.7 2.7 0 0 0 6.5 13 Z M20 7 L17.5 13 A2.7 2.7 0 0 0 22.5 13 Z", modo: "relleno" },
+  ],
   disturbios: [
     { d: "M12.5 1.5 C14 6 19 8.5 19 14.5 A7 7 0 0 1 5 14.5 C5 11 7 9.5 7.5 7 C9.3 8.4 10 10.2 10 11.8 C11.8 9.6 12.8 6 12.5 1.5 Z", modo: "relleno" },
   ],

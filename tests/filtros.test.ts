@@ -126,6 +126,14 @@ describe("agruparPorPunto", () => {
     expect(gaza.fecha).toBe("2026-12-16T12:00:00.000Z");
     expect(r.find((p) => p.lat === 15.5)!.ids).toEqual(["d"]);
   });
+  it("une las noticias de prensa a un marcador de GDELT cercano", () => {
+    const r = agruparPorPunto([
+      ev({ id: "g", lat: 48.8667, lon: 2.3333, cat: "detencion" }),
+      ev({ id: "p", lat: 48.853, lon: 2.349, cat: "protesta", codigo: "prensa" }),
+      ev({ id: "q", lat: 43.3, lon: 5.37, cat: "protesta", codigo: "prensa" }),
+    ]);
+    expect(r.map((p) => p.ids)).toEqual([["g", "p"], ["q"]]);
+  });
 });
 
 describe("lugarDe", () => {
