@@ -82,5 +82,67 @@
     "url": "https://www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.1648032.php"
    }
   ]
+ },
+ {
+  "id": "kottbusser-tor",
+  "nombre": "Kreuzberg: Kottbusser Tor",
+  "cifra": "cámaras con IA en prueba (ago. 2026)",
+  "encuadre": [
+   13.41,
+   52.492,
+   13.426,
+   52.506
+  ],
+  "texto": "Uno de los puntos de venta y consumo de droga al aire libre más conocidos de Berlín y «lugar especialmente cargado de criminalidad», donde la policía puede identificar a cualquiera sin sospecha concreta. Es zona de prohibición de armas desde febrero de 2025, como el Görlitzer Park y la Leopoldplatz. En agosto de 2026 la consejera de Interior lo describió como el sitio con, en proporción a su tamaño, «con diferencia más casos» de la ciudad, y la policía empezó a probar allí cámaras con inteligencia artificial.",
+  "fuentes": [
+   {
+    "titulo": "Volksstimme (dpa): Cámaras con IA en el Kottbusser Tor para detectar peligros (24 ago 2026)",
+    "url": "https://www.volksstimme.de/panorama/senatorin-ki-kameras-am-kottbusser-tor-erkennen-gefahren-4306803"
+   },
+   {
+    "titulo": "netzpolitik.org: Criminalidad en Berlín, un saber de dominio reservado (24 ago 2026)",
+    "url": "https://netzpolitik.org/2026/kriminalitaetsbelastung-in-berlin-problematisches-herrschaftswissen/"
+   }
+  ]
+ },
+ {
+  "id": "leopoldplatz",
+  "nombre": "Wedding: Leopoldplatz",
+  "cifra": "1.248 delitos en el 1.er semestre de 2026",
+  "encuadre": [
+   13.351,
+   52.54,
+   13.368,
+   52.553
+  ],
+  "texto": "Plaza de Wedding con una escena abierta de consumo y venta de droga. No figura en la lista oficial de lugares especialmente cargados de criminalidad, pero sumó 1.248 delitos en el primer semestre de 2026, más que el Kottbusser Tor, según los datos policiales publicados por netzpolitik.org. Es zona de prohibición de armas desde febrero de 2025.",
+  "fuentes": [
+   {
+    "titulo": "netzpolitik.org: Criminalidad en Berlín, un saber de dominio reservado (24 ago 2026)",
+    "url": "https://netzpolitik.org/2026/kriminalitaetsbelastung-in-berlin-problematisches-herrschaftswissen/"
+   }
+  ]
+ },
+ {
+  "id": "wedding-moabit",
+  "nombre": "Wedding y Moabit: Torfstraße y Perleberger Straße",
+  "cifra": "1 apuñalado y 1 herido de bala en una noche (27-28 sep. 2026)",
+  "encuadre": [
+   13.338,
+   52.525,
+   13.36,
+   52.549
+  ],
+  "texto": "En la noche del 27 al 28 de septiembre de 2026 una pelea entre miembros de tres familias extensas de origen árabe ante un restaurante de la Torfstraße (Wedding) acabó con un hombre de 28 años apuñalado en el pecho y varios heridos más. Esa misma noche un joven de 22 años fue herido de un tiro en la pierna, disparado desde un coche en marcha, en la Perleberger Straße (Moabit), frente a una comisaría. La policía estudia si ambos hechos están relacionados y si hay un trasfondo de clanes.",
+  "fuentes": [
+   {
+    "titulo": "newstime (Joyn): Disparos en Moabit, un joven de 22 años herido ante una comisaría (28 sep 2026)",
+    "url": "https://newstime.joyn.de/themen/panorama/berlin22-jaehriger-vor-polizeiwache-aus-auto-angeschossen-193100"
+   },
+   {
+    "titulo": "Ostdeutsche Allgemeine, según la Berliner Zeitung: Una pelea de clanes acaba en disparos ante una comisaría (28 sep 2026)",
+    "url": "https://ostdeutscheallgemeine.com/article/blutige-auseinandersetzungen-clan-krawall-muendet-in-schuesse-vor-polizeiwache-10437908"
+   }
+  ]
  }
 ]

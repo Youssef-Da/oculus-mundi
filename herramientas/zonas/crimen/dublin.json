@@ -1,6 +1,6 @@
 {
  "id": "dublin",
- "nombre": "Cártel Kinahan en Dublín",
+ "nombre": "Kinahan y feudos de Dublín y Drogheda",
  "nuevo": false,
  "paises": [
   "Irlanda"
@@ -94,10 +94,10 @@
   },
   {
    "id": "ballyfermot-inchicore",
-   "nombre": "Ballyfermot e Inchicore",
+   "nombre": "Ballyfermot, Bluebell e Inchicore",
    "faccion": "bandas-locales",
    "estado": "disputada",
-   "geometria": "osm: Ballyfermot, Dublin; punto: 53.3395,-6.3209,0.8",
+   "geometria": "osm: Ballyfermot, Dublin; osm: Bluebell, Dublin; punto: 53.3395,-6.3209,0.7",
    "cifra": "unos 6 ataques en una semana (sept. 2026)",
    "texto": "A finales de septiembre de 2026 hubo dos tiroteos, un intento de embestida y varios ataques con cócteles molotov contra viviendas en Inchicore, Bluebell y Ballyfermot. La Garda estudia si están conectados con el feudo de Drimnagh.",
    "fuentes": [
@@ -147,12 +147,16 @@
    "faccion": "bandas-locales",
    "estado": "disputada",
    "geometria": "osm: Drogheda",
-   "cifra": "4 asesinatos en el feudo (2018-2020)",
-   "texto": "El feudo entre dos bandas de droga de Drogheda dejó cuatro muertos. En octubre de 2026 la Garda halló dos armas cargadas y una bomba casera de una banda local y abrió una gran investigación para evitar un nuevo feudo.",
+   "cifra": "6 kg de cocaína (mar. 2026); dos armas y una bomba casera (oct. 2026)",
+   "texto": "El feudo entre dos bandas de droga de Drogheda, a 45 km al norte de Dublín, dejó cuatro muertos entre 2018 y 2020; sus cabecillas están presos, muertos o fuera del país, y otros grupos se disputan ahora el mercado local. En marzo de 2026 la Garda incautó unos 6 kg de cocaína en una vivienda, y en octubre halló dos armas cargadas y una bomba casera de una banda local y abrió una gran investigación para evitar un nuevo feudo.",
    "fuentes": [
     {
      "titulo": "Irish Times: Temor a nuevos feudos en Drogheda tras incautar armas y una bomba (19 oct 2026)",
      "url": "https://www.irishtimes.com/crime-law/2026/10/19/fears-of-gang-feuds-in-drogheda-as-loaded-guns-and-pipe-bomb-seized/"
+    },
+    {
+     "titulo": "Garda Síochána: Operación Tara, 420.000 € de droga incautados en Drogheda (9 mar 2026)",
+     "url": "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/2026/march/operation-tara-420-000-drugs-seized-in-drogheda-co-louth-9th-march-2026.html"
     }
    ]
   }

@@ -110,7 +110,7 @@ describe("validateMedios", () => {
     expect(validateMedios({ ...ok, canales: [] })).not.toEqual([]);
     expect(validateMedios({ ...ok, canales: [{ url: "http://e.org/rss", idioma: "es" }] })).not.toEqual([]);
     expect(validateMedios({ ...ok, canales: [ok.canales[0], ok.canales[0]] }).join()).toMatch(/repetido/);
-    expect(validateMedios({ ...ok, canales: [{ url: "https://e.org/rss", idioma: "fr" }] })).not.toEqual([]);
+    expect(validateMedios({ ...ok, canales: [{ url: "https://e.org/rss", idioma: "xx" }] })).not.toEqual([]);
     expect(validateMedios({ ...ok, canales: [{ url: "https://e.org/rss", idioma: "es", contexto: " " }] })).not.toEqual([]);
   });
 });

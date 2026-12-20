@@ -40,6 +40,11 @@ if not os.path.exists('z/oslo/OsloAgreement.shp'):
     bajar('https://data.humdata.org/dataset/d3a843df-a640-4e9d-b867-8ca974c2aa74/resource/86f2707a-dc64-46af-bd41-b31e95611b45/download/osloagreement.zip', 'z/oslo.zip')
     zipfile.ZipFile('z/oslo.zip').extractall('z/oslo')
 
+# Muro de separación de Cisjordania (OCHA, en HDX).
+if not os.path.exists('z/muro/Barrier_Jan2018.shp'):
+    bajar('https://data.humdata.org/dataset/e782d4c9-d0ce-412c-ad1e-6771be2969b0/resource/95470fef-0d9d-4967-bbd6-cf247b80d578/download/barrier_jan2018.zip', 'z/muro.zip')
+    zipfile.ZipFile('z/muro.zip').extractall('z/muro')
+
 # OpenStreetMap: la Línea Amarilla de Gaza y el muro marroquí.
 overpass('[out:json][timeout:120];way(1313327399);out meta geom;', 'z/yl.json')
 overpass('[out:json][timeout:180];way["wikidata"="Q510052"];out geom;', 'z/berm.json')

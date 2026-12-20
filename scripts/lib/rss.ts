@@ -133,7 +133,7 @@ function normalizar(titulo: string): string {
 
 /**
  * Noticias de un conflicto: las entradas que cumplen sus términos y son de medios permitidos,
- * sumadas a las ya publicadas, sin repetidas, de los últimos 7 días. El español va primero.
+ * sumadas a las ya publicadas, sin repetidas, de los últimos 7 días. El español va primero; después, el resto de idiomas por fecha.
  */
 export function noticiasDe(
   entradas: readonly EntradaDeCanal[],
@@ -158,6 +158,7 @@ export function noticiasDe(
     titulos.add(clave);
     out.push(n);
   }
-  out.sort((a, b) => (a.idioma === b.idioma ? Date.parse(b.fecha) - Date.parse(a.fecha) : a.idioma === "es" ? -1 : 1));
+  const rango = (n: Noticia) => (n.idioma === "es" ? 0 : 1);
+  out.sort((a, b) => rango(a) - rango(b) || Date.parse(b.fecha) - Date.parse(a.fecha));
   return out.slice(0, MAX);
 }

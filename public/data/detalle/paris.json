@@ -26,6 +26,24 @@
   ]
  },
  {
+  "id": "gros-saule",
+  "nombre": "Le Gros Saule (Aulnay-sous-Bois)",
+  "cifra": "8 encarcelados por los tiros del 14 abr 2024 (feb 2026)",
+  "encuadre": [
+   2.51,
+   48.942,
+   2.528,
+   48.957
+  ],
+  "texto": "Cité de Aulnay-sous-Bois enfrentada a la red de las Beaudottes, en la vecina Sevran, por los puntos de venta del sector. El 5 de febrero de 2026 ocho jóvenes de 19 a 28 años fueron imputados por intento de asesinato en banda organizada y encarcelados por los disparos que hirieron a dos chicos el 14 de abril de 2024; según la fiscalía, es la sexta causa abierta por tiroteos con fusil de asalto en este conflicto.",
+  "fuentes": [
+   {
+    "titulo": "75secondes: Règlements de comptes à Sevran et Aulnay, huit hommes écroués (feb 2026)",
+    "url": "https://www.75secondes.fr/actualites/maes-implique-reglements-de-comptes-a-sevran-et-aulnay"
+   }
+  ]
+ },
+ {
   "id": "chemin-vert",
   "nombre": "Cité du Chemin Vert (Bobigny)",
   "cifra": "2 muertos y 1 herido grave (jul 2024)",
@@ -62,6 +80,28 @@
    {
     "titulo": "France 3 Paris Île-de-France: « Les opérations de la police, on en a eu plusieurs », dernier point de deal démantelé à Saint-Ouen (25 abr 2026)",
     "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/les-operations-de-la-police-on-en-a-eu-plusieurs-dernier-point-de-deal-demantele-a-saint-ouen-les-habitants-restent-prudents-3340955.html"
+   }
+  ]
+ },
+ {
+  "id": "gabriel-peri",
+  "nombre": "Cité Gabriel-Péri (Saint-Denis)",
+  "cifra": "3 heridos graves en dos días (22 y 24 may 2026)",
+  "encuadre": [
+   2.353,
+   48.935,
+   2.364,
+   48.948
+  ],
+  "texto": "El 24 de mayo de 2026, a media tarde, un hombre fue herido de gravedad a tiros en la plaza Stéphane-Mallarmé; el presunto tirador, golpeado por testigos, también quedó grave. Según el ayuntamiento, ambos son conocidos por la policía por tráfico de drogas, y la pista principal, también para Le Parisien, es un ajuste de cuentas por la toma de un punto de venta por un equipo de fuera. Dos días antes un joven de 20 años del barrio había sido herido de gravedad a tiros en el vecino barrio de Pierre-Sémard.",
+  "fuentes": [
+   {
+    "titulo": "Le Parisien: Saint-Denis, coups de feu dans le quartier Gabriel-Péri, un blessé grave (24 may 2026)",
+    "url": "https://www.leparisien.fr/seine-saint-denis-93/saint-denis-coups-de-feu-dans-le-quartier-gabriel-peri-un-blesse-grave-24-05-2026-SEPPHUCGC5AG5LY22FH77YVJ3U.php"
+   },
+   {
+    "titulo": "Ville de Saint-Denis: Gabriel-Péri, une fusillade provoque deux blessés graves (may 2026)",
+    "url": "https://www.saintdenis.fr/actualites/gabriel-peri-fusillade-provoque-deux-blesses-graves"
    }
   ]
  }

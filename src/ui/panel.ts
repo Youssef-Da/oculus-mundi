@@ -70,7 +70,7 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
     for (const n of d.noticias) {
       const li = el("li", "noticia");
       li.lang = n.idioma;
-      li.append(enlace(n.url, n.titulo, "noticia-titulo"), el("span", "noticia-meta", `${n.medio}, ${timeAgo(n.fecha, d.now)}`));
+      li.append(enlace(n.url, n.titulo, "noticia-titulo"), el("span", "noticia-meta", `${n.medio}, ${timeAgo(n.fecha, d.now)}${n.idioma === "es" ? "" : ` · ${n.idioma.toUpperCase()}`}`));
       ul.append(li);
     }
     noticias.append(ul);

@@ -16,7 +16,7 @@
   51.5
  ],
  "intensidad": "media",
- "resumen": "Bruselas va camino de un año récord de tiroteos ligados al narcotráfico (57 entre enero y julio de 2026, frente a 101 en todo 2025), con focos en Anderlecht, Saint-Gilles y Molenbeek; según la fiscalía, varios cabecillas dirigen sus redes desde Marruecos o desde prisión. En noviembre comenzó el juicio contra 46 presuntos miembros de la red del Peterbos, la mayor de la capital. Amberes, principal puerta de la cocaína en Europa (55 toneladas incautadas en 2025), sigue sufriendo explosiones y secuestros entre redes rivales, aunque las incautaciones cayeron con fuerza en el primer semestre de 2026.",
+ "resumen": "Bruselas va camino de un año récord de tiroteos ligados al narcotráfico (57 entre enero y julio de 2026, frente a 101 en todo 2025, ocho de ellos mortales; el fiscal Julien Moinil habló en agosto de más de 150 tiroteos y 22 explosiones en un año), con focos en Anderlecht, Saint-Gilles y Molenbeek; según la fiscalía, varios cabecillas dirigen sus redes desde Marruecos o desde prisión. En noviembre comenzó el juicio contra 46 presuntos miembros de la red del Peterbos, la mayor de la capital. Amberes, principal puerta de la cocaína en Europa (55 toneladas incautadas en 2025), sigue sufriendo explosiones y secuestros entre redes rivales, aunque las incautaciones cayeron con fuerza en el primer semestre de 2026.",
  "facciones": [
   {
    "id": "peterbos",
@@ -69,7 +69,7 @@
    "nombre": "Clemenceau (Cureghem, Anderlecht)",
    "faccion": "clemenceau-aumale",
    "estado": "disputada",
-   "geometria": "punto: 50.8409,4.3313,0.4",
+   "geometria": "osm: Cureghem, Anderlecht",
    "cifra": "63 expedientes de tiroteos en la zona policial Sur en 2025",
    "texto": "Uno de los mayores puntos de venta de la región, escenario en febrero de 2025 de una serie de tiroteos con fusil de asalto entre redes rivales, con un muerto en la estación de metro. Los autores fueron condenados en julio de 2026 a 13 y 11 años; la plaza estuvo diez meses vallada y, según vecinos y policía, el tráfico se ha estabilizado pero no ha desaparecido.",
    "fuentes": [
@@ -211,6 +211,14 @@
  ],
  "nota_zonas": "Las zonas marcan barrios y puntos de venta donde la prensa sitúa a redes concretas o sus enfrentamientos de 2023-2026; son zonas de influencia, no territorios cerrados, y la mayoría de los vecinos son ajenos al tráfico. Los puntos (círculos) se usan donde OpenStreetMap no tiene el contorno del barrio; en Amberes la violencia es sobre todo de ajustes de cuentas, no de control de calles.",
  "fuentes_zonas": [
+  {
+   "titulo": "VRT: 150 tiroteos y 22 explosiones en Bruselas en un año (28 ago 2026)",
+   "url": "https://www.vrt.be/vrtnws/fr/2026/08/28/150-fusillades-et-22-explosions-a-bruxelles-en-un-an-le-resul/"
+  },
+  {
+   "titulo": "DH (Belga): El número de tiroteos subió un 10 % en 2025 en Bruselas (11 dic 2026)",
+   "url": "https://www.dhnet.be/dernieres-depeches/2026/12/11/le-nombre-de-fusillades-en-hausse-de-10-en-2025-a-bruxelles-S663OCO2BVFSFKUEUHSWZ3B5GM/"
+  },
   {
    "titulo": "VRT: 150 fusillades et 22 explosions à Bruxelles en un an (28 ago 2026)",
    "url": "https://www.vrt.be/vrtnws/fr/2026/08/28/150-fusillades-et-22-explosions-a-bruxelles-en-un-an-le-resul/"

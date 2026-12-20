@@ -98,12 +98,12 @@
 
 | | Conflicto | Qué muestra el mapa |
 |:-:|---|---|
-| 🔴 | **Palestina** | El Estado de Palestina: las zonas A, B y C de Cisjordania y la ocupación israelí de Gaza al este de la Línea Amarilla |
-| 🔴 | **Líbano** | La franja del sur ocupada por Israel y la zona de bombardeos diarios hasta el Litani |
+| 🔴 | **Palestina** | El Estado de Palestina: las zonas A, B y C de Cisjordania, el muro de separación y la zona de costura, los campos de refugiados vaciados y la ocupación israelí de Gaza al este de la Línea Amarilla |
+| 🔴 | **Líbano** | La «Línea Amarilla» israelí del sur, trazada entre los pueblos ocupados, la cresta de Beaufort y la zona de combate hasta el Zahrani |
 | 🔴 | **Guerra de Irán** | Los ataques en Irán, Israel y el Golfo |
 | 🟠 | **Libia** | El Gobierno de Unidad Nacional, el Ejército de Haftar y la insurgencia del Fezzan |
 | 🔴 | **Yemen** | Los hutíes, con toda la costa de Al Hudaydah, y las fuerzas progubernamentales; el cerco de Taiz |
-| 🟡 | **Siria** | El Gobierno de Ahmed al-Sharaa, las zonas kurdas en integración, los choques en Suwayda y la ocupación israelí del sur |
+| 🟡 | **Siria** | El Gobierno de Ahmed al-Sharaa, las zonas kurdas en integración, Suwayda y la ocupación israelí del sur, con sus puestos y la franja de incursiones |
 | 🟡 | **Irak** | Las bases turcas del norte y la actividad residual del Estado Islámico |
 
 **Europa**
@@ -111,6 +111,10 @@
 | | Foco | Qué muestra el mapa |
 |:-:|---|---|
 | 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida, la zona gris del frente y lo ocupado o recuperado en los últimos 30 días, recalculado en cada actualización con el último mapa de DeepState |
+| 🟠 | **Guerra híbrida rusa en Europa** | Drones sobre aeropuertos y bases, sabotajes, cables cortados en el Báltico, la flota fantasma y la frontera con Bielorrusia |
+| 🟡 | **Transnistria** | La región separatista, la zona de seguridad del Dniéster y las tropas rusas de Cobasna, Tiraspol y Bender |
+| 🟡 | **Abjasia y Osetia del Sur** | La ocupación rusa de Georgia y la «borderización» junto a Osetia del Sur |
+| 🟡 | **Norte de Kosovo** | Los municipios de mayoría serbia y los incidentes de Banjska, Zvečan y el canal Ibar-Lepenac |
 
 **Crimen organizado en Europa y el Mediterráneo**
 
@@ -182,18 +186,18 @@ Cada foco marca los barrios o municipios donde la prensa y la policía sitúan a
 
 | | Conflicto | Qué muestra el mapa |
 |:-:|---|---|
-| 🔴 | **Sudán** | El Ejército (SAF), las Fuerzas de Apoyo Rápido (RSF) y el SPLM-N |
-| 🔴 | **Sahel central** | El JNIM y el Estado Islámico en Malí, Burkina Faso, Níger y el norte de Benín y Togo |
+| 🔴 | **Sudán** | El Ejército (SAF), las Fuerzas de Apoyo Rápido (RSF), el SPLM-N y el SLM de Jebel Marra; el frente de Kordofán y del Nilo Azul |
+| 🔴 | **Sahel central** | El JNIM, el FLA y el Estado Islámico en Malí (por comunas), Burkina Faso, Níger y el norte de Benín y Togo; los bloqueos alrededor de Bamako |
 | 🔴 | **Norte de Nigeria** | ISWAP, Boko Haram, las bandas del noroeste, Lakurawa y el corredor de Borgu |
-| 🔴 | **Myanmar** | El Ejército de Arakán y la resistencia contra la junta |
+| 🔴 | **Myanmar** | El Ejército de Arakán, el KIA, la resistencia contra la junta y las zonas en tregua del norte de Shan |
 | 🔴 | **Etiopía** | La guerra de Tigray, el Fano en Amhara y el Ejército de Liberación Oromo |
 | 🟠 | **Este de RD Congo** | El FRN de Kabila y el M23, las ADF en Beni e Ituri y la CODECO |
-| 🟠 | **Somalia** | El área rural dominada por Al Shabab |
+| 🟠 | **Somalia** | El feudo de Al Shabab en el Juba Medio, el campo que disputa y la toma de Baidoa |
 | 🟠 | **Sudán del Sur** | El SPLA-IO, el Ejército Blanco y el NAS |
 | 🟠 | **Cabo Delgado** | La insurgencia del Estado Islámico en el norte de Mozambique |
 | 🟠 | **Camerún** | Las regiones anglófonas (Ambazonia) y Boko Haram e ISWAP en el Extremo Norte |
 | 🟠 | **Haití** | Los barrios y carreteras bajo control de las bandas |
-| 🟡 | **República Centroafricana** | La milicia azande AAKG, el LRA y los grupos armados del noreste |
+| 🟡 | **República Centroafricana** | La milicia azande AAKG, los grupos armados del noreste y el 3R en el noroeste |
 | 🟡 | **Sáhara Occidental** | El territorio controlado por Marruecos y el controlado por el Frente Polisario |
 
 Fuera de estas zonas, el radar muestra igualmente los eventos de cualquier lugar del mundo.
@@ -214,7 +218,7 @@ Cada hora, un workflow de GitHub Actions:
 1. **Descarga** los ficheros de eventos de [GDELT](https://www.gdeltproject.org/) publicados desde la última actualización, y recupera los huecos si GitHub se salta alguna ejecución.
 2. **Filtra** lo que importa: violencia armada, detenciones y represión, protestas, disturbios y diplomacia. Se queda solo con el hecho principal de cada noticia y descarta las de deportes, las de medios bloqueados y los artículos viejos que GDELT vuelve a leer (por la fecha del evento y la de la URL). El titular tiene que confirmar la categoría de GDELT, que se equivoca mucho: si confirma otra, se reclasifica, y si no confirma ninguna, se descarta. Fuera de las guerras, un hecho violento solo cuenta si el titular tiene contexto político, armado o de crimen organizado; así no se cuelan sucesos locales.
 3. **Clasifica** cada evento, le pone la bandera de su país y un titular sacado de la noticia, y agrupa los del mismo lugar y día para que el mapa no se sature.
-4. **Lee las noticias** de los canales RSS de los medios de confianza y las reparte por conflicto con sus términos de búsqueda: el lugar tiene que salir en el titular. Se suman a las ya publicadas y se quedan 7 días.
+4. **Lee las noticias** de los canales RSS de los medios de confianza, en diez idiomas (español, inglés, francés, italiano, alemán, portugués, neerlandés, sueco, danés y noruego), y las reparte por conflicto con sus términos de búsqueda: el lugar tiene que salir en el titular. Se suman a las ya publicadas y se quedan 7 días.
 5. **Publica** la web en GitHub Pages.
 
 Si GDELT falla, la web conserva los datos anteriores y lo avisa en la cabecera. Si un medio no responde, se sigue con los demás. Los datos automáticos no se guardan en el repositorio, así que no crece con cada actualización.

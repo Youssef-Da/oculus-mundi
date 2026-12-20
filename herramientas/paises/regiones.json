@@ -371,12 +371,16 @@
     "controla": "República de Kosovo (gobierno de Albin Kurti), reconocida por unos 100 Estados",
     "reclama": "Serbia (la considera su provincia autónoma de Kosovo y Metohija)",
     "desde": "2008",
-    "resumen": "Declaró la independencia en 2008 tras la guerra de 1998-99 y la administración de la ONU; Serbia y España, entre otros, no la reconocen. En febrero de 2026 el Parlamento aprobó un nuevo gobierno de Kurti, que sigue integrando y cerrando instituciones paralelas serbias en el norte; la Asociación de municipios de mayoría serbia sigue sin crearse.",
+    "resumen": "Declaró la independencia en 2008 tras la guerra de 1998-99 y la administración de la ONU; Serbia y España, entre otros, no la reconocen. Tras tres elecciones legislativas en año y medio, Albin Kurti formó su cuarto gobierno en septiembre de 2026 y en octubre el Parlamento eligió presidenta a Justina Shiroka Pula. Pristina ha cerrado buena parte de las instituciones paralelas serbias del norte, donde desde diciembre de 2025 vuelven a gobernar alcaldes de la Lista Serbia; la Asociación de municipios de mayoría serbia sigue sin crearse.",
     "geometria": "NE: Kosovo",
     "fuentes": [
      {
-      "titulo": "Al Jazeera: Kosovo parliament backs Albin Kurti-led government (12/02/2026)",
-      "url": "https://www.aljazeera.com/news/2026/2/12/kosovos-parliament-approves-new-govt-ending-yearlong-political-deadlock"
+      "titulo": "Al Jazeera: Kosovo aprueba nuevo gobierno (13/09/2026)",
+      "url": "https://www.aljazeera.com/news/2026/9/13/kosovo-approves-new-government-after-months-of-political-deadlock"
+     },
+     {
+      "titulo": "Prishtina Insight: los alcaldes serbios recuperan el norte (05/12/2025)",
+      "url": "https://prishtinainsight.com/serb-mayors-retake-power-in-north-kosovo/"
      },
      {
       "titulo": "Wikipedia: Kosovo",

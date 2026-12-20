@@ -419,6 +419,109 @@
       "url": "https://es.wikipedia.org/wiki/Conflicto_de_las_islas_Kuriles"
      }
     ]
+   },
+   {
+    "id": "rusia-ocupa-georgia",
+    "nombre": "Abjasia y Osetia del Sur",
+    "tipo": "ocupa",
+    "controla": "Rusia (bases militares en Gudauta y Tsjinvali) y las repúblicas separatistas que reconoce desde 2008",
+    "reclama": "Georgia",
+    "desde": "2008",
+    "resumen": "Tras la guerra de agosto de 2008 Rusia reconoció la independencia de Abjasia y Osetia del Sur y mantiene en ellas miles de soldados y guardias fronterizos del FSB. Georgia, la UE y la OTAN las consideran territorios ocupados por Rusia, que acelera su integración económica y administrativa y avanza las vallas de la línea de separación («borderización»).",
+    "geometria": "NE: Abkhazia; NE: South Ossetia",
+    "fuentes": [
+     {
+      "titulo": "EUMM: comunicados de prensa",
+      "url": "https://www.eumm.eu/en/press_and_public_information/press_releases/"
+     },
+     {
+      "titulo": "Wikipedia: Russian-occupied territories in Georgia",
+      "url": "https://en.wikipedia.org/wiki/Russian-occupied_territories_in_Georgia"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "xk",
+  "regiones": [
+   {
+    "id": "norte-de-kosovo",
+    "nombre": "Norte de Kosovo",
+    "tipo": "disputada",
+    "controla": "Kosovo (policía e instituciones de Pristina); alcaldes de la Lista Serbia, apoyada por Belgrado, desde diciembre de 2025",
+    "reclama": "Serbia (como todo Kosovo)",
+    "desde": "1999",
+    "resumen": "Leposavić, Zvečan, Zubin Potok y Mitrovica Norte, al norte del río Ibar, tienen mayoría serbia y fueron hasta 2023 un territorio donde funcionaban sobre todo instituciones paralelas de Serbia. Tras los choques con la KFOR de mayo de 2023 y el ataque armado de Banjska (septiembre de 2023), el Gobierno de Albin Kurti desplegó policía, impuso el euro y cerró oficinas serbias. En diciembre de 2025 volvieron alcaldes de la Lista Serbia; la Asociación de municipios de mayoría serbia pactada en 2013 sigue sin crearse y la KFOR sigue desplegada.",
+    "geometria": "osm: Komuna e Leposaviqit; osm: Komuna e Zveçanit; osm: Komuna e Zubin Potokut; osm: Komuna e Mitrovicës Veriore",
+    "fuentes": [
+     {
+      "titulo": "Prishtina Insight: los alcaldes serbios recuperan el norte (05/12/2025)",
+      "url": "https://prishtinainsight.com/serb-mayors-retake-power-in-north-kosovo/"
+     },
+     {
+      "titulo": "NPR: decenas de soldados de la KFOR heridos en Zvečan (30/05/2023)",
+      "url": "https://www.npr.org/2023/05/30/1178802259/kosovo-clashes-serbs-albanians-kfor-peacekeepers-zvecan"
+     },
+     {
+      "titulo": "Wikipedia: North Kosovo",
+      "url": "https://en.wikipedia.org/wiki/North_Kosovo"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "tr",
+  "regiones": [
+   {
+    "id": "norte-de-chipre",
+    "nombre": "Norte de Chipre",
+    "tipo": "ocupa",
+    "controla": "Turquía (unos 30.000-40.000 soldados) y la República Turca del Norte de Chipre, que solo reconoce Ankara",
+    "reclama": "República de Chipre",
+    "desde": "1974",
+    "resumen": "Turquía invadió el norte de la isla en 1974 tras un golpe apoyado por la junta griega y mantiene allí tropas; la ONU (resolución 541) y el Tribunal Europeo de Derechos Humanos consideran que ejerce el control efectivo del territorio. El líder turcochipriota Tufan Erhürman, elegido en octubre de 2025, apoya una federación y la ONU intenta reanudar las conversaciones.",
+    "geometria": "NE: N. Cyprus",
+    "fuentes": [
+     {
+      "titulo": "Euronews: UN envoy pushes for renewed Cyprus talks before end of 2026 (30/10/2026)",
+      "url": "https://www.euronews.com/2026/10/30/un-envoy-pushes-for-renewed-cyprus-talks-before-end-of-2026"
+     },
+     {
+      "titulo": "Wikipedia: Invasión turca de Chipre",
+      "url": "https://es.wikipedia.org/wiki/Invasi%C3%B3n_turca_de_Chipre"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "fr",
+  "regiones": [
+   {
+    "id": "nueva-caledonia",
+    "nombre": "Nueva Caledonia",
+    "tipo": "independentista",
+    "controla": "Francia (colectividad de estatuto especial con Gobierno y Congreso propios)",
+    "reclama": "",
+    "desde": "1988",
+    "resumen": "Archipiélago del Pacífico donde el independentismo canaco (FLNKS) perdió los tres referendos de 2018, 2020 y 2021, el último boicoteado. Tras los disturbios de 2024 por la reforma del censo, el acuerdo de Bougival (julio de 2025) y su complemento Élysée-Oudinot (enero de 2026) proponen un «Estado de Nueva Caledonia» dentro de Francia, que el FLNKS rechaza. En las elecciones provinciales del 28 de junio de 2026 el bloque no independentista ganó 24 de los 54 escaños del Congreso, sin mayoría, y el Gobierno de Lecornu busca un acuerdo antes de fin de año.",
+    "geometria": "NE: país NCL",
+    "fuentes": [
+     {
+      "titulo": "Al Jazeera: Anti-independence bloc leads New Caledonia poll but falls short of majority (28/06/2026)",
+      "url": "https://www.aljazeera.com/news/2026/6/28/polls-open-in-new-caledonias-first-provincial-elections-since-2019"
+     },
+     {
+      "titulo": "Public Sénat: Les non-indépendantistes conservent de peu le Congrès",
+      "url": "https://www.publicsenat.fr/actualites/non-classe/les-non-independantistes-conservent-de-peu-le-congres-de-la-nouvelle-caledonie"
+     },
+     {
+      "titulo": "Vie publique: Nouvelle-Calédonie, quel avenir institutionnel ?",
+      "url": "https://www.vie-publique.fr/questions-reponses/289664-nouvelle-caledonie-quel-avenir-institutionnel"
+     }
+    ]
    }
   ]
  }

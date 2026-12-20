@@ -9,33 +9,33 @@
    17.685,
    59.888
   ],
-  "texto": "Foxtrot nació en Uppsala alrededor de Rawa Majid. En 2023 la red se partió en dos (la facción de Ismail Abdo, luego llamada Rumba) y la ruptura desató una ola de tiroteos y ataques contra familiares en la ciudad, incluido un asesinato en Gränby. En 2026 la policía y SVT describen a Foxtrot como debilitada pero todavía violenta.",
+  "texto": "Foxtrot nació en Uppsala alrededor de Rawa Majid. En 2023 la red se partió en dos (la facción de Ismail Abdo, que la policía llama Rumba) y la ruptura desató una ola de tiroteos y ataques contra familiares en la ciudad, incluido un asesinato en Gränby. Abdo está detenido en Turquía desde julio de 2025 y, según TV4, la policía considera en 2026 que Rumba ya no tiene fuerza para influir en la violencia a escala nacional, mientras que Foxtrot, aunque debilitada, sigue siendo la única red dominante.",
   "fuentes": [
-   {
-    "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
-    "url": "https://www.svt.se/special/gangen-i-stockholm/"
-   },
    {
     "titulo": "SVT: Así es Foxtrot hoy (24 abr 2026)",
     "url": "https://www.svt.se/nyheter/inrikes/sa-ser-foxtrot-ut-idag-andremannen-och-livstecknet-fran-rawa-majid"
+   },
+   {
+    "titulo": "TV4: Dos bandas pueden estar derrotadas; queda una (11 may 2026, act. 27 nov 2026)",
+    "url": "https://www.tv4.se/artikel/V9pF4NwUARWEIFR8yY910/tva-gaeng-kan-vara-slagna-ett-aterstar"
    }
   ]
  },
  {
   "id": "enskededalen-bagarmossen",
   "nombre": "Estocolmo sur: Enskededalen y Bagarmossen",
-  "cifra": "base de la red Dalen",
+  "cifra": "base de la red Dalen; su jefe, en prisión preventiva (2026)",
   "encuadre": [
    18.086,
    59.266,
    18.151,
    59.294
   ],
-  "texto": "Zona de influencia de la red Dalen, que toma su nombre de Enskededalen y cuyo jefe señalado, Mikael Tenezos, opera desde el extranjero. Desde diciembre de 2022 Dalen está enfrentada a Foxtrot. En octubre de 2026 un hombre murió tiroteado en Bagarmossen; la policía no ha vinculado públicamente el caso a ninguna red.",
+  "texto": "Zona de influencia de la red Dalen, que toma su nombre de Enskededalen y está enfrentada a Foxtrot desde diciembre de 2022. Su jefe señalado fue detenido en México y extraditado a Suecia en otoño de 2025, y espera juicio en prisión preventiva; según TV4, la policía considera que Dalen ya no tiene fuerza para influir en la violencia a escala nacional. En octubre de 2026 un hombre murió tiroteado en Bagarmossen; la policía no ha vinculado públicamente el caso a ninguna red.",
   "fuentes": [
    {
-    "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
-    "url": "https://www.svt.se/special/gangen-i-stockholm/"
+    "titulo": "TV4: Dos bandas pueden estar derrotadas; queda una (11 may 2026, act. 27 nov 2026)",
+    "url": "https://www.tv4.se/artikel/V9pF4NwUARWEIFR8yY910/tva-gaeng-kan-vara-slagna-ett-aterstar"
    },
    {
     "titulo": "Polisen: El trabajo tras los dos asesinatos con arma de fuego en el sur de Estocolmo (23 nov 2026)",
@@ -53,7 +53,7 @@
    17.947,
    59.399
   ],
-  "texto": "Zona de influencia de Shottaz, enfrentada desde 2015 a Dödspatrullen, de la vecina Tensta, en uno de los conflictos más largos de Suecia. Según SVT, Shottaz usa a chicos jóvenes como vigías para controlar los movimientos de sus rivales en el barrio.",
+  "texto": "Shottaz y Dödspatrullen, dos redes nacidas en Järva, están enfrentadas desde 2015 en uno de los conflictos más largos de Suecia, con alrededor de diez jóvenes muertos; el mapa de SVT de 2023 sitúa en Rinkeby la base de Shottaz. Según SVT, la red usa a chicos jóvenes como vigías para controlar los movimientos de sus rivales en el barrio. La policía no ha publicado un mapa actualizado de las redes de Järva.",
   "fuentes": [
    {
     "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
@@ -79,11 +79,15 @@
    17.92,
    59.406
   ],
-  "texto": "Zona de influencia de Dödspatrullen y de su subgrupo de Hjulsta, aliados de la red de Tensta (Headshotligan), según el mapa de SVT. El feudo con Shottaz ha dejado alrededor de diez jóvenes muertos y se ha extendido a Dinamarca.",
+  "texto": "Zona de influencia atribuida a Dödspatrullen y a su subgrupo de Hjulsta, aliados de la red de Tensta, según el mapa de SVT de 2023. El feudo con Shottaz se ha extendido a Dinamarca y llega a los tribunales con años de retraso: en mayo de 2024 dos cabecillas de Dödspatrullen fueron condenados a 17 años y a casi 10 años de prisión por un asesinato por encargo de 2017 en Uppsala.",
   "fuentes": [
    {
     "titulo": "SVT: Gängen i Stockholm, mapa de redes (2023)",
     "url": "https://www.svt.se/special/gangen-i-stockholm/"
+   },
+   {
+    "titulo": "TV4/TT: Dos condenados por un asesinato por encargo de hace siete años (27 may 2024)",
+    "url": "https://www.tv4.se/artikel/tt-240527-uppsalamord-a547aea5/tva-doms-for-sju-ar-gammalt-kontraktsmord"
    },
    {
     "titulo": "SVT: Juicio por asesinato en Dinamarca vinculado al conflicto de bandas de Estocolmo",
@@ -159,13 +163,13 @@
  },
  {
   "id": "malmo-rosengard",
-  "nombre": "Malmö: Rosengård y Herrgården",
+  "nombre": "Malmö: Rosengård",
   "cifra": "1 asesinato (mar. 2026)",
   "encuadre": [
-   13.033,
+   13.025,
    55.574,
    13.06,
-   55.597
+   55.596
   ],
   "texto": "Zona con varias redes locales de venta de droga. En marzo de 2026 un hombre fue asesinado a tiros en Rosengård; el móvil se vincula a un miembro de una banda con deudas con Foxtrot, cuyo número dos es sospechoso de haber ordenado el crimen.",
   "fuentes": [

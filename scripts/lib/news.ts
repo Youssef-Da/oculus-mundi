@@ -1,7 +1,9 @@
+import type { Idioma } from "../../src/types";
+
 export interface Canal {
   /** Dirección del canal RSS, RDF o Atom. */
   url: string;
-  idioma: "es" | "en";
+  idioma: Idioma;
   /** Lo que el canal da por sabido en sus titulares (p. ej. el país de un medio local); cuenta para buscar. */
   contexto?: string;
 }

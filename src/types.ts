@@ -67,11 +67,15 @@ export interface Evento {
   conflicto: string | null;
 }
 
+/** Idiomas de la prensa que se lee. */
+export const IDIOMAS = ["es", "en", "fr", "it", "de", "pt", "nl", "sv", "da", "no"] as const;
+export type Idioma = (typeof IDIOMAS)[number];
+
 export interface Noticia {
   titulo: string;
   medio: string;
   fecha: string;
-  idioma: "es" | "en";
+  idioma: Idioma;
   url: string;
 }
 

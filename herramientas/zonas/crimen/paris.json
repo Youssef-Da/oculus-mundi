@@ -17,13 +17,18 @@
  ],
  "region": "europa",
  "intensidad": "media",
- "terminos": "(Paris OR París OR \"Seine-Saint-Denis\" OR Sevran OR Aulnay OR \"Aulnay-sous-Bois\" OR Bobigny OR \"Saint-Ouen\" OR \"Val-d'Oise\" OR Persan) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR fusillade OR \"règlement de comptes\" OR narcotrafic OR narchomicide OR \"point de deal\" OR stupéfiants OR kalachnikov OR \"tué par balles\")",
- "resumen": "En la periferia norte de París el tráfico se organiza en redes de cité que controlan puntos de venta concretos, sin un cártel dominante como la DZ Mafia en Marsella. La fiscalía de Bobigny contó 15 «narcomicidios» en Seine-Saint-Denis en 2024, frente a 4 en 2023, con uso frecuente de fusiles de asalto. El eje más violento es la rivalidad entre las Beaudottes (Sevran) y el Gros Saule (Aulnay-sous-Bois), con seis causas judiciales por tiroteos con kaláshnikov; en abril de 2026 Saint-Ouen desmanteló su último gran punto de venta, en la cité Charles-Schmidt.",
+ "terminos": "(Paris OR París OR \"Seine-Saint-Denis\" OR Sevran OR Aulnay OR \"Aulnay-sous-Bois\" OR Bobigny OR \"Saint-Ouen\" OR \"Val-d'Oise\" OR Persan) (shooting OR shootings OR shot OR gunman OR gunmen OR gang OR gangland OR drugs OR drug OR cocaine OR cannabis OR hashish OR heroin OR narco OR narcotics OR trafficking OR smuggling OR mafia OR mafioso OR clan OR cartel OR explosion OR grenade OR firearms OR extortion OR \"organised crime\" OR \"organized crime\" OR tiroteo OR tiroteado OR disparos OR banda OR narcotráfico OR narcotraficante OR narcotraficantes OR narcos OR droga OR cocaína OR hachís OR marihuana OR alijo OR armas OR extorsión OR \"crimen organizado\" OR \"ajuste de cuentas\" OR sicario OR sicarios OR narcopiso OR narcopisos OR fusillade OR \"règlement de comptes\" OR narcotrafic OR narchomicide OR \"point de deal\" OR stupéfiants OR kalachnikov OR \"tué par balles\" OR narcotrafiquant OR narcotrafiquants OR \"points de deal\" OR fusillades OR \"tué par balle\" OR \"tuée par balle\" OR \"blessé par balle\" OR \"tirs\" OR cocaïne OR trafiquants OR dealer OR dealers OR \"crime organisé\" OR \"criminalité organisée\" OR gangs OR mafieux OR clans OR explosif OR camorristi OR cosca OR cosche OR spaccio OR \"piazza di spaccio\" OR cocaina OR sparatoria OR spari OR \"colpi di pistola\" OR estorsione OR estorsioni OR pizzo OR boss OR latitante OR narcotraffico OR \"criminalità organizzata\" OR \"baby gang\" OR stesa OR stese OR affiliati OR blitz OR mafiosi OR ndranghetisti OR antimafia OR Dda OR Clankriminalität OR Kokain OR Drogen OR Drogenhandel OR Rauschgift OR Schüsse OR Schießerei OR erschossen OR \"organisierte Kriminalität\" OR Bande OR Banden OR Razzia OR Erpressung OR Sprengung OR Sprengsatz OR Handgranate OR tráfico OR traficante OR traficantes OR tiroteio OR baleado OR baleada OR facção OR facções OR milícia OR milicianos OR chacina OR \"crime organizado\" OR \"operação policial\" OR apreensão OR schietpartij OR beschoten OR explosie OR explosies OR aanslag OR drugsbende OR liquidatie OR handgranaat OR afpersing OR \"georganiseerde misdaad\" OR drugscriminelen OR mocromaffia OR drugshandel OR skjutning OR skottlossning OR sprängning OR detonation OR gäng OR gängkriminalitet OR gängkonflikt OR narkotika OR knark OR \"organiserad brottslighet\" OR skyderi OR banderne OR bandekonflikt OR \"organiseret kriminalitet\" OR skyting OR skutt OR gjeng OR gjengkriminalitet OR \"organisert kriminalitet\" OR eksplosjon OR eksplosion)",
+ "resumen": "En la periferia norte de París el tráfico se organiza en redes de cité que controlan puntos de venta concretos, sin un cártel dominante como la DZ Mafia en Marsella. La fiscalía de Bobigny contó 15 «narcomicidios» en Seine-Saint-Denis en 2024, frente a 4 en 2023, con uso frecuente de fusiles de asalto. El eje más violento es la rivalidad entre las Beaudottes (Sevran) y el Gros Saule (Aulnay-sous-Bois), con seis causas judiciales por tiroteos con kaláshnikov; en abril de 2026 Saint-Ouen desmanteló su último gran punto de venta, en la cité Charles-Schmidt. En mayo de 2026 la toma de un punto de venta en la cité Gabriel-Péri de Saint-Denis dejó tres heridos graves en dos días, dos de ellos a tiros.",
  "facciones": [
   {
    "id": "red-beaudottes",
    "nombre": "Red de las Beaudottes (Sevran)",
    "color": "#d1495b"
+  },
+  {
+   "id": "red-gros-saule",
+   "nombre": "Red del Gros Saule (Aulnay-sous-Bois)",
+   "color": "#e07b39"
   },
   {
    "id": "redes-locales",
@@ -49,6 +54,21 @@
      "titulo": "AFP/Blick: Guerre des gangs de drogues, un mort et des blessés dans une fusillade en banlieue parisienne (4 may 2024)",
      "url": "https://www.blick.ch/fr/monde/france/guerre-des-gangs-de-drogues-un-mort-et-des-blesses-dans-une-fusillade-en-banlieue-parisienne-id19707455.html"
     },
+    {
+     "titulo": "75secondes: Règlements de comptes à Sevran et Aulnay, huit hommes écroués (feb 2026)",
+     "url": "https://www.75secondes.fr/actualites/maes-implique-reglements-de-comptes-a-sevran-et-aulnay"
+    }
+   ]
+  },
+  {
+   "id": "gros-saule",
+   "nombre": "Le Gros Saule (Aulnay-sous-Bois)",
+   "faccion": "red-gros-saule",
+   "estado": "disputada",
+   "geometria": "punto: 48.9494,2.5190,0.35",
+   "cifra": "8 encarcelados por los tiros del 14 abr 2024 (feb 2026)",
+   "texto": "Cité de Aulnay-sous-Bois enfrentada a la red de las Beaudottes, en la vecina Sevran, por los puntos de venta del sector. El 5 de febrero de 2026 ocho jóvenes de 19 a 28 años fueron imputados por intento de asesinato en banda organizada y encarcelados por los disparos que hirieron a dos chicos el 14 de abril de 2024; según la fiscalía, es la sexta causa abierta por tiroteos con fusil de asalto en este conflicto.",
+   "fuentes": [
     {
      "titulo": "75secondes: Règlements de comptes à Sevran et Aulnay, huit hommes écroués (feb 2026)",
      "url": "https://www.75secondes.fr/actualites/maes-implique-reglements-de-comptes-a-sevran-et-aulnay"
@@ -88,9 +108,28 @@
      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/les-operations-de-la-police-on-en-a-eu-plusieurs-dernier-point-de-deal-demantele-a-saint-ouen-les-habitants-restent-prudents-3340955.html"
     }
    ]
+  },
+  {
+   "id": "gabriel-peri",
+   "nombre": "Cité Gabriel-Péri (Saint-Denis)",
+   "faccion": "redes-locales",
+   "estado": "disputada",
+   "geometria": "osm: Gabriel-Péri, Saint-Denis",
+   "cifra": "3 heridos graves en dos días (22 y 24 may 2026)",
+   "texto": "El 24 de mayo de 2026, a media tarde, un hombre fue herido de gravedad a tiros en la plaza Stéphane-Mallarmé; el presunto tirador, golpeado por testigos, también quedó grave. Según el ayuntamiento, ambos son conocidos por la policía por tráfico de drogas, y la pista principal, también para Le Parisien, es un ajuste de cuentas por la toma de un punto de venta por un equipo de fuera. Dos días antes un joven de 20 años del barrio había sido herido de gravedad a tiros en el vecino barrio de Pierre-Sémard.",
+   "fuentes": [
+    {
+     "titulo": "Le Parisien: Saint-Denis, coups de feu dans le quartier Gabriel-Péri, un blessé grave (24 may 2026)",
+     "url": "https://www.leparisien.fr/seine-saint-denis-93/saint-denis-coups-de-feu-dans-le-quartier-gabriel-peri-un-blesse-grave-24-05-2026-SEPPHUCGC5AG5LY22FH77YVJ3U.php"
+    },
+    {
+     "titulo": "Ville de Saint-Denis: Gabriel-Péri, une fusillade provoque deux blessés graves (may 2026)",
+     "url": "https://www.saintdenis.fr/actualites/gabriel-peri-fusillade-provoque-deux-blesses-graves"
+    }
+   ]
   }
  ],
- "nota_zonas": "Barrios y cités donde la fiscalía y la prensa sitúan puntos de venta y ajustes de cuentas recientes; son zonas de influencia de redes locales, no territorios cerrados. Los círculos marcan cités que OpenStreetMap solo tiene como punto; Persan se dibuja como municipio entero.",
+ "nota_zonas": "Barrios y cités donde la fiscalía y la prensa sitúan puntos de venta y ajustes de cuentas recientes; son zonas de influencia de redes locales, no territorios cerrados. Los círculos marcan cités que OpenStreetMap solo tiene como punto.",
  "fuentes_zonas": [
   {
    "titulo": "franceinfo: Trois fois plus d'homicides volontaires liés au trafic de drogue en 2024 qu'en 2023 en Seine-Saint-Denis (24 ene 2025)",

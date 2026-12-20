@@ -1,4 +1,4 @@
-import type { Conflicto } from "../../src/types";
+import { type Conflicto, IDIOMAS } from "../../src/types";
 
 const COLOR = /^#[0-9a-fA-F]{6}$/;
 const FECHA = /^\d{4}-\d{2}-\d{2}$/;
@@ -102,7 +102,7 @@ export function validateMedios(m: unknown): string[] {
       if (!/^https:\/\/[^\s]+$/.test(url)) e.push(`canales: dirección no válida ${JSON.stringify(c?.url)}`);
       if (vistos.has(url)) e.push(`canales: ${url} está repetido`);
       vistos.add(url);
-      if (c?.idioma !== "es" && c?.idioma !== "en") e.push(`canales: ${url} tiene un idioma que no es es ni en`);
+      if (!(IDIOMAS as readonly string[]).includes(c?.idioma)) e.push(`canales: ${url} tiene un idioma que no es ${IDIOMAS.join(", ")}`);
       if (c?.contexto !== undefined && (typeof c.contexto !== "string" || !c.contexto.trim())) e.push(`canales: ${url} tiene un contexto vacío`);
     }
   }

@@ -398,8 +398,273 @@
     },
     {
       "url": "https://rss.orf.at/wien.xml",
-      "idioma": "en",
+      "idioma": "de",
       "contexto": "Wien"
+    },
+    {
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.lemonde.fr/police-justice/rss_full.xml",
+      "idioma": "fr",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.lemonde.fr/afrique/rss_full.xml",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.francetvinfo.fr/faits-divers.rss",
+      "idioma": "fr",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.francetvinfo.fr/monde/afrique.rss",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.rfi.fr/fr/afrique/rss",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.france24.com/fr/afrique/rss",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.france24.com/fr/france/rss",
+      "idioma": "fr",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.leparisien.fr/faits-divers/rss.xml",
+      "idioma": "fr",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.leprogres.fr/faits-divers-justice/rss",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.ledauphine.com/faits-divers-justice/rss",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.midilibre.fr/faits-divers/rss.xml",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.ladepeche.fr/faits-divers/rss.xml",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.jeuneafrique.com/feed/",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.studiotamani.org/feed/",
+      "idioma": "fr",
+      "contexto": "Mali"
+    },
+    {
+      "url": "https://telquel.ma/feed",
+      "idioma": "fr",
+      "contexto": "Maroc"
+    },
+    {
+      "url": "https://www.yabiladi.com/rss/news.xml",
+      "idioma": "fr",
+      "contexto": "Maroc"
+    },
+    {
+      "url": "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://lenouvelliste.com/rss",
+      "idioma": "fr",
+      "contexto": "Haïti"
+    },
+    {
+      "url": "https://www.mediapart.fr/articles/feed",
+      "idioma": "fr"
+    },
+    {
+      "url": "https://www.ansa.it/sito/notizie/cronaca/cronaca_rss.xml",
+      "idioma": "it"
+    },
+    {
+      "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml",
+      "idioma": "it"
+    },
+    {
+      "url": "https://www.repubblica.it/rss/cronaca/rss2.0.xml",
+      "idioma": "it"
+    },
+    {
+      "url": "https://www.ilfattoquotidiano.it/feed/",
+      "idioma": "it"
+    },
+    {
+      "url": "https://www.ilmattino.it/rss/home.xml",
+      "idioma": "it"
+    },
+    {
+      "url": "https://napoli.repubblica.it/rss/cronaca/rss2.0.xml",
+      "idioma": "it",
+      "contexto": "Napoli"
+    },
+    {
+      "url": "https://palermo.repubblica.it/rss/cronaca/rss2.0.xml",
+      "idioma": "it",
+      "contexto": "Palermo"
+    },
+    {
+      "url": "https://bari.repubblica.it/rss/cronaca/rss2.0.xml",
+      "idioma": "it",
+      "contexto": "Bari"
+    },
+    {
+      "url": "https://roma.repubblica.it/rss/cronaca/rss2.0.xml",
+      "idioma": "it",
+      "contexto": "Roma"
+    },
+    {
+      "url": "https://milano.repubblica.it/rss/cronaca/rss2.0.xml",
+      "idioma": "it",
+      "contexto": "Milano"
+    },
+    {
+      "url": "https://torino.repubblica.it/rss/cronaca/rss2.0.xml",
+      "idioma": "it",
+      "contexto": "Torino"
+    },
+    {
+      "url": "https://www.tagesschau.de/xml/rss2/",
+      "idioma": "de"
+    },
+    {
+      "url": "https://www.spiegel.de/panorama/justiz/index.rss",
+      "idioma": "de"
+    },
+    {
+      "url": "https://newsfeed.zeit.de/index",
+      "idioma": "de"
+    },
+    {
+      "url": "https://www.tagesspiegel.de/contentexport/feed/berlin",
+      "idioma": "de",
+      "contexto": "Berlin"
+    },
+    {
+      "url": "https://www.rbb24.de/aktuell/index.xml/feed=rss.xml",
+      "idioma": "de",
+      "contexto": "Berlin"
+    },
+    {
+      "url": "https://www.ndr.de/nachrichten/hamburg/index-rss.xml",
+      "idioma": "de",
+      "contexto": "Hamburg"
+    },
+    {
+      "url": "https://www.hessenschau.de/index.rss",
+      "idioma": "de"
+    },
+    {
+      "url": "https://www1.wdr.de/uebersicht-100.feed",
+      "idioma": "de"
+    },
+    {
+      "url": "https://rss.orf.at/news.xml",
+      "idioma": "de"
+    },
+    {
+      "url": "https://www.derstandard.at/rss",
+      "idioma": "de"
+    },
+    {
+      "url": "https://feeds.feedburner.com/PublicoRSS",
+      "idioma": "pt"
+    },
+    {
+      "url": "https://www.rtp.pt/noticias/rss",
+      "idioma": "pt"
+    },
+    {
+      "url": "https://feeds.folha.uol.com.br/cotidiano/rss091.xml",
+      "idioma": "pt"
+    },
+    {
+      "url": "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml",
+      "idioma": "pt"
+    },
+    {
+      "url": "https://clubofmozambique.com/feed/",
+      "idioma": "en",
+      "contexto": "Mozambique"
+    },
+    {
+      "url": "https://www.radiotamazuj.org/en/rss",
+      "idioma": "en",
+      "contexto": "South Sudan"
+    },
+    {
+      "url": "https://feeds.nos.nl/nosnieuwsalgemeen",
+      "idioma": "nl"
+    },
+    {
+      "url": "https://www.parool.nl/voorpagina/rss.xml",
+      "idioma": "nl",
+      "contexto": "Amsterdam"
+    },
+    {
+      "url": "https://www.ad.nl/home/rss.xml",
+      "idioma": "nl"
+    },
+    {
+      "url": "https://www.hln.be/home/rss.xml",
+      "idioma": "nl"
+    },
+    {
+      "url": "https://www.vrt.be/vrtnws/nl.rss.articles.xml",
+      "idioma": "nl"
+    },
+    {
+      "url": "https://www.svt.se/nyheter/rss.xml",
+      "idioma": "sv"
+    },
+    {
+      "url": "https://www.dn.se/rss/",
+      "idioma": "sv"
+    },
+    {
+      "url": "https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/",
+      "idioma": "sv"
+    },
+    {
+      "url": "https://api.sr.se/api/rss/program/83",
+      "idioma": "sv"
+    },
+    {
+      "url": "https://www.dr.dk/nyheder/service/feeds/allenyheder",
+      "idioma": "da"
+    },
+    {
+      "url": "https://www.nrk.no/toppsaker.rss",
+      "idioma": "no"
+    },
+    {
+      "url": "https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml",
+      "idioma": "es",
+      "contexto": "Ecuador"
+    },
+    {
+      "url": "https://www.eldiario.es/rss/politica/",
+      "idioma": "es"
     }
   ],
   "confianza": [
@@ -526,7 +791,49 @@
     "zetatijuana.com",
     "birminghammail.co.uk",
     "cyprus-mail.com",
-    "orf.at"
+    "orf.at",
+    "francetvinfo.fr",
+    "liberation.fr",
+    "leparisien.fr",
+    "leprogres.fr",
+    "ledauphine.com",
+    "midilibre.fr",
+    "ladepeche.fr",
+    "jeuneafrique.com",
+    "studiotamani.org",
+    "telquel.ma",
+    "yabiladi.com",
+    "rtbf.be",
+    "lenouvelliste.com",
+    "mediapart.fr",
+    "repubblica.it",
+    "ilfattoquotidiano.it",
+    "ilmattino.it",
+    "tagesschau.de",
+    "spiegel.de",
+    "zeit.de",
+    "tagesspiegel.de",
+    "rbb24.de",
+    "ndr.de",
+    "hessenschau.de",
+    "wdr.de",
+    "derstandard.at",
+    "publico.pt",
+    "rtp.pt",
+    "folha.uol.com.br",
+    "agenciabrasil.ebc.com.br",
+    "clubofmozambique.com",
+    "nos.nl",
+    "parool.nl",
+    "ad.nl",
+    "hln.be",
+    "vrt.be",
+    "dn.se",
+    "aftonbladet.se",
+    "sr.se",
+    "dr.dk",
+    "nrk.no",
+    "eluniverso.com"
   ],
   "por_conflicto": {
     "palestina": [

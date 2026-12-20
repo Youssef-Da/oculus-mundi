@@ -24,5 +24,27 @@
     "url": "https://n1info.ba/english/news/east-sarajevo-mayor-calls-for-tougher-sentencing-after-gang-shootings/"
    }
   ]
+ },
+ {
+  "id": "ilijas",
+  "nombre": "Ilijaš (cantón de Sarajevo)",
+  "cifra": "varias decenas de armas desviadas en 2024-2025 (sep. 2026)",
+  "encuadre": [
+   18.247,
+   43.942,
+   18.285,
+   43.971
+  ],
+  "texto": "El 23 de septiembre de 2026 la SIPA y Europol registraron varios lugares de Bosnia en una investigación por tráfico de armas que, según fuentes de Radio Slobodna Evropa, lleva hasta la red sueca Foxtrot. Un funcionario de la administración policial de Ilijaš habría usado permisos de armas expedidos a vecinos de Ilijaš y alrededores para comprar pistolas en armerías de Bratunac y Doboj y desviarlas al mercado ilegal; detenido, se disparó con un arma dentro de la comisaría y murió al día siguiente. Extraoficialmente, al menos cinco ataques armados se vinculan a esas armas.",
+  "fuentes": [
+   {
+    "titulo": "Radio Slobodna Evropa: Armas de Bosnia, redes criminales suecas y rastro iraní: lo que revela la investigación en Sarajevo (24 sep 2026)",
+    "url": "https://www.slobodnaevropa.org/a/foxtrot-rawa-majid-bih-oruzje-eurpol/33863638.html"
+   },
+   {
+    "titulo": "OCCRP: Un policía bosnio se suicida tras una redada (sep 2026)",
+    "url": "https://www.occrp.org/en/news/bosnian-police-officer-dies-by-suicide-following-raid"
+   }
+  ]
  }
 ]

@@ -36,11 +36,8 @@ function prepararBase(map: MapaML, lugares: LugarPalestino[]) {
     else if (capa.type === "line" && /^(railway|waterway|aeroway|road_pier)/.test(capa.id)) map.setLayoutProperty(capa.id, "visibility", "none");
     else if (capa.type === "symbol" && /^(road_oneway|water_name)/.test(capa.id)) map.setLayoutProperty(capa.id, "visibility", "none");
   }
-  for (const id of ["boundary_country_z0-4", "boundary_country_z5-"]) {
-    if (!map.getLayer(id)) continue;
-    map.setPaintProperty(id, "line-color", "rgba(255,255,255,0.55)");
-  }
-  if (map.getLayer("boundary_state")) map.setPaintProperty("boundary_state", "line-color", "rgba(255,255,255,0.18)");
+  fronteras(map);
+  if (map.getLayer("boundary_state")) map.setPaintProperty("boundary_state", "line-color", "rgba(255,255,255,0.22)");
   for (const capa of estilo.layers) {
     if (capa.type !== "symbol" || !capa.id.startsWith("place_")) continue;
     map.setLayoutProperty(capa.id, "text-field", nombres);
@@ -50,7 +47,35 @@ function prepararBase(map: MapaML, lugares: LugarPalestino[]) {
   }
 }
 
-type MapaConRotacion = MapaML & { pararRotacion?: () => void; rotacionPausada?: boolean };
+/**
+ * Fronteras entre países, marcadas en todo el mundo: una línea clara sobre un halo oscuro, que se ve
+ * igual sobre el desierto que sobre la selva, sin las líneas marítimas. Las fronteras en disputa, a trazos.
+ */
+function fronteras(map: MapaML) {
+  const antes = ["boundary_country_z0-4", "boundary_country_z5-"].find((id) => map.getLayer(id));
+  for (const id of ["boundary_country_z0-4", "boundary_country_z5-"]) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", "none");
+  // Sin las reclamaciones de cada país («claimed_by»), que duplicarían las líneas en disputa.
+  const tierra: maplibregl.ExpressionSpecification = ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1], ["!", ["has", "claimed_by"]]];
+  const enDisputa: maplibregl.ExpressionSpecification = ["==", ["get", "disputed"], 1];
+  const ancho = (base: number): maplibregl.ExpressionSpecification => ["interpolate", ["linear"], ["zoom"], 1, base * 0.9, 4, base * 1.3, 8, base * 2, 12, base * 2.6];
+  const comun = { type: "line" as const, source: "openmaptiles", "source-layer": "boundary", layout: { "line-cap": "round" as const, "line-join": "round" as const } };
+  map.addLayer({ ...comun, id: "fronteras-halo", filter: tierra, paint: { "line-color": "rgba(0,0,0,0.6)", "line-width": ancho(3.2), "line-blur": 1.2 } }, antes);
+  map.addLayer(
+    { ...comun, id: "fronteras", filter: ["all", tierra, ["!", enDisputa]], paint: { "line-color": "rgba(255,255,255,0.82)", "line-width": ancho(1.1) } },
+    antes,
+  );
+  map.addLayer(
+    {
+      ...comun,
+      id: "fronteras-disputa",
+      filter: ["all", tierra, enDisputa],
+      paint: { "line-color": "rgba(255,255,255,0.7)", "line-width": ancho(1.1), "line-dasharray": [2, 2] },
+    },
+    antes,
+  );
+}
+
+type MapaConRotacion =MapaML & { pararRotacion?: () => void; rotacionPausada?: boolean };
 
 /** Detiene la rotación mientras hay un conflicto abierto; se reanuda al cerrarlo. */
 export function pausarRotacion(map: MapaML, pausada: boolean): void {

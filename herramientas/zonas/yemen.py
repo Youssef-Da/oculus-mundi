@@ -9,10 +9,11 @@ def resto_de(gobernacion, excepto):
 # Diciembre de 2026: en septiembre los hutíes tomaron Hays y Al Khokha (toda Al Hudaydah), Moca y Dhubab;
 # la contraofensiva «Amanecer de Yemen» del Gobierno (desde el 5 de octubre) reclama Moca, Dhubab y
 # alturas de Hayfan y Al Wazi'iyah sin confirmación independiente (Al Jazeera, 6 y 20 oct y 9 nov 2026).
-# La ciudad de Taiz sigue en manos del Gobierno, cercada desde principios de octubre.
+# La ciudad de Taiz sigue en manos del Gobierno, cercada desde principios de octubre; en diciembre los hutíes
+# estrechan el cerco en el control de Al-Hunjar y se combate alrededor del Jabal Sabr (Al Jazeera, 17 dic 2026).
 frente = {  # distritos disputados por gobernación
     'Hajjah Governorate': ['Harad', 'Hayran'],
-    "Ta'izz Governorate": ['Al Makha', 'Dhubab', "Al Wazi'yah", 'Jabal Habashi', 'Hayfan'],
+    "Ta'izz Governorate": ['Al Makha', 'Dhubab', "Al Wazi'yah", 'Jabal Habashi', 'Hayfan', 'Sabir Al Mawadim'],
     'Lahij Governorate': ['Al Maqatirah', 'Al Madaribah Wa Al Aarah'],
     "Ad Dali' Governorate": ["Qa'tabah", 'Jahaf'],
     "Al Bayda' Governorate": ["As Sawma'ah", 'Az Zahir'],
@@ -35,7 +36,7 @@ disputado = unary_union([distritos(g, ns) for g, ns in frente.items()]).differen
 taiz = distritos("Ta'izz Governorate", ['Al Qahirah', 'Al Mudhaffar', 'Salah'])
 print('Yemen'); escribir(f'{REPO}/yemen.geojson', [
     (huties, {'faccion': 'hutis', 'nota': 'Saná, el noroeste, toda Al Hudaydah, Ibb, Dhamar, Al Bayda, Al Jawf y el oeste de Taiz'}),
-    (disputado, {'faccion': 'hutis', 'estado': 'disputada', 'nota': 'Distritos del frente: Moca, Dhubab y Bab el-Mandeb, el oeste de Taiz y de Lahij, Marib, Ad Dali, Al Bayda y Hajjah'}),
-    (taiz, {'faccion': 'gobierno', 'nota': 'Ciudad de Taiz, en manos del Gobierno y cercada por los hutíes desde octubre de 2026'}),
+    (disputado, {'faccion': 'hutis', 'estado': 'disputada', 'nota': 'Distritos del frente: Moca, Dhubab y Bab el-Mandeb, el oeste de Taiz y el Jabal Sabr, el oeste de Lahij, Marib, Ad Dali, Al Bayda y Hajjah'}),
+    (taiz, {'faccion': 'gobierno', 'nota': 'Ciudad de Taiz, en manos del Gobierno y cercada por los hutíes desde octubre de 2026 (control de Al-Hunjar)'}),
     (yem.difference(huties).difference(disputado).difference(taiz), {'faccion': 'gobierno', 'nota': 'Adén, el sur, Marib, Hadramaut, Mahra y Socotra'}),
 ], tolerancia=0.004, minimo_km2=2)

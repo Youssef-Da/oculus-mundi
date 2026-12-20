@@ -82,7 +82,7 @@ for fichero in sorted((AQUI / 'crimen').glob('*.json')):
         c = {'id': cid, 'nombre': foco['nombre'], 'paises': foco['paises'], 'centro': foco['centro'], 'encuadre': foco['encuadre'],
              'intensidad': foco['intensidad'], 'region': foco.get('region', 'europa'), 'tipo': 'crimen', 'terminos': foco['terminos']}
         conflictos.append(c)
-    for clave in ('resumen', 'facciones', 'nota_zonas', 'fuentes_zonas', 'encuadre', 'centro', 'intensidad'):
+    for clave in ('nombre', 'resumen', 'facciones', 'nota_zonas', 'fuentes_zonas', 'encuadre', 'centro', 'intensidad'):
         if foco.get(clave): c[clave] = foco[clave]
     c['zonas_actualizadas'] = date.today().isoformat()
 
