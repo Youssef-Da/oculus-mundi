@@ -22,6 +22,7 @@ def overpass(consulta, destino):
 NE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/'
 bajar(NE + 'ne_10m_admin_0_countries.geojson', 'z/ne10.geojson')
 bajar(NE + 'ne_10m_admin_0_disputed_areas.geojson', 'z/ne_disp.geojson')
+bajar(NE + 'ne_10m_admin_0_boundary_lines_land.geojson', 'z/ne_fronteras.geojson')
 
 # Límites administrativos de geoBoundaries (CC BY 4.0), versión simplificada.
 for iso, niveles in {'SDN': [1, 2], 'MMR': [1, 2, 3], 'MLI': [1, 2], 'BFA': [1, 2], 'NER': [1, 2], 'COD': [1, 2], 'YEM': [1, 2], 'SYR': [1, 2],

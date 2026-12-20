@@ -194,14 +194,28 @@ async function iniciar() {
       pausarRotacion(map, false);
     });
   };
+  // null: pedidas y aún sin llegar.
+  const noticiasPais = new Map<string, Noticia[] | null>();
+  const noticiasCargadas = (iso: string) => {
+    const n = noticiasPais.get(iso);
+    return n === null ? undefined : n;
+  };
   const pintarPais = () => {
     if (!paisAbierto) return;
     const { pais, vista } = paisAbierto;
+    if (!noticiasPais.has(pais.iso)) {
+      noticiasPais.set(pais.iso, null);
+      void cargar<Noticia[]>(`live/news/paises/${pais.iso}.json`).then((n) => {
+        noticiasPais.set(pais.iso, n ?? []);
+        if (paisAbierto?.pais.iso === pais.iso && paisAbierto.vista === "regiones") pintarPais();
+      });
+    }
     history.replaceState(null, "", `#pais-${pais.iso}${vista === "gobierno" ? "/gobierno" : ""}`);
     renderPais(panel, {
       pais,
       vista,
       now,
+      noticias: noticiasCargadas(pais.iso),
       onVista: (v) => {
         if (paisAbierto) paisAbierto.vista = v;
         pintarPais();

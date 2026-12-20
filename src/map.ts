@@ -48,39 +48,39 @@ function prepararBase(map: MapaML, lugares: LugarPalestino[]) {
 }
 
 /**
- * Fronteras entre países, marcadas en todo el mundo: una línea clara sobre un halo oscuro, que se ve
- * igual sobre el desierto que sobre la selva, sin las líneas marítimas. Las fronteras en disputa, a trazos.
+ * Fronteras entre países, marcadas en todo el mundo: una línea clara sobre un halo oscuro, que se ve igual sobre el
+ * desierto que sobre la selva. Las fronteras en disputa, a trazos.
+ * De lejos (hasta el zoom 6) se usan las fronteras terrestres de Natural Earth (`fronteras.geojson`): en las teselas de
+ * OpenFreeMap algunos tramos de tierra van en el mismo trazo que líneas marítimas (el río Bravo con el golfo de México)
+ * y no se pueden separar. De cerca, las de OpenFreeMap, más detalladas.
  */
 function fronteras(map: MapaML) {
   const antes = ["boundary_country_z0-4", "boundary_country_z5-"].find((id) => map.getLayer(id));
   for (const id of ["boundary_country_z0-4", "boundary_country_z5-"]) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", "none");
+  const CERCA = 6;
+  const ancho = (base: number): maplibregl.ExpressionSpecification => ["interpolate", ["linear"], ["zoom"], 1, base * 0.9, 4, base * 1.3, 8, base * 2, 12, base * 2.6];
+  const halo = { "line-color": "rgba(0,0,0,0.6)", "line-width": ancho(3.2), "line-blur": 1.2 };
+  const linea = { "line-color": "rgba(255,255,255,0.82)", "line-width": ancho(1.1) };
+  const trazos = { "line-color": "rgba(255,255,255,0.7)", "line-width": ancho(1.1), "line-dasharray": [2, 2] };
+  const layout = { "line-cap": "round" as const, "line-join": "round" as const };
+
+  map.addSource("fronteras-ne", { type: "geojson", data: `${import.meta.env.BASE_URL}data/fronteras.geojson` });
+  const ne = { type: "line" as const, source: "fronteras-ne", maxzoom: CERCA, layout };
+  const dudosa: maplibregl.ExpressionSpecification = ["==", ["get", "d"], 1];
+  map.addLayer({ ...ne, id: "fronteras-lejos-halo", paint: halo }, antes);
+  map.addLayer({ ...ne, id: "fronteras-lejos", filter: ["!", dudosa], paint: linea }, antes);
+  map.addLayer({ ...ne, id: "fronteras-lejos-disputa", filter: dudosa, paint: trazos }, antes);
+
   // Sin las reclamaciones de cada país («claimed_by»), que duplicarían las líneas en disputa. Excepción: en OpenMapTiles
   // toda la frontera terrestre de los Países Bajos viene como «en disputa» y reclamada por ellos (por el estuario del
   // Ems); sin esto, la frontera con Alemania y con Bélgica no se dibujaría.
   const normal: maplibregl.ExpressionSpecification = ["in", ["get", "disputed_name"], ["literal", ["Nederland"]]];
-  const tierra: maplibregl.ExpressionSpecification = [
-    "all",
-    ["==", ["get", "admin_level"], 2],
-    ["!=", ["get", "maritime"], 1],
-    ["any", ["!", ["has", "claimed_by"]], normal],
-  ];
+  const pais: maplibregl.ExpressionSpecification = ["all", ["==", ["get", "admin_level"], 2], ["any", ["!", ["has", "claimed_by"]], normal]];
   const enDisputa: maplibregl.ExpressionSpecification = ["all", ["==", ["get", "disputed"], 1], ["!", normal]];
-  const ancho = (base: number): maplibregl.ExpressionSpecification => ["interpolate", ["linear"], ["zoom"], 1, base * 0.9, 4, base * 1.3, 8, base * 2, 12, base * 2.6];
-  const comun = { type: "line" as const, source: "openmaptiles", "source-layer": "boundary", layout: { "line-cap": "round" as const, "line-join": "round" as const } };
-  map.addLayer({ ...comun, id: "fronteras-halo", filter: tierra, paint: { "line-color": "rgba(0,0,0,0.6)", "line-width": ancho(3.2), "line-blur": 1.2 } }, antes);
-  map.addLayer(
-    { ...comun, id: "fronteras", filter: ["all", tierra, ["!", enDisputa]], paint: { "line-color": "rgba(255,255,255,0.82)", "line-width": ancho(1.1) } },
-    antes,
-  );
-  map.addLayer(
-    {
-      ...comun,
-      id: "fronteras-disputa",
-      filter: ["all", tierra, enDisputa],
-      paint: { "line-color": "rgba(255,255,255,0.7)", "line-width": ancho(1.1), "line-dasharray": [2, 2] },
-    },
-    antes,
-  );
+  const omt = { type: "line" as const, source: "openmaptiles", "source-layer": "boundary", minzoom: CERCA, layout };
+  map.addLayer({ ...omt, id: "fronteras-halo", filter: pais, paint: halo }, antes);
+  map.addLayer({ ...omt, id: "fronteras", filter: ["all", pais, ["!", enDisputa]], paint: linea }, antes);
+  map.addLayer({ ...omt, id: "fronteras-disputa", filter: ["all", pais, enDisputa], paint: trazos }, antes);
 }
 
 type MapaConRotacion =MapaML & { pararRotacion?: () => void; rotacionPausada?: boolean };

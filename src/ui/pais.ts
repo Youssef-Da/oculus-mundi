@@ -1,5 +1,5 @@
-import { formatDate } from "../lib/time";
-import type { Cargo, Pais, Region, TipoRegion } from "../types";
+import { formatDate, timeAgo } from "../lib/time";
+import type { Cargo, Noticia, Pais, Region, TipoRegion } from "../types";
 import { el, enlace } from "./dom";
 
 export const TIPOS_REGION: { id: TipoRegion | "estado"; nombre: string; color: string }[] = [
@@ -21,6 +21,8 @@ export interface DatosPais {
   pais: Pais;
   vista: "regiones" | "gobierno";
   now: Date;
+  /** Últimas noticias del país; undefined mientras se cargan. */
+  noticias?: Noticia[] | null;
   onVista: (v: "regiones" | "gobierno") => void;
   onRegion: (r: Region) => void;
   onClose: () => void;
@@ -171,9 +173,31 @@ export function renderPais(panel: HTMLElement, d: DatosPais): void {
       sec.append(el("p", "sin-datos", "Sin regiones ocupadas, disputadas ni independentistas destacables: el Gobierno controla todo el territorio."));
     }
     cuerpo.push(sec);
+    cuerpo.push(seccionNoticias(d.noticias, d.now));
   }
 
   panel.replaceChildren(cerrar, titulo, sub, pestanas, ...cuerpo);
   panel.hidden = false;
   panel.scrollTop = 0;
+}
+
+/** Últimas noticias del país, de medios de confianza. */
+function seccionNoticias(noticias: Noticia[] | null | undefined, now: Date): HTMLElement {
+  const s = el("section", "panel-seccion");
+  s.append(el("h3", "", "Últimas noticias"));
+  if (noticias === undefined) {
+    s.append(el("p", "sin-datos", "Cargando noticias…"));
+  } else if (!noticias?.length) {
+    s.append(el("p", "sin-datos", "Sin noticias recientes de medios de confianza sobre este país."));
+  } else {
+    const ul = el("ul", "noticias");
+    for (const n of noticias) {
+      const li = el("li", "noticia");
+      li.lang = n.idioma;
+      li.append(enlace(n.url, n.titulo, "noticia-titulo"), el("span", "noticia-meta", `${n.medio}, ${timeAgo(n.fecha, now)}${n.idioma === "es" ? "" : ` · ${n.idioma.toUpperCase()}`}`));
+      ul.append(li);
+    }
+    s.append(ul);
+  }
+  return s;
 }

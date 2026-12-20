@@ -34,7 +34,8 @@
     },
     {
       "url": "https://www.europapress.es/rss/rss.aspx?ch=00066",
-      "idioma": "es"
+      "idioma": "es",
+      "contexto": "España"
     },
     {
       "url": "https://www.europapress.es/rss/rss.aspx?ch=00069",
@@ -253,7 +254,8 @@
     },
     {
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada",
-      "idioma": "es"
+      "idioma": "es",
+      "contexto": "España"
     },
     {
       "url": "https://www.diariosur.es/rss/2.0/?section=sucesos",
@@ -664,7 +666,136 @@
     },
     {
       "url": "https://www.eldiario.es/rss/politica/",
+      "idioma": "es",
+      "contexto": "España"
+    },
+    {
+      "url": "https://www.europapress.es/rss/rss.aspx?ch=00068",
+      "idioma": "es",
+      "contexto": "España"
+    },
+    {
+      "url": "https://www.lavanguardia.com/rss/politica.xml",
+      "idioma": "es",
+      "contexto": "España"
+    },
+    {
+      "url": "https://www.infolibre.es/rss",
       "idioma": "es"
+    },
+    {
+      "url": "https://www.elsaltodiario.com/politica/feed",
+      "idioma": "es",
+      "contexto": "España"
+    },
+    {
+      "url": "https://www.eldiario.es/rss/catalunya/",
+      "idioma": "es",
+      "contexto": "Cataluña"
+    },
+    {
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+      "idioma": "es"
+    },
+    {
+      "url": "https://www.eltiempo.com/rss/politica.xml",
+      "idioma": "es",
+      "contexto": "Colombia"
+    },
+    {
+      "url": "https://www.lemonde.fr/politique/rss_full.xml",
+      "idioma": "fr",
+      "contexto": "France"
+    },
+    {
+      "url": "https://www.repubblica.it/rss/politica/rss2.0.xml",
+      "idioma": "it",
+      "contexto": "Italia"
+    },
+    {
+      "url": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml",
+      "idioma": "it",
+      "contexto": "Italia"
+    },
+    {
+      "url": "https://www.tagesschau.de/inland/index~rss2.xml",
+      "idioma": "de",
+      "contexto": "Deutschland"
+    },
+    {
+      "url": "https://www.spiegel.de/politik/deutschland/index.rss",
+      "idioma": "de",
+      "contexto": "Deutschland"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+      "idioma": "en",
+      "contexto": "UK"
+    },
+    {
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "idioma": "en",
+      "contexto": "United States"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.scmp.com/rss/91/feed",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "idioma": "en",
+      "contexto": "India"
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
+      "idioma": "en",
+      "contexto": "Canada"
+    },
+    {
+      "url": "https://www.koreaherald.com/rss/newsAll",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.dawn.com/feeds/home",
+      "idioma": "en"
+    },
+    {
+      "url": "https://www.rfi.fr/en/rss",
+      "idioma": "en"
+    },
+    {
+      "url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+      "idioma": "pt",
+      "contexto": "Brasil"
+    },
+    {
+      "url": "https://www.rtp.pt/noticias/rss/politica",
+      "idioma": "pt",
+      "contexto": "Portugal"
     }
   ],
   "confianza": [
@@ -833,7 +964,13 @@
     "sr.se",
     "dr.dk",
     "nrk.no",
-    "eluniverso.com"
+    "eluniverso.com",
+    "infolibre.es",
+    "eltiempo.com",
+    "scmp.com",
+    "thehindu.com",
+    "koreaherald.com",
+    "dawn.com"
   ],
   "por_conflicto": {
     "palestina": [

@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { strFromU8, unzipSync } from "fflate";
@@ -8,6 +8,7 @@ import { agrupar, depurar, exportUrls, ficherosPendientes, mergeWindow, parseEve
 import { httpFetch } from "./lib/http";
 import { type Canal, type Medios, mediosPara } from "./lib/news";
 import { type EntradaDeCanal, leerCanal, noticiasDe } from "./lib/rss";
+import { esDeportes } from "./lib/titulos";
 import { validateConflicts, validateMedios } from "./lib/validate";
 
 export interface UpdateOptions {
@@ -161,6 +162,24 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     const noticias = noticiasDe(entradas, c.terminos, mediosPara(medios, c.id), previas, o.now);
     writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
     log(`noticias de ${c.id}: ${noticias.length}`);
+  }
+
+  // Noticias de cada ficha de país: el nombre del país (en varios idiomas) en el titular, o el contexto de un canal de
+  // prensa nacional. Sin deportes. Medios de confianza de cualquier conflicto.
+  const rutaPaises = join(o.dataDir, "paises-terminos.json");
+  if (existsSync(rutaPaises)) {
+    const terminosPais: Record<string, string> = JSON.parse(readFileSync(rutaPaises, "utf8"));
+    const permitidos = [...new Set([...medios.confianza, ...Object.values(medios.por_conflicto).flat()])];
+    const sinDeportes = entradas.filter((e) => !esDeportes(e.url));
+    mkdirSync(join(o.outDir, "news", "paises"), { recursive: true });
+    let total = 0;
+    for (const [iso, terminos] of Object.entries(terminosPais)) {
+      const previas = (await previoTolerante<Noticia[]>(`news/paises/${iso}.json`)) ?? [];
+      const noticias = noticiasDe(sinDeportes, terminos, permitidos, previas, o.now);
+      writeFileSync(join(o.outDir, "news", "paises", `${iso}.json`), JSON.stringify(noticias));
+      total += noticias.length;
+    }
+    log(`noticias de países: ${total} en ${Object.keys(terminosPais).length} fichas`);
   }
 
   const hace24h = o.now.getTime() - 24 * 3600_000;

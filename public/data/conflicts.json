@@ -745,7 +745,7 @@
       }
     ],
     "terminos": "(Haiti OR Haití OR Haïti OR Port-au-Prince) (gang OR gangs OR bandas OR \"Port-au-Prince\" OR \"Puerto Príncipe\" OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataque OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
-    "zonas_actualizadas": "2026-12-20",
+    "zonas_actualizadas": "2026-12-16",
     "fuentes_zonas": [
       {
         "titulo": "Al Jazeera: asedio en Carrefour, 11 dic 2026",
@@ -756,23 +756,11 @@
         "url": "https://www.jamaicaobserver.com/2026/12/15/nearly-300-killed-nine-days-haiti-gangs-crackdown-un/"
       },
       {
-        "titulo": "NCTC (EE. UU.): Viv Ansanm",
-        "url": "https://www.dni.gov/nctc/terrorist_groups/viv_ansanm.html"
-      },
-      {
-        "titulo": "Global Initiative: la ruralización de la violencia de las bandas, sep 2026",
-        "url": "https://globalinitiative.net/analysis/from-port-au-prince-to-the-periphery-the-ruralization-of-haitian-gang-violence/"
-      },
-      {
-        "titulo": "NPR: Petite-Rivière-de-l'Artibonite, 30 mar 2026",
-        "url": "https://www.npr.org/2026/03/30/g-s1-115707/central-haitian-town-gang-warfare"
-      },
-      {
         "titulo": "Límites: geoBoundaries",
         "url": "https://www.geoboundaries.org/"
       }
     ],
-    "nota_zonas": "Por municipios. El control de las bandas no tiene fronteras nítidas: se marcan como firmes los municipios de la capital que dominan casi por completo y como disputados aquellos donde controlan barrios y carreteras mientras la policía y la Fuerza de Supresión de Bandas conservan posiciones. Pétion-Ville y el centro de Kenscoff siguen fuera de su control."
+    "nota_zonas": "Por municipios. El control de las bandas no tiene fronteras nítidas: las zonas marcan los municipios donde dominan barrios y carreteras."
   },
   {
     "id": "somalia",
