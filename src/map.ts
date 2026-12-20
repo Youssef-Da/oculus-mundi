@@ -54,9 +54,17 @@ function prepararBase(map: MapaML, lugares: LugarPalestino[]) {
 function fronteras(map: MapaML) {
   const antes = ["boundary_country_z0-4", "boundary_country_z5-"].find((id) => map.getLayer(id));
   for (const id of ["boundary_country_z0-4", "boundary_country_z5-"]) if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", "none");
-  // Sin las reclamaciones de cada país («claimed_by»), que duplicarían las líneas en disputa.
-  const tierra: maplibregl.ExpressionSpecification = ["all", ["==", ["get", "admin_level"], 2], ["!=", ["get", "maritime"], 1], ["!", ["has", "claimed_by"]]];
-  const enDisputa: maplibregl.ExpressionSpecification = ["==", ["get", "disputed"], 1];
+  // Sin las reclamaciones de cada país («claimed_by»), que duplicarían las líneas en disputa. Excepción: en OpenMapTiles
+  // toda la frontera terrestre de los Países Bajos viene como «en disputa» y reclamada por ellos (por el estuario del
+  // Ems); sin esto, la frontera con Alemania y con Bélgica no se dibujaría.
+  const normal: maplibregl.ExpressionSpecification = ["in", ["get", "disputed_name"], ["literal", ["Nederland"]]];
+  const tierra: maplibregl.ExpressionSpecification = [
+    "all",
+    ["==", ["get", "admin_level"], 2],
+    ["!=", ["get", "maritime"], 1],
+    ["any", ["!", ["has", "claimed_by"]], normal],
+  ];
+  const enDisputa: maplibregl.ExpressionSpecification = ["all", ["==", ["get", "disputed"], 1], ["!", normal]];
   const ancho = (base: number): maplibregl.ExpressionSpecification => ["interpolate", ["linear"], ["zoom"], 1, base * 0.9, 4, base * 1.3, 8, base * 2, 12, base * 2.6];
   const comun = { type: "line" as const, source: "openmaptiles", "source-layer": "boundary", layout: { "line-cap": "round" as const, "line-join": "round" as const } };
   map.addLayer({ ...comun, id: "fronteras-halo", filter: tierra, paint: { "line-color": "rgba(0,0,0,0.6)", "line-width": ancho(3.2), "line-blur": 1.2 } }, antes);

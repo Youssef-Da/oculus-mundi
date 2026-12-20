@@ -12,7 +12,7 @@ Estos scripts construyen `public/data/zones/*.geojson` con geometría real en lu
 | `yemen.py` | Yemen | Distritos de geoBoundaries |
 | `sudan.py`, `rdcongo.py`, `somalia.py`, `nigeria.py`, `haiti.py`, `sahel.py`, `myanmar.py` | Sudán, RD Congo, Somalia, Nigeria, Haití, Sahel, Myanmar | Provincias, distritos y municipios de geoBoundaries |
 | `etiopia.py`, `sursudan.py`, `mozambique.py`, `camerun.py`, `centroafrica.py` | Etiopía, Sudán del Sur, Cabo Delgado, Camerún, República Centroafricana | Regiones, zonas y distritos de geoBoundaries |
-| `europa.py` | Tensiones de Europa: guerra híbrida rusa, Transnistria, Abjasia y Osetia del Sur, norte de Kosovo  | Círculos alrededor de cada incidente, mar de Natural Earth (caja menos tierra), franja junto a Bielorrusia, geoBoundaries (Moldavia, Kosovo) y áreas en disputa de Natural Earth (Georgia) |
+| `europa.py` | Tensiones de Europa: Transnistria, Abjasia y Osetia del Sur, norte de Kosovo (la guerra híbrida rusa va sin zonas) | geoBoundaries (Moldavia, Kosovo), áreas en disputa de Natural Earth (Georgia) y círculos para bases e incidentes |
 | `crimen.py` | Crimen organizado (Europa, Oriente Medio y América) | Un fichero por foco en `crimen/<id>.json` (grupos y, por zona, grupo, estado, cifra, texto y fuentes). Barrios y municipios de OpenStreetMap (Nominatim) círculos para los barrios que solo son un punto, o estados y municipios de geoBoundaries (`ADM1: MEX/Sinaloa`, para focos de todo un país como México, con `max_km2`); `probar_osm.py` prueba las búsquedas antes. Escribe la zona, la sección «zona por zona» (`detalle/<id>.json`) y el resumen, grupos, nota y fuentes en `conflicts.json` |
 
 ## Uso

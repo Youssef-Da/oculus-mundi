@@ -28,37 +28,10 @@ def franja(pais_g, vecino_g, km):
 
 
 # ---------------------------------------------------------------------------------------------
-# 1. Guerra híbrida rusa en Europa
+# 1. Guerra híbrida rusa en Europa: solo noticias, sin zonas (los incidentes sueltos no forman un territorio).
 # ---------------------------------------------------------------------------------------------
-print('Guerra híbrida')
-blr = ne_pais('BLR')
-frontera_bielorrusa = unary_union([franja(ne_pais(a3), blr, 15) for a3 in ('POL', 'LTU', 'LVA')])
-escribir(f'{REPO}/guerra-hibrida.geojson', [
-    # Drones, misiles y violaciones del espacio aéreo
-    (circulo(55.618, 12.656, 12), {'faccion': 'drones', 'nota': 'Aeropuerto de Copenhague-Kastrup: cerrado unas cuatro horas por drones (22-23 sep 2025)'}),
-    (circulo(60.197, 11.100, 12), {'faccion': 'drones', 'nota': 'Aeropuerto de Oslo-Gardermoen: espacio aéreo cerrado por drones (22-23 sep 2025)'}),
-    (circulo(57.093, 9.849, 12), {'faccion': 'drones', 'nota': 'Aalborg (aeropuerto y base aérea) y base de Karup: drones sobre instalaciones militares danesas (sep 2025)'}),
-    (circulo(48.354, 11.786, 12), {'faccion': 'drones', 'nota': 'Aeropuerto de Múnich: dos cierres por drones en 24 horas (2-3 oct 2025)'}),
-    (circulo(50.901, 4.484, 10).union(circulo(50.637, 5.443, 8)).union(circulo(51.168, 5.470, 8)).union(circulo(50.455, 6.211, 8)),
-     {'faccion': 'drones', 'nota': 'Bélgica: drones sobre los aeropuertos de Bruselas y Lieja y las bases de Kleine-Brogel y Elsenborn (oct-nov 2025)'}),
-    (circulo(51.554, 23.353, 25), {'faccion': 'drones', 'nota': 'Lublin oriental: unos 19 drones rusos en el espacio aéreo polaco, derribos de la OTAN y una casa alcanzada en Wyryki (9-10 sep 2025); misil Kh-101 caído en la región de Lublin (30 jul 2026)'}),
-    (circulo(50.438, 22.850, 15), {'faccion': 'drones', 'nota': 'Nowy Lipowiec (Lublin): dos misiles rusos, uno de ellos un Kh-101, y un dron a reacción cayeron en Polonia durante un ataque contra Ucrania (20 nov 2026)'}),
-    (circulo(45.180, 28.800, 25), {'faccion': 'drones', 'nota': 'Tulcea, en el delta del Danubio: caen restos de drones rusos desde 2023 por los ataques a los puertos ucranianos del Danubio; en julio de 2026 Rumanía derribó por primera vez un dron ruso sobre su territorio'}),
-    # Sabotajes, incendios y complots
-    (circulo(51.432, 12.241, 10), {'faccion': 'sabotaje', 'nota': 'Aeropuerto de Leipzig/Halle: complot fallido para hacer estallar aviones de carga con un dron con explosivos (ago 2026); Berlín culpó a Rusia el 1 de septiembre'}),
-    (circulo(48.137, 11.575, 8), {'faccion': 'sabotaje', 'nota': 'Múnich: artefactos incendiarios en oficinas de las empresas de defensa Rohde & Schwarz y Helsing (denunciado en octubre de 2026 por el Frankfurter Allgemeine Zeitung)'}),
-    (circulo(51.674, 21.752, 8), {'faccion': 'sabotaje', 'nota': 'Mika (Garwolin): explosión en la línea ferroviaria Varsovia-Lublin, usada para la ayuda a Ucrania (nov 2025)'}),
-    (circulo(52.305, 20.985, 6), {'faccion': 'sabotaje', 'nota': 'Varsovia: incendio del centro comercial Marywilska 44, atribuido a la inteligencia rusa (may 2024)'}),
-    (circulo(44.362, 28.488, 10), {'faccion': 'sabotaje', 'nota': 'Base de la OTAN de Mihail Kogălniceanu (Constanza): Rumanía frustró intentos de sabotaje y reclutamiento para espiarla (nov-dic 2026)'}),
-    # Mar: cables submarinos y flota fantasma
-    (mar(22.3, 59.15, 28.5, 60.7), {'faccion': 'mar', 'nota': 'Golfo de Finlandia: Balticconnector (oct 2023), Estlink 2 y cables cortados por el petrolero Eagle S de la flota fantasma (dic 2024) y cable Helsinki-Tallin dañado por el Fitburg (31 dic 2025)'}),
-    (mar(17.6, 55.6, 21.9, 58.0), {'faccion': 'mar', 'nota': 'Báltico central (Gotland, Letonia, Lituania): cables C-Lion1 y BCS (nov 2024), cable Letonia-Gotland (ene 2025) y cable cerca de Liepāja (ene 2026)'}),
-    (mar(9.8, 57.3, 11.6, 58.2), {'faccion': 'mar', 'nota': 'Skagen: paso y fondeadero de los petroleros de la flota fantasma rusa hacia el Báltico'}),
-    (circulo(42.600, 28.600, 30).difference(tierra), {'faccion': 'mar', 'nota': 'Mar Negro frente a Bulgaria: cuatro mercantes hundidos por drones aéreos y de superficie fuera de las aguas búlgaras (oct 2026)'}),
-    # Presión desde Bielorrusia
-    (frontera_bielorrusa, {'faccion': 'frontera', 'nota': 'Franja de 15 km de Polonia, Lituania y Letonia junto a Bielorrusia: migración instrumentalizada, globos de contrabando que cerraron el aeropuerto de Vilna (oct 2025) y daños a la valla letona (2026)'}),
-    (circulo(54.637, 25.288, 8), {'faccion': 'frontera', 'nota': 'Aeropuerto de Vilna: cierres repetidos por globos lanzados desde Bielorrusia (oct 2025)'}),
-], tolerancia=0.003)
+print('Guerra híbrida: sin zonas')
+escribir(f'{REPO}/guerra-hibrida.geojson', [])
 
 # ---------------------------------------------------------------------------------------------
 # 2. Transnistria

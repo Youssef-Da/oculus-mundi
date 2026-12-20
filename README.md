@@ -111,7 +111,7 @@
 | | Foco | Qué muestra el mapa |
 |:-:|---|---|
 | 🔴 | **Ucrania y Rusia** | El territorio ocupado por Rusia, Crimea incluida, la zona gris del frente y lo ocupado o recuperado en los últimos 30 días, recalculado en cada actualización con el último mapa de DeepState |
-| 🟠 | **Guerra híbrida rusa en Europa** | Drones sobre aeropuertos y bases, sabotajes, cables cortados en el Báltico, la flota fantasma y la frontera con Bielorrusia |
+| 🟠 | **Guerra híbrida rusa en Europa** | Sin zonas: solo las noticias y los eventos de drones, sabotajes y cables cortados |
 | 🟡 | **Transnistria** | La región separatista, la zona de seguridad del Dniéster y las tropas rusas de Cobasna, Tiraspol y Bender |
 | 🟡 | **Abjasia y Osetia del Sur** | La ocupación rusa de Georgia y la «borderización» junto a Osetia del Sur |
 | 🟡 | **Norte de Kosovo** | Los municipios de mayoría serbia y los incidentes de Banjska, Zvečan y el canal Ibar-Lepenac |

@@ -574,34 +574,6 @@
       "url": "https://english.aawsat.com/node/5295735"
      }
     ]
-   },
-   {
-    "id": "noreste-kurdo",
-    "nombre": "Zonas kurdas del noreste (Kobani, Qamishli, Derik)",
-    "tipo": "autonoma",
-    "controla": "Gobierno sirio; seguridad y servicios locales de antiguos cuadros de las FDS y la Asayish, en integración",
-    "reclama": "",
-    "desde": "2026",
-    "resumen": "Una ofensiva del Gobierno en enero de 2026 recuperó cerca del 80 % del territorio que tenían las FDS (Raqqa, Deir ez-Zor y el sur de Hasaka), y el acuerdo del 30 de enero pactó su integración militar y civil. Las FDS se disolvieron el 25 de agosto de 2026 al fusionarse con el Ejército sirio: unos 10.000 combatientes forman una división en Hasaka y una brigada en Kobani, y la Asayish pasa al Ministerio del Interior. En los distritos de mayoría kurda (Kobani, Qamishli y Derik) la seguridad y los servicios siguen en manos de cuadros locales; la integración de la justicia, los funcionarios y la Universidad de Kobani debe culminar a finales de 2026, y el 8 de diciembre hubo choques con un muerto en Qamishli.",
-    "geometria": "zona: siria/kurdos",
-    "fuentes": [
-     {
-      "titulo": "Al Jazeera: Kurdish-led SDF agrees integration with Syrian government forces (30/01/2026)",
-      "url": "https://www.aljazeera.com/news/2026/1/30/kurdish-led-sdf-agrees-integration-with-syrian-government-forces"
-     },
-     {
-      "titulo": "Al Jazeera: Kurdish-led SDF has dissolved, but has Syria really unified its military? (26/08/2026)",
-      "url": "https://aljazeera.com/news/2026/8/26/kurdish-led-sdf-has-dissolved-but-has-syria-really-unified-its-military"
-     },
-     {
-      "titulo": "Enab Baladi: Damascus-SDF integration due by year-end: what remains? (11/2026)",
-      "url": "https://english.enabbaladi.net/archives/2026/11/damascus-sdf-integration-due-by-year-end-what-remains/"
-     },
-     {
-      "titulo": "The National: Syrian forces posted to Kobani, Hasakah and Qamishli (02/02/2026)",
-      "url": "https://www.thenationalnews.com/news/mena/2026/02/02/syrian-forces-posted-to-kobani-hasakah-and-qamishli-under-deal-to-integrate-sdf-held-areas/"
-     }
-    ]
    }
   ]
  },

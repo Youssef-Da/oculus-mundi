@@ -657,11 +657,6 @@
         "color": "#5a9a72"
       },
       {
-        "id": "kurdos",
-        "nombre": "Zonas kurdas en integración (antiguas FDS)",
-        "color": "#c9a63e"
-      },
-      {
         "id": "suwayda",
         "nombre": "Milicias drusas de Suwayda",
         "color": "#9a7bb0"
@@ -720,7 +715,7 @@
         "url": "https://www.naturalearthdata.com/"
       }
     ],
-    "nota_zonas": "Israel ocupa los Altos del Golán desde 1967 y, desde diciembre de 2024, la zona de separación de 1974, la cumbre y la vertiente siria del Hermón y una red de 9 a 11 bases y puestos (Hader, Jubata al-Khashab, Tal al-Ahmar, Al-Hamidiyah, Quneitra, Tal Kudna y el cuartel de Al-Jazira sobre la cuenca del Yarmuk); Al Jazeera midió 235 km² solo dentro de la zona de separación. Las rayas rojas marcan dónde hay incursiones, controles y detenciones casi a diario, hasta unos 12 km de la línea: Khan Arnaba, Quneitra, Al-Rafid, Kudna, Beit Jinn, Nawa y la cuenca del Yarmuk (Maariya, Jamla, Abidin). Los puestos se dibujan como círculos de 1,5 km. En Suwayda, la «Guardia Nacional» del jeque Hikmat al-Hijri controla la ciudad y casi toda la provincia desde julio de 2025; la campiña oeste y noroeste (Al-Mazraa, Rima Hazem, Al-Mansoura, Al-Majdal) la tienen las fuerzas del Gobierno y allí está el frente. En Kobani (Ain al-Arab), Qamishli y Al-Malikiyah (Derik) la soberanía es de Damasco, pero la seguridad y los servicios siguen en manos de antiguos cuadros de las FDS y la Asayish mientras se integran en los ministerios."
+    "nota_zonas": "Israel ocupa los Altos del Golán desde 1967 y, desde diciembre de 2024, la zona de separación de 1974, la cumbre y la vertiente siria del Hermón y una red de 9 a 11 bases y puestos (Hader, Jubata al-Khashab, Tal al-Ahmar, Al-Hamidiyah, Quneitra, Tal Kudna y el cuartel de Al-Jazira sobre la cuenca del Yarmuk); Al Jazeera midió 235 km² solo dentro de la zona de separación. Las rayas rojas marcan dónde hay incursiones, controles y detenciones casi a diario, hasta unos 12 km de la línea: Khan Arnaba, Quneitra, Al-Rafid, Kudna, Beit Jinn, Nawa y la cuenca del Yarmuk (Maariya, Jamla, Abidin). Los puestos se dibujan como círculos de 1,5 km. En Suwayda, la «Guardia Nacional» del jeque Hikmat al-Hijri controla la ciudad y casi toda la provincia desde julio de 2025; la campiña oeste y noroeste (Al-Mazraa, Rima Hazem, Al-Mansoura, Al-Majdal) la tienen las fuerzas del Gobierno y allí está el frente. Las antiguas zonas de las FDS en el noreste (Kobani, Qamishli, Derik) están integradas en el Estado desde la disolución de las FDS en agosto de 2026."
   },
   {
     "id": "haiti",
@@ -4906,27 +4901,12 @@
     "resumen": "Campaña de sabotajes, incursiones de drones, ataques a cables submarinos, incendios, ciberataques y amenazas atribuida por los Gobiernos europeos a los servicios rusos, en paralelo a la invasión de Ucrania. Según el IISS, los sabotajes contra infraestructuras europeas crecieron un 16 % en los doce meses hasta septiembre de 2026 y el uso de incendios y explosivos casi se duplicó; Alemania y Polonia son los países más afectados. En 2026 Berlín culpó a Rusia de un complot para volar aviones de carga en el aeropuerto de Leipzig/Halle, dos misiles rusos y un dron cayeron en el sureste de Polonia el 20 de noviembre y Rumanía dijo en diciembre haber frustrado sabotajes contra la base de la OTAN de Mihail Kogălniceanu. Moscú niega su implicación y la atribución de muchos incidentes sigue sin confirmarse.",
     "facciones": [
       {
-        "id": "drones",
-        "nombre": "Drones, misiles y cierres de aeropuertos",
-        "color": "#d0743c"
-      },
-      {
-        "id": "sabotaje",
-        "nombre": "Sabotajes, incendios y complots",
+        "id": "rusia",
+        "nombre": "Incidentes atribuidos a Rusia",
         "color": "#b8574d"
-      },
-      {
-        "id": "mar",
-        "nombre": "Cables submarinos y flota fantasma",
-        "color": "#4f86b0"
-      },
-      {
-        "id": "frontera",
-        "nombre": "Presión desde Bielorrusia",
-        "color": "#9a7bb0"
       }
     ],
-    "nota_zonas": "No es un frente: cada círculo marca un lugar concreto con incidentes atribuidos a Rusia o investigados como tales (aeropuertos y bases sobrevolados por drones, misiles caídos, sabotajes e incendios), con un radio de 8 a 25 km. Las zonas marítimas señalan los tramos del Báltico donde se han dañado cables y gasoductos desde 2023 y el paso de la flota fantasma por Skagen; la franja de 15 km junto a Bielorrusia recoge la migración instrumentalizada y los globos que cerraron el aeropuerto de Vilna. La atribución de bastantes incidentes no está probada y Moscú la niega.",
+    "nota_zonas": "No es un frente ni un territorio: son incidentes sueltos (drones sobre aeropuertos y bases, misiles caídos, sabotajes, cables submarinos dañados) repartidos por media Europa, así que no se dibujan zonas. Las noticias y los puntos del mapa muestran dónde ocurren.",
     "fuentes_zonas": [
       {
         "titulo": "Al Jazeera: la guerra híbrida rusa evoluciona pero fracasa, según el IISS (27 nov 2026)",

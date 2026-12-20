@@ -32,12 +32,8 @@ suwayda = unidades('SYR', 'ADM1', ['As-Sweida'])
 # «Guardia Nacional» (Rima Hazem, Al-Mansoura, Al-Mazraa, Al-Majdal). Enab Baladi, dic 2026; EUAA.
 suwayda_oeste = unidades('SYR', 'ADM3', ["Mazra'a", 'Ariqa'], dentro_de=suwayda.buffer(0.01))
 guardia = suwayda.difference(suwayda_oeste)
-# Distritos de mayoría kurda donde, tras la disolución de las FDS (agosto de 2026), la seguridad y la
-# administración local siguen en manos de antiguos cuadros de las FDS y la Asayish, en integración en el Estado.
-kurdos = unidades('SYR', 'ADM2', ['Ain Al Arab', 'Quamishli', 'Al-Malikeyyeh'])
 print('Siria'); escribir(f'{REPO}/siria.geojson', [
-    (syr.difference(golan67).difference(ocupada).difference(incursiones).difference(suwayda).difference(kurdos), {'faccion': 'gobierno'}),
-    (kurdos, {'faccion': 'kurdos', 'nota': 'Kobani (Ain al-Arab), Qamishli y Al-Malikiyah (Derik): soberanía de Damasco, seguridad local de antiguos cuadros de las FDS en integración'}),
+    (syr.difference(golan67).difference(ocupada).difference(incursiones).difference(suwayda), {'faccion': 'gobierno'}),
     (guardia, {'faccion': 'suwayda', 'nota': 'Ciudad de Suwayda, Shahba, Salkhad y el este de la provincia: «Guardia Nacional» del jeque Hikmat al-Hijri'}),
     (suwayda_oeste, {'faccion': 'gobierno', 'estado': 'disputada', 'nota': 'Campiña oeste y noroeste de Suwayda (Al-Mazraa, Rima Hazem, Al-Mansoura, Al-Majdal): fuerzas del Gobierno, frente con la Guardia Nacional'}),
     (golan67, {'faccion': 'israel', 'nota': 'Altos del Golán, ocupados desde 1967 (anexión no reconocida)'}),
