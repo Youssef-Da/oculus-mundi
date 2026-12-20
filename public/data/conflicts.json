@@ -4939,7 +4939,8 @@
       {
         "id": "georgia",
         "nombre": "Gobierno de Georgia",
-        "color": "#5a9a72"
+        "color": "#5a9a72",
+        "solo_al_abrir": true
       },
       {
         "id": "rusia",
@@ -5078,7 +5079,8 @@
       {
         "id": "kosovo",
         "nombre": "Instituciones de Kosovo",
-        "color": "#5a9a72"
+        "color": "#5a9a72",
+        "solo_al_abrir": true
       },
       {
         "id": "norte",
@@ -5141,7 +5143,8 @@
       {
         "id": "moldavia",
         "nombre": "Gobierno de Moldavia",
-        "color": "#5a9a72"
+        "color": "#5a9a72",
+        "solo_al_abrir": true
       },
       {
         "id": "transnistria",

@@ -9,6 +9,8 @@ export interface Faccion {
   id: string;
   nombre: string;
   color: string;
+  /** Sus zonas solo se pintan con el conflicto abierto (el Gobierno en Georgia, Moldavia o Kosovo). */
+  solo_al_abrir?: boolean;
 }
 
 export interface Fuente {

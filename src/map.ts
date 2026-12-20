@@ -70,6 +70,10 @@ function fronteras(map: MapaML) {
   map.addLayer({ ...ne, id: "fronteras-lejos-halo", paint: halo }, antes);
   map.addLayer({ ...ne, id: "fronteras-lejos", filter: ["!", dudosa], paint: linea }, antes);
   map.addLayer({ ...ne, id: "fronteras-lejos-disputa", filter: dudosa, paint: trazos }, antes);
+  // Líneas que OpenFreeMap no trae como frontera de país (la de Chipre del Norte): de Natural Earth también de cerca.
+  const cerca = { type: "line" as const, source: "fronteras-ne", minzoom: CERCA, layout, filter: ["==", ["get", "c"], 1] as maplibregl.ExpressionSpecification };
+  map.addLayer({ ...cerca, id: "fronteras-cerca-halo", paint: halo }, antes);
+  map.addLayer({ ...cerca, id: "fronteras-cerca-disputa", paint: trazos }, antes);
 
   // Sin las reclamaciones de cada país («claimed_by»), que duplicarían las líneas en disputa. Excepción: en OpenMapTiles
   // toda la frontera terrestre de los Países Bajos viene como «en disputa» y reclamada por ellos (por el estuario del
@@ -417,7 +421,8 @@ export function showZones(map: MapaML, todas: { conflicto: Conflicto; zonas: Zon
     type: "FeatureCollection",
     features: todas.flatMap(({ conflicto: c, zonas }) => {
       const colores = new Map(c.facciones.map((f) => [f.id, f.color]));
-      return zonas.features.map((f) => ({
+      const ocultas = new Set(c.id === activo ? [] : c.facciones.filter((f) => f.solo_al_abrir).map((f) => f.id));
+      return zonas.features.filter((f) => !ocultas.has(f.properties.faccion)).map((f) => ({
         ...f,
         properties: { ...f.properties, color: colores.get(f.properties.faccion) ?? "#888888", conflicto: c.id, activo: c.id === activo },
       }));
