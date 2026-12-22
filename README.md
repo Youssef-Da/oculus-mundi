@@ -226,13 +226,13 @@ flowchart LR
     end
     W["Lo ya publicado<br/>72 h de sucesos, 7 días de noticias"]
     F{"Filtrar, clasificar,<br/>situar y agrupar"}
-    T["Pruebas y<br/>validación"]
+    T["Pruebas y validación<br/>de los datos editoriales"]
     S(["GitHub Pages"])
     G --> F
     R --> F
     M --> F
     W --> F
-    F --> T
+    F --> S
     D --> T
     Z --> T
     P --> T
@@ -250,7 +250,7 @@ flowchart LR
 2. **Se filtran.** Fuera deportes, medios bloqueados y artículos viejos. El titular tiene que confirmar la categoría que propone GDELT: si confirma otra, se reclasifica; si no confirma ninguna, se descarta. Fuera de las guerras, un hecho violento solo cuenta con contexto político, armado o de crimen organizado, para no colar sucesos locales.
 3. **Se agrupan** los del mismo lugar y día.
 4. **Se leen las noticias** de los canales RSS y se reparten por conflicto y país: el lugar tiene que salir en el titular, o venir de un medio local de ese país. Se guardan 7 días.
-5. **Se valida y se publica.** Si algo no pasa las pruebas, no se publica y queda en pie la versión anterior.
+5. **Se publica.** Antes han tenido que pasar las pruebas del código y de los datos editoriales; si algo falla, queda en pie la versión anterior.
 
 </details>
 
