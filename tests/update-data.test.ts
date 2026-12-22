@@ -45,7 +45,7 @@ beforeEach(() => {
   writeFileSync(join(dataDir, "medios.json"), JSON.stringify({ canales: CANALES, confianza: ["e.org"], por_conflicto: {}, bloqueados: ["malo.org"] }));
 });
 const leer = (f: string) => JSON.parse(readFileSync(join(outDir, f), "utf8"));
-const opts = (f: typeof fetch, prevBase: string | null = "https://prev.test") => ({ fetch: f, now, prevBase, outDir, dataDir });
+const opts = (f: typeof fetch, prevBase: string | null = "https://prev.test") => ({ fetch: f, now, prevBase, outDir, dataDir, esperar: async () => {} });
 
 describe("runUpdate", () => {
   it("camino feliz: escribe eventos, noticias y meta", async () => {
@@ -75,6 +75,7 @@ describe("runUpdate", () => {
       "lastupdate.txt": txt(LAST),
       ".export.CSV.zip": bin(zip("")),
       "canal.test": txt(CANAL),
+      "prev.test/data/live/events.json": txt("[]"),
       "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T11:10:00Z" })),
     });
     const espia = (async (u: RequestInfo | URL, i?: RequestInit) => {
@@ -323,5 +324,71 @@ describe("runUpdate", () => {
     medios([{ url: "https://caido.test/1", idioma: "en" }]);
     await runUpdate(opts(falso(rutas)));
     expect(leer("news/sudan.json")).toEqual(previas);
+  });
+
+  const NOTICIA = { titulo: "Antigua", medio: "e.org", fecha: "2026-12-15T00:00:00.000Z", idioma: "es", url: "https://e.org/v" };
+  const SIN_EVENTOS = { "lastupdate.txt": txt(LAST), ".export.CSV.zip": bin(zip("")), "canal.test": txt(CANAL) };
+
+  it("un 503 pasajero de Pages se reintenta y no se pierde ninguna noticia", async () => {
+    let llamadas = 0;
+    const meta = await runUpdate(opts(falso({
+      ...SIN_EVENTOS,
+      "prev.test/data/live/news/sudan.json": () => (++llamadas < 3 ? new Response("no", { status: 503 }) : new Response(JSON.stringify([NOTICIA]))),
+    })));
+    expect(llamadas).toBe(3);
+    expect(meta.ok).toBe(true);
+    expect(leer("news/sudan.json").map((n: { url: string }) => n.url)).toEqual(["https://e.org/n", "https://e.org/v"]);
+  });
+
+  it("también aborta si no se pueden leer las noticias de un país", async () => {
+    writeFileSync(join(dataDir, "paises-terminos.json"), JSON.stringify({ sd: "Sudan" }));
+    await expect(runUpdate(opts(falso({ ...SIN_EVENTOS, "news/paises/sd.json": txt("error", 503) })))).rejects.toThrow(/news\/paises\/sd.json/);
+  });
+
+  it("recupera todas las noticias de noticias.json con una sola petición y la vuelve a escribir", async () => {
+    writeFileSync(join(dataDir, "paises-terminos.json"), JSON.stringify({ sd: "Sudan", ye: "Yemen" }));
+    const pedidas: string[] = [];
+    const base = falso({
+      ...SIN_EVENTOS,
+      "prev.test/data/live/noticias.json": txt(JSON.stringify({ conflictos: { sudan: [NOTICIA] }, paises: { ye: [NOTICIA] } })),
+    });
+    await runUpdate(opts((async (u: RequestInfo | URL, i?: RequestInit) => {
+      pedidas.push(String(u));
+      return base(u, i);
+    }) as typeof fetch));
+    expect(pedidas.filter((u) => u.includes("/news/"))).toEqual([]);
+    expect(leer("news/sudan.json")).toHaveLength(2);
+    expect(leer("news/paises/ye.json")).toEqual([NOTICIA]);
+    expect(leer("noticias.json")).toEqual({
+      conflictos: { sudan: leer("news/sudan.json") },
+      paises: { sd: leer("news/paises/sd.json"), ye: [NOTICIA] },
+    });
+  });
+
+  it("si noticias.json no responde, usa los ficheros sueltos", async () => {
+    await runUpdate(opts(falso({
+      ...SIN_EVENTOS,
+      "prev.test/data/live/noticias.json": txt("error", 503),
+      "prev.test/data/live/news/sudan.json": txt(JSON.stringify([NOTICIA])),
+    })));
+    expect(leer("news/sudan.json")).toHaveLength(2);
+  });
+
+  it("un 404 de los eventos con meta.json publicado es un fallo de Pages, no un primer despliegue", async () => {
+    await expect(runUpdate(opts(falso({
+      ...SIN_EVENTOS,
+      "prev.test/data/live/meta.json": txt(JSON.stringify({ actualizado: "2026-12-16T12:10:00Z" })),
+    })))).rejects.toThrow(/events.json/);
+  });
+
+  it("sin meta.json, el cursor no se fía de la hora de las noticias de prensa", async () => {
+    const base: Evento = { id: "g", fecha: "2026-12-16T12:00:00.000Z", lat: 15.5, lon: 32.5, cat: "combate", codigo: "190", pais: "sd", lugar: "Jartum", titulo: null, url: "https://e.org/1", n: 1, conflicto: "sudan" };
+    const pedidas: string[] = [];
+    const f = falso({ ...SIN_EVENTOS, "prev.test/data/live/events.json": txt(JSON.stringify([base, { ...base, id: "p", codigo: "prensa", fecha: "2026-12-16T13:05:00.000Z" }])) });
+    await runUpdate(opts((async (u: RequestInfo | URL, i?: RequestInit) => {
+      pedidas.push(String(u));
+      return f(u, i);
+    }) as typeof fetch));
+    expect(pedidas.filter((u) => u.endsWith(".export.CSV.zip"))).toHaveLength(4);
   });
 });

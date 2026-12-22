@@ -8,6 +8,7 @@ import { agrupar, depurar, exportUrls, ficherosPendientes, mergeWindow, parseEve
 import { httpFetch } from "./lib/http";
 import { type Canal, type Medios, mediosPara } from "./lib/news";
 import { type EntradaDeCanal, leerCanal, noticiasDe } from "./lib/rss";
+import { ErrorHttp, type Esperar, NoExiste, conReintentos, dormir, esperaPedida } from "./lib/reintentos";
 import { type Nomenclator, Ubicador, eventosDePrensa } from "./lib/prensa";
 import { dominioEn, esDeportes } from "./lib/titulos";
 import { validateConflicts, validateMedios } from "./lib/validate";
@@ -23,13 +24,19 @@ export interface UpdateOptions {
   lugares?: string;
   /** Mensajes de progreso (en el CLI, a stderr). */
   log?: (m: string) => void;
+  /** Pausa entre reintentos (en las pruebas, ninguna). */
+  esperar?: Esperar;
+}
+
+/** Copia de todas las noticias en un solo fichero, para que la siguiente ejecución las recupere con una sola petición. */
+interface NoticiasPublicadas {
+  conflictos: Record<string, Noticia[]>;
+  paises: Record<string, Noticia[]>;
 }
 
 const TIEMPO_MAX = 30_000;
 const EN_PARALELO = 8;
 const mensaje = (e: unknown) => (e instanceof Error ? e.message : String(e));
-
-class NoExiste extends Error {}
 
 const suma = (evs: Evento[]) => evs.reduce((t, e) => t + e.n, 0);
 
@@ -47,49 +54,53 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const mediosInvalidos = validateMedios(medios);
   if (mediosInvalidos.length) throw new Error(`medios.json inválido: ${mediosInvalidos.join("; ")}`);
 
+  const errores: string[] = [];
+  const log = o.log ?? (() => {});
+  const esperar = o.esperar ?? dormir;
+
   const pedir = async (url: string): Promise<Response> => {
     const r = await o.fetch(url, { signal: AbortSignal.timeout(TIEMPO_MAX) });
     if (r.status === 404) throw new NoExiste(`${url} → HTTP 404`);
-    if (!r.ok) throw new Error(`${new URL(url).pathname} → HTTP ${r.status}`);
+    if (!r.ok) throw new ErrorHttp(`${new URL(url).pathname} → HTTP ${r.status}`, r.status, esperaPedida(r.headers.get("retry-after")));
     return r;
   };
   /**
    * JSON ya publicado en la web anterior. null solo si no existe (primer despliegue);
-   * cualquier otro fallo se lanza para no confundir un error de red con "no hay datos".
+   * un fallo pasajero (5xx, red) se reintenta y, si persiste, se lanza: nunca se confunde con "no hay datos".
    */
   const previo = async <T>(ruta: string): Promise<T | null> => {
     if (!o.prevBase) return null;
     try {
-      return (await (await pedir(`${o.prevBase.replace(/\/$/, "")}/data/live/${ruta}`)).json()) as T;
+      const url = `${o.prevBase.replace(/\/$/, "")}/data/live/${ruta}`;
+      return await conReintentos(async () => (await (await pedir(url)).json()) as T, {
+        esperar,
+        alFallar: (e, ms) => log(`${ruta} publicado: ${mensaje(e)}; nuevo intento en ${ms / 1000} s`),
+      });
     } catch (e) {
       if (e instanceof NoExiste) return null;
       throw new Error(`no se pudo leer ${ruta} publicado: ${mensaje(e)}`);
     }
   };
-  /** Como previo(), pero un fallo solo se registra (para datos que no se pueden perder del todo). */
-  const previoTolerante = async <T>(ruta: string): Promise<T | null> => {
-    try {
-      return await previo<T>(ruta);
-    } catch (e) {
-      errores.push(mensaje(e));
-      return null;
-    }
-  };
-
-  const errores: string[] = [];
   const bloqueados = medios.bloqueados;
-  const log = o.log ?? (() => {});
   mkdirSync(join(o.outDir, "news"), { recursive: true });
 
   // Eventos
   // Si la ventana publicada no se puede leer, se aborta: Pages conserva el último despliegue bueno.
-  const eventosPrevios = (await previo<Evento[]>("events.json")) ?? [];
-  const metaPrevia = await previoTolerante<Partial<Meta>>("meta.json");
+  const eventosPublicados = await previo<Evento[]>("events.json");
+  // meta.json es prescindible: sin él, el cursor sale de los propios eventos.
+  const metaPrevia = await previo<Partial<Meta>>("meta.json").catch((e: unknown) => {
+    errores.push(mensaje(e));
+    return null;
+  });
+  // Los dos ficheros se publican siempre juntos: un 404 de los eventos con meta.json en su sitio es un fallo de Pages.
+  if (!eventosPublicados && metaPrevia) throw new Error("events.json publicado da 404, pero meta.json existe: no se pisa la ventana");
+  const eventosPrevios = eventosPublicados ?? [];
   // Si la ventana publicada solo tiene eventos de un formato antiguo, se reconstruye desde cero.
   const actuales = eventosPrevios.filter((e) => typeof e?.cat === "string");
   const ventanaVacia = eventosPrevios.length > 0 && actuales.length === 0;
   // Sin meta.json, el evento más reciente marca el último fichero contado (su fecha es la del fichero).
-  const masReciente = actuales.reduce<string | null>((m, e) => (m && m >= e.fecha ? m : e.fecha), null);
+  // Las noticias de prensa llevan la hora del artículo, no la de GDELT: contarlas saltaría ficheros sin leer.
+  const masReciente = actuales.filter((e) => e.codigo !== "prensa").reduce<string | null>((m, e) => (m && m >= e.fecha ? m : e.fecha), null);
   let eventosHasta: string | null = ventanaVacia ? null : (metaPrevia?.eventos_hasta ?? masReciente);
   const cursor = ventanaVacia ? null : (eventosHasta ?? metaPrevia?.actualizado ?? null);
   const pendientes = ficherosPendientes(cursor, o.now);
@@ -97,7 +108,8 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const crudos: EventoCrudo[] = [];
   try {
     // Solo los ficheros posteriores al cursor: los anteriores ya están sumados en la ventana publicada.
-    const urls = exportUrls(await (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), pendientes).filter(
+    const ultimo = await conReintentos(async () => (await pedir("https://data.gdeltproject.org/gdeltv2/lastupdate.txt")).text(), { esperas: [2_000, 10_000], esperar });
+    const urls = exportUrls(ultimo, pendientes).filter(
       (u) => !cursor || Date.parse(marcaDeUrl(u)) > Date.parse(cursor),
     );
     log(`eventos: descargando ${urls.length} ficheros de GDELT`);
@@ -155,32 +167,52 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   log(`noticias: ${entradas.length} entradas de ${medios.canales.length - caidos.length} de ${medios.canales.length} canales`);
   // Algún canal caído es normal; si fallan la mitad o más, algo va mal y se avisa.
   if (caidos.length * 2 >= medios.canales.length) errores.push(`noticias: ${caidos.length} de ${medios.canales.length} canales no responden`);
+
+  // Un fallo persistente al leer las noticias publicadas aborta la ejecución (Pages conserva el último despliegue y la
+  // próxima lo reintenta) en vez de perder los 7 días acumulados. Se leen de noticias.json, una sola petición; si no está
+  // o no responde, de los ficheros sueltos, donde solo un 404 (aún no existe) empieza de cero.
+  const rutaPaises = join(o.dataDir, "paises-terminos.json");
+  const terminosPais: Record<string, string> = existsSync(rutaPaises) ? JSON.parse(readFileSync(rutaPaises, "utf8")) : {};
+  const publicadas = await previo<NoticiasPublicadas>("noticias.json").catch((e: unknown) => {
+    log(`${mensaje(e)}; se leen los ficheros sueltos`);
+    return null;
+  });
+  const leerPrevias = async (ids: string[], juntas: Record<string, Noticia[]> | undefined, carpeta: string) => {
+    if (juntas) return new Map(ids.map((id) => [id, juntas[id] ?? []]));
+    const res = new Map<string, Noticia[]>();
+    for (let i = 0; i < ids.length; i += EN_PARALELO) {
+      await Promise.all(ids.slice(i, i + EN_PARALELO).map(async (id) => res.set(id, (await previo<Noticia[]>(`${carpeta}/${id}.json`)) ?? [])));
+    }
+    return res;
+  };
+  const previasConflicto = await leerPrevias(conflictos.map((c) => c.id), publicadas?.conflictos, "news");
+  const previasPais = await leerPrevias(Object.keys(terminosPais), publicadas?.paises, "news/paises");
+  const juntas: NoticiasPublicadas = { conflictos: {}, paises: {} };
+
   for (const c of conflictos) {
-    // Un fallo al leer las noticias publicadas aborta la ejecución (Pages conserva el último despliegue)
-    // en vez de perderlas; solo un 404 (aún no existen) empieza de cero.
-    const previas = (await previo<Noticia[]>(`news/${c.id}.json`)) ?? [];
-    const noticias = noticiasDe(entradas, c.terminos, mediosPara(medios, c.id), previas, o.now);
+    const noticias = noticiasDe(entradas, c.terminos, mediosPara(medios, c.id), previasConflicto.get(c.id) ?? [], o.now);
+    juntas.conflictos[c.id] = noticias;
     writeFileSync(join(o.outDir, "news", `${c.id}.json`), JSON.stringify(noticias));
     log(`noticias de ${c.id}: ${noticias.length}`);
   }
 
   // Noticias de cada ficha de país: el nombre del país (en varios idiomas) en el titular, o el contexto de un canal de
   // prensa nacional. Sin deportes. Medios de confianza de cualquier conflicto.
-  const rutaPaises = join(o.dataDir, "paises-terminos.json");
   if (existsSync(rutaPaises)) {
-    const terminosPais: Record<string, string> = JSON.parse(readFileSync(rutaPaises, "utf8"));
     const permitidos = [...new Set([...medios.confianza, ...Object.values(medios.por_conflicto).flat()])];
     const sinDeportes = entradas.filter((e) => !esDeportes(e.url));
     mkdirSync(join(o.outDir, "news", "paises"), { recursive: true });
     let total = 0;
     for (const [iso, terminos] of Object.entries(terminosPais)) {
-      const previas = (await previoTolerante<Noticia[]>(`news/paises/${iso}.json`)) ?? [];
-      const noticias = noticiasDe(sinDeportes, terminos, permitidos, previas, o.now);
+      const noticias = noticiasDe(sinDeportes, terminos, permitidos, previasPais.get(iso) ?? [], o.now);
+      juntas.paises[iso] = noticias;
       writeFileSync(join(o.outDir, "news", "paises", `${iso}.json`), JSON.stringify(noticias));
       total += noticias.length;
     }
     log(`noticias de países: ${total} en ${Object.keys(terminosPais).length} fichas`);
   }
+
+  writeFileSync(join(o.outDir, "noticias.json"), JSON.stringify(juntas));
 
   // Noticias de prensa en el mapa: las de las últimas 72 h de medios de confianza, con lugar y categoría.
   let dePrensa: Evento[] = [];
