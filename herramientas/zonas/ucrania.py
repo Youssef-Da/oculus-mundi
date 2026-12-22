@@ -137,10 +137,10 @@ FRASES = [
     (r'(?:have |has )?liberated', 'liberó'), (r'(?:have |has )?cleared', 'despejó'),
     (r'(?:has )?also advanced', 'también avanzó'), (r'(?:has )?occupied', 'ocupó'), (r'(?:has )?advanced into', 'avanzó hasta'), (r'(?:has )?advanced', 'avanzó'),
     (r'The (?:area|situation|frontline|front line) (near|in) (.+?) has been clarified', r'Se precisó el frente \1 \2'),
-    (r',? as well as the surrounding areas', ', con sus alrededores'),
+    (r',? as well as sus alrededores', ', con sus alrededores'),
     (r'\bnear\b', 'cerca de'), (r'\binto\b', 'hasta'), (r'\bin\b', 'en'), (r',? and\b', ' y'),
 ]
-INGLES = re.compile(r'\b(the|has|have|been|enemy|forces|area|situation|of|was|were|also|towards?|direction)\b', re.I)
+INGLES = re.compile(r'\b(the|has|have|been|enemy|forces|area|situation|of|was|were|also|towards?|direction|near|advanced)\b', re.I)
 
 
 def traducir(texto):
@@ -149,13 +149,16 @@ def traducir(texto):
     def guardar(m):
         lugares.append(html.unescape(m.group(1)).strip())
         return f'§{len(lugares) - 1}§'
-    t = re.sub(r'<a [^>]*>(.*?)</a>', guardar, texto)
+    # Va antes que los enlaces: a veces DeepState mete dentro de uno «the surrounding» y deja fuera «areas».
+    t = re.sub(r'\b(?:the )?surrounding((?:<[^>]+>)*) areas?\b', r'sus alrededores\1', texto)
+    t = re.sub(r'<a [^>]*>(.*?)</a>', guardar, t)
     t = html.unescape(re.sub(r'<[^>]+>', '', t)).strip()
     for patron, sust in FRASES:
         t = re.sub(patron, sust, t)
     t = re.sub(r'en (§\d+§)', r'en \1', t).replace('cerca de en', 'en')
-    if INGLES.search(re.sub(r'§\d+§', '', t)): return None
-    return re.sub(r'§(\d+)§', lambda m: lugares[int(m.group(1))], t)
+    t = re.sub(r'§(\d+)§', lambda m: lugares[int(m.group(1))], t)
+    # Se mira la frase entera, enlaces incluidos: un parte sin traducir se omite, no tumba la actualización.
+    return None if INGLES.search(t) else t
 
 
 def punto(texto):
