@@ -192,7 +192,17 @@ body.acercado .borde-globo {
   text-shadow: 0 1px 6px #000;
 }
 
-.estado-aviso {
+/* Con el mapa acercado, la cabecera cae sobre el terreno y no sobre el espacio. */
+body.acercado .estado,
+body.acercado .pie-enlace {
+  color: var(--texto);
+  text-shadow:
+    0 0 3px #000,
+    0 0 6px #000,
+    0 0 12px #000;
+}
+
+body .estado.estado-aviso {
   color: var(--ambar);
 }
 
@@ -335,6 +345,16 @@ body.acercado .borde-globo {
   background: var(--cristal-2);
   border: 1px solid var(--linea);
   border-radius: var(--radio);
+}
+
+.aviso-mapa:has(.ficha) {
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  body:has(.hoja-der:not([hidden])) .aviso-mapa {
+    left: calc(50% - 200px);
+  }
 }
 
 .aviso {
@@ -1239,6 +1259,7 @@ body.acercado .borde-globo {
 
 .zona-cab {
   all: unset;
+  min-height: 24px;
   cursor: pointer;
   display: flex;
   gap: 10px;

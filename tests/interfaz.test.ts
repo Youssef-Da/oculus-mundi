@@ -31,6 +31,13 @@ describe("contenido de terceros", () => {
     renderAlertas(n, [e], now, () => {});
     expect(n.querySelector("[onerror]")).toBeNull();
   });
+  it("si los eventos no se han podido cargar, no dice que no haya alertas", () => {
+    const n = nodo("div");
+    renderAlertas(n, null, now, () => {});
+    expect(n.textContent).toContain("No se han podido cargar");
+    renderAlertas(n, [], now, () => {});
+    expect(n.textContent).toContain("Sin alertas graves");
+  });
   it("distingue cargando, fallo de red y sin noticias", () => {
     const p = nodo("aside");
     const texto = (n: Noticia[] | null | undefined) => (renderPanel(p, datos(n)), p.textContent);

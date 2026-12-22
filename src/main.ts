@@ -23,6 +23,9 @@ const movil = () => matchMedia("(max-width: 767px)").matches;
 const margen = (): maplibregl.PaddingOptions =>
   movil() ? { top: 120, bottom: innerHeight * 0.5, left: 20, right: 20 } : { top: 110, bottom: 80, left: 80, right: 460 };
 
+/** Desvío del centro cuando hay una hoja abierta a la derecha: el punto queda en medio de lo que se ve. */
+const hueco = (): [number, number] => (!movil() && document.querySelector(".hoja-der:not([hidden])") ? [-190, 60] : [0, 60]);
+
 type Hoja = "hoja-buscar" | "hoja-filtros" | "hoja-alertas";
 const BOTON: Record<Hoja, string> = { "hoja-buscar": "btn-buscar", "hoja-filtros": "btn-filtros", "hoja-alertas": "btn-alertas" };
 const HOJAS = Object.keys(BOTON) as Hoja[];
@@ -35,11 +38,14 @@ async function iniciar() {
   // El mapa se pide a la vez que los datos; lo que se pulse en él se atiende cuando ya hay qué enseñar.
   const nombres = cargar<{ lugares: LugarPalestino[] }>("nombres-palestinos.json");
   const alPulsar = { evento: (_: string[]) => {}, conflicto: (_: string) => {}, pais: (_: string) => {} };
+  /** Sin mapa (sin WebGL o sin servidor de mapas), la ficha de un evento se enseña en el recuadro del aviso. */
+  let sinMapa = false;
   const mapaListo = createMap(
     $("mapa"),
     nombres.then((n) => n?.lugares ?? []),
     { evento: (ids) => alPulsar.evento(ids), conflicto: (id) => alPulsar.conflicto(id), pais: (iso) => alPulsar.pais(iso) },
     (motivo) => {
+      sinMapa = motivo !== null;
       $("aviso-mapa").textContent = motivo ?? "";
       $("aviso-mapa").hidden = motivo === null;
     },
@@ -67,7 +73,10 @@ async function iniciar() {
   // Los eventos del formato antiguo (sin categoría) se ignoran.
   let todos: Evento[] = [];
   let porId = new Map<string, Evento>();
+  /** No se han podido descargar: no es lo mismo que no haber ninguno. */
+  let sinEventos = false;
   const ponerEventos = (evs: Evento[] | null) => {
+    sinEventos = evs === null;
     todos = (evs ?? []).filter((e) => typeof e.cat === "string");
     porId = new Map(todos.map((e) => [e.id, e]));
   };
@@ -189,9 +198,10 @@ async function iniciar() {
   });
 
   const abrirEvento = (e: Evento, volar: boolean) => {
+    const c = conflictos.find((x) => x.id === e.conflicto) ?? null;
+    if (sinMapa) return $("aviso-mapa").replaceChildren(fichaEvento(e, now, c, (id) => void seleccionar(id)));
     conMapa((map) => {
-      if (volar) flyToPoint(map, e.lon, e.lat, 7);
-      const c = conflictos.find((x) => x.id === e.conflicto) ?? null;
+      if (volar) flyToPoint(map, e.lon, e.lat, 7, hueco());
       popup.setLngLat([e.lon, e.lat]).setDOMContent(fichaEvento(e, now, c, (id) => void seleccionar(id))).addTo(map);
     });
   };
@@ -344,12 +354,12 @@ async function iniciar() {
     $("insignia-filtros").textContent = filtro.cats.size === CATEGORIAS.length ? "" : String(filtro.cats.size);
     const graves = alertas(evs, now);
     $("insignia-alertas").textContent = graves.length ? (graves.length >= 80 ? "80+" : String(graves.length)) : "";
-    renderAlertas($("alertas"), graves, now, (e) => {
+    renderAlertas($("alertas"), sinEventos ? null : graves, now, (e) => {
       if (movil()) cerrarHoja("hoja-alertas");
       abrirEvento(e, true);
     });
     marcarActividad(menu, actividad(), ventana());
-    renderCinta($("cinta"), paraCinta(evs), (e) => abrirEvento(e, true));
+    renderCinta($("cinta"), sinEventos ? null : paraCinta(evs), (e) => abrirEvento(e, true));
     conMapa((map) => showEvents(map, evs, now));
     const c = conflictos.find((x) => x.id === actual);
     if (c) void pintarPanel(c);
@@ -367,7 +377,7 @@ async function iniciar() {
     (id) => void seleccionar(id),
     (lon, lat) => {
       if (movil()) cerrarHoja("hoja-buscar");
-      conMapa((map) => flyToPoint(map, lon, lat, 8));
+      conMapa((map) => flyToPoint(map, lon, lat, 8, hueco()));
     },
     (iso) => void abrirPais(iso, "regiones"),
   );

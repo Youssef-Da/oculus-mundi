@@ -20,10 +20,16 @@ export function bandera(pais: string | null, clase = "bandera"): HTMLElement {
   return img;
 }
 
+const SIN_EVENTOS = "No se han podido cargar los eventos. Se volverá a intentar en unos minutos.";
+
 const hora = (iso: string) => new Date(iso).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" });
 
-/** Lista de alertas de la campana. */
-export function renderAlertas(nodo: HTMLElement, alertas: Evento[], now: Date, onSelect: (e: Evento) => void): void {
+/** Lista de alertas de la campana; null si no se han podido cargar los eventos. */
+export function renderAlertas(nodo: HTMLElement, alertas: Evento[] | null, now: Date, onSelect: (e: Evento) => void): void {
+  if (!alertas) {
+    nodo.replaceChildren(el("p", "sin-datos", SIN_EVENTOS));
+    return;
+  }
   if (!alertas.length) {
     nodo.replaceChildren(el("p", "sin-datos", "Sin alertas graves en las últimas 24 horas."));
     return;
@@ -191,7 +197,11 @@ export function fichaPunto(evs: Evento[], now: Date, onSelect: (e: Evento) => vo
 }
 
 /** Cinta "en directo" con los últimos eventos. */
-export function renderCinta(nodo: HTMLElement, evs: Evento[], onSelect: (e: Evento) => void): void {
+export function renderCinta(nodo: HTMLElement, evs: Evento[] | null, onSelect: (e: Evento) => void): void {
+  if (!evs) {
+    nodo.replaceChildren(el("span", "cinta-vacia", SIN_EVENTOS));
+    return;
+  }
   const items = evs.slice(0, 30).map((e) => {
     const b = el("button", `cinta-item cat-${e.cat}`);
     b.type = "button";

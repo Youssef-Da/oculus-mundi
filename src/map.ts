@@ -196,6 +196,8 @@ export function createMap(container: HTMLElement, lugares: Promise<LugarPalestin
     const reloj = window.setTimeout(() => alFallar("El mapa está tardando en llegar. Compruebe la conexión; las alertas y las noticias sí funcionan."), ESPERA_MAPA);
     let preparado = false;
     map.on("style.load", async () => {
+      // El estilo de OpenFreeMap pide un punto para las ciudades que no está entre sus iconos: se le da uno invisible.
+      if (!map.hasImage("circle-11")) map.addImage("circle-11", new ImageData(1, 1));
       // Al recuperar el contexto gráfico (tras suspender el equipo), MapLibre restaura solo las capas y vuelve a avisar.
       if (preparado) {
         if (!map.hasImage("trama-disputada")) map.addImage("trama-disputada", trama());
@@ -525,9 +527,10 @@ export function flyToConflict(map: MapaML, c: Conflicto, padding: maplibregl.Pad
   );
 }
 
-export function flyToPoint(map: MapaML, lon: number, lat: number, zoom = 8): void {
+/** Vuela a un punto; `offset` lo aparta del centro (en píxeles) para que ninguna hoja tape su ficha. */
+export function flyToPoint(map: MapaML, lon: number, lat: number, zoom = 8, offset: [number, number] = [0, 0]): void {
   (map as MapaConRotacion).pararRotacion?.();
-  map.flyTo({ center: [lon, lat], zoom: Math.max(zoom, map.getZoom()), duration: reducirMovimiento() ? 0 : 2000 });
+  map.flyTo({ center: [lon, lat], offset, zoom: Math.max(zoom, map.getZoom()), duration: reducirMovimiento() ? 0 : 2000 });
 }
 
 export function flyHome(map: MapaML): void {
