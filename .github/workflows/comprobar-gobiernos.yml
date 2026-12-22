@@ -18,10 +18,10 @@ concurrency:
 jobs:
   comprobar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
@@ -35,6 +35,12 @@ jobs:
           numero=$(gh issue list --state open --limit 100 --json number,title \
             -q '.[] | select(.title == env.TITULO) | .number' | head -n 1)
           primera=$(head -n 1 informe.md)
+          cat informe.md >> "$GITHUB_STEP_SUMMARY"
+          # Si el servicio no responde no se sabe nada: el issue se queda como estaba y la ejecución sale en rojo.
+          if [[ $primera == "NO COMPROBADO"* ]]; then
+            echo "::error title=Gobiernos sin comprobar::Wikidata no ha respondido. No significa que no haya cambios: relance el workflow más tarde."
+            exit 1
+          fi
           if [[ $primera == AVISOS* ]]; then
             if [[ -n $numero ]]; then
               anterior=$(gh issue view "$numero" --json body -q .body | tail -n +2 | grep -v '^Comprobación del')
@@ -46,7 +52,6 @@ jobs:
             else
               gh issue create --title "$TITULO" --body-file informe.md
             fi
-          elif [[ -n $numero ]]; then
+          elif [[ $primera == "SIN AVISOS" && -n $numero ]]; then
             gh issue close "$numero" --comment "La comprobación de hoy ya no encuentra diferencias con Wikidata."
           fi
-          cat informe.md >> "$GITHUB_STEP_SUMMARY"

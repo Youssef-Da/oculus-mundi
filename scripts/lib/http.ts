@@ -16,9 +16,18 @@ export function httpFetch(input: RequestInfo | URL, init?: RequestInit, saltos =
         resolve(httpFetch(new URL(res.headers.location, url), init, saltos - 1));
         return;
       }
+      const reintento = res.headers["retry-after"];
       const trozos: Buffer[] = [];
       res.on("data", (t: Buffer) => trozos.push(t));
-      res.on("end", () => resolve(new Response(Buffer.concat(trozos), { status: estado })));
+      res.on("end", () => {
+        // 204, 205 y 304 no admiten cuerpo: con uno, Response lanza fuera de la promesa y tumba el proceso.
+        const cuerpo = [204, 205, 304].includes(estado) ? null : Buffer.concat(trozos);
+        try {
+          resolve(new Response(cuerpo, { status: estado, headers: reintento ? { "retry-after": reintento } : {} }));
+        } catch (e) {
+          reject(e);
+        }
+      });
       res.on("error", reject);
     });
     req.on("error", reject);

@@ -10,6 +10,8 @@ beforeAll(async () => {
     if (req.url === "/redir") { res.writeHead(301, { location: "/hola" }); res.end(); return; }
     if (req.url === "/hola") { res.writeHead(200); res.end("hola"); return; }
     if (req.url === "/lento") { res.writeHead(200); res.write("a"); return; }
+    if (req.url === "/vacio") { res.writeHead(204); res.end(); return; }
+    if (req.url === "/ocupado") { res.writeHead(503, { "retry-after": "7" }); res.end(); return; }
     if (req.url === "/bin") { res.writeHead(200); res.end(Buffer.from([1, 2, 3])); return; }
     res.writeHead(404); res.end("no");
   });
@@ -40,5 +42,11 @@ describe("httpFetch", () => {
   }, 3000);
   it("informa de los 404 con ok = false", async () => {
     expect((await httpFetch(`${base}/x`)).ok).toBe(false);
+  });
+  it("una respuesta 204 no tumba el proceso", async () => {
+    expect((await httpFetch(`${base}/vacio`)).status).toBe(204);
+  });
+  it("conserva Retry-After", async () => {
+    expect((await httpFetch(`${base}/ocupado`)).headers.get("retry-after")).toBe("7");
   });
 });

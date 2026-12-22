@@ -9,11 +9,20 @@
  * Los falsos positivos conocidos se silencian en herramientas/paises/comprobacion-ignorar.json.
  *
  * Uso: npx tsx scripts/comprobar-gobiernos.ts [salida.md]
- * Sale con código 0 siempre; si hay avisos, la primera línea del informe empieza por "AVISOS".
+ * La primera línea del informe dice cómo ha ido:
+ *  - "AVISOS: n"       hay diferencias que revisar.
+ *  - "SIN AVISOS"      se ha comparado todo y cuadra.
+ *  - "NO COMPROBADO"   Wikidata o Wikipedia no han respondido: no se sabe si algo ha cambiado.
  */
 import { readFileSync, writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+import { ErrorHttp, type Esperar, conReintentos, dormir, esperaPedida } from "./lib/reintentos";
 
-const AGENTE = "oculus-mundi (https://github.com/Youssef-Da/oculus-mundi)";
+// La política de Wikimedia pide un agente que identifique el programa y una dirección donde informarse.
+const AGENTE = "oculus-mundi/1.0 (https://github.com/Youssef-Da/oculus-mundi)";
+/** Pausa entre peticiones, para no cargar un servicio gratuito, y tras un 403 (bloqueo temporal por exceso de uso). */
+const PAUSA = 1_000;
+const PAUSA_403 = 90_000;
 const SPARQL = "https://query.wikidata.org/sparql";
 
 interface Persona {
@@ -39,24 +48,34 @@ interface Ignorar {
   jefes: Record<string, string>;
 }
 
-async function pedir(url: string, intentos = 3): Promise<unknown> {
-  for (let i = 1; ; i++) {
-    let r: Response | undefined;
-    try {
-      r = await fetch(url, { headers: { "user-agent": AGENTE, accept: "application/json" } });
-    } catch (e) {
-      if (i >= intentos) throw e;
-    }
-    if (r?.ok) return await r.json();
-    if (r && (i >= intentos || (r.status < 500 && r.status !== 429)))
-      throw new Error(`${r.status} ${url.slice(0, 120)}`);
-    await new Promise((ok) => setTimeout(ok, 3000 * i));
+async function pedirUnaVez(f: typeof fetch, url: string, cuerpo?: URLSearchParams): Promise<unknown> {
+  const r = await f(url, {
+    method: cuerpo ? "POST" : "GET",
+    body: cuerpo,
+    headers: { "user-agent": AGENTE, accept: "application/json" },
+    signal: AbortSignal.timeout(90_000),
+  });
+  if (r.ok) return await r.json();
+  const motivo = (await r.text().catch(() => "")).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 200);
+  throw new ErrorHttp(`${new URL(url).hostname} → HTTP ${r.status}${motivo ? `: ${motivo}` : ""}`, r.status, esperaPedida(r.headers.get("retry-after")));
+}
+
+/** Petición con reintentos. Un 403 se repite una sola vez, tras una pausa larga: insistir alargaría el bloqueo. */
+export async function pedir(url: string, cuerpo?: URLSearchParams, f: typeof fetch = fetch, esperar: Esperar = dormir): Promise<unknown> {
+  await esperar(PAUSA);
+  const intento = () => conReintentos(() => pedirUnaVez(f, url, cuerpo), { esperas: [5_000, 15_000, 45_000], esperar });
+  try {
+    return await intento();
+  } catch (e) {
+    if (!(e instanceof ErrorHttp) || e.estado !== 403) throw e;
+    await esperar(PAUSA_403);
+    return await intento();
   }
 }
 
 type Fila = Record<string, { value: string }>;
 async function sparql(consulta: string): Promise<Fila[]> {
-  const json = (await pedir(`${SPARQL}?format=json&query=${encodeURIComponent(consulta)}`)) as {
+  const json = (await pedir(SPARQL, new URLSearchParams({ format: "json", query: consulta }))) as {
     results: { bindings: Fila[] };
   };
   return json.results.bindings;
@@ -143,6 +162,11 @@ async function comprobar(): Promise<{ avisos: Aviso[]; sinWiki: string[]; desfas
       OPTIONAL { ?st pq:P580 ?ini }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
     }`);
+
+  // Una respuesta a medias parecería «todo cuadra»: casi todos los países tienen algún jefe vigente en Wikidata.
+  const conJefe = new Set(filasJefes.map((f) => qid(f.c.value))).size;
+  if (conJefe < itemDe.size * 0.8 || itemDe.size < conGobierno.length * 0.8)
+    throw new Error(`respuesta incompleta de Wikidata: ${itemDe.size} países y ${conJefe} con jefes de ${conGobierno.length}`);
 
   const avisos: Aviso[] = [];
   const desfasados: Aviso[] = [];
@@ -231,7 +255,12 @@ function informe(avisos: Aviso[], sinWiki: string[], desfasados: Aviso[]): strin
   return l.join("\n") + "\n";
 }
 
-const { avisos, sinWiki, desfasados } = await comprobar();
-const texto = informe(avisos, sinWiki, desfasados);
-if (process.argv[2]) writeFileSync(process.argv[2], texto);
-else process.stdout.write(texto);
+export function informeFallido(e: unknown): string {
+  return `NO COMPROBADO\n\nWikidata o Wikipedia no han respondido, así que no se sabe si algún Gobierno ha cambiado.\n\n- ${e instanceof Error ? e.message : String(e)}\n`;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const texto = await comprobar().then(({ avisos, sinWiki, desfasados }) => informe(avisos, sinWiki, desfasados), informeFallido);
+  if (process.argv[2]) writeFileSync(process.argv[2], texto);
+  else process.stdout.write(texto);
+}
