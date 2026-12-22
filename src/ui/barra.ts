@@ -59,7 +59,7 @@ export function renderChips(
         const b = el("button", `menu-item intensidad-${c.intensidad}`);
         b.type = "button";
         b.dataset.id = c.id;
-        b.append(el("span", "menu-punto"), el("span", "", c.nombre));
+        b.append(el("span", "menu-punto"), el("span", "menu-nombre", c.nombre), el("span", "menu-n"));
         b.addEventListener("click", () => {
           menu.hidden = true;
           mas.setAttribute("aria-expanded", "false");
@@ -71,11 +71,29 @@ export function renderChips(
     }),
   );
   document.addEventListener("click", (e) => {
-    if (!menu.hidden && !menu.contains(e.target as Node)) {
-      menu.hidden = true;
-      mas.setAttribute("aria-expanded", "false");
-    }
+    if (!menu.hidden && !menu.contains(e.target as Node)) cerrarMenu(nodo, menu, false);
   });
+}
+
+/** Cierra el desplegable de conflictos; con el teclado, el foco vuelve a su botón. */
+export function cerrarMenu(nodo: HTMLElement, menu: HTMLElement, foco: boolean): void {
+  menu.hidden = true;
+  const mas = nodo.querySelector<HTMLElement>(".chip-mas");
+  mas?.setAttribute("aria-expanded", "false");
+  if (foco) mas?.focus();
+}
+
+/** Actividad de cada conflicto en la ventana de tiempo elegida, al lado de su nombre en el desplegable. */
+export function marcarActividad(menu: HTMLElement, porConflicto: Map<string, number>, ventana: string): void {
+  for (const b of menu.querySelectorAll<HTMLElement>("[data-id]")) {
+    const n = porConflicto.get(b.dataset.id!) ?? 0;
+    const texto = n ? `${n} ${n === 1 ? "evento" : "eventos"} en ${ventana}` : "";
+    const nodo = b.querySelector<HTMLElement>(".menu-n")!;
+    nodo.textContent = n ? String(n) : "";
+    b.title = texto;
+    if (texto) nodo.setAttribute("aria-label", texto);
+    else nodo.removeAttribute("aria-label");
+  }
 }
 
 export function marcarChip(nodo: HTMLElement, menu: HTMLElement, id: string | null): void {

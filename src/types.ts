@@ -32,6 +32,7 @@ export interface Conflicto {
   tipo: "guerra" | "crimen";
   resumen: string;
   facciones: Faccion[];
+  /** Búsqueda de sus noticias. Solo en conflicts.json: la web descarga los conflictos sin este campo. */
   terminos: string;
   /** YYYY-MM-DD */
   zonas_actualizadas: string;
@@ -165,6 +166,13 @@ export interface Pais {
   encuadre: [number, number, number, number];
   regiones: Region[];
   gobierno: Gobierno | null;
+}
+
+/** Lo que hace falta de cada país antes de abrir su ficha. */
+export interface PaisIndice {
+  iso: string;
+  nombre: string;
+  regiones: { nombre: string }[];
 }
 
 export interface PropiedadesPais {

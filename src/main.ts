@@ -3,29 +3,20 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import "./style.css";
 import * as maplibregl from "maplibre-gl";
 import { CATEGORIAS } from "./lib/categorias";
+import { cargar, conMemoria } from "./lib/datos";
 import { alertas, filtrarEventos, ordenarConflictos, paraCinta } from "./lib/filtros";
 import type { LugarPalestino } from "./lib/nombres";
 import { destino } from "./lib/geo";
 import { idDesdeHash } from "./lib/time";
 import { createMap, flyHome, flyToBox, flyToConflict, flyToPoint, PAISES_CON_FICHA, pausarRotacion, showEvents, showPais, showPaisesToque, showZones } from "./map";
-import type { Categoria, Conflicto, Detalle, Evento, Meta, Noticia, Pais, Zonas, ZonasPais } from "./types";
-import { HORAS, marcarChip, renderChips, renderTiempo } from "./ui/barra";
+import type { Categoria, Conflicto, Detalle, Evento, Meta, Noticia, Pais, PaisIndice, Zonas, ZonasPais } from "./types";
+import { avisar, compartir } from "./ui/aviso";
+import { cerrarMenu, HORAS, marcarActividad, marcarChip, renderChips, renderTiempo } from "./ui/barra";
 import { renderHeader } from "./ui/header";
 import { activarBuscador, fichaEvento, fichaPunto, renderAlertas, renderCinta, renderFiltros } from "./ui/hojas";
 import { svgUI } from "./ui/iconos";
 import { renderPais } from "./ui/pais";
 import { renderPanel } from "./ui/panel";
-
-const BASE = import.meta.env.BASE_URL;
-
-async function cargar<T>(ruta: string): Promise<T | null> {
-  try {
-    const r = await fetch(`${BASE}data/${ruta}`, { cache: "no-cache" });
-    return r.ok ? ((await r.json()) as T) : null;
-  } catch {
-    return null;
-  }
-}
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const movil = () => matchMedia("(max-width: 767px)").matches;
@@ -35,23 +26,37 @@ const margen = (): maplibregl.PaddingOptions =>
 type Hoja = "hoja-buscar" | "hoja-filtros" | "hoja-alertas";
 const BOTON: Record<Hoja, string> = { "hoja-buscar": "btn-buscar", "hoja-filtros": "btn-filtros", "hoja-alertas": "btn-alertas" };
 const HOJAS = Object.keys(BOTON) as Hoja[];
+/** Cada cuánto se mira si hay datos nuevos con la página abierta. */
+const REVISAR_MS = 10 * 60_000;
+const TITULO = document.title;
 
 async function iniciar() {
-  const now = new Date();
-  // Las fichas de país pesan más que todo lo demás junto: se descargan aparte, sin retrasar el arranque.
-  const paises: Pais[] = [];
-  const paisesListos = cargar<Pais[]>("paises.json").then((ps) => {
+  let now = new Date();
+  // El mapa se pide a la vez que los datos; lo que se pulse en él se atiende cuando ya hay qué enseñar.
+  const nombres = cargar<{ lugares: LugarPalestino[] }>("nombres-palestinos.json");
+  const alPulsar = { evento: (_: string[]) => {}, conflicto: (_: string) => {}, pais: (_: string) => {} };
+  const mapaListo = createMap(
+    $("mapa"),
+    nombres.then((n) => n?.lugares ?? []),
+    { evento: (ids) => alPulsar.evento(ids), conflicto: (id) => alPulsar.conflicto(id), pais: (iso) => alPulsar.pais(iso) },
+    (motivo) => {
+      $("aviso-mapa").textContent = motivo ?? "";
+      $("aviso-mapa").hidden = motivo === null;
+    },
+  );
+  const paises: PaisIndice[] = [];
+  const paisesListos = cargar<PaisIndice[]>("paises-indice.json").then((ps) => {
     for (const p of ps ?? []) {
       paises.push(p);
       PAISES_CON_FICHA.add(p.iso);
     }
   });
-  const [crudos, meta, eventos, nombres] = await Promise.all([
-    cargar<Conflicto[]>("conflicts.json"),
+  const [crudos, metaInicial, eventos] = await Promise.all([
+    cargar<Conflicto[]>("conflictos.json"),
     cargar<Meta>("live/meta.json"),
     cargar<Evento[]>("live/events.json"),
-    cargar<{ lugares: LugarPalestino[] }>("nombres-palestinos.json"),
   ]);
+  let meta = metaInicial;
   const estado = $("estado");
   if (!crudos) {
     estado.textContent = "No se ha podido cargar la lista de conflictos. Recargue la página.";
@@ -60,25 +65,70 @@ async function iniciar() {
   }
   const conflictos = ordenarConflictos(crudos);
   // Los eventos del formato antiguo (sin categoría) se ignoran.
-  const todos = (eventos ?? []).filter((e) => typeof e.cat === "string");
-  const porId = new Map(todos.map((e) => [e.id, e]));
-  renderHeader(estado, conflictos.length, meta, now);
+  let todos: Evento[] = [];
+  let porId = new Map<string, Evento>();
+  const ponerEventos = (evs: Evento[] | null) => {
+    todos = (evs ?? []).filter((e) => typeof e.cat === "string");
+    porId = new Map(todos.map((e) => [e.id, e]));
+  };
+  ponerEventos(eventos);
+  const cabecera = () => renderHeader(estado, conflictos.length, meta, new Date(), navigator.onLine);
+  cabecera();
 
   const filtro = { horas: 72, cats: new Set<Categoria>(CATEGORIAS.map((c) => c.id)) };
   const visibles = () => filtrarEventos(todos, filtro, now);
   let actual: string | null = null;
   /** País abierto en el panel (excluye un conflicto abierto). */
   let paisAbierto: { pais: Pais; vista: "regiones" | "gobierno" } | null = null;
+  /** Sube con cada panel que se pide: una ficha que llega tarde no tapa la que se abrió después. */
+  let pedido = 0;
 
   const panel = $("panel");
   const chips = $("chips");
   const menu = $("menu-conflictos");
   const popup = new maplibregl.Popup({ closeButton: true, maxWidth: "300px", className: "popup-evento", offset: [0, -34] });
+  popup.on("open", () => conMapa((map) => pausarRotacion(map, true, "ficha")));
+  popup.on("close", () => conMapa((map) => pausarRotacion(map, false, "ficha")));
+
+  // Foco del teclado: al abrir el panel entra en él y al cerrarlo vuelve a donde estaba.
+  let volverA: HTMLElement | null = null;
+  const entrarEnPanel = () => {
+    const f = document.activeElement as HTMLElement | null;
+    if (f && !panel.contains(f)) volverA = f === document.body ? null : f;
+    panel.focus({ preventScroll: true });
+  };
+  const ocultarPanel = () => {
+    const dentro = panel.contains(document.activeElement);
+    panel.hidden = true;
+    document.title = TITULO;
+    if (!dentro) return;
+    const visible = volverA?.isConnected && volverA.getClientRects().length > 0;
+    (visible ? volverA! : chips.querySelector<HTMLElement>(".chip-mas"))?.focus({ preventScroll: true });
+  };
+  let clavePanel = "";
+  /** Repinta el panel sin perder el foco ni, si sigue siendo el mismo, el sitio por el que se iba leyendo. */
+  const repintar = (clave: string, pintar: () => void) => {
+    const activo = document.activeElement as HTMLElement | null;
+    const dentro = !panel.hidden && panel.contains(activo);
+    const foco = dentro ? activo?.dataset.foco : undefined;
+    const altura = clave === clavePanel && !panel.hidden ? panel.scrollTop : 0;
+    clavePanel = clave;
+    pintar();
+    panel.scrollTop = altura;
+    if (dentro) (panel.querySelector<HTMLElement>(`[data-foco="${foco}"]`) ?? panel).focus({ preventScroll: true });
+  };
+  const copiarEnlace = async () => {
+    const res = await compartir(document.title, location.href, movil());
+    if (res === "copiado") avisar($("aviso"), "Enlace copiado.");
+    else if (res === "fallo") avisar($("aviso"), `No se ha podido copiar. El enlace es ${location.href}`, 12_000);
+  };
 
   // Hojas laterales: solo una abierta por lado.
   const cerrarHoja = (id: Hoja) => {
+    const dentro = $(id).contains(document.activeElement);
     $(id).hidden = true;
     $(BOTON[id]).setAttribute("aria-expanded", "false");
+    if (dentro) $(BOTON[id]).focus();
   };
   const abrirHoja = (id: Hoja) => {
     const izq = $(id).classList.contains("hoja-izq");
@@ -89,7 +139,10 @@ async function iniciar() {
     }
     $(id).hidden = false;
     $(BOTON[id]).setAttribute("aria-expanded", "true");
-    if (id === "hoja-buscar") $("buscador").focus();
+    if (id === "hoja-buscar") {
+      $("buscador").focus();
+      $<HTMLInputElement>("buscador").select();
+    }
   };
   for (const id of HOJAS) $(BOTON[id]).addEventListener("click", () => ($(id).hidden ? abrirHoja(id) : cerrarHoja(id)));
   for (const b of document.querySelectorAll<HTMLButtonElement>("[data-cierra]")) {
@@ -99,17 +152,18 @@ async function iniciar() {
   $("btn-filtros").prepend(svgUI("filtros"));
   $("btn-alertas").prepend(svgUI("campana"));
 
-  const mapaListo = createMap($("mapa"), nombres?.lugares ?? [], {
-    evento: (ids) => {
-      const evs = ids.flatMap((id) => porId.get(id) ?? []);
-      if (evs.length === 1) abrirEvento(evs[0], false);
-      else if (evs.length > 1) abrirPunto(evs);
-    },
-    conflicto: (id) => void seleccionar(id),
-    pais: (iso) => void abrirPais(iso, "regiones"),
-  });
+  alPulsar.evento = (ids) => {
+    const evs = ids.flatMap((id) => porId.get(id) ?? []);
+    if (evs.length === 1) abrirEvento(evs[0], false);
+    else if (evs.length > 1) abrirPunto(evs);
+  };
+  alPulsar.conflicto = (id) => void seleccionar(id);
+  alPulsar.pais = (iso) => void abrirPais(iso, "regiones");
   const conMapa = (f: (map: maplibregl.Map) => void) => void mapaListo.then(f);
-  void cargar<ZonasPais>("paises-contorno.geojson").then((c) => c && conMapa((map) => showPaisesToque(map, c)));
+  // Los contornos solo sirven para pulsar en un país: se piden cuando el mapa ya se ve.
+  conMapa((map) =>
+    map.once("idle", () => void cargar<ZonasPais>("paises-toque.geojson").then((c) => c && showPaisesToque(map, c))),
+  );
 
   // Zonas de todos los conflictos, siempre a la vista.
   const zonas = new Map<string, Zonas>();
@@ -124,12 +178,10 @@ async function iniciar() {
         actual,
       ),
     );
-  void Promise.all(
-    conflictos.map(async (c) => {
-      const z = await cargar<Zonas>(`zones/${c.id}.geojson`);
-      if (z) zonas.set(c.id, z);
-    }),
-  ).then(() => {
+  let zonasListas = false;
+  void cargar<Record<string, Zonas>>("zonas.json").then((todas) => {
+    for (const [id, z] of Object.entries(todas ?? {})) zonas.set(id, z);
+    zonasListas = true;
     pintarZonas();
     // Si el panel se abrió antes de que llegaran las zonas, se repinta con su leyenda.
     const c = conflictos.find((x) => x.id === actual);
@@ -153,7 +205,8 @@ async function iniciar() {
   const cerrarConflicto = (volverAlMundo: boolean) => {
     if (!actual) return;
     actual = null;
-    panel.hidden = true;
+    pedido++;
+    ocultarPanel();
     marcarChip(chips, menu, null);
     history.replaceState(null, "", location.pathname);
     pintarZonas();
@@ -163,97 +216,122 @@ async function iniciar() {
     });
   };
 
-  const detalles = new Map<string, Promise<Detalle[] | null>>();
+  const detalles = conMemoria((id) => cargar<Detalle[]>(`detalle/${id}.json`));
+  let noticiasConflicto = conMemoria((id) => cargar<Noticia[]>(`live/news/${id}.json`));
   const pintarPanel = async (c: Conflicto) => {
-    if (!detalles.has(c.id)) detalles.set(c.id, cargar<Detalle[]>(`detalle/${c.id}.json`));
-    const [noticias, detalle] = await Promise.all([cargar<Noticia[]>(`live/news/${c.id}.json`), detalles.get(c.id)!]);
-    if (actual !== c.id) return;
-    renderPanel(panel, {
-      conflicto: c,
-      zonas: zonas.get(c.id) ?? null,
-      noticias,
-      eventos: visibles()
-        .filter((e) => e.conflicto === c.id)
-        .reduce((t, e) => t + e.n, 0),
-      ventana: HORAS.find((h) => h.horas === filtro.horas)!.etiqueta,
-      now,
-      detalle,
-      onZona: (z) => conMapa((map) => flyToBox(map, z.encuadre, margen(), 9)),
-      onClose: () => cerrarConflicto(false),
-    });
+    // Se pinta enseguida con lo que hay y se completa cuando llega el resto.
+    let noticias: Noticia[] | null | undefined;
+    let detalle: Detalle[] | null | undefined;
+    const pintar = () => {
+      if (actual !== c.id) return;
+      repintar(c.id, () =>
+        renderPanel(panel, {
+          conflicto: c,
+          zonas: zonasListas ? (zonas.get(c.id) ?? null) : undefined,
+          noticias,
+          eventos: actividad().get(c.id) ?? 0,
+          ventana: ventana(),
+          now,
+          detalle,
+          onZona: (z) => conMapa((map) => flyToBox(map, z.encuadre, margen(), 9)),
+          onEnlace: () => void copiarEnlace(),
+          onClose: () => cerrarConflicto(false),
+        }),
+      );
+    };
+    if (panel.hidden || clavePanel !== c.id) pintar();
+    [noticias, detalle] = await Promise.all([noticiasConflicto(c.id), detalles(c.id)]);
+    pintar();
   };
 
-  const zonasPais = new Map<string, Promise<ZonasPais | null>>();
+  const fichas = conMemoria((iso) => cargar<Pais>(`fichas/${iso}.json`));
+  const zonasPais = conMemoria((iso) => cargar<ZonasPais>(`paises/${iso}.geojson`));
   const cerrarPais = () => {
     if (!paisAbierto) return;
     paisAbierto = null;
-    panel.hidden = true;
+    pedido++;
+    ocultarPanel();
     history.replaceState(null, "", location.pathname);
     conMapa((map) => {
       showPais(map, null, null);
       pausarRotacion(map, false);
     });
   };
-  // null: pedidas y aún sin llegar.
-  const noticiasPais = new Map<string, Noticia[] | null>();
-  const noticiasCargadas = (iso: string) => {
-    const n = noticiasPais.get(iso);
-    return n === null ? undefined : n;
-  };
-  const pintarPais = () => {
+  let noticiasPais = conMemoria((iso) => cargar<Noticia[]>(`live/news/paises/${iso}.json`));
+  const pintarPais = (noticias?: Noticia[] | null) => {
     if (!paisAbierto) return;
     const { pais, vista } = paisAbierto;
-    if (!noticiasPais.has(pais.iso)) {
-      noticiasPais.set(pais.iso, null);
-      void cargar<Noticia[]>(`live/news/paises/${pais.iso}.json`).then((n) => {
-        noticiasPais.set(pais.iso, n ?? []);
-        if (paisAbierto?.pais.iso === pais.iso && paisAbierto.vista === "regiones") pintarPais();
-      });
-    }
     history.replaceState(null, "", `#pais-${pais.iso}${vista === "gobierno" ? "/gobierno" : ""}`);
-    renderPais(panel, {
-      pais,
-      vista,
-      now,
-      noticias: noticiasCargadas(pais.iso),
-      onVista: (v) => {
-        if (paisAbierto) paisAbierto.vista = v;
-        pintarPais();
-      },
-      onRegion: (r) => r.encuadre && conMapa((map) => flyToBox(map, r.encuadre!, margen(), 8)),
-      onClose: cerrarPais,
+    document.title = `${pais.nombre} · ${TITULO}`;
+    repintar(`pais-${pais.iso}/${vista}`, () =>
+      renderPais(panel, {
+        pais,
+        vista,
+        now,
+        noticias,
+        onVista: (v) => {
+          if (paisAbierto) paisAbierto.vista = v;
+          completarPais();
+        },
+        onRegion: (r) => r.encuadre && conMapa((map) => flyToBox(map, r.encuadre!, margen(), 8)),
+        onEnlace: () => void copiarEnlace(),
+        onClose: cerrarPais,
+      }),
+    );
+  };
+  /** Pinta la ficha y la completa con sus noticias cuando llegan. */
+  const completarPais = () => {
+    if (!paisAbierto) return;
+    const { iso } = paisAbierto.pais;
+    if (clavePanel !== `pais-${iso}/${paisAbierto.vista}` || panel.hidden) pintarPais();
+    void noticiasPais(iso).then((n) => {
+      if (paisAbierto?.pais.iso === iso && paisAbierto.vista === "regiones") pintarPais(n);
     });
   };
-  const abrirPais = async (iso: string, vista: "regiones" | "gobierno") => {
+  const abrirPais = async (iso: string, vista: "regiones" | "gobierno", enfocar = true) => {
+    const turno = ++pedido;
     await paisesListos;
-    const pais = paises.find((p) => p.iso === iso);
-    if (!pais) return;
+    if (paises.length && !paises.some((p) => p.iso === iso)) return;
+    const pais = await fichas(iso);
+    if (turno !== pedido) return;
+    if (!pais) return avisar($("aviso"), "No se ha podido cargar la ficha del país. Compruebe la conexión.");
     popup.remove();
     cerrarConflicto(false);
     for (const h of HOJAS) if (movil() || !$(h).classList.contains("hoja-izq")) cerrarHoja(h);
     const mismo = paisAbierto?.pais.iso === iso;
     paisAbierto = { pais, vista };
-    pintarPais();
+    completarPais();
+    if (enfocar) entrarEnPanel();
     if (!mismo) conMapa((map) => flyToBox(map, pais.encuadre, margen(), 7));
-    if (!zonasPais.has(iso)) zonasPais.set(iso, cargar<ZonasPais>(`paises/${iso}.geojson`));
-    const z = await zonasPais.get(iso)!;
+    const z = await zonasPais(iso);
     if (paisAbierto?.pais.iso === iso) conMapa((map) => showPais(map, pais, z));
   };
 
-  const seleccionar = async (id: string) => {
+  const seleccionar = async (id: string, enfocar = true) => {
     const c = conflictos.find((x) => x.id === id);
     if (!c) return;
+    pedido++;
     cerrarPais();
     actual = id;
     popup.remove();
     for (const h of HOJAS) if (movil() || !$(h).classList.contains("hoja-izq")) cerrarHoja(h);
     marcarChip(chips, menu, id);
     history.replaceState(null, "", `#${id}`);
+    document.title = `${c.nombre} · ${TITULO}`;
     pintarZonas();
     conMapa((map) => flyToConflict(map, c, margen()));
-    await pintarPanel(c);
+    const pintado = pintarPanel(c);
+    if (enfocar) entrarEnPanel();
+    await pintado;
   };
 
+  const ventana = () => HORAS.find((h) => h.horas === filtro.horas)!.etiqueta;
+  /** Eventos de cada conflicto con los filtros puestos. */
+  const actividad = () => {
+    const n = new Map<string, number>();
+    for (const e of visibles()) if (e.conflicto) n.set(e.conflicto, (n.get(e.conflicto) ?? 0) + e.n);
+    return n;
+  };
   // Todo lo que depende de la ventana de tiempo y de las categorías.
   const actualizar = () => {
     const evs = visibles();
@@ -270,6 +348,7 @@ async function iniciar() {
       if (movil()) cerrarHoja("hoja-alertas");
       abrirEvento(e, true);
     });
+    marcarActividad(menu, actividad(), ventana());
     renderCinta($("cinta"), paraCinta(evs), (e) => abrirEvento(e, true));
     conMapa((map) => showEvents(map, evs, now));
     const c = conflictos.find((x) => x.id === actual);
@@ -300,22 +379,74 @@ async function iniciar() {
     else conMapa(flyHome);
   });
   addEventListener("keydown", (e) => {
+    // «/» abre el buscador, salvo si se está escribiendo.
+    if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey && !(e.target instanceof HTMLInputElement)) {
+      e.preventDefault();
+      abrirHoja("hoja-buscar");
+      return;
+    }
     if (e.key !== "Escape") return;
+    // Se cierra solo lo que está encima: el desplegable, la ficha de un evento, las hojas y, por último, el panel.
+    if (!menu.hidden) return cerrarMenu(chips, menu, true);
+    if (popup.isOpen()) return void popup.remove();
+    const abiertas = HOJAS.filter((h) => !$(h).hidden);
+    if (abiertas.length) return abiertas.forEach(cerrarHoja);
     if (actual) cerrarConflicto(false);
     cerrarPais();
-    for (const h of HOJAS) cerrarHoja(h);
   });
 
   actualizar();
   // Enlaces: #<conflicto>, #pais-<iso> o #pais-<iso>/gobierno.
-  const seguirEnlace = () => {
+  const seguirEnlace = (alAbrir = false) => {
     const id = idDesdeHash(location.hash);
     const enlacePais = id?.match(/^pais-([a-z]{2})(\/gobierno)?$/);
-    if (enlacePais) void abrirPais(enlacePais[1], enlacePais[2] ? "gobierno" : "regiones");
-    else if (id && id !== actual) void seleccionar(id);
+    if (enlacePais) void abrirPais(enlacePais[1], enlacePais[2] ? "gobierno" : "regiones", !alAbrir);
+    else if (id && id !== actual) void seleccionar(id, !alAbrir);
+    else if (!id) {
+      cerrarConflicto(false);
+      cerrarPais();
+    }
   };
-  addEventListener("hashchange", seguirEnlace);
-  seguirEnlace();
+  addEventListener("hashchange", () => seguirEnlace());
+  seguirEnlace(true);
+
+  // Con la página abierta: la hora de la cabecera avanza y, si se han publicado datos nuevos, entran sin recargar.
+  let revisado = Date.now();
+  let revisando = false;
+  const revisar = async () => {
+    if (revisando || document.hidden || !navigator.onLine) return;
+    revisando = true;
+    revisado = Date.now();
+    try {
+      const nueva = await cargar<Meta>("live/meta.json");
+      if (!nueva || (nueva.actualizado === meta?.actualizado && todos.length)) return;
+      const evs = await cargar<Evento[]>("live/events.json");
+      if (!evs) return;
+      meta = nueva;
+      now = new Date();
+      ponerEventos(evs);
+      noticiasConflicto = conMemoria((id) => cargar<Noticia[]>(`live/news/${id}.json`));
+      noticiasPais = conMemoria((iso) => cargar<Noticia[]>(`live/news/paises/${iso}.json`));
+      actualizar();
+      completarPais();
+      avisar($("aviso"), "Han llegado datos nuevos.");
+    } finally {
+      revisando = false;
+      cabecera();
+    }
+  };
+  const latido = () => {
+    if (document.hidden) return;
+    cabecera();
+    if (Date.now() - revisado >= REVISAR_MS) void revisar();
+  };
+  setInterval(latido, 60_000);
+  document.addEventListener("visibilitychange", latido);
+  addEventListener("offline", cabecera);
+  addEventListener("online", () => {
+    cabecera();
+    void revisar();
+  });
 
   const map = await mapaListo;
   if (import.meta.env.DEV) (window as unknown as { __mapa: unknown }).__mapa = map;

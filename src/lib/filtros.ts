@@ -57,13 +57,20 @@ const normal = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").
 export function buscar(q: string, cs: Conflicto[], evs: Evento[], max = 8, paises: { iso: string; nombre: string; regiones: { nombre: string }[] }[] = []): Resultado[] {
   const t = normal(q.trim());
   if (t.length < 2) return [];
-  const out: Resultado[] = [];
-  for (const p of paises) {
-    if ([p.nombre, ...p.regiones.map((r) => r.nombre)].some((x) => normal(x).includes(t))) out.push({ tipo: "pais", etiqueta: p.nombre, id: p.iso });
-  }
-  for (const c of cs) {
-    if ([c.nombre, ...c.paises].some((x) => normal(x).includes(t))) out.push({ tipo: "conflicto", etiqueta: c.nombre, id: c.id });
-  }
+  // Primero lo que se llama así, luego lo que empieza así, lo que lo contiene y, al final, lo que coincide por una de sus
+  // regiones o países: si no, los países con alguna región parecida dejaban fuera al conflicto buscado.
+  const rango = (nombre: string, otros: string[]) => {
+    const x = normal(nombre);
+    return x === t ? 0 : x.startsWith(t) ? 1 : x.includes(t) ? 2 : otros.some((o) => normal(o).includes(t)) ? 3 : -1;
+  };
+  const conRango: { r: number; x: Resultado }[] = [
+    ...paises.map((p) => ({ r: rango(p.nombre, p.regiones.map((r) => r.nombre)), x: { tipo: "pais" as const, etiqueta: p.nombre, id: p.iso } })),
+    ...cs.map((c) => ({ r: rango(c.nombre, c.paises), x: { tipo: "conflicto" as const, etiqueta: c.nombre, id: c.id } })),
+  ];
+  const out: Resultado[] = conRango
+    .filter(({ r }) => r >= 0)
+    .sort((a, b) => a.r - b.r)
+    .map(({ x }) => x);
   const vistos = new Set<string>();
   for (const e of evs) {
     if (out.length >= max) break;

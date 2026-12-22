@@ -2,7 +2,7 @@ import { CATEGORIAS, etiquetaDe } from "../lib/categorias";
 import { buscar, lugarDe, textoEvento } from "../lib/filtros";
 import { timeAgo } from "../lib/time";
 import { urlBandera } from "../marcadores";
-import type { Categoria, Conflicto, Evento, Pais } from "../types";
+import type { Categoria, Conflicto, Evento, PaisIndice } from "../types";
 import { el, enlace } from "./dom";
 import { svgIcono } from "./iconos";
 
@@ -12,6 +12,8 @@ export function bandera(pais: string | null, clase = "bandera"): HTMLElement {
   img.alt = "";
   img.width = 20;
   img.height = 15;
+  // La mayoría están en una hoja cerrada o fuera de la cinta: solo se descargan las que se ven.
+  img.loading = "lazy";
   const url = pais ? urlBandera(pais) : null;
   if (url) img.src = url;
   else img.classList.add("bandera-vacia");
@@ -48,12 +50,15 @@ export function renderFiltros(
   recuento: Map<Categoria, number>,
   onChange: (activas: Set<Categoria>) => void,
 ): void {
+  // Cada cambio repinta la lista con los recuentos nuevos: el foco del teclado vuelve a donde estaba.
+  const foco = nodo.contains(document.activeElement) ? (document.activeElement as HTMLElement).dataset.foco : undefined;
   const ul = el("ul", "filtros-lista");
   for (const c of CATEGORIAS) {
     const li = el("li");
     const label = el("label", "filtro");
     const caja = el("input");
     caja.type = "checkbox";
+    caja.dataset.foco = c.id;
     caja.checked = activas.has(c.id);
     caja.addEventListener("change", () => {
       const nuevas = new Set(activas);
@@ -67,28 +72,35 @@ export function renderFiltros(
   }
   const todos = el("button", "boton-texto", "Mostrar todos");
   todos.type = "button";
+  todos.dataset.foco = "todos";
   todos.addEventListener("click", () => onChange(new Set(CATEGORIAS.map((c) => c.id))));
   const solo = el("button", "boton-texto", "Solo violencia armada");
   solo.type = "button";
+  solo.dataset.foco = "solo";
   solo.addEventListener("click", () => onChange(new Set<Categoria>(["masacre", "aereo", "explosion", "combate", "ataque"])));
   const acciones = el("div", "filtros-acciones");
   acciones.append(todos, solo);
   nodo.replaceChildren(ul, acciones);
+  if (foco) nodo.querySelector<HTMLElement>(`[data-foco="${foco}"]`)?.focus();
 }
 
 /** Buscador de conflictos y lugares. */
 export function activarBuscador(
   input: HTMLInputElement,
   lista: HTMLElement,
-  datos: () => { conflictos: Conflicto[]; eventos: Evento[]; paises?: Pais[] },
+  datos: () => { conflictos: Conflicto[]; eventos: Evento[]; paises?: PaisIndice[] },
   onConflicto: (id: string) => void,
   onLugar: (lon: number, lat: number) => void,
   onPais: (iso: string) => void = () => {},
 ): void {
   input.addEventListener("input", () => {
+    if (input.value.trim().length < 2) {
+      lista.replaceChildren();
+      return;
+    }
     const { conflictos, eventos, paises } = datos();
     const r = buscar(input.value, conflictos, eventos, 8, paises ?? []);
-    if (input.value.trim().length >= 2 && !r.length) {
+    if (!r.length) {
       lista.replaceChildren(el("li", "sin-datos", "Ningún país, conflicto ni lugar con eventos coincide."));
       return;
     }
@@ -103,6 +115,24 @@ export function activarBuscador(
         return li;
       }),
     );
+  });
+  // Con el teclado: Intro abre el primero; las flechas recorren la lista.
+  const botones = () => [...lista.querySelectorAll<HTMLButtonElement>("button")];
+  input.addEventListener("keydown", (e) => {
+    const bs = botones();
+    if (!bs.length || (e.key !== "Enter" && e.key !== "ArrowDown")) return;
+    e.preventDefault();
+    if (e.key === "Enter") bs[0].click();
+    else bs[0].focus();
+  });
+  lista.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+    const bs = botones();
+    const i = bs.indexOf(document.activeElement as HTMLButtonElement);
+    if (i < 0) return;
+    e.preventDefault();
+    if (e.key === "ArrowUp" && i === 0) input.focus();
+    else bs[Math.min(bs.length - 1, i + (e.key === "ArrowDown" ? 1 : -1))].focus();
   });
 }
 

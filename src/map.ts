@@ -87,12 +87,17 @@ function fronteras(map: MapaML) {
   map.addLayer({ ...omt, id: "fronteras-disputa", filter: ["all", pais, enDisputa], paint: trazos }, antes);
 }
 
-type MapaConRotacion =MapaML & { pararRotacion?: () => void; rotacionPausada?: boolean };
+type MapaConRotacion = MapaML & { pararRotacion?: () => void; pausas?: Set<string> };
 
-/** Detiene la rotación mientras hay un conflicto abierto; se reanuda al cerrarlo. */
-export function pausarRotacion(map: MapaML, pausada: boolean): void {
-  (map as MapaConRotacion).rotacionPausada = pausada;
+/** Detiene la rotación mientras haya algo abierto (el panel, la ficha de un evento); sigue al cerrarse todo. */
+export function pausarRotacion(map: MapaML, pausada: boolean, motivo: "panel" | "ficha" = "panel"): void {
+  const pausas = ((map as MapaConRotacion).pausas ??= new Set());
+  if (pausada) pausas.add(motivo);
+  else pausas.delete(motivo);
 }
+
+/** Grados por segundo: la misma vuelta en una pantalla de 60 Hz que en una de 144. */
+const GIRO = 1.8;
 
 /** Rotación lenta del globo mientras nadie lo toca; se reanuda tras 20 s de inactividad. */
 function rotar(map: MapaML) {
@@ -108,10 +113,13 @@ function rotar(map: MapaML) {
   map.on("movestart", (e) => {
     if ((e as { originalEvent?: Event }).originalEvent) parar();
   });
-  const paso = () => {
-    if (quieto && !(map as MapaConRotacion).rotacionPausada && map.getZoom() < 3 && !map.isMoving()) {
+  let antes = 0;
+  const paso = (t: number) => {
+    const dt = Math.min(t - antes, 100);
+    antes = t;
+    if (quieto && !(map as MapaConRotacion).pausas?.size && map.getZoom() < 3 && !map.isMoving()) {
       const c = map.getCenter();
-      map.jumpTo({ center: [c.lng + 0.03, c.lat] });
+      map.jumpTo({ center: [c.lng + (GIRO * dt) / 1000, c.lat] });
     }
     requestAnimationFrame(paso);
   };
@@ -146,7 +154,31 @@ export interface Manejadores {
   pais: (iso: string) => void;
 }
 
-export function createMap(container: HTMLElement, lugares: LugarPalestino[], on: Manejadores): Promise<MapaML> {
+/** Textos de los controles de MapLibre, que por defecto van en inglés. */
+const TEXTOS = {
+  "Map.Title": "Mapa mundial. Flechas para moverlo, más y menos para acercar y alejar",
+  "NavigationControl.ZoomIn": "Acercar",
+  "NavigationControl.ZoomOut": "Alejar",
+  "Popup.Close": "Cerrar la ficha",
+  "AttributionControl.ToggleAttribution": "Mostrar las fuentes del mapa",
+};
+/** Si el estilo del mapa no ha llegado en este tiempo, se avisa. */
+const ESPERA_MAPA = 20_000;
+
+/** ¿Puede este navegador dibujar el mapa? */
+function hayWebGL(): boolean {
+  return document.createElement("canvas").getContext("webgl2") !== null;
+}
+
+/**
+ * Crea el globo. La promesa se cumple con las capas listas; si no se puede (sin WebGL o sin servidor de mapas), se llama
+ * a `alFallar` y el resto de la web sigue funcionando. Un mapa que tarda pero llega retira el aviso con `alFallar(null)`.
+ */
+export function createMap(container: HTMLElement, lugares: Promise<LugarPalestino[]>, on: Manejadores, alFallar: (motivo: string | null) => void): Promise<MapaML> {
+  if (!hayWebGL()) {
+    alFallar("Este navegador no puede dibujar el mapa: necesita WebGL 2. Las alertas, las noticias y las fichas sí funcionan.");
+    return new Promise(() => {});
+  }
   const map = new maplibregl.Map({
     container,
     style: ESTILO,
@@ -156,11 +188,23 @@ export function createMap(container: HTMLElement, lugares: LugarPalestino[], on:
     maxZoom: 15,
     maxPitch: 0,
     attributionControl: false,
+    locale: TEXTOS,
   });
   map.addControl(new maplibregl.AttributionControl({ compact: false, customAttribution: "Eventos: GDELT Project · Noticias: medios de confianza" }), "bottom-left");
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
   return new Promise((resolve) => {
-    map.on("style.load", () => {
+    const reloj = window.setTimeout(() => alFallar("El mapa está tardando en llegar. Compruebe la conexión; las alertas y las noticias sí funcionan."), ESPERA_MAPA);
+    let preparado = false;
+    map.on("style.load", async () => {
+      // Al recuperar el contexto gráfico (tras suspender el equipo), MapLibre restaura solo las capas y vuelve a avisar.
+      if (preparado) {
+        if (!map.hasImage("trama-disputada")) map.addImage("trama-disputada", trama());
+        return;
+      }
+      preparado = true;
+      const nombres = await lugares;
+      clearTimeout(reloj);
+      alFallar(null);
       map.setProjection({ type: "globe" });
       map.setSky({
         "sky-color": "#ff2a1a",
@@ -171,7 +215,7 @@ export function createMap(container: HTMLElement, lugares: LugarPalestino[], on:
         "fog-ground-blend": 0.9,
         "atmosphere-blend": 0,
       });
-      prepararBase(map, lugares);
+      prepararBase(map, nombres);
       map.addImage("trama-disputada", trama());
       activarMarcadores(map);
       prepararCapas(map, on);
@@ -362,7 +406,15 @@ function prepararCapas(map: MapaML, on: Manejadores) {
     const pais = map.queryRenderedFeatures(e.point, { layers: ["paises-toque"] })[0];
     if (pais?.properties?.iso) on.pais(String(pais.properties.iso));
   });
-  map.on("mousemove", (e) => {
+  // Como mucho una consulta por fotograma: el ratón manda muchos más movimientos.
+  let pendiente: maplibregl.MapMouseEvent | null = null;
+  map.on("mousemove", (ev) => {
+    if (!pendiente) requestAnimationFrame(apuntar);
+    pendiente = ev;
+  });
+  const apuntar = () => {
+    const e = pendiente!;
+    pendiente = null;
     const caja: [maplibregl.PointLike, maplibregl.PointLike] = [
       [e.point.x - 6, e.point.y - 6],
       [e.point.x + 6, e.point.y + 6],
@@ -370,7 +422,7 @@ function prepararCapas(map: MapaML, on: Manejadores) {
     const sobre =
       map.queryRenderedFeatures(e.point, { layers: ["eventos-marcas", "zonas-relleno", "paises-toque"] }).length > 0 || paisEnEtiqueta(map, caja) !== null;
     map.getCanvas().style.cursor = sobre ? "pointer" : "";
-  });
+  };
 }
 
 /** ISO del país con ficha cuyo nombre está bajo el puntero, si lo hay. */

@@ -6,6 +6,8 @@
   --tenue: #9ea6ae;
   --linea: rgba(255, 255, 255, 0.1);
   --rojo: #ff3b2f;
+  /* Fondo de textos blancos: el rojo de marca no llega al contraste mínimo de 4,5. */
+  --rojo-fondo: #d42a1e;
   --ambar: #f5a524;
   --enlace: #8fc3ff;
   --fuente: "Archivo Variable", system-ui, sans-serif;
@@ -230,7 +232,7 @@ body.acercado .borde-globo {
 }
 
 .chip.activo {
-  background: var(--rojo);
+  background: var(--rojo-fondo);
   color: #fff;
 }
 
@@ -313,6 +315,56 @@ body.acercado .borde-globo {
   background: var(--ambar);
 }
 
+.menu-n {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--tenue);
+}
+
+/* Avisos: el mapa que no llega y los mensajes breves */
+.aviso-mapa {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: 5;
+  translate: -50% -50%;
+  width: min(340px, 70vw);
+  margin: 0;
+  padding: 14px 16px;
+  text-align: center;
+  background: var(--cristal-2);
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+}
+
+.aviso {
+  position: fixed;
+  left: 50%;
+  bottom: 66px;
+  z-index: 40;
+  translate: -50% 0;
+  width: max-content;
+  max-width: min(420px, 90vw);
+  margin: 0;
+  padding: 9px 14px;
+  background: var(--texto);
+  color: #0b0d11;
+  font-weight: 600;
+  font-size: 13px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.2s,
+    visibility 0.2s;
+}
+
+.aviso.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
 /* Botones redondos laterales */
 .herramientas {
   position: fixed;
@@ -382,7 +434,7 @@ body.acercado .borde-globo {
 }
 
 .insignia-roja {
-  background: var(--rojo);
+  background: var(--rojo-fondo);
   color: #fff;
   box-shadow: 0 0 0 2px var(--negro);
 }
@@ -634,8 +686,15 @@ body.acercado .borde-globo {
   display: block;
 }
 
-.panel-cerrar {
-  float: right;
+.panel:focus {
+  outline: none;
+}
+
+.panel-acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin: -4px -6px 10px 0;
 }
 
 .panel-titulo {
@@ -1060,8 +1119,17 @@ body.acercado .borde-globo {
     font-size: 20px;
   }
 
-  .estado {
+  .estado:not(.estado-aviso) {
     display: none;
+  }
+
+  .estado-aviso {
+    max-width: 58vw;
+    font-size: 11px;
+  }
+
+  .aviso {
+    bottom: 104px;
   }
 
   .chips {
@@ -1145,6 +1213,7 @@ body.acercado .borde-globo {
     animation: none;
   }
 
+  .aviso,
   .resplandor,
   .borde-globo,
   .maplibregl-canvas {
@@ -1296,8 +1365,8 @@ button.cambio-texto:focus-visible {
   cursor: pointer;
 }
 
-.pestana[aria-selected="true"] {
-  background: var(--rojo);
+.pestana[aria-pressed="true"] {
+  background: var(--rojo-fondo);
   border-color: var(--rojo);
 }
 

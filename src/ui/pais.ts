@@ -1,5 +1,6 @@
 import { formatDate, timeAgo } from "../lib/time";
 import type { Cargo, Noticia, Pais, Region, TipoRegion } from "../types";
+import { accionesPanel } from "./aviso";
 import { el, enlace } from "./dom";
 
 export const TIPOS_REGION: { id: TipoRegion | "estado"; nombre: string; color: string }[] = [
@@ -21,10 +22,11 @@ export interface DatosPais {
   pais: Pais;
   vista: "regiones" | "gobierno";
   now: Date;
-  /** Últimas noticias del país; undefined mientras se cargan. */
+  /** Últimas noticias del país; undefined mientras se cargan y null si no se han podido cargar. */
   noticias?: Noticia[] | null;
   onVista: (v: "regiones" | "gobierno") => void;
   onRegion: (r: Region) => void;
+  onEnlace: () => void;
   onClose: () => void;
 }
 
@@ -114,22 +116,22 @@ function fichaRegion(r: Region, onRegion: (r: Region) => void): HTMLElement {
 /** Ficha de un país en el panel lateral: sus regiones o su Gobierno. */
 export function renderPais(panel: HTMLElement, d: DatosPais): void {
   const { pais: p } = d;
-  const cerrar = el("button", "panel-cerrar", "Cerrar");
-  cerrar.type = "button";
-  cerrar.addEventListener("click", d.onClose);
+  const acciones = accionesPanel(d.onEnlace, d.onClose);
   const titulo = el("h2", "panel-titulo", p.nombre);
+  titulo.id = "panel-titulo";
   const sub = el("p", "panel-paises", p.gobierno?.sistema ?? "País");
 
   const pestanas = el("div", "pestanas");
-  pestanas.setAttribute("role", "tablist");
+  pestanas.setAttribute("role", "group");
+  pestanas.setAttribute("aria-label", "Vista de la ficha");
   for (const [v, texto] of [
     ["regiones", "Territorio y regiones"],
     ["gobierno", "Ver gobierno"],
   ] as const) {
     const b = el("button", "pestana", texto);
     b.type = "button";
-    b.setAttribute("role", "tab");
-    b.setAttribute("aria-selected", String(d.vista === v));
+    b.dataset.foco = v;
+    b.setAttribute("aria-pressed", String(d.vista === v));
     b.disabled = v === "gobierno" && !p.gobierno;
     b.addEventListener("click", () => d.vista !== v && d.onVista(v));
     pestanas.append(b);
@@ -176,9 +178,8 @@ export function renderPais(panel: HTMLElement, d: DatosPais): void {
     cuerpo.push(seccionNoticias(d.noticias, d.now));
   }
 
-  panel.replaceChildren(cerrar, titulo, sub, pestanas, ...cuerpo);
+  panel.replaceChildren(acciones, titulo, sub, pestanas, ...cuerpo);
   panel.hidden = false;
-  panel.scrollTop = 0;
 }
 
 /** Últimas noticias del país, de medios de confianza. */
@@ -187,7 +188,9 @@ function seccionNoticias(noticias: Noticia[] | null | undefined, now: Date): HTM
   s.append(el("h3", "", "Últimas noticias"));
   if (noticias === undefined) {
     s.append(el("p", "sin-datos", "Cargando noticias…"));
-  } else if (!noticias?.length) {
+  } else if (noticias === null) {
+    s.append(el("p", "sin-datos", "No se han podido cargar las noticias. Compruebe la conexión y vuelva a abrir la ficha."));
+  } else if (!noticias.length) {
     s.append(el("p", "sin-datos", "Sin noticias recientes de medios de confianza sobre este país."));
   } else {
     const ul = el("ul", "noticias");

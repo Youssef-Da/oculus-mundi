@@ -153,3 +153,12 @@ describe("buscar con lugares de Palestina", () => {
     expect(r).toEqual([{ tipo: "lugar", etiqueta: "Gaza City, Palestina", lon: 1, lat: 1 }]);
   });
 });
+
+describe("buscar con muchos países parecidos", () => {
+  it("lo que se llama así va delante de lo que solo coincide por una región", () => {
+    const paises = Array.from({ length: 10 }, (_, i) => ({ iso: `p${i}`, nombre: `País ${i}`, regiones: [{ nombre: "Frontera con Siria" }] }));
+    const r = buscar("siria", [cf({ id: "siria", nombre: "Siria", paises: ["Siria"] })], [], 8, paises);
+    expect(r).toHaveLength(8);
+    expect(r[0]).toEqual({ tipo: "conflicto", etiqueta: "Siria", id: "siria" });
+  });
+});

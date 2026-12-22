@@ -22,9 +22,22 @@ describe("renderHeader", () => {
     expect(p.textContent).toContain("datos de hace 6 h");
     expect(p.classList.contains("estado-aviso")).toBe(true);
   });
-  it("avisa cuando la actualización horaria se ha parado", () => {
+  it("unas horas de retraso son normales: GitHub no ejecuta el cron a su hora", () => {
     const p = document.createElement("p");
-    renderHeader(p, 12, meta({ actualizado: "2026-12-16T08:00:00Z", eventos_hasta: "2026-12-16T08:00:00Z" }), now);
-    expect(p.textContent).toContain("no se está ejecutando");
+    renderHeader(p, 12, meta({ actualizado: "2026-12-16T04:30:00Z", eventos_hasta: "2026-12-16T04:15:00Z" }), now);
+    expect(p.textContent).toContain("Actualizado hace 9 h");
+    expect(p.classList.contains("estado-aviso")).toBe(false);
+  });
+  it("sin red lo dice y no culpa a la actualización", () => {
+    const p = document.createElement("p");
+    renderHeader(p, 12, meta({}), now, false);
+    expect(p.textContent).toBe("Sin conexión. Se muestran los datos de hace 20 min.");
+    renderHeader(p, 12, null, now, false);
+    expect(p.textContent).toContain("no están disponibles");
+  });
+  it("avisa cuando la actualización lleva más de medio día parada", () => {
+    const p = document.createElement("p");
+    renderHeader(p, 12, meta({ actualizado: "2026-12-15T23:00:00Z", eventos_hasta: "2026-12-15T23:00:00Z" }), now);
+    expect(p.textContent).toContain("va con retraso");
   });
 });

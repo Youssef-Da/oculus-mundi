@@ -1,11 +1,14 @@
 import { formatDate, timeAgo } from "../lib/time";
 import type { Conflicto, Detalle, Noticia, Zonas } from "../types";
+import { accionesPanel } from "./aviso";
 import { el, enlace } from "./dom";
 
 export interface DatosPanel {
   conflicto: Conflicto;
-  zonas: Zonas | null;
-  noticias: Noticia[] | null;
+  /** undefined mientras se cargan. */
+  zonas?: Zonas | null;
+  /** undefined mientras se cargan; null si no se han podido cargar. */
+  noticias?: Noticia[] | null;
   /** Eventos del conflicto en la ventana de tiempo elegida. */
   eventos: number;
   /** "24 h", "48 h" o "3 días". */
@@ -14,16 +17,16 @@ export interface DatosPanel {
   /** Zona por zona (óblasts, gobernaciones), si el conflicto lo tiene. */
   detalle?: Detalle[] | null;
   onZona?: (d: Detalle) => void;
+  onEnlace: () => void;
   onClose: () => void;
 }
 
 export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
   const { conflicto: c } = d;
-  const cerrar = el("button", "panel-cerrar", "Cerrar");
-  cerrar.type = "button";
-  cerrar.addEventListener("click", d.onClose);
+  const acciones = accionesPanel(d.onEnlace, d.onClose);
 
   const titulo = el("h2", "panel-titulo", c.nombre);
+  titulo.id = "panel-titulo";
   const paises = el("p", "panel-paises", c.paises.join(", ") + (c.tipo === "crimen" ? ". Crimen organizado" : ""));
   const resumen = el("p", "panel-resumen", c.resumen);
 
@@ -46,6 +49,8 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
       ley.append(li);
     }
     zonas.append(ley);
+  } else if (d.zonas === undefined) {
+    zonas.append(el("p", "sin-datos", "Cargando zonas…"));
   } else if (!c.nota_zonas) {
     zonas.append(el("p", "sin-datos", "Sin datos de zonas para este conflicto."));
   }
@@ -75,12 +80,21 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
     }
     noticias.append(ul);
   } else {
-    noticias.append(el("p", "sin-datos", "Sin noticias recientes de medios de confianza para este conflicto."));
+    noticias.append(
+      el(
+        "p",
+        "sin-datos",
+        d.noticias === undefined
+          ? "Cargando noticias…"
+          : d.noticias === null
+            ? "No se han podido cargar las noticias. Compruebe la conexión y vuelva a abrir el conflicto."
+            : "Sin noticias recientes de medios de confianza para este conflicto.",
+      ),
+    );
   }
 
-  panel.replaceChildren(...[cerrar, titulo, paises, resumen, zonas, porZona, noticias].filter((x): x is HTMLElement => x !== null));
+  panel.replaceChildren(...[acciones, titulo, paises, resumen, zonas, porZona, noticias].filter((x): x is HTMLElement => x !== null));
   panel.hidden = false;
-  panel.scrollTop = 0;
 }
 
 /** Lista de zonas del conflicto con su cifra; al pulsar una, el mapa va a ella. */
