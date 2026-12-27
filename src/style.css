@@ -1518,3 +1518,199 @@ a.cargo-nombre:hover {
 .pestanas + .panel-resumen {
   margin-top: 14px;
 }
+
+/* El frente de Ucrania: ritmo, historia y ciudades */
+.ritmo {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ritmo th,
+.ritmo td {
+  padding: 6px 0;
+  text-align: right;
+  font-weight: 500;
+  border-top: 1px solid var(--linea);
+}
+
+.ritmo thead th {
+  border-top: 0;
+  color: var(--tenue);
+  font-size: 12px;
+}
+
+.ritmo th:first-child {
+  text-align: left;
+}
+
+.historia-dato {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.historia-dato b {
+  display: block;
+  font-size: 18px;
+}
+
+.historia-grafico {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+.historia-grafico text {
+  fill: var(--tenue);
+  font: 10px var(--fuente);
+}
+
+.historia-grafico .eje {
+  stroke: var(--linea);
+}
+
+.historia-grafico .linea {
+  fill: none;
+  stroke: #e0746a;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.historia-grafico .guia {
+  stroke: rgba(255, 255, 255, 0.45);
+}
+
+.historia-grafico .marca {
+  fill: #e0746a;
+  stroke: var(--negro);
+  stroke-width: 2;
+}
+
+.historia-barra {
+  display: block;
+  box-sizing: border-box;
+  width: calc(100% - 42px);
+  height: 28px;
+  margin: 0 0 6px 38px;
+  accent-color: var(--rojo);
+  cursor: pointer;
+}
+
+.historia-botones {
+  display: flex;
+  gap: 6px;
+}
+
+.historia-botones button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* Alto fijo: los hitos aparecen y desaparecen sin mover lo de debajo. */
+.historia-hito {
+  min-height: 2.8em;
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.ciudades {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+}
+
+.ciudad {
+  all: unset;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1px 10px;
+  width: 100%;
+  padding: 7px 0;
+  border-top: 1px solid var(--linea);
+  cursor: pointer;
+}
+
+.ciudad:hover .ciudad-nombre {
+  text-decoration: underline;
+}
+
+.ciudad:focus-visible {
+  outline: 2px solid var(--enlace);
+  outline-offset: 2px;
+}
+
+.ciudad-nombre {
+  font-weight: 600;
+}
+
+.ciudad-km {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ciudad-gris {
+  color: var(--ambar);
+}
+
+.ciudad-ocupada {
+  color: #ff8a80;
+}
+
+.ciudad-variacion {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  color: var(--tenue);
+}
+
+/* Balance de víctimas */
+.cifras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+  margin: 0;
+}
+
+.cifras dt {
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--tenue);
+}
+
+.cifras dd {
+  margin: 1px 0 0;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.cifras > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.por-categoria {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 12.5px;
+}
+
+.por-categoria li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.por-categoria .icono {
+  width: 14px;
+  height: 14px;
+}

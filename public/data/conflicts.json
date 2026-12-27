@@ -48,7 +48,7 @@
       }
     ],
     "terminos": "(Ukraine OR Ucrania OR Ucraina OR Ucrânia OR Oekraïne OR Ukraina) (Russia OR Rusia OR Russie OR Russland OR Rússia OR Rusland OR Ryssland OR russe OR russo) (front OR attack OR frente OR ataque OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
-    "zonas_actualizadas": "2026-12-15",
+    "zonas_actualizadas": "2026-12-26",
     "fuentes_zonas": [
       {
         "titulo": "Wikipedia: control territorial en la guerra ruso-ucraniana",
@@ -59,11 +59,11 @@
         "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
       },
       {
-        "titulo": "DeepState, 15 dic 2026",
+        "titulo": "DeepState, 26 dic 2026",
         "url": "https://deepstatemap.live/"
       }
     ],
-    "nota_zonas": "El resto del país está bajo control ucraniano. Territorio ocupado y zona gris según el mapa de DeepState del 15 de diciembre de 2026: unos 119.000 km², el 19 % del país. En los últimos 30 días Rusia ocupó unos 113 km² y Ucrania recuperó unos 139 km²."
+    "nota_zonas": "El resto del país está bajo control ucraniano. Territorio ocupado y zona gris según el mapa de DeepState del 26 de diciembre de 2026: unos 117.000 km² ocupados, el 19,4 % del país, y 1.670 km² en zona gris. En los últimos 30 días Rusia ocupó unos 81 km² y Ucrania recuperó unos 206 km²."
   },
   {
     "id": "iran",

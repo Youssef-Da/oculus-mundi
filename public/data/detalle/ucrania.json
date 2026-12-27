@@ -2,21 +2,87 @@
  {
   "id": "ultimos-30-dias",
   "nombre": "Últimos 30 días",
-  "cifra": "+113 km²",
+  "cifra": "+81 km²",
   "encuadre": [
    35.535,
    47.466,
-   37.893,
+   37.964,
    50.439
   ],
-  "texto": "Según DeepState, Rusia ha ocupado unos 113 km² en los últimos 30 días (16 km² en los últimos 7) y Ucrania ha recuperado unos 139 km². El avance ruso se concentra en Donetsk (43 km²), Zaporiyia (43 km²) y Járkov (23 km²). En el mapa, en rojo vivo lo ocupado y en azul lo recuperado en esos 30 días. Pulse un cambio para ir al lugar.",
+  "texto": "Según DeepState, Rusia ha ocupado unos 81 km² en los últimos 30 días (7 km² en los últimos 7) y Ucrania ha recuperado unos 206 km². El avance ruso se concentra en Zaporiyia (44 km²), Donetsk (26 km²) y Járkov (7 km²). En el mapa, en rojo vivo lo ocupado y en azul lo recuperado en esos 30 días. Pulse un cambio para ir al lugar.",
   "fuentes": [
    {
-    "titulo": "DeepState, 15 dic 2026",
+    "titulo": "DeepState, 26 dic 2026",
     "url": "https://deepstatemap.live/"
    }
   ],
   "cambios": [
+   {
+    "fecha": "2026-12-26",
+    "texto": "Rusia avanzó cerca de Bilohirya.",
+    "url": "https://deepstatemap.live/en#14/47.5419135/35.9632314",
+    "encuadre": [
+     35.843,
+     47.462,
+     36.083,
+     47.622
+    ]
+   },
+   {
+    "fecha": "2026-12-24",
+    "texto": "Se precisó la zona de infiltración rusa al este de Dobropillya.",
+    "url": "https://deepstatemap.live/en#12/48.4818074/37.1955904",
+    "encuadre": [
+     37.076,
+     48.402,
+     37.316,
+     48.562
+    ]
+   },
+   {
+    "fecha": "2026-12-23",
+    "texto": "Rusia avanzó cerca de Bilohirya.",
+    "url": "https://deepstatemap.live/en#14/47.5345462/35.9628129",
+    "encuadre": [
+     35.843,
+     47.455,
+     36.083,
+     47.615
+    ]
+   },
+   {
+    "fecha": "2026-12-21",
+    "texto": "Ucrania liberó Novolubivka, Ivanivka, Bilohorivka, Myrne y sus alrededores.",
+    "url": "https://deepstatemap.live/en#dl!city!dsm:l:13061",
+    "encuadre": [
+     37.807,
+     49.001,
+     38.047,
+     49.161
+    ]
+   },
+   {
+    "fecha": "2026-12-19",
+    "texto": "Rusia avanzó cerca de Dobropillya.",
+    "url": "https://deepstatemap.live/en#14/47.7723890/36.1607269",
+    "encuadre": [
+     36.041,
+     47.692,
+     36.281,
+     47.852
+    ]
+   },
+   {
+    "fecha": "2026-12-17",
+    "texto": "Rusia avanzó cerca de Mayiske.",
+    "url": "https://deepstatemap.live/en#14/48.6303383/37.7646455",
+    "encuadre": [
+     37.645,
+     48.55,
+     37.885,
+     48.71
+    ]
+   },
    {
     "fecha": "2026-12-15",
     "texto": "Ucrania liberó Sotnytskyi Kozachok.",
@@ -115,80 +181,20 @@
      35.957,
      47.558
     ]
-   },
-   {
-    "fecha": "2026-12-05",
-    "texto": "Rusia avanzó cerca de Kalenyky y Yurkivka.",
-    "url": "https://deepstatemap.live/en#15/48.8507383/37.8815075",
-    "encuadre": [
-     37.762,
-     48.771,
-     38.002,
-     48.931
-    ]
-   },
-   {
-    "fecha": "2026-12-04",
-    "texto": "Ucrania liberó Zaporizhzhia, Perebudova, Komar, Fedorivka, Vesele, Maliivka, Shevchenko, Burlatske, Vilne Pole, Komyshuvakha, Novoheorhiivka, Zaporizke, Novomykolaivka, Novohryhorivka, Pavlivka y Pryvilne, con sus alrededores.",
-    "url": "https://deepstatemap.live/en#dl!city!dsm:l:5263"
-   },
-   {
-    "fecha": "2026-12-03",
-    "texto": "Ucrania despejó una zona cerca de Dobropillia.",
-    "url": "https://deepstatemap.live/en#13/48.4496974/37.1016816",
-    "encuadre": [
-     36.982,
-     48.37,
-     37.222,
-     48.53
-    ]
-   },
-   {
-    "fecha": "2026-12-02",
-    "texto": "Rusia avanzó cerca de Kozacha Lopana.",
-    "url": "https://deepstatemap.live/en#14/50.3300076/36.2234337",
-    "encuadre": [
-     36.103,
-     50.25,
-     36.343,
-     50.41
-    ]
-   },
-   {
-    "fecha": "2026-12-01",
-    "texto": "Rusia avanzó en Kostiantynivka.",
-    "url": "https://deepstatemap.live/en#14/48.4984991/37.7454532",
-    "encuadre": [
-     37.625,
-     48.418,
-     37.865,
-     48.578
-    ]
-   },
-   {
-    "fecha": "2026-11-29",
-    "texto": "Ucrania recuperó el control cerca de Filiya.",
-    "url": "https://deepstatemap.live/en#14/48.0733774/36.7505540",
-    "encuadre": [
-     36.631,
-     47.993,
-     36.871,
-     48.153
-    ]
    }
   ]
  },
  {
   "id": "luhansk",
   "nombre": "Óblast de Luhansk",
-  "cifra": "100 % ocupado",
+  "cifra": "99,5 % ocupado",
   "encuadre": [
    37.839,
    47.825,
    40.17,
    50.073
   ],
-  "texto": "Más del 99 % está ocupado por Rusia; la parte oriental, desde 2014. El 1 de abril de 2026 Moscú anunció por tercera vez el control total del óblast, pero Kiev lo niega y DeepState aún muestra una pequeña franja en manos ucranianas cerca del límite con Járkov y Donetsk. Los drones ucranianos hostigan las rutas de suministro rusas.",
+  "texto": "Ocupados 26.218 de 26.342 km² y otros 32 en zona gris. Últimos 30 días: Ucrania recuperó unos 17 km². Más del 99 % está ocupado por Rusia; la parte oriental, desde 2014. El 1 de abril de 2026 Moscú anunció por tercera vez el control total del óblast, pero Kiev lo niega y DeepState aún muestra una pequeña franja en manos ucranianas cerca del límite con Járkov y Donetsk. Los drones ucranianos hostigan las rutas de suministro rusas.",
   "fuentes": [
    {
     "titulo": "Al Jazeera: Rusia afirma controlar todo Luhansk (1-abr-2026)",
@@ -233,14 +239,14 @@
  {
   "id": "donetsk",
   "nombre": "Óblast de Donetsk",
-  "cifra": "79 % ocupado",
+  "cifra": "79,3 % ocupado",
   "encuadre": [
    36.542,
    46.866,
    39.091,
    49.234
   ],
-  "texto": "Últimos 30 días: Rusia ocupó unos 43 km² y Ucrania recuperó unos 120 km². Es el principal objetivo ruso y está ocupado en su mayor parte: Pokrovsk y Myrnohrad cayeron entre finales de 2025 y comienzos de 2026, y Ucrania se retiró de Siversk el 23 de diciembre de 2025. En 2026 se combate dentro de Kostiantynivka, que Moscú dio por tomada en julio aunque sigue disputada, y Rusia avanza hacia Dobropillia. Ucrania conserva Kramatorsk y Sloviansk, bajo fuego ruso. La operación ucraniana «Vivaldi» (sep.-oct.) hizo retroceder a Rusia al norte de Lyman. Según el ISW, Putin quiere tomar todo el óblast en los próximos meses.",
+  "texto": "Ocupados 21.101 de 26.614 km² y otros 515 en zona gris. Últimos 30 días: Rusia ocupó unos 26 km² y Ucrania recuperó unos 171 km². Es el principal objetivo ruso y está ocupado en su mayor parte: Pokrovsk y Myrnohrad cayeron entre finales de 2025 y comienzos de 2026, y Ucrania se retiró de Siversk el 23 de diciembre de 2025. En 2026 se combate dentro de Kostiantynivka, que Moscú dio por tomada en julio aunque sigue disputada, y Rusia avanza hacia Dobropillia. Ucrania conserva Kramatorsk y Sloviansk, bajo fuego ruso. La operación ucraniana «Vivaldi» (sep.-oct.) hizo retroceder a Rusia al norte de Lyman. Según el ISW, Putin quiere tomar todo el óblast en los próximos meses.",
   "fuentes": [
    {
     "titulo": "ISW, evaluación de la campaña ofensiva rusa, 15-dic-2026 (vía Kyiv Post)",
@@ -267,14 +273,14 @@
  {
   "id": "zaporiyia",
   "nombre": "Óblast de Zaporiyia",
-  "cifra": "75 % ocupado",
+  "cifra": "75,3 % ocupado",
   "encuadre": [
    34.139,
    46.254,
    37.248,
    48.144
   ],
-  "texto": "Últimos 30 días: Rusia ocupó unos 43 km² y Ucrania recuperó unos 11 km². El sur está ocupado desde 2022, con Melitópol, Berdiansk, Energodar y la central nuclear (la mayor de Europa), cuya conexión eléctrica sigue siendo frágil. Rusia tomó Huliaipole en enero de 2026 y luego presionó hacia Orijiv. Gerásimov aseguró haber tomado Orijiv, pero el ISW y DeepState lo desmienten y sitúan el frente a unos 20 km de la capital del óblast. La contraofensiva ucraniana de 2026 («Ballena», revelada en diciembre) frena a Rusia al oeste de Huliaipole.",
+  "texto": "Ocupados 20.574 de 27.321 km² y otros 291 en zona gris. Últimos 30 días: Rusia ocupó unos 44 km² y Ucrania recuperó unos 11 km². El sur está ocupado desde 2022, con Melitópol, Berdiansk, Energodar y la central nuclear (la mayor de Europa), cuya conexión eléctrica sigue siendo frágil. Rusia tomó Huliaipole en enero de 2026 y luego presionó hacia Orijiv. Gerásimov aseguró haber tomado Orijiv, pero el ISW y DeepState lo desmienten. La contraofensiva ucraniana de 2026 («Ballena», revelada en diciembre) frena a Rusia al oeste de Huliaipole.",
   "fuentes": [
    {
     "titulo": "Wikipedia: Huliaipole offensive",
@@ -301,14 +307,14 @@
  {
   "id": "jerson",
   "nombre": "Óblast de Jersón",
-  "cifra": "71 % ocupado",
+  "cifra": "71,2 % ocupado",
   "encuadre": [
    31.494,
    45.757,
    35.293,
    47.6
   ],
-  "texto": "El río Dniéper hace de frontera: la orilla izquierda (sur), con Oleshky, Nova Kajovka y Skadovsk, está ocupada desde 2022. La capital, liberada en noviembre de 2022, sufre a diario artillería y la «caza de personas» con drones FPV rusos, que matan civiles. En 2026 no hubo cambios importantes en el frente.",
+  "texto": "Ocupados 19.264 de 27.052 km² y otros 209 en zona gris. El río Dniéper hace de frontera: la orilla izquierda (sur), con Oleshky, Nova Kajovka y Skadovsk, está ocupada desde 2022. La capital, liberada en noviembre de 2022, sufre a diario artillería y la «caza de personas» con drones FPV rusos, que matan civiles. En 2026 no hubo cambios importantes en el frente.",
   "fuentes": [
    {
     "titulo": "LB.ua: Rusia ataca Jersón con drones (26-jul-2026)",
@@ -323,14 +329,14 @@
  {
   "id": "jarkov",
   "nombre": "Óblast de Járkov",
-  "cifra": "5 % ocupado",
+  "cifra": "4,8 % ocupado",
   "encuadre": [
    34.856,
    48.531,
    38.094,
    50.439
   ],
-  "texto": "Últimos 30 días: Rusia ocupó unos 23 km² y Ucrania recuperó 1 km². Rusia ocupa franjas del norte y el este. Tomó las ruinas de Vovchansk a comienzos de 2026, aunque Ucrania aún resiste en las afueras del sur, y en Kupiansk solo tiene grupos infiltrados: la ciudad no ha caído. Una ofensiva rusa iniciada en junio hacia Velykyi Burluk fue revertida casi por completo por Ucrania en noviembre. La capital, Járkov, sufre ataques recurrentes contra la red eléctrica, y en noviembre de 2026 hubo cortes masivos.",
+  "texto": "Ocupados 1.496 de 31.263 km² y otros 395 en zona gris. Últimos 30 días: Rusia ocupó unos 7 km² y Ucrania recuperó 1 km². Rusia ocupa franjas del norte y el este. Tomó las ruinas de Vovchansk a comienzos de 2026, aunque Ucrania aún resiste en las afueras del sur, y en Kupiansk solo tiene grupos infiltrados: la ciudad no ha caído. Una ofensiva rusa iniciada en junio hacia Velykyi Burluk fue revertida casi por completo por Ucrania en noviembre. La capital, Járkov, sufre ataques recurrentes contra la red eléctrica, y en noviembre de 2026 hubo cortes masivos.",
   "fuentes": [
    {
     "titulo": "Wikipedia: Kharkiv Oblast campaign (2024–present)",
@@ -353,14 +359,14 @@
  {
   "id": "sumy",
   "nombre": "Óblast de Sumy",
-  "cifra": "1 % ocupado",
+  "cifra": "1,1 % ocupado",
   "encuadre": [
    32.944,
    50.11,
    35.693,
    52.366
   ],
-  "texto": "Rusia mantiene una «zona de amortiguación» en la franja fronteriza: ocupó varias aldeas en 2025 y otras en 2026, como Potapivka en marzo; en abril, DeepState estimaba unos 150 km² ocupados o infiltrados. La capital, Sumy, sigue en manos ucranianas y es atacada con drones. A finales de año Ucrania recuperó algo de terreno.",
+  "texto": "Ocupados 261 de 23.441 km² y otros 116 en zona gris. Rusia mantiene una «zona de amortiguación» en la franja fronteriza: ocupó varias aldeas en 2025 y otras en 2026, como Potapivka en marzo; en abril, DeepState estimaba unos 150 km² ocupados o infiltrados. La capital, Sumy, sigue en manos ucranianas y es atacada con drones. A finales de año Ucrania recuperó algo de terreno.",
   "fuentes": [
    {
     "titulo": "Ukrainska Pravda: Rusia sigue creando una zona de amortiguación en Sumy (14-abr-2026)",
@@ -379,27 +385,32 @@
  {
   "id": "mykolaiv",
   "nombre": "Óblast de Mykolaiv",
-  "cifra": "menos del 1 % ocupado",
+  "cifra": "0,5 % ocupado",
   "encuadre": [
    30.207,
    46.353,
    33.183,
    48.232
   ],
-  "texto": "",
-  "fuentes": []
+  "texto": "Ocupados 129 de 23.972 km². Solo la península de Kinburn, en la desembocadura del Dniéper, sigue ocupada por Rusia desde 2022. La ciudad de Mykolaiv, que resistió el avance ruso en 2022, sufre ataques con drones y misiles.",
+  "fuentes": [
+   {
+    "titulo": "Wikipedia: Península de Kinburn",
+    "url": "https://es.wikipedia.org/wiki/Pen%C3%ADnsula_de_Kinburn"
+   }
+  ]
  },
  {
   "id": "dnipropetrovsk",
   "nombre": "Óblast de Dnipropetrovsk",
-  "cifra": "menos del 1 % ocupado",
+  "cifra": "menos del 0,1 % ocupado",
   "encuadre": [
    32.96,
    47.457,
    36.937,
    49.194
   ],
-  "texto": "Últimos 30 días: Rusia ocupó 1 km² y Ucrania recuperó unos 6 km². A comienzos de 2026 Rusia ocupaba unos 450 km² y unas 30 localidades del este del óblast. La contraofensiva ucraniana iniciada el 11 de febrero recuperó casi todo: a finales de noviembre quedaban menos de 25 km², y Rusia solo disputaba la aldea de Dachne. La ciudad de Dnipro y la red eléctrica siguen bajo bombardeos.",
+  "texto": "Ocupados 27 de 31.912 km² y otros 44 en zona gris. Últimos 30 días: Rusia ocupó 1 km² y Ucrania recuperó unos 6 km². A comienzos de 2026 Rusia ocupaba unos 450 km² y unas 30 localidades del este del óblast. La contraofensiva ucraniana iniciada el 11 de febrero recuperó casi todo: a finales de noviembre quedaban menos de 25 km², y Rusia solo disputaba la aldea de Dachne. La ciudad de Dnipro y la red eléctrica siguen bajo bombardeos.",
   "fuentes": [
    {
     "titulo": "Wikipedia: Russian occupation of Dnipropetrovsk Oblast",

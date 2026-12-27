@@ -106,6 +106,52 @@ export interface Detalle {
   cambios?: CambioFrente[];
 }
 
+/** El frente de un conflicto, calculado en cada actualización (frente/<conflicto>.json). */
+export interface Frente {
+  /** Hora del mapa del que sale (ISO). */
+  actualizado: string;
+  km2: number;
+  pct: number;
+  gris: number;
+  ritmo: { id: "7" | "30" | "30-previos" | "365"; dias: number; avance: number; recuperado: number }[];
+  /** Las ocupadas primero y después de la más cercana al frente a la más lejana. */
+  ciudades: CiudadFrente[];
+  /** rumbo: grados desde el norte, en el sentido de las agujas del reloj. */
+  ataques: { lon: number; lat: number; rumbo: number }[];
+}
+
+export interface CiudadFrente {
+  nombre: string;
+  oblast: string;
+  lon: number;
+  lat: number;
+  estado: "ocupada" | "gris" | "ucrania";
+  /** Kilómetros del centro al territorio ocupado más cercano; no lo llevan las ocupadas. */
+  km?: number;
+  /** Lo mismo hace 30 días. */
+  km_30?: number;
+}
+
+/** El frente en una fecha pasada (frente/<conflicto>-historia.json). */
+export interface PasoFrente {
+  /** AAAA-MM-DD */
+  fecha: string;
+  km2: number;
+  pct: number;
+  /** Lo ocupado desde 2022, sin Crimea ni el Donbás de 2014. */
+  geometria: Polygon | MultiPolygon;
+  hito?: { fecha: string; texto: string };
+}
+
+/** Balance de víctimas de un territorio, con la fecha del último parte. */
+export interface Cifras {
+  territorio: string;
+  /** AAAA-MM-DD */
+  hasta: string;
+  filas: { etiqueta: string; valor: number }[];
+  fuente: Fuente;
+}
+
 export interface CambioFrente {
   /** AAAA-MM-DD */
   fecha: string;

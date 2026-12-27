@@ -5,18 +5,25 @@
   Sin registro, sin anuncios y con la fuente siempre a un clic.
 </p>
 
-<h3 align="center"><a href="https://youssef-da.github.io/oculus-mundi/">Abrir el radar</a></h3>
-
 <p align="center">
-  <a href="#cómo-funciona">Cómo funciona</a> ·
-  <a href="#qué-es-automático-qué-es-manual-y-qué-puede-fallar">Metodología y límites</a> ·
-  <a href="#fuentes">Fuentes</a> ·
-  <a href="#ejecutarlo-en-local">Ejecutarlo en local</a>
+  <a href="https://youssef-da.github.io/oculus-mundi/"><img src="https://img.shields.io/badge/Abrir_el_radar-ff3b2f?style=for-the-badge&logo=googleearth&logoColor=white" alt="Abrir el radar"></a>
+  <a href="#cómo-funciona"><img src="https://img.shields.io/badge/Cómo_funciona-0b0f14?style=for-the-badge&logo=githubactions&logoColor=white" alt="Cómo funciona"></a>
+  <a href="#fuentes"><img src="https://img.shields.io/badge/Fuentes-0b0f14?style=for-the-badge&logo=rss&logoColor=white" alt="Fuentes"></a>
+  <a href="#ejecutarlo-en-local"><img src="https://img.shields.io/badge/Ejecutar_en_local-0b0f14?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Ejecutar en local"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Youssef-Da/oculus-mundi/actions/workflows/deploy.yml"><img src="https://github.com/Youssef-Da/oculus-mundi/actions/workflows/deploy.yml/badge.svg" alt="Estado de la última actualización"></a>
   <a href="https://github.com/Youssef-Da/oculus-mundi/actions/workflows/secrets-check.yml"><img src="https://github.com/Youssef-Da/oculus-mundi/actions/workflows/secrets-check.yml/badge.svg" alt="Comprobación de secretos"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0b0f14?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/MapLibre_GL-0b0f14?style=flat-square&logo=maplibre&logoColor=white" alt="MapLibre GL">
+  <img src="https://img.shields.io/badge/Vite-0b0f14?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Vitest-0b0f14?style=flat-square&logo=vitest&logoColor=white" alt="Vitest">
+  <img src="https://img.shields.io/badge/GitHub_Actions-0b0f14?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/GitHub_Pages-0b0f14?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
 </p>
 
 ---
@@ -35,7 +42,7 @@ La información sobre las guerras es pública, pero está repartida entre mapas,
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/img/ucrania.webp" alt="Ucrania: territorio ocupado por Rusia por fases, lo ocupado y lo recuperado en los últimos 30 días, y el panel con la leyenda y las fuentes"></td>
+    <td width="50%"><img src="docs/img/ucrania.webp" alt="Ucrania: el territorio ocupado el 1 de septiembre de 2022, con el frente de hoy a trazos blancos, y el panel con la barra de fechas y las ciudades junto al frente"></td>
     <td width="50%"><img src="docs/img/palestina.webp" alt="Palestina: las zonas A, B y C de Cisjordania, la zona de costura y Gaza partida por la Línea Amarilla"></td>
   </tr>
 </table>
@@ -63,6 +70,9 @@ La información sobre las guerras es pública, pero está repartida entre mapas,
 | **Menú de conflictos** | Ordenados por región, con los sucesos que ha tenido cada uno en la ventana elegida. |
 | **Buscador** | Por país, región, conflicto o ciudad con sucesos. |
 | **Campana y cinta** | La violencia grave de las últimas 24 horas y los últimos titulares. |
+| **El frente de Ucrania, mes a mes** | Una barra de fechas enseña el territorio ocupado desde mayo de 2022 sobre el frente de hoy, con los hitos de la guerra. |
+| **Ciudades junto al frente** | A cuántos kilómetros está el territorio ocupado de 53 ciudades ucranianas y cuánto ha cambiado en 30 días; en el mapa, las direcciones de ataque. |
+| **Víctimas en Palestina** | El último parte de Gaza y de Cisjordania, con su fecha y su fuente. |
 | **Zona por zona** | Porcentaje ocupado de cada óblast de Ucrania y de cada gobernación de Palestina, calculado sobre el mapa; en los focos de crimen, cada barrio con una cifra y sus fuentes. |
 | **Noticias en el mapa** | Las de los medios de confianza aparecen en la ciudad o región que nombra su titular. |
 | **Nombres palestinos** | Con el actual entre paréntesis: «Al-Majdal (Ashkelon)», «Isdud (Asdod)». |
@@ -263,6 +273,7 @@ flowchart LR
 | GDELT no responde | Se conservan los sucesos anteriores y la cabecera lo avisa |
 | Un medio no responde | Se sigue con los demás |
 | No se pueden leer los datos ya publicados | Se reintenta; si persiste, se aborta sin publicar, para no perder lo acumulado |
+| La fuente de víctimas no responde | Se mantiene el último balance publicado, que lleva su fecha |
 | DeepState no responde | Se publica el último frente guardado en el repositorio |
 | El visitante no tiene red o WebGL | La web lo dice; sin WebGL, las alertas y las fichas siguen funcionando |
 
@@ -275,6 +286,7 @@ flowchart LR
 | **Sucesos** | Automático. GDELT extrae hechos y lugares de la prensa. | Nadie los verifica uno a uno. Hay errores de lugar y de clasificación, y el titular sale de la dirección de la noticia, en su idioma. |
 | **Noticias** | Automático, solo de una [lista de medios](public/data/medios.json) elegida a mano. | Una noticia que solo nombra el país se sitúa en su capital. |
 | **Zonas de control** | A mano, con límites reales. Solo el frente de Ucrania es automático. | Los límites son reales; **el reparto entre bandos es una valoración** a partir de las fuentes citadas, y envejece: mire la fecha. |
+| **Frente de Ucrania** | Automático, del mapa de [DeepState](https://deepstatemap.live/). El porcentaje se calcula sobre la superficie oficial del país (603.628 km²). | Una sola fuente, ucraniana. La zona gris es control sin confirmar, y las distancias se miden en línea recta desde el centro de cada ciudad. |
 | **Gobiernos** | A mano. Cada lunes se comparan con Wikidata y se avisa de las diferencias. | El aviso no corrige nada: lo revisa una persona. |
 
 **Los sesgos, a la vista.** La lista de medios es una decisión editorial: en Palestina se usan medios palestinos, árabes y de derechos humanos, y no los del Estado israelí ni los afines a la ocupación. Casi la mitad de los canales (85 de 179) son en inglés, así que lo que no interesa a esa prensa se ve menos. Más puntos en un país puede significar más violencia o solo más periodistas. Un lugar sin sucesos no es un lugar en paz.
@@ -289,6 +301,7 @@ No use este mapa para decisiones de seguridad.
 | Noticias | Los medios de [`medios.json`](public/data/medios.json), enlazados en cada titular |
 | Zonas de control | Las citadas en cada conflicto, sobre [geoBoundaries](https://www.geoboundaries.org/) (CC BY 4.0), [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL), [Natural Earth](https://www.naturalearthdata.com/), las zonas de Oslo del [Ministerio de Planificación palestino](https://data.humdata.org/dataset/d3a843df-a640-4e9d-b867-8ca974c2aa74) y [DeepState](https://deepstatemap.live/) |
 | Lugares de las noticias | [GeoNames](https://www.geonames.org/) (CC BY 4.0), filtrado con los diccionarios de [LibreOffice](https://github.com/LibreOffice/dictionaries) |
+| Víctimas en Palestina | Ministerio de Sanidad de Gaza y OCHA, reunidos por [Tech for Palestine](https://data.techforpalestine.org/) |
 | Nombres palestinos | [Palestine Remembered](https://www.palestineremembered.com/), [Zochrot](https://www.zochrot.org/) y la lista de pueblos despoblados en 1948 |
 | Imagen satelital | [Sentinel-2 cloudless](https://s2maps.eu) de EOX (datos de Copernicus Sentinel 2023) |
 | Mapa base y banderas | [OpenFreeMap](https://openfreemap.org/) con datos de © [OpenStreetMap](https://www.openstreetmap.org/copyright); [flag-icons](https://github.com/lipis/flag-icons) |
@@ -322,6 +335,7 @@ herramientas/noticias/     lugares y términos de búsqueda en diez idiomas
 public/data/
   conflicts.json           conflictos: resumen, bandos y fuentes
   zones/  detalle/         zonas de cada conflicto y su «zona por zona»
+  frente/                  el frente de Ucrania: ciudades, ataques e historia
   paises.json  paises/     fichas de país y sus regiones
   medios.json              medios de confianza y bloqueados
 tests/                     pruebas y validación de los datos

@@ -1,7 +1,10 @@
+import { entero } from "../lib/numero";
 import { formatDate, timeAgo } from "../lib/time";
-import type { Conflicto, Detalle, Noticia, Zonas } from "../types";
+import { CATEGORIAS } from "../lib/categorias";
+import type { Categoria, Cifras, Conflicto, Detalle, Noticia, Zonas } from "../types";
 import { accionesPanel } from "./aviso";
 import { el, enlace } from "./dom";
+import { svgIcono } from "./iconos";
 
 export interface DatosPanel {
   conflicto: Conflicto;
@@ -11,6 +14,12 @@ export interface DatosPanel {
   noticias?: Noticia[] | null;
   /** Eventos del conflicto en la ventana de tiempo elegida. */
   eventos: number;
+  /** Los mismos, por categoría. */
+  porCategoria?: Map<Categoria, number>;
+  /** Balance de víctimas, si lo hay para este conflicto. */
+  cifras?: Cifras[];
+  /** Sección del frente, ya montada: se conserva entre repintados. */
+  frente?: HTMLElement | null;
   /** "24 h", "48 h" o "3 días". */
   ventana: string;
   now: Date;
@@ -70,6 +79,7 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
   const noticias = el("section", "panel-seccion");
   noticias.append(el("h3", "", "Últimas noticias"));
   noticias.append(el("p", "panel-nota", `${new Intl.NumberFormat("es-ES").format(d.eventos)} eventos registrados en ${d.ventana === "3 días" ? "los últimos 3 días" : `las últimas ${d.ventana}`}. Noticias solo de medios de confianza.`));
+  if (d.porCategoria?.size) noticias.append(listaCategorias(d.porCategoria));
   if (d.noticias && d.noticias.length) {
     const ul = el("ul", "noticias");
     for (const n of d.noticias) {
@@ -93,8 +103,35 @@ export function renderPanel(panel: HTMLElement, d: DatosPanel): void {
     );
   }
 
-  panel.replaceChildren(...[acciones, titulo, paises, resumen, zonas, porZona, noticias].filter((x): x is HTMLElement => x !== null));
+  panel.replaceChildren(...[acciones, titulo, paises, resumen, ...(d.cifras ?? []).map(seccionCifras), d.frente ?? null, zonas, porZona, noticias].filter((x): x is HTMLElement => x !== null));
   panel.hidden = false;
+}
+
+/** Qué clase de sucesos son, de lo más grave a lo menos. */
+function listaCategorias(n: Map<Categoria, number>): HTMLElement {
+  const ul = el("ul", "por-categoria");
+  for (const c of CATEGORIAS.filter((x) => n.get(x.id))) {
+    const li = el("li");
+    li.append(svgIcono(c.id), el("span", "", c.etiqueta), el("b", "", entero(n.get(c.id)!)));
+    ul.append(li);
+  }
+  return ul;
+}
+
+/** Balance de víctimas, con la fecha de su último parte y la fuente. */
+function seccionCifras(c: Cifras): HTMLElement {
+  const s = el("section", "panel-seccion");
+  s.append(el("h3", "", c.territorio));
+  const dl = el("dl", "cifras");
+  for (const f of c.filas) {
+    const caja = el("div");
+    caja.append(el("dt", "", f.etiqueta), el("dd", "", entero(f.valor)));
+    dl.append(caja);
+  }
+  const pie = el("p", "panel-fecha", `Último parte: ${formatDate(c.hasta)}. Fuente: `);
+  pie.append(enlace(c.fuente.url, c.fuente.titulo), document.createTextNode("."));
+  s.append(dl, pie);
+  return s;
 }
 
 /** Lista de zonas del conflicto con su cifra; al pulsar una, el mapa va a ella. */

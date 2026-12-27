@@ -2,7 +2,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { strFromU8, unzipSync } from "fflate";
-import type { Conflicto, Evento, Meta, Noticia } from "../src/types";
+import type { Cifras, Conflicto, Evento, Meta, Noticia } from "../src/types";
+import { URL_CISJORDANIA, URL_GAZA, cifrasPalestina } from "./lib/cifras";
 import type { EventoCrudo } from "./lib/events";
 import { agrupar, depurar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
 import { httpFetch } from "./lib/http";
@@ -239,6 +240,17 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   const eventos = mergeWindow(depurar(eventosPrevios, conflictos), [...nuevos, ...dePrensa], o.now);
   writeFileSync(join(o.outDir, "events.json"), JSON.stringify(eventos));
   log(`eventos: ${eventos.length} en la ventana de 72 h`);
+
+  // Balance de víctimas de Palestina. Es un añadido: si la fuente falla, se mantiene el último publicado, que lleva su fecha.
+  let cifras: Record<string, Cifras[]> | null = null;
+  try {
+    const [gaza, cisjordania] = await Promise.all([URL_GAZA, URL_CISJORDANIA].map(async (u) => (await pedir(u)).json()));
+    cifras = { palestina: cifrasPalestina(gaza, cisjordania) };
+  } catch (e) {
+    log(`cifras: ${mensaje(e)}; se mantienen las publicadas`);
+    cifras = await previo<Record<string, Cifras[]>>("cifras.json").catch(() => null);
+  }
+  writeFileSync(join(o.outDir, "cifras.json"), JSON.stringify(cifras ?? {}));
 
   const hace24h = o.now.getTime() - 24 * 3600_000;
   const meta: Meta = {

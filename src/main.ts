@@ -8,10 +8,11 @@ import { alertas, filtrarEventos, ordenarConflictos, paraCinta } from "./lib/fil
 import type { LugarPalestino } from "./lib/nombres";
 import { destino } from "./lib/geo";
 import { idDesdeHash } from "./lib/time";
-import { createMap, flyHome, flyToBox, flyToConflict, flyToPoint, PAISES_CON_FICHA, pausarRotacion, showEvents, showPais, showPaisesToque, showZones } from "./map";
-import type { Categoria, Conflicto, Detalle, Evento, Meta, Noticia, Pais, PaisIndice, Zonas, ZonasPais } from "./types";
+import { createMap, flyHome, flyToBox, flyToConflict, flyToPoint, PAISES_CON_FICHA, pausarRotacion, showAtaques, showEvents, showHistoria, showPais, showPaisesToque, showZones } from "./map";
+import type { Categoria, Cifras, Conflicto, Detalle, Evento, Frente, Meta, Noticia, Pais, PaisIndice, PasoFrente, Zonas, ZonasPais } from "./types";
 import { avisar, compartir } from "./ui/aviso";
 import { cerrarMenu, HORAS, marcarActividad, marcarChip, renderChips, renderTiempo } from "./ui/barra";
+import { type SeccionFrente, seccionFrente } from "./ui/frente";
 import { renderHeader } from "./ui/header";
 import { activarBuscador, fichaEvento, fichaPunto, renderAlertas, renderCinta, renderFiltros } from "./ui/hojas";
 import { svgUI } from "./ui/iconos";
@@ -32,6 +33,10 @@ const HOJAS = Object.keys(BOTON) as Hoja[];
 /** Cada cuánto se mira si hay datos nuevos con la página abierta. */
 const REVISAR_MS = 10 * 60_000;
 const TITULO = document.title;
+/** Conflictos con frente/<id>.json. */
+const CON_FRENTE = new Set(["ucrania"]);
+/** Zonas que cambian con el frente; las demás (Crimea, el Donbás de 2014) están fijas desde antes de 2022. */
+const FACCIONES_FRENTE = new Set(["rusia", "avance", "recuperado"]);
 
 async function iniciar() {
   let now = new Date();
@@ -176,13 +181,18 @@ async function iniciar() {
 
   // Zonas de todos los conflictos, siempre a la vista.
   const zonas = new Map<string, Zonas>();
+  /** Se está viendo el frente de una fecha pasada. */
+  let enHistoria = false;
   const pintarZonas = () =>
     conMapa((map) =>
       showZones(
         map,
         conflictos.flatMap((c) => {
           const z = zonas.get(c.id);
-          return z ? [{ conflicto: c, zonas: z }] : [];
+          if (!z) return [];
+          // Con el frente en una fecha pasada, las zonas que se mueven las dibuja showHistoria.
+          const quietas = enHistoria && c.id === actual ? { ...z, features: z.features.filter((f) => !FACCIONES_FRENTE.has(f.properties.faccion)) } : z;
+          return [{ conflicto: c, zonas: quietas }];
         }),
         actual,
       ),
@@ -216,6 +226,7 @@ async function iniciar() {
     if (!actual) return;
     actual = null;
     pedido++;
+    cerrarFrente();
     ocultarPanel();
     marcarChip(chips, menu, null);
     history.replaceState(null, "", location.pathname);
@@ -226,12 +237,50 @@ async function iniciar() {
     });
   };
 
+  // El frente del conflicto abierto: ciudades, ritmo, direcciones de ataque e historia. Hoy solo lo tiene Ucrania.
+  const frentes = conMemoria((id) => cargar<Frente>(`frente/${id}.json`));
+  const historias = conMemoria((id) => cargar<{ pasos: PasoFrente[] }>(`frente/${id}-historia.json`));
+  /** Una sola sección por conflicto abierto: al repintar el panel no se pierde la fecha elegida. */
+  let frente: ({ id: string } & SeccionFrente) | null = null;
+  const verPaso = (c: Conflicto, paso: PasoFrente | null, hoy: PasoFrente | null) => {
+    const cambia = enHistoria !== (paso !== null);
+    enHistoria = paso !== null;
+    if (paso) popup.remove();
+    if (cambia) pintarZonas();
+    conMapa((map) => showHistoria(map, paso, hoy, c.facciones.find((f) => f.id === "rusia")?.color));
+  };
+  const cerrarFrente = () => {
+    if (!frente) return;
+    frente.parar();
+    frente = null;
+    enHistoria = false;
+    conMapa((map) => {
+      showHistoria(map, null, null);
+      showAtaques(map, []);
+    });
+  };
+  const abrirFrente = async (c: Conflicto) => {
+    if (!CON_FRENTE.has(c.id) || frente?.id === c.id) return;
+    const f = await frentes(c.id);
+    // Mientras llegaba se ha podido cerrar el panel, o abrir otra vez este mismo conflicto.
+    if (!f || actual !== c.id || frente) return;
+    const seccion = seccionFrente(f, {
+      onCiudad: (x) => conMapa((map) => flyToBox(map, [x.lon - 0.2, x.lat - 0.13, x.lon + 0.2, x.lat + 0.13], margen(), 10)),
+      onPaso: (paso, hoy) => verPaso(c, paso, hoy),
+    });
+    frente = { id: c.id, ...seccion };
+    conMapa((map) => showAtaques(map, frente?.id === c.id ? f.ataques : []));
+    void historias(c.id).then((h) => seccion.ponerHistoria(h?.pasos ?? null));
+  };
+  const cifras = conMemoria(() => cargar<Record<string, Cifras[]>>("live/cifras.json"));
+
   const detalles = conMemoria((id) => cargar<Detalle[]>(`detalle/${id}.json`));
   let noticiasConflicto = conMemoria((id) => cargar<Noticia[]>(`live/news/${id}.json`));
   const pintarPanel = async (c: Conflicto) => {
     // Se pinta enseguida con lo que hay y se completa cuando llega el resto.
     let noticias: Noticia[] | null | undefined;
     let detalle: Detalle[] | null | undefined;
+    let balance: Cifras[] | undefined;
     const pintar = () => {
       if (actual !== c.id) return;
       repintar(c.id, () =>
@@ -240,6 +289,9 @@ async function iniciar() {
           zonas: zonasListas ? (zonas.get(c.id) ?? null) : undefined,
           noticias,
           eventos: actividad().get(c.id) ?? 0,
+          porCategoria: categoriasDe(c.id),
+          cifras: balance,
+          frente: frente?.id === c.id ? frente.nodo : null,
           ventana: ventana(),
           now,
           detalle,
@@ -250,7 +302,8 @@ async function iniciar() {
       );
     };
     if (panel.hidden || clavePanel !== c.id) pintar();
-    [noticias, detalle] = await Promise.all([noticiasConflicto(c.id), detalles(c.id)]);
+    const [n, d, b] = await Promise.all([noticiasConflicto(c.id), detalles(c.id), cifras("todas"), abrirFrente(c)]);
+    [noticias, detalle, balance] = [n, d, b?.[c.id]];
     pintar();
   };
 
@@ -322,6 +375,7 @@ async function iniciar() {
     if (!c) return;
     pedido++;
     cerrarPais();
+    if (actual !== id) cerrarFrente();
     actual = id;
     popup.remove();
     for (const h of HOJAS) if (movil() || !$(h).classList.contains("hoja-izq")) cerrarHoja(h);
@@ -340,6 +394,12 @@ async function iniciar() {
   const actividad = () => {
     const n = new Map<string, number>();
     for (const e of visibles()) if (e.conflicto) n.set(e.conflicto, (n.get(e.conflicto) ?? 0) + e.n);
+    return n;
+  };
+  /** Eventos de un conflicto por categoría, con los filtros puestos. */
+  const categoriasDe = (id: string) => {
+    const n = new Map<Categoria, number>();
+    for (const e of visibles()) if (e.conflicto === id) n.set(e.cat, (n.get(e.cat) ?? 0) + e.n);
     return n;
   };
   // Todo lo que depende de la ventana de tiempo y de las categorías.

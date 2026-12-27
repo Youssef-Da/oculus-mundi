@@ -1,0 +1,784 @@
+{
+ "actualizado": "2026-12-26T20:47:46Z",
+ "km2": 117007,
+ "pct": 19.4,
+ "gris": 1667,
+ "ritmo": [
+  {
+   "id": "7",
+   "dias": 7,
+   "avance": 7.4,
+   "recuperado": 67.0
+  },
+  {
+   "id": "30",
+   "dias": 30,
+   "avance": 80.9,
+   "recuperado": 205.8
+  },
+  {
+   "id": "30-previos",
+   "dias": 30,
+   "avance": 117.3,
+   "recuperado": 0
+  },
+  {
+   "id": "365",
+   "dias": 365,
+   "avance": 1637.3,
+   "recuperado": 628.3
+  }
+ ],
+ "ciudades": [
+  {
+   "nombre": "Bajmut",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.99886,
+   "lat": 48.59419,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Bilytske",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.18111,
+   "lat": 48.40642,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Chasiv Yar",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.83409,
+   "lat": 48.58768,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Energodar",
+   "oblast": "Óblast de Zaporiyia",
+   "lon": 34.66199,
+   "lat": 47.49048,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Huliaipole",
+   "oblast": "Óblast de Zaporiyia",
+   "lon": 36.25576,
+   "lat": 47.66685,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Kreminna",
+   "oblast": "Óblast de Luhansk",
+   "lon": 38.21552,
+   "lat": 49.04811,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Kurájove",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.28069,
+   "lat": 47.9847,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Myrnohrad",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.26513,
+   "lat": 48.3099,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Nova Kajovka",
+   "oblast": "Óblast de Jersón",
+   "lon": 33.35591,
+   "lat": 46.75966,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Oleshky",
+   "oblast": "Óblast de Jersón",
+   "lon": 32.72426,
+   "lat": 46.62553,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Pokrovsk",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.17706,
+   "lat": 48.28014,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Rodynske",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.20641,
+   "lat": 48.35415,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Siversk",
+   "oblast": "Óblast de Donetsk",
+   "lon": 38.09683,
+   "lat": 48.86476,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Toretsk",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.8478,
+   "lat": 48.39477,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Vasylivka",
+   "oblast": "Óblast de Zaporiyia",
+   "lon": 35.28213,
+   "lat": 47.44218,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Velyka Novosilka",
+   "oblast": "Óblast de Donetsk",
+   "lon": 36.83627,
+   "lat": 47.84281,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Vovchansk",
+   "oblast": "Óblast de Járkov",
+   "lon": 36.94108,
+   "lat": 50.29078,
+   "estado": "ocupada"
+  },
+  {
+   "nombre": "Stepnohirsk",
+   "oblast": "Óblast de Zaporiyia",
+   "lon": 35.36399,
+   "lat": 47.59015,
+   "estado": "gris",
+   "km": 1.3,
+   "km_30": 1.3
+  },
+  {
+   "nombre": "Kostiantynivka",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.70594,
+   "lat": 48.52728,
+   "estado": "gris",
+   "km": 2.6,
+   "km_30": 2.7
+  },
+  {
+   "nombre": "Ochákiv",
+   "oblast": "Óblast de Mykolaiv",
+   "lon": 31.54505,
+   "lat": 46.61472,
+   "estado": "ucrania",
+   "km": 4.5,
+   "km_30": 4.5
+  },
+  {
+   "nombre": "Jersón",
+   "oblast": "Óblast de Jersón",
+   "lon": 32.61458,
+   "lat": 46.63695,
+   "estado": "ucrania",
+   "km": 5.5,
+   "km_30": 5.5
+  },
+  {
+   "nombre": "Kupiansk",
+   "oblast": "Óblast de Járkov",
+   "lon": 37.61581,
+   "lat": 49.71003,
+   "estado": "gris",
+   "km": 5.6,
+   "km_30": 5.6
+  },
+  {
+   "nombre": "Borova",
+   "oblast": "Óblast de Járkov",
+   "lon": 37.61931,
+   "lat": 49.38047,
+   "estado": "ucrania",
+   "km": 5.9,
+   "km_30": 5.9
+  },
+  {
+   "nombre": "Dobropillia",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.08567,
+   "lat": 48.46674,
+   "estado": "ucrania",
+   "km": 5.9,
+   "km_30": 5.9
+  },
+  {
+   "nombre": "Nikopol",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 34.39126,
+   "lat": 47.56826,
+   "estado": "ucrania",
+   "km": 6.1,
+   "km_30": 6.1
+  },
+  {
+   "nombre": "Lyman",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.80843,
+   "lat": 48.99012,
+   "estado": "ucrania",
+   "km": 6.4,
+   "km_30": 6.4
+  },
+  {
+   "nombre": "Novopavlivka (Dnipropetrovsk)",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 36.78654,
+   "lat": 48.13816,
+   "estado": "ucrania",
+   "km": 7.7,
+   "km_30": 7.7
+  },
+  {
+   "nombre": "Krasnopillia",
+   "oblast": "Óblast de Sumy",
+   "lon": 35.25633,
+   "lat": 50.77389,
+   "estado": "ucrania",
+   "km": 9.3,
+   "km_30": 9.3
+  },
+  {
+   "nombre": "Márganets",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 34.6245,
+   "lat": 47.63088,
+   "estado": "ucrania",
+   "km": 9.5,
+   "km_30": 9.5
+  },
+  {
+   "nombre": "Orijiv",
+   "oblast": "Óblast de Zaporiyia",
+   "lon": 35.78333,
+   "lat": 47.57613,
+   "estado": "ucrania",
+   "km": 9.5,
+   "km_30": 9.5
+  },
+  {
+   "nombre": "Druzhkivka",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.52537,
+   "lat": 48.61995,
+   "estado": "ucrania",
+   "km": 12.8,
+   "km_30": 12.8
+  },
+  {
+   "nombre": "Bilopillia",
+   "oblast": "Óblast de Sumy",
+   "lon": 34.31079,
+   "lat": 51.14747,
+   "estado": "ucrania",
+   "km": 13.5,
+   "km_30": 13.5
+  },
+  {
+   "nombre": "Mezhova",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 36.73178,
+   "lat": 48.25418,
+   "estado": "ucrania",
+   "km": 15.0,
+   "km_30": 15.0
+  },
+  {
+   "nombre": "Kramatorsk",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.56779,
+   "lat": 48.73106,
+   "estado": "ucrania",
+   "km": 15.5,
+   "km_30": 15.5
+  },
+  {
+   "nombre": "Komyshuvakha",
+   "oblast": "Óblast de Zaporiyia",
+   "lon": 35.52405,
+   "lat": 47.71491,
+   "estado": "ucrania",
+   "km": 15.7,
+   "km_30": 17.5
+  },
+  {
+   "nombre": "Sloviansk",
+   "oblast": "Óblast de Donetsk",
+   "lon": 37.59739,
+   "lat": 48.84974,
+   "estado": "ucrania",
+   "km": 16.0,
+   "km_30": 16.0
+  },
+  {
+   "nombre": "Zolochiv",
+   "oblast": "Óblast de Járkov",
+   "lon": 35.97755,
+   "lat": 50.27331,
+   "estado": "ucrania",
+   "km": 16.4,
+   "km_30": 17.5
+  },
+  {
+   "nombre": "Velykyi Burluk",
+   "oblast": "Óblast de Járkov",
+   "lon": 37.38358,
+   "lat": 50.06135,
+   "estado": "ucrania",
+   "km": 17.5,
+   "km_30": 17.5
+  },
+  {
+   "nombre": "Pokrovske (Dnipropetrovsk)",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 36.23446,
+   "lat": 47.98126,
+   "estado": "ucrania",
+   "km": 21.5,
+   "km_30": 20.5
+  },
+  {
+   "nombre": "Sumy",
+   "oblast": "Óblast de Sumy",
+   "lon": 34.79906,
+   "lat": 50.91741,
+   "estado": "ucrania",
+   "km": 22.4,
+   "km_30": 22.4
+  },
+  {
+   "nombre": "Derhachi",
+   "oblast": "Óblast de Járkov",
+   "lon": 36.1209,
+   "lat": 50.10789,
+   "estado": "ucrania",
+   "km": 23.8,
+   "km_30": 23.8
+  },
+  {
+   "nombre": "Velyka Pysarivka",
+   "oblast": "Óblast de Sumy",
+   "lon": 35.48299,
+   "lat": 50.42335,
+   "estado": "ucrania",
+   "km": 25.9,
+   "km_30": 25.9
+  },
+  {
+   "nombre": "Járkov",
+   "oblast": "Óblast de Járkov",
+   "lon": 36.25475,
+   "lat": 49.98177,
+   "estado": "ucrania",
+   "km": 32.6,
+   "km_30": 32.6
+  },
+  {
+   "nombre": "Zaporiyia",
+   "oblast": "Óblast de Zaporiyia",
+   "lon": 35.11714,
+   "lat": 47.85167,
+   "estado": "ucrania",
+   "km": 34.9,
+   "km_30": 34.9
+  },
+  {
+   "nombre": "Izium",
+   "oblast": "Óblast de Járkov",
+   "lon": 37.27679,
+   "lat": 49.20697,
+   "estado": "ucrania",
+   "km": 37.4,
+   "km_30": 37.4
+  },
+  {
+   "nombre": "Chuhuiv",
+   "oblast": "Óblast de Járkov",
+   "lon": 36.6865,
+   "lat": 49.83538,
+   "estado": "ucrania",
+   "km": 46.2,
+   "km_30": 46.2
+  },
+  {
+   "nombre": "Barvinkove",
+   "oblast": "Óblast de Járkov",
+   "lon": 37.02257,
+   "lat": 48.9052,
+   "estado": "ucrania",
+   "km": 50.5,
+   "km_30": 50.6
+  },
+  {
+   "nombre": "Mykolaiv",
+   "oblast": "Óblast de Mykolaiv",
+   "lon": 31.99296,
+   "lat": 46.97625,
+   "estado": "ucrania",
+   "km": 50.9,
+   "km_30": 50.9
+  },
+  {
+   "nombre": "Balakliia",
+   "oblast": "Óblast de Járkov",
+   "lon": 36.84433,
+   "lat": 49.45595,
+   "estado": "ucrania",
+   "km": 60.4,
+   "km_30": 60.4
+  },
+  {
+   "nombre": "Kryvyi Rig",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 33.39404,
+   "lat": 47.90572,
+   "estado": "ucrania",
+   "km": 72.9,
+   "km_30": 72.9
+  },
+  {
+   "nombre": "Synelnykove",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 35.52612,
+   "lat": 48.32362,
+   "estado": "ucrania",
+   "km": 75.7,
+   "km_30": 75.7
+  },
+  {
+   "nombre": "Pavlograd",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 35.86878,
+   "lat": 48.53214,
+   "estado": "ucrania",
+   "km": 85.4,
+   "km_30": 84.6
+  },
+  {
+   "nombre": "Dnipró",
+   "oblast": "Óblast de Dnipropetrovsk",
+   "lon": 35.04066,
+   "lat": 48.46664,
+   "estado": "ucrania",
+   "km": 101.4,
+   "km_30": 101.4
+  }
+ ],
+ "ataques": [
+  {
+   "lon": 36.8259,
+   "lat": 48.0657,
+   "rumbo": 337.5
+  },
+  {
+   "lon": 37.7002,
+   "lat": 49.5068,
+   "rumbo": 180.0
+  },
+  {
+   "lon": 35.9558,
+   "lat": 47.542,
+   "rumbo": 292.5
+  },
+  {
+   "lon": 37.8865,
+   "lat": 48.953,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.7162,
+   "lat": 49.6618,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 36.9931,
+   "lat": 48.2656,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 37.0778,
+   "lat": 50.3345,
+   "rumbo": 180.0
+  },
+  {
+   "lon": 37.0653,
+   "lat": 48.4114,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 37.8017,
+   "lat": 48.7201,
+   "rumbo": 292.5
+  },
+  {
+   "lon": 36.0747,
+   "lat": 47.5907,
+   "rumbo": 337.5
+  },
+  {
+   "lon": 36.1241,
+   "lat": 47.6608,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 33.0297,
+   "lat": 46.7222,
+   "rumbo": 315.0
+  },
+  {
+   "lon": 37.7263,
+   "lat": 48.5039,
+   "rumbo": 337.5
+  },
+  {
+   "lon": 37.8097,
+   "lat": 48.778,
+   "rumbo": 315.0
+  },
+  {
+   "lon": 35.4884,
+   "lat": 47.5446,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 37.0336,
+   "lat": 48.3489,
+   "rumbo": 292.5
+  },
+  {
+   "lon": 37.7862,
+   "lat": 48.5903,
+   "rumbo": 247.5
+  },
+  {
+   "lon": 37.3133,
+   "lat": 48.4873,
+   "rumbo": 315.0
+  },
+  {
+   "lon": 37.8773,
+   "lat": 48.8499,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.0347,
+   "lat": 48.2734,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 36.1274,
+   "lat": 47.6893,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 33.0459,
+   "lat": 46.7324,
+   "rumbo": 337.5
+  },
+  {
+   "lon": 36.2341,
+   "lat": 47.7847,
+   "rumbo": 337.5
+  },
+  {
+   "lon": 37.8307,
+   "lat": 48.8326,
+   "rumbo": 315.0
+  },
+  {
+   "lon": 37.7573,
+   "lat": 48.6578,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.3808,
+   "lat": 48.4915,
+   "rumbo": 315.0
+  },
+  {
+   "lon": 37.7759,
+   "lat": 48.5629,
+   "rumbo": 292.5
+  },
+  {
+   "lon": 37.6303,
+   "lat": 48.5227,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 37.7495,
+   "lat": 48.534,
+   "rumbo": 247.5
+  },
+  {
+   "lon": 36.093,
+   "lat": 47.6454,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.6825,
+   "lat": 48.5025,
+   "rumbo": 45.0
+  },
+  {
+   "lon": 36.128,
+   "lat": 47.7675,
+   "rumbo": 292.5
+  },
+  {
+   "lon": 37.6145,
+   "lat": 48.4921,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.2048,
+   "lat": 48.4529,
+   "rumbo": 292.5
+  },
+  {
+   "lon": 37.8334,
+   "lat": 48.813,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.1731,
+   "lat": 48.4206,
+   "rumbo": 292.5
+  },
+  {
+   "lon": 37.6849,
+   "lat": 49.4165,
+   "rumbo": 225.0
+  },
+  {
+   "lon": 37.7321,
+   "lat": 49.9602,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.9199,
+   "lat": 48.9163,
+   "rumbo": 202.5
+  },
+  {
+   "lon": 37.6524,
+   "lat": 49.8868,
+   "rumbo": 315.0
+  },
+  {
+   "lon": 37.6294,
+   "lat": 49.7773,
+   "rumbo": 180.0
+  },
+  {
+   "lon": 35.0007,
+   "lat": 51.1026,
+   "rumbo": 202.5
+  },
+  {
+   "lon": 34.9751,
+   "lat": 51.1081,
+   "rumbo": 180.0
+  },
+  {
+   "lon": 34.8408,
+   "lat": 51.1183,
+   "rumbo": 202.5
+  },
+  {
+   "lon": 35.318,
+   "lat": 50.9447,
+   "rumbo": 202.5
+  },
+  {
+   "lon": 34.3014,
+   "lat": 51.7222,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 35.4101,
+   "lat": 50.7353,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 35.3529,
+   "lat": 50.9187,
+   "rumbo": 225.0
+  },
+  {
+   "lon": 37.773,
+   "lat": 48.6872,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.1382,
+   "lat": 48.4102,
+   "rumbo": 337.5
+  },
+  {
+   "lon": 37.5117,
+   "lat": 50.2031,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.0453,
+   "lat": 48.369,
+   "rumbo": 0.0
+  },
+  {
+   "lon": 37.0568,
+   "lat": 48.3073,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.703,
+   "lat": 49.7382,
+   "rumbo": 202.5
+  },
+  {
+   "lon": 36.946,
+   "lat": 50.264,
+   "rumbo": 202.5
+  },
+  {
+   "lon": 36.8892,
+   "lat": 50.2489,
+   "rumbo": 180.0
+  },
+  {
+   "lon": 36.0852,
+   "lat": 47.7181,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.8118,
+   "lat": 48.7408,
+   "rumbo": 315.0
+  },
+  {
+   "lon": 36.9087,
+   "lat": 48.107,
+   "rumbo": 270.0
+  },
+  {
+   "lon": 37.1366,
+   "lat": 50.3344,
+   "rumbo": 180.0
+  },
+  {
+   "lon": 35.5877,
+   "lat": 47.5738,
+   "rumbo": 45.0
+  }
+ ]
+}

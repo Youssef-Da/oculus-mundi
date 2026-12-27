@@ -43,10 +43,10 @@ jobs:
         run: |
           pip install -q -r herramientas/zonas/requirements.txt
           generado=public/data/zones/ucrania.geojson
-          if python herramientas/zonas/ucrania.py --descargar && npx vitest run tests/data.test.ts; then
+          if python herramientas/zonas/ucrania.py --descargar && npx vitest run tests/data.test.ts tests/frente.test.ts; then
             echo "Frente actualizado"
           else
-            git checkout -- "$generado" public/data/detalle/ucrania.json public/data/conflicts.json
+            git checkout -- "$generado" public/data/detalle/ucrania.json public/data/frente public/data/conflicts.json
             echo "::warning::No se pudo actualizar el frente de Ucrania; se publica la versión del repositorio."
           fi
       - name: Descargar eventos y noticias de GDELT

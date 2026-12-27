@@ -5,7 +5,7 @@ import { CATEGORIAS } from "./lib/categorias";
 import { agruparPorPunto } from "./lib/filtros";
 import { expresionNombres, type LugarPalestino } from "./lib/nombres";
 import { activarMarcadores } from "./marcadores";
-import type { Conflicto, Evento, Pais, Zonas, ZonasPais } from "./types";
+import type { Conflicto, Evento, Frente, Pais, PasoFrente, Zonas, ZonasPais } from "./types";
 import { COLOR_TIPO } from "./ui/pais";
 
 // MapLibre 6 carga su worker desde un fichero aparte: Vite lo publica y aquí se indica su URL.
@@ -127,6 +127,22 @@ function rotar(map: MapaML) {
   (map as MapaConRotacion).pararRotacion = parar;
 }
 
+/** Flecha hacia el norte; la capa la gira según el rumbo del ataque. */
+function flecha(): ImageData {
+  const lado = 48;
+  const c = document.createElement("canvas");
+  c.width = c.height = lado;
+  const ctx = c.getContext("2d")!;
+  const p = new Path2D("M24 5 L38 23 H29 V43 H19 V23 H10 Z");
+  ctx.lineJoin = "round";
+  ctx.strokeStyle = "#0a0a0a";
+  ctx.lineWidth = 6;
+  ctx.stroke(p);
+  ctx.fillStyle = "#ffffff";
+  ctx.fill(p);
+  return ctx.getImageData(0, 0, lado, lado);
+}
+
 /** Trama rayada para las zonas disputadas. */
 function trama(): ImageData {
   const lado = 12;
@@ -201,6 +217,7 @@ export function createMap(container: HTMLElement, lugares: Promise<LugarPalestin
       // Al recuperar el contexto gráfico (tras suspender el equipo), MapLibre restaura solo las capas y vuelve a avisar.
       if (preparado) {
         if (!map.hasImage("trama-disputada")) map.addImage("trama-disputada", trama());
+        if (!map.hasImage("flecha-ataque")) map.addImage("flecha-ataque", flecha(), { pixelRatio: 2 });
         return;
       }
       preparado = true;
@@ -219,6 +236,7 @@ export function createMap(container: HTMLElement, lugares: Promise<LugarPalestin
       });
       prepararBase(map, nombres);
       map.addImage("trama-disputada", trama());
+      map.addImage("flecha-ataque", flecha(), { pixelRatio: 2 });
       activarMarcadores(map);
       prepararCapas(map, on);
       rotar(map);
@@ -301,6 +319,34 @@ function prepararCapas(map: MapaML, on: Manejadores) {
     type: "line",
     source: "zonas",
     paint: { "line-color": ["get", "color"], "line-width": ["case", activo, 2.6, 1.8], "line-opacity": 1 },
+  });
+
+  // El frente en una fecha pasada, con el de hoy a trazos para comparar.
+  map.addSource("historia", { type: "geojson", data: vacio });
+  map.addSource("historia-hoy", { type: "geojson", data: vacio });
+  map.addLayer({ id: "historia-relleno", type: "fill", source: "historia", paint: { "fill-color": ["get", "color"], "fill-opacity": 0.55 } });
+  map.addLayer({ id: "historia-borde", type: "line", source: "historia", paint: { "line-color": ["get", "color"], "line-width": 2.4 } });
+  map.addLayer({
+    id: "historia-hoy",
+    type: "line",
+    source: "historia-hoy",
+    paint: { "line-color": "#ffffff", "line-width": 1.4, "line-opacity": 0.85, "line-dasharray": [3, 2] },
+  });
+  // Direcciones de ataque del conflicto abierto.
+  map.addSource("ataques", { type: "geojson", data: vacio });
+  map.addLayer({
+    id: "ataques",
+    type: "symbol",
+    source: "ataques",
+    minzoom: 5,
+    layout: {
+      "icon-image": "flecha-ataque",
+      "icon-rotate": ["get", "rumbo"],
+      "icon-rotation-alignment": "map",
+      "icon-size": ["interpolate", ["linear"], ["zoom"], 5, 0.32, 8, 0.8, 11, 1.2],
+      "icon-allow-overlap": true,
+      "icon-ignore-placement": true,
+    },
   });
 
   map.addSource("eventos", { type: "geojson", data: vacio });
@@ -482,6 +528,25 @@ export function showZones(map: MapaML, todas: { conflicto: Conflicto; zonas: Zon
       }));
     }),
   });
+}
+
+/** Flechas de las direcciones de ataque (o ninguna). */
+export function showAtaques(map: MapaML, ataques: Frente["ataques"]): void {
+  (map.getSource("ataques") as GeoJSONSource).setData({
+    type: "FeatureCollection",
+    features: ataques.map((a) => ({ type: "Feature", properties: { rumbo: a.rumbo }, geometry: { type: "Point", coordinates: [a.lon, a.lat] } })),
+  });
+}
+
+const CAPAS_EVENTOS = ["eventos-calor", "eventos-onda-0", "eventos-onda-1", "eventos-marcas", "ataques"];
+
+/** Enseña el frente de una fecha pasada en lugar del actual y de los sucesos de hoy; con null, vuelve al presente. */
+export function showHistoria(map: MapaML, paso: PasoFrente | null, hoy: PasoFrente | null, color = "#888888"): void {
+  const poner = (id: string, p: PasoFrente | null) =>
+    (map.getSource(id) as GeoJSONSource).setData(p ? { type: "Feature", properties: { color }, geometry: p.geometria } : vacio);
+  poner("historia", paso);
+  poner("historia-hoy", paso && hoy);
+  for (const id of CAPAS_EVENTOS) map.setLayoutProperty(id, "visibility", paso ? "none" : "visible");
 }
 
 const RANGO = new Map(CATEGORIAS.map((c, i) => [c.id, i]));
