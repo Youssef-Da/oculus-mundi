@@ -107,13 +107,14 @@ export function svgIcono(cat: Categoria, clase = "icono"): SVGSVGElement {
 }
 
 /** Iconos de los botones de la interfaz (24×24, línea). */
-export const UI: Record<"buscar" | "filtros" | "campana" | "cerrar" | "mundo" | "flecha", string> = {
+export const UI: Record<"buscar" | "filtros" | "campana" | "cerrar" | "mundo" | "flecha" | "capas", string> = {
   buscar: "M10.5 4 A6.5 6.5 0 1 1 10.49 4 Z M15.5 15.5 L21 21",
   filtros: "M4 6 H20 M4 12 H20 M4 18 H20 M9 4 V8 M15 10 V14 M7 16 V20",
   campana: "M6 17 V11 A6 6 0 0 1 18 11 V17 L20 19 H4 Z M10 21 H14",
   cerrar: "M6 6 L18 18 M18 6 L6 18",
   mundo: "M12 3 A9 9 0 1 1 11.99 3 Z M3 12 H21 M12 3 C15 6 15 18 12 21 C9 18 9 6 12 3",
   flecha: "M6 9 L12 15 L18 9",
+  capas: "M12 3 L21 8 L12 13 L3 8 Z M3 12.5 L12 17.5 L21 12.5 M3 17 L12 22 L21 17",
 };
 
 export function svgUI(nombre: keyof typeof UI): SVGSVGElement {

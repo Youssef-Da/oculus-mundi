@@ -1714,3 +1714,243 @@ a.cargo-nombre:hover {
   width: 14px;
   height: 14px;
 }
+
+/* Capas geopolíticas */
+#capas {
+  overflow-y: auto;
+  padding: 6px 8px 10px;
+}
+
+.capas-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.capa + .capa {
+  border-top: 1px solid var(--linea);
+}
+
+.capa-cab {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 8px;
+  cursor: pointer;
+}
+
+.capa-textos {
+  flex: 1;
+  display: grid;
+  gap: 1px;
+}
+
+.capa-nombre {
+  font-weight: 700;
+}
+
+.capa-detalle {
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--tenue);
+}
+
+.capa-interruptor {
+  appearance: none;
+  flex: none;
+  position: relative;
+  width: 36px;
+  height: 20px;
+  margin: 0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.capa-interruptor::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  transition: translate 0.15s;
+}
+
+.capa-interruptor:checked {
+  background: var(--rojo-fondo);
+}
+
+.capa-interruptor:checked::after {
+  translate: 16px 0;
+}
+
+.capa-cuerpo {
+  padding: 0 8px 12px;
+  font-size: 13px;
+}
+
+.capa-nota,
+.capa-dato {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  color: var(--tenue);
+}
+
+.capa-dato {
+  color: var(--texto);
+}
+
+.capa-fallo {
+  color: var(--ambar);
+}
+
+.capa-selector + .capa-nota {
+  margin-bottom: 10px;
+}
+
+.capa-selector select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--linea);
+  border-radius: 7px;
+  background: #14171c;
+  color: var(--texto);
+  font: inherit;
+  font-weight: 600;
+}
+
+.capas-sucesos {
+  margin-top: 4px;
+  border-top: 1px solid var(--linea);
+  border-radius: 0;
+}
+
+.muestra-linea,
+.muestra-trazos {
+  height: 0;
+  border: 0;
+  border-top: 2.5px solid var(--color);
+  border-radius: 0;
+  background: none;
+}
+
+.muestra-trazos {
+  border-top-style: dashed;
+}
+
+.muestra-punto,
+.muestra-aro {
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  border-radius: 50%;
+  background: var(--color);
+}
+
+.muestra-aro {
+  background: none;
+  border-width: 2.5px;
+}
+
+.capa-filas {
+  display: grid;
+  grid-template-columns: minmax(96px, auto) 1fr;
+  gap: 7px 14px;
+  margin: 0;
+}
+
+.capa-filas dt {
+  color: var(--tenue);
+}
+
+.capa-filas dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.capa-item-texto {
+  margin: 3px 0;
+  font-size: 13px;
+}
+
+.capa-figura {
+  margin: 14px 0 0;
+}
+
+.capa-grafico {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.capa-grafico text {
+  fill: var(--tenue);
+  font: 10px var(--fuente);
+}
+
+.capa-grafico .eje {
+  stroke: var(--linea);
+}
+
+.capa-grafico .base {
+  stroke: rgba(255, 255, 255, 0.55);
+  stroke-dasharray: 4 3;
+}
+
+.capa-grafico .linea {
+  fill: none;
+  stroke: #ffb000;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+}
+
+.capa-grafico .marca {
+  fill: #ffb000;
+}
+
+.capa-barras {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 7px;
+  font-size: 12.5px;
+}
+
+.capa-barras li {
+  display: grid;
+  grid-template-columns: 118px 1fr 52px;
+  align-items: center;
+  gap: 8px;
+}
+
+.capa-carril {
+  height: 9px;
+}
+
+.capa-barra {
+  display: block;
+  height: 100%;
+  border-radius: 0 3px 3px 0;
+  background: #5fb0e6;
+}
+
+.capa-barra-valor {
+  text-align: right;
+  font-weight: 600;
+}
+
+.capa-ver-pais {
+  margin-top: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capa-interruptor,
+  .capa-interruptor::after {
+    transition: none;
+  }
+}

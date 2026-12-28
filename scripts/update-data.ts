@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { strFromU8, unzipSync } from "fflate";
 import type { Cifras, Conflicto, Evento, Meta, Noticia } from "../src/types";
+import { actualizarCapas } from "./lib/capas";
 import { URL_CISJORDANIA, URL_GAZA, cifrasPalestina } from "./lib/cifras";
 import type { EventoCrudo } from "./lib/events";
 import { agrupar, depurar, exportUrls, ficherosPendientes, mergeWindow, parseEventsCsv } from "./lib/events";
@@ -251,6 +252,16 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     cifras = await previo<Record<string, Cifras[]>>("cifras.json").catch(() => null);
   }
   writeFileSync(join(o.outDir, "cifras.json"), JSON.stringify(cifras ?? {}));
+
+  // Capas geopolíticas: también son un añadido, y cada fuente falla por su cuenta.
+  mkdirSync(join(o.outDir, "capas"), { recursive: true });
+  await actualizarCapas({
+    pedir,
+    previo,
+    escribir: (ruta, datos) => writeFileSync(join(o.outDir, ruta), JSON.stringify(datos)),
+    now: o.now,
+    log,
+  }).catch((e: unknown) => log(`capas: ${mensaje(e)}`));
 
   const hace24h = o.now.getTime() - 24 * 3600_000;
   const meta: Meta = {

@@ -51,7 +51,30 @@ La información sobre las guerras es pública, pero está repartida entre mapas,
 
 <img src="docs/img/pais.webp" alt="Ficha de Sudán: el territorio del Gobierno, el que dominan las Fuerzas de Apoyo Rápido y las regiones reclamadas por otros Estados" width="100%">
 
-**Lo mismo en el bolsillo.** Cada conflicto y cada país tiene su propio enlace para compartir, y todo se maneja también con el teclado (`/` busca, `Esc` cierra).
+**Lo que hay detrás.** El botón «Capas» cambia los sucesos por las fuerzas que los empujan. Son cinco, y casi todo se puede pulsar para ver el dato, su fecha y su fuente.
+
+<img src="docs/img/capa-estrechos.webp" alt="Ficha del estrecho de Ormuz: de 95,6 barcos al día en 2023 a 3,7 en la última semana, con la gráfica desde enero de 2023; en el globo, los cables submarinos y los demás pasos" width="100%">
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/img/capa-sanciones.webp" alt="Capa de sanciones: Irán con embargo amplio, Rusia y Bielorrusia con restricciones económicas y los países con embargo de armas"></td>
+    <td width="50%"><img src="docs/img/capa-trafico.webp" alt="Capa de tráfico: los países con aviso de EASA rayados, los aviones militares y cuántos aviones vuelan sobre cada zona de tensión"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/capa-fronteras.webp" alt="Capa de fronteras disputadas: territorios ocupados, en disputa, independientes de hecho y reclamados"></td>
+    <td width="50%"><img src="docs/img/capa-recursos.webp" alt="Capa de recursos con el cobalto elegido: la República Democrática del Congo produce el 74,2 % del mundo"></td>
+  </tr>
+</table>
+
+| Capa | Qué enseña |
+|---|---|
+| **Cables submarinos y estrechos** | 133 cables, 10 pasos estratégicos con los barcos y el petróleo que los cruzan, y 9 incidentes con su atribución |
+| **Fronteras disputadas** | 70 territorios: quién los controla, quién los reclama y desde cuándo |
+| **Sanciones y embargos** | Las de la ONU, la Unión Europea y Estados Unidos, por la medida más dura en vigor |
+| **Recursos y dependencias** | 12 materias primas, de petróleo a tierras raras, y cuánto depende cada país de importar energía o de vender lo que extrae |
+| **Tráfico aéreo y marítimo** | Cielos que EASA aconseja evitar, aviones militares, vuelos sobre ocho zonas de tensión y los barcos del Báltico en directo |
+
+**Lo mismo en el bolsillo.** Cada conflicto, cada país y cada combinación de capas tiene su propio enlace para compartir, y todo se maneja también con el teclado (`/` busca, `Esc` cierra).
 
 <p align="center">
   <img src="docs/img/movil-1.webp" alt="El globo en el móvil" width="31%">
@@ -228,11 +251,13 @@ flowchart LR
         G["GDELT<br/>sucesos de la prensa mundial"]
         R["179 canales RSS<br/>de medios elegidos"]
         D["DeepState<br/>frente de Ucrania"]
+        C["Sanciones, estrechos,<br/>avisos aéreos y aviones"]
     end
     subgraph mano["Revisado a mano, con fecha y fuentes"]
         Z["Zonas de control"]
         P["Fichas de 197 países"]
         M["Lista de medios"]
+        K["Cables, disputas<br/>y recursos"]
     end
     W["Lo ya publicado<br/>72 h de sucesos, 7 días de noticias"]
     F{"Filtrar, clasificar,<br/>situar y agrupar"}
@@ -246,8 +271,12 @@ flowchart LR
     D --> T
     Z --> T
     P --> T
+    K --> T
+    C --> S
     T --> S
     S -.-> W
+    B["Barcos del Báltico<br/>en directo"] -.-> N(["Navegador"])
+    S --> N
 ```
 
 **¿Cada cuánto se actualiza?** Está programado cada hora, pero GitHub retrasa y se salta ejecuciones: del 17 al 22 de diciembre de 2026 pasaron entre 3 y 10 horas entre una y otra, con una mediana de 5,6. La cabecera de la web dice siempre de cuándo son los datos.
@@ -275,6 +304,9 @@ flowchart LR
 | No se pueden leer los datos ya publicados | Se reintenta; si persiste, se aborta sin publicar, para no perder lo acumulado |
 | La fuente de víctimas no responde | Se mantiene el último balance publicado, que lleva su fecha |
 | DeepState no responde | Se publica el último frente guardado en el repositorio |
+| No responden las sanciones, los estrechos o los avisos aéreos | Se mantiene lo último publicado, que lleva su fecha; los avisos caducados se quitan |
+| No responden los aviones | No se enseña ninguno: una posición vieja engaña |
+| No responden los barcos del Báltico | La capa lo dice y el resto sigue |
 | El visitante no tiene red o WebGL | La web lo dice; sin WebGL, las alertas y las fichas siguen funcionando |
 
 </details>
@@ -287,6 +319,11 @@ flowchart LR
 | **Noticias** | Automático, solo de una [lista de medios](public/data/medios.json) elegida a mano. | Una noticia que solo nombra el país se sitúa en su capital. |
 | **Zonas de control** | A mano, con límites reales. Solo el frente de Ucrania es automático. | Los límites son reales; **el reparto entre bandos es una valoración** a partir de las fuentes citadas, y envejece: mire la fecha. |
 | **Frente de Ucrania** | Automático, del mapa de [DeepState](https://deepstatemap.live/). El porcentaje se calcula sobre la superficie oficial del país (603.628 km²). | Una sola fuente, ucraniana. La zona gris es control sin confirmar, y las distancias se miden en línea recta desde el centro de cada ciudad. |
+| **Cables y pasos** | Trazados de OpenStreetMap; 16 cables estratégicos van a trazos, como esquema. Barcos al día, automático; petróleo e incidentes, a mano. | Faltan cables, sobre todo en el Pacífico y en Asia. Los barcos que apagan su señal no se cuentan, y la serie llega con unos días de retraso. |
+| **Fronteras disputadas** | De las fichas de país, más seis disputas marítimas escritas a mano. | Qué se llama ocupado, disputado o independiente de hecho es una decisión editorial. |
+| **Sanciones** | Automático, de las listas oficiales, clasificadas en cuatro niveles. | Los niveles simplifican, y los embargos de un solo país no salen. No es asesoramiento legal. |
+| **Recursos** | De datos anuales, que se rehacen a mano. | Producir no es refinar: el dato es de la mina o del pozo. Los minerales son estimaciones, y las rentas, de 2021. |
+| **Aviones y barcos** | Los aviones son una foto de cada actualización; los barcos del Báltico, en directo. | Solo se ve a quien emite su posición donde hay un receptor. Un cielo con cero aviones puede estar cerrado o no tener quien lo escuche. |
 | **Gobiernos** | A mano. Cada lunes se comparan con Wikidata y se avisa de las diferencias. | El aviso no corrige nada: lo revisa una persona. |
 
 **Los sesgos, a la vista.** La lista de medios es una decisión editorial: en Palestina se usan medios palestinos, árabes y de derechos humanos, y no los del Estado israelí ni los afines a la ocupación. Casi la mitad de los canales (85 de 179) son en inglés, así que lo que no interesa a esa prensa se ve menos. Más puntos en un país puede significar más violencia o solo más periodistas. Un lugar sin sucesos no es un lugar en paz.
@@ -303,6 +340,13 @@ No use este mapa para decisiones de seguridad.
 | Lugares de las noticias | [GeoNames](https://www.geonames.org/) (CC BY 4.0), filtrado con los diccionarios de [LibreOffice](https://github.com/LibreOffice/dictionaries) |
 | Víctimas en Palestina | Ministerio de Sanidad de Gaza y OCHA, reunidos por [Tech for Palestine](https://data.techforpalestine.org/) |
 | Nombres palestinos | [Palestine Remembered](https://www.palestineremembered.com/), [Zochrot](https://www.zochrot.org/) y la lista de pueblos despoblados en 1948 |
+| Cables submarinos | [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL); los esquemáticos citan su fuente en la ficha |
+| Barcos en los estrechos | [PortWatch](https://portwatch.imf.org/) del FMI, en la serie de [Global Oil Shock](https://globaloilshock.com/en/data/strait-of-hormuz-ship-transits/) (CC BY 4.0) |
+| Petróleo en los estrechos | [EIA](https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints), por la tabla de [Energy Factbook](https://energyfactbook.com/oil-chokepoints/) |
+| Sanciones | [EU Sanctions Map](https://www.sanctionsmap.eu/) (UE y ONU) y [OFAC](https://ofac.treasury.gov/sanctions-programs-and-country-information) (Estados Unidos) |
+| Recursos y dependencias | [USGS](https://pubs.usgs.gov/publication/mcs2026), [Our World in Data](https://ourworldindata.org/energy) (CC BY 4.0) y [Banco Mundial](https://data.worldbank.org/) (CC BY 4.0) |
+| Espacio aéreo y aviones | Boletines de [EASA](https://www.easa.europa.eu/en/domains/air-operations/czibs) y [adsb.lol](https://www.adsb.lol/) (ODbL) |
+| Barcos del Báltico | [Fintraffic / digitraffic.fi](https://www.digitraffic.fi/en/marine-traffic/) (CC BY 4.0) |
 | Imagen satelital | [Sentinel-2 cloudless](https://s2maps.eu) de EOX (datos de Copernicus Sentinel 2023) |
 | Mapa base y banderas | [OpenFreeMap](https://openfreemap.org/) con datos de © [OpenStreetMap](https://www.openstreetmap.org/copyright); [flag-icons](https://github.com/lipis/flag-icons) |
 
@@ -328,15 +372,17 @@ TypeScript y [Vite](https://vite.dev/) sin frameworks, el globo con [MapLibre GL
 
 ```
 src/                       la web: mapa, marcadores, paneles, filtros y estilos
-scripts/                   sucesos, noticias, comprobación de gobiernos y reparto de datos
+scripts/                   sucesos, noticias, capas automáticas, comprobación de gobiernos y reparto de datos
 herramientas/zonas/        genera las zonas de control con geometría real
 herramientas/paises/       textos de las fichas de país: regiones y gobiernos
+herramientas/capas/        cables, fronteras disputadas y recursos
 herramientas/noticias/     lugares y términos de búsqueda en diez idiomas
 public/data/
   conflicts.json           conflictos: resumen, bandos y fuentes
   zones/  detalle/         zonas de cada conflicto y su «zona por zona»
   frente/                  el frente de Ucrania: ciudades, ataques e historia
   paises.json  paises/     fichas de país y sus regiones
+  capas/                   datos fijos de las capas geopolíticas
   medios.json              medios de confianza y bloqueados
 tests/                     pruebas y validación de los datos
 .github/workflows/         publicación, comprobación de gobiernos y de secretos
@@ -351,6 +397,14 @@ tests/                     pruebas y validación de los datos
 1. Edite su registro en `public/data/conflicts.json`: resumen, región (`mediterraneo`, `europa`, `africa`, `asia` o `america`), tipo (`guerra` o `crimen`), facciones con su color, `zonas_actualizadas` y `fuentes_zonas`.
 2. Genere `public/data/zones/<id>.geojson` con las herramientas de [`herramientas/zonas`](herramientas/zonas/README.md), que construyen cada zona con límites reales en vez de dibujarla a mano. Cada polígono lleva `faccion` y, si procede, `"estado": "disputada"`.
 3. Ejecute `npm test` para validarlo.
+
+</details>
+
+<details>
+<summary><b>Actualizar las capas geopolíticas</b></summary>
+<br>
+
+Las sanciones, los tránsitos, los avisos y los aviones se actualizan solos. Los cables, las disputas, los recursos, el petróleo de los estrechos y los incidentes se rehacen como explica [`herramientas/capas`](herramientas/capas/README.md).
 
 </details>
 

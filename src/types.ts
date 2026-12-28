@@ -228,3 +228,123 @@ export interface PropiedadesPais {
 }
 
 export type ZonasPais = FeatureCollection<Polygon | MultiPolygon, PropiedadesPais>;
+
+// Capas geopolíticas
+
+export type CapaId = "cables" | "fronteras" | "sanciones" | "recursos" | "trafico";
+
+export interface PropiedadesCable {
+  id: string;
+  nombre: string;
+  /** «real»: de OpenStreetMap; «esquema»: recorrido aproximado entre puntos conocidos. */
+  trazado: "real" | "esquema";
+  km?: number;
+  servicio?: string;
+  operador?: string;
+  une?: string;
+  texto?: string;
+  url?: string;
+  fuente?: string;
+}
+
+export interface Incidente {
+  id: string;
+  /** AAAA-MM-DD */
+  fecha: string;
+  titulo: string;
+  centro: [number, number];
+  texto: string;
+  atribucion: string;
+  fuentes: Fuente[];
+}
+
+export interface Estrecho {
+  id: string;
+  nombre: string;
+  entre: string;
+  centro: [number, number];
+  texto: string;
+  /** Millones de barriles al día en cada uno de los `trimestres`. */
+  petroleo?: number[];
+}
+
+export interface Estrechos {
+  actualizado: string;
+  trimestres: string[];
+  nota: string;
+  fuentes: Fuente[];
+  estrechos: Estrecho[];
+}
+
+/** Barcos que cruzan los estrechos (live/capas/transitos.json). */
+export interface Transitos {
+  /** Último día de la serie, AAAA-MM-DD. */
+  hasta: string;
+  pasos: Record<string, { media7: number; base: number; petroleros7?: number; semanas: number[] }>;
+}
+
+export interface PropiedadesDisputa {
+  id: string;
+  nombre: string;
+  tipo: TipoRegion | "maritima";
+  /** ISO de la ficha de país de la que sale, si sale de una. */
+  pais?: string;
+  controla: string;
+  reclama?: string;
+  desde?: string;
+  resumen: string;
+  fuentes: Fuente[];
+  encuadre?: [number, number, number, number];
+  /** Es el punto de la disputa, no su contorno. */
+  punto?: boolean;
+}
+
+/** De más a menos duro. */
+export type NivelSancion = "embargo" | "economicas" | "armas" | "personas";
+
+export interface Regimen {
+  de: ("UE" | "ONU" | "EE. UU.")[];
+  titulo: string;
+  medidas: string[];
+  /** Última modificación, AAAA-MM-DD. */
+  fecha?: string;
+  url: string;
+}
+
+/** Sanciones por país (live/capas/sanciones.json). */
+export interface Sanciones {
+  actualizado: string;
+  paises: Record<string, { nivel: NivelSancion; regimenes: Regimen[] }>;
+}
+
+export interface AvisoAereo {
+  zona: string;
+  paises: string[];
+  numero: string;
+  /** AAAA-MM-DD */
+  desde: string;
+  hasta: string;
+  url: string;
+}
+
+/** Espacio aéreo (live/capas/aire.json). */
+export interface Aire {
+  /** Hora de la foto de los aviones; null si no se pudo tomar. */
+  hora: string | null;
+  militares: { lon: number; lat: number; rumbo: number; tipo: string; vuelo: string; pais: string | null; pies: number | null }[];
+  cielos: { id: string; nombre: string; lon: number; lat: number; n: number }[];
+  avisos: AvisoAereo[];
+  /** Cuándo se leyeron los avisos de EASA. */
+  avisos_leidos: string | null;
+}
+
+export interface Recurso {
+  id: string;
+  nombre: string;
+  clase: "produccion" | "dependencia" | "rentas";
+  uso: string;
+  anio: number;
+  /** Por ISO: % de la producción mundial, o el propio indicador. */
+  valores: Record<string, number>;
+  fuente: Fuente;
+}

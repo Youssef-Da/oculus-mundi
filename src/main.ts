@@ -2,16 +2,19 @@ import "@fontsource-variable/archivo/wdth.css";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./style.css";
 import * as maplibregl from "maplibre-gl";
+import { crearCapas } from "./capas";
+import { type Ficha, leerHashCapas } from "./lib/capas";
 import { CATEGORIAS } from "./lib/categorias";
 import { cargar, conMemoria } from "./lib/datos";
 import { alertas, filtrarEventos, ordenarConflictos, paraCinta } from "./lib/filtros";
 import type { LugarPalestino } from "./lib/nombres";
 import { destino } from "./lib/geo";
 import { idDesdeHash } from "./lib/time";
-import { createMap, flyHome, flyToBox, flyToConflict, flyToPoint, PAISES_CON_FICHA, pausarRotacion, showAtaques, showEvents, showHistoria, showPais, showPaisesToque, showZones } from "./map";
+import { createMap, deslizarA, flyHome, flyToBox, flyToConflict, flyToPoint, PAISES_CON_FICHA, pausarRotacion, showAtaques, showEvents, showHistoria, showPais, showPaisesToque, showZones, verSucesos } from "./map";
 import type { Categoria, Cifras, Conflicto, Detalle, Evento, Frente, Meta, Noticia, Pais, PaisIndice, PasoFrente, Zonas, ZonasPais } from "./types";
 import { avisar, compartir } from "./ui/aviso";
 import { cerrarMenu, HORAS, marcarActividad, marcarChip, renderChips, renderTiempo } from "./ui/barra";
+import { renderFicha } from "./ui/capas";
 import { type SeccionFrente, seccionFrente } from "./ui/frente";
 import { renderHeader } from "./ui/header";
 import { activarBuscador, fichaEvento, fichaPunto, renderAlertas, renderCinta, renderFiltros } from "./ui/hojas";
@@ -27,8 +30,8 @@ const margen = (): maplibregl.PaddingOptions =>
 /** Desvío del centro cuando hay una hoja abierta a la derecha: el punto queda en medio de lo que se ve. */
 const hueco = (): [number, number] => (!movil() && document.querySelector(".hoja-der:not([hidden])") ? [-190, 60] : [0, 60]);
 
-type Hoja = "hoja-buscar" | "hoja-filtros" | "hoja-alertas";
-const BOTON: Record<Hoja, string> = { "hoja-buscar": "btn-buscar", "hoja-filtros": "btn-filtros", "hoja-alertas": "btn-alertas" };
+type Hoja = "hoja-buscar" | "hoja-filtros" | "hoja-capas" | "hoja-alertas";
+const BOTON: Record<Hoja, string> = { "hoja-buscar": "btn-buscar", "hoja-filtros": "btn-filtros", "hoja-capas": "btn-capas", "hoja-alertas": "btn-alertas" };
 const HOJAS = Object.keys(BOTON) as Hoja[];
 /** Cada cuánto se mira si hay datos nuevos con la página abierta. */
 const REVISAR_MS = 10 * 60_000;
@@ -42,13 +45,13 @@ async function iniciar() {
   let now = new Date();
   // El mapa se pide a la vez que los datos; lo que se pulse en él se atiende cuando ya hay qué enseñar.
   const nombres = cargar<{ lugares: LugarPalestino[] }>("nombres-palestinos.json");
-  const alPulsar = { evento: (_: string[]) => {}, conflicto: (_: string) => {}, pais: (_: string) => {} };
+  const alPulsar = { evento: (_: string[]) => {}, conflicto: (_: string) => {}, pais: (_: string) => {}, capa: async (_: maplibregl.Map, __: { x: number; y: number }) => false };
   /** Sin mapa (sin WebGL o sin servidor de mapas), la ficha de un evento se enseña en el recuadro del aviso. */
   let sinMapa = false;
   const mapaListo = createMap(
     $("mapa"),
     nombres.then((n) => n?.lugares ?? []),
-    { evento: (ids) => alPulsar.evento(ids), conflicto: (id) => alPulsar.conflicto(id), pais: (iso) => alPulsar.pais(iso) },
+    { evento: (ids) => alPulsar.evento(ids), conflicto: (id) => alPulsar.conflicto(id), pais: (iso) => alPulsar.pais(iso), capa: (map, punto) => alPulsar.capa(map, punto) },
     (motivo) => {
       sinMapa = motivo !== null;
       $("aviso-mapa").textContent = motivo ?? "";
@@ -150,6 +153,7 @@ async function iniciar() {
     if (!izq || movil()) {
       cerrarConflicto(false);
       cerrarPais();
+      cerrarFicha();
     }
     $(id).hidden = false;
     $(BOTON[id]).setAttribute("aria-expanded", "true");
@@ -164,6 +168,7 @@ async function iniciar() {
   }
   $("btn-buscar").prepend(svgUI("buscar"));
   $("btn-filtros").prepend(svgUI("filtros"));
+  $("btn-capas").prepend(svgUI("capas"));
   $("btn-alertas").prepend(svgUI("campana"));
 
   alPulsar.evento = (ids) => {
@@ -174,10 +179,58 @@ async function iniciar() {
   alPulsar.conflicto = (id) => void seleccionar(id);
   alPulsar.pais = (iso) => void abrirPais(iso, "regiones");
   const conMapa = (f: (map: maplibregl.Map) => void) => void mapaListo.then(f);
-  // Los contornos solo sirven para pulsar en un país: se piden cuando el mapa ya se ve.
-  conMapa((map) =>
-    map.once("idle", () => void cargar<ZonasPais>("paises-toque.geojson").then((c) => c && showPaisesToque(map, c))),
-  );
+
+  // Capas geopolíticas. Con alguna encendida, los sucesos y las zonas se apartan, salvo al abrir un conflicto.
+  let fichaAbierta = false;
+  let contornosPedidos: Promise<boolean> | null = null;
+  const contornos = () =>
+    (contornosPedidos ??= cargar<ZonasPais>("paises-toque.geojson").then((c) => {
+      if (c) conMapa((map) => showPaisesToque(map, c));
+      else contornosPedidos = null;
+      return c !== null;
+    }));
+  const apartarSucesos = () => conMapa((map) => !enHistoria && verSucesos(map, actual !== null || !capas.tapan()));
+  const capas = crearCapas({
+    hoja: $("capas"),
+    insignia: $("insignia-capas"),
+    conMapa,
+    contornos,
+    nombrePais: (iso) => paises.find((p) => p.iso === iso)?.nombre ?? iso.toUpperCase(),
+    abrir: (f, lugar) => abrirFicha(f, lugar),
+    alCambiar: () => {
+      apartarSucesos();
+      if (!actual && !paisAbierto) history.replaceState(null, "", sinPanel());
+    },
+  });
+  /** Dirección de la página sin nada abierto en el panel: la de las capas encendidas, si las hay. */
+  const sinPanel = () => location.pathname + capas.hash();
+  alPulsar.capa = (map, punto) => capas.pulsar(map, punto);
+  const cerrarFicha = () => {
+    if (!fichaAbierta) return;
+    fichaAbierta = false;
+    ocultarPanel();
+    conMapa((map) => pausarRotacion(map, false));
+  };
+  const abrirFicha = (f: Ficha, lugar: maplibregl.LngLat) => {
+    pedido++;
+    popup.remove();
+    cerrarConflicto(false);
+    cerrarPais();
+    for (const h of HOJAS) if (movil() || !$(h).classList.contains("hoja-izq")) cerrarHoja(h);
+    fichaAbierta = true;
+    document.title = `${f.titulo} · ${TITULO}`;
+    repintar(f.clave, () => renderFicha(panel, f, { enlace: () => void copiarEnlace(), cerrar: cerrarFicha, pais: (iso) => void abrirPais(iso, "regiones") }));
+    // Con dos hojas en una pantalla mediana apenas queda mapa a la vista.
+    if (innerWidth < 1280) cerrarHoja("hoja-capas");
+    entrarEnPanel();
+    conMapa((map) => {
+      pausarRotacion(map, true);
+      const { x, y } = map.project(lugar);
+      if (movil() ? y > innerHeight * 0.35 : x > innerWidth - 560) deslizarA(map, lugar, movil() ? [0, -innerHeight * 0.28] : [-190, 0]);
+    });
+  };
+  // Para pulsar en un país basta con pedir los contornos cuando el mapa ya se ve; las capas que colorean países no esperan.
+  conMapa((map) => map.once("idle", () => void contornos()));
 
   // Zonas de todos los conflictos, siempre a la vista.
   const zonas = new Map<string, Zonas>();
@@ -229,8 +282,9 @@ async function iniciar() {
     cerrarFrente();
     ocultarPanel();
     marcarChip(chips, menu, null);
-    history.replaceState(null, "", location.pathname);
+    history.replaceState(null, "", sinPanel());
     pintarZonas();
+    apartarSucesos();
     conMapa((map) => {
       pausarRotacion(map, false);
       if (volverAlMundo) flyHome(map);
@@ -314,7 +368,7 @@ async function iniciar() {
     paisAbierto = null;
     pedido++;
     ocultarPanel();
-    history.replaceState(null, "", location.pathname);
+    history.replaceState(null, "", sinPanel());
     conMapa((map) => {
       showPais(map, null, null);
       pausarRotacion(map, false);
@@ -360,6 +414,7 @@ async function iniciar() {
     if (!pais) return avisar($("aviso"), "No se ha podido cargar la ficha del país. Compruebe la conexión.");
     popup.remove();
     cerrarConflicto(false);
+    cerrarFicha();
     for (const h of HOJAS) if (movil() || !$(h).classList.contains("hoja-izq")) cerrarHoja(h);
     const mismo = paisAbierto?.pais.iso === iso;
     paisAbierto = { pais, vista };
@@ -375,8 +430,10 @@ async function iniciar() {
     if (!c) return;
     pedido++;
     cerrarPais();
+    cerrarFicha();
     if (actual !== id) cerrarFrente();
     actual = id;
+    apartarSucesos();
     popup.remove();
     for (const h of HOJAS) if (movil() || !$(h).classList.contains("hoja-izq")) cerrarHoja(h);
     marcarChip(chips, menu, id);
@@ -445,6 +502,7 @@ async function iniciar() {
     e.preventDefault();
     popup.remove();
     cerrarPais();
+    cerrarFicha();
     if (actual) cerrarConflicto(true);
     else conMapa(flyHome);
   });
@@ -463,14 +521,24 @@ async function iniciar() {
     if (abiertas.length) return abiertas.forEach(cerrarHoja);
     if (actual) cerrarConflicto(false);
     cerrarPais();
+    cerrarFicha();
   });
 
   actualizar();
-  // Enlaces: #<conflicto>, #pais-<iso> o #pais-<iso>/gobierno.
+  capas.pintar();
+  // Enlaces: #<conflicto>, #pais-<iso>, #pais-<iso>/gobierno o #capas=<capa>,<capa>.
   const seguirEnlace = (alAbrir = false) => {
     const id = idDesdeHash(location.hash);
     const enlacePais = id?.match(/^pais-([a-z]{2})(\/gobierno)?$/);
-    if (enlacePais) void abrirPais(enlacePais[1], enlacePais[2] ? "gobierno" : "regiones", !alAbrir);
+    const enlaceCapas = leerHashCapas(id);
+    if (enlaceCapas) {
+      cerrarConflicto(false);
+      cerrarPais();
+      cerrarFicha();
+      // Los nombres de los países salen en las leyendas.
+      void paisesListos.then(() => capas.poner(enlaceCapas.activas, enlaceCapas.recurso));
+      if (!movil()) abrirHoja("hoja-capas");
+    } else if (enlacePais) void abrirPais(enlacePais[1], enlacePais[2] ? "gobierno" : "regiones", !alAbrir);
     else if (id && id !== actual) void seleccionar(id, !alAbrir);
     else if (!id) {
       cerrarConflicto(false);
@@ -499,6 +567,7 @@ async function iniciar() {
       noticiasPais = conMemoria((iso) => cargar<Noticia[]>(`live/news/paises/${iso}.json`));
       actualizar();
       completarPais();
+      capas.refrescar();
       avisar($("aviso"), "Han llegado datos nuevos.");
     } finally {
       revisando = false;

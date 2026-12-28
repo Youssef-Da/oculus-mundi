@@ -4,6 +4,7 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import { CATEGORIAS } from "./lib/categorias";
 import { agruparPorPunto } from "./lib/filtros";
 import { expresionNombres, type LugarPalestino } from "./lib/nombres";
+import { enCapas, prepararCapasGeo } from "./mapa-capas";
 import { activarMarcadores } from "./marcadores";
 import type { Conflicto, Evento, Frente, Pais, PasoFrente, Zonas, ZonasPais } from "./types";
 import { COLOR_TIPO } from "./ui/pais";
@@ -168,6 +169,8 @@ export interface Manejadores {
   conflicto: (id: string) => void;
   /** Pulsación en el nombre o el territorio de un país con ficha. */
   pais: (iso: string) => void;
+  /** Pulsación en una capa geopolítica encendida; se cumple con false si allí no había nada que enseñar. */
+  capa: (map: MapaML, punto: { x: number; y: number }) => Promise<boolean>;
 }
 
 /** Textos de los controles de MapLibre, que por defecto van en inglés. */
@@ -239,6 +242,7 @@ export function createMap(container: HTMLElement, lugares: Promise<LugarPalestin
       map.addImage("flecha-ataque", flecha(), { pixelRatio: 2 });
       activarMarcadores(map);
       prepararCapas(map, on);
+      prepararCapasGeo(map);
       rotar(map);
       resolve(map);
     });
@@ -440,13 +444,14 @@ function prepararCapas(map: MapaML, on: Manejadores) {
   }
 
   // Un solo manejador de clic: primero eventos, después zonas de conflicto.
-  map.on("click", (e) => {
+  map.on("click", async (e) => {
     const caja: [maplibregl.PointLike, maplibregl.PointLike] = [
       [e.point.x - 6, e.point.y - 6],
       [e.point.x + 6, e.point.y + 6],
     ];
     const ev = map.queryRenderedFeatures(caja, { layers: ["eventos-marcas"] })[0];
     if (ev?.properties?.ids) return on.evento(String(ev.properties.ids).split("|"));
+    if (enCapas(map, e.point) && (await on.capa(map, e.point))) return;
     const iso = paisEnEtiqueta(map, caja);
     if (iso) return on.pais(iso);
     const zona = map.queryRenderedFeatures(e.point, { layers: ["zonas-relleno"] })[0];
@@ -468,7 +473,7 @@ function prepararCapas(map: MapaML, on: Manejadores) {
       [e.point.x + 6, e.point.y + 6],
     ];
     const sobre =
-      map.queryRenderedFeatures(e.point, { layers: ["eventos-marcas", "zonas-relleno", "paises-toque"] }).length > 0 || paisEnEtiqueta(map, caja) !== null;
+      map.queryRenderedFeatures(e.point, { layers: ["eventos-marcas", "zonas-relleno", "paises-toque"] }).length > 0 || paisEnEtiqueta(map, caja) !== null || enCapas(map, e.point) !== null;
     map.getCanvas().style.cursor = sobre ? "pointer" : "";
   };
 }
@@ -549,6 +554,13 @@ export function showHistoria(map: MapaML, paso: PasoFrente | null, hoy: PasoFren
   for (const id of CAPAS_EVENTOS) map.setLayoutProperty(id, "visibility", paso ? "none" : "visible");
 }
 
+const CAPAS_ZONAS = ["zonas-relleno", "zonas-disputadas", "zonas-brillo", "zonas-borde"];
+
+/** Quita de en medio los sucesos y las zonas de control mientras se mira una capa geopolítica, o los devuelve. */
+export function verSucesos(map: MapaML, ver: boolean): void {
+  for (const id of [...CAPAS_EVENTOS, ...CAPAS_ZONAS]) map.setLayoutProperty(id, "visibility", ver ? "visible" : "none");
+}
+
 const RANGO = new Map(CATEGORIAS.map((c, i) => [c.id, i]));
 
 type MapaConOndas = MapaML & { hayRecientes?: boolean };
@@ -596,6 +608,12 @@ export function flyToConflict(map: MapaML, c: Conflicto, padding: maplibregl.Pad
 export function flyToPoint(map: MapaML, lon: number, lat: number, zoom = 8, offset: [number, number] = [0, 0]): void {
   (map as MapaConRotacion).pararRotacion?.();
   map.flyTo({ center: [lon, lat], offset, zoom: Math.max(zoom, map.getZoom()), duration: reducirMovimiento() ? 0 : 2000 });
+}
+
+/** Desliza el mapa, sin cambiar el zoom, para que un lugar quede en el hueco que dejan las hojas abiertas. */
+export function deslizarA(map: MapaML, lugar: maplibregl.LngLat, offset: [number, number]): void {
+  (map as MapaConRotacion).pararRotacion?.();
+  map.easeTo({ center: lugar, offset, duration: reducirMovimiento() ? 0 : 700 });
 }
 
 export function flyHome(map: MapaML): void {

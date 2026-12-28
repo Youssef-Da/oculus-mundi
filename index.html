@@ -38,6 +38,7 @@
     <div class="herramientas herramientas-izq">
       <button class="boton-redondo" id="btn-buscar" type="button" aria-controls="hoja-buscar" aria-expanded="false" title="Buscar (tecla /)"><span class="visualmente-oculto">Buscar</span></button>
       <button class="boton-redondo" id="btn-filtros" type="button" aria-controls="hoja-filtros" aria-expanded="false" title="Tipos de evento"><span class="visualmente-oculto">Tipos de evento</span><span class="insignia" id="insignia-filtros"></span></button>
+      <button class="boton-redondo" id="btn-capas" type="button" aria-controls="hoja-capas" aria-expanded="false" title="Capas geopolíticas"><span class="visualmente-oculto">Capas geopolíticas</span><span class="insignia" id="insignia-capas"></span></button>
     </div>
     <div class="herramientas herramientas-der">
       <button class="boton-redondo boton-alertas" id="btn-alertas" type="button" aria-controls="hoja-alertas" aria-expanded="false" title="Alertas de las últimas 24 h"><span class="visualmente-oculto">Alertas de las últimas 24 h</span><span class="insignia insignia-roja" id="insignia-alertas"></span></button>
@@ -53,6 +54,11 @@
       <div class="hoja-cab"><h2>Tipos de evento</h2><button class="hoja-cerrar" type="button" data-cierra="hoja-filtros">Cerrar</button></div>
       <div id="filtros"></div>
       <p class="hoja-nota">Los eventos se recogen de forma automática de GDELT, sin las fuentes de medios afines a la ocupación israelí. No están verificados uno a uno.</p>
+    </section>
+
+    <section class="hoja hoja-izq" id="hoja-capas" aria-label="Capas geopolíticas" hidden>
+      <div class="hoja-cab"><h2>Capas</h2><button class="hoja-cerrar" type="button" data-cierra="hoja-capas">Cerrar</button></div>
+      <div id="capas"></div>
     </section>
 
     <section class="hoja hoja-der" id="hoja-alertas" aria-label="Alertas" hidden>
