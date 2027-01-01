@@ -130,14 +130,28 @@ export function categoriasDelTitular(titulo: string): Categoria[] {
   return GRAVEDAD.filter((c) => VOCABULARIO[c].test(t));
 }
 
-const VIOLENCIA = new Set<Categoria>(["masacre", "aereo", "explosion", "combate", "ataque", "detencion"]);
-const HUELGA = / strikes? /g;
+const HUELGA = / (?:strikes?|striking)(?= )/g;
 /** «Strike» es huelga con vocabulario laboral; si no, un ataque (Russian strikes, drone strike). */
 const LABORAL = palabras(
   `worker* | union* | staff | employee* | teacher* | nurse* | doctor* | driver* | pilot* | rail | train* | railway* | port | dock* | pay | wage* |
    pension* | salary | salaries | general strike | hunger strike | kindergarten | student* | farmer* | miner* | postal | transport`,
 );
 
+/**
+ * Deshace el doble sentido de «strike»: protesta solo si el titular habla de trabajo o tiene otra palabra de protesta,
+ * y bombardeo solo si no es una huelga. Una protesta contra un bombardeo («rally against US strikes») es una protesta.
+ */
+function sinAmbiguedad(cats: Categoria[], t: string): Categoria[] {
+  const resto = t.replace(HUELGA, " ");
+  const protesta = VOCABULARIO.protesta.test(resto);
+  if (protesta && cats.includes("aereo")) return cats.filter((c) => c !== "aereo");
+  if (!cats.includes("protesta") || protesta) return cats;
+  // Solo «strike(s)» o «striking»: huelga o ataque según el resto del titular.
+  const huelga = LABORAL.test(t) && !VOCABULARIO.aereo.test(resto);
+  return cats.filter((c) => c !== (huelga ? "aereo" : "protesta"));
+}
+
+const VIOLENCIA = new Set<Categoria>(["masacre", "aereo", "explosion", "combate", "ataque", "detencion"]);
 /**
  * Categoría de una noticia de prensa por su titular, o null si no es del radar.
  * Además de las de los eventos, «politica» (gobiernos, elecciones, tribunales, corrupción). Un hecho violento fuera de una
@@ -146,12 +160,7 @@ const LABORAL = palabras(
 export function categoriaDePrensa(titulo: string, enGuerra: boolean): Categoria | null {
   const t = normalizar(titulo);
   if (DESCARTE.test(t)) return null;
-  let cats = categoriasDelTitular(titulo);
-  if (cats.includes("aereo") && cats.includes("protesta") && !VOCABULARIO.aereo.test(t.replace(HUELGA, " "))) {
-    // Solo «strike(s)»: huelga o ataque según el resto del titular.
-    const huelga = LABORAL.test(t) || VOCABULARIO.protesta.test(t.replace(HUELGA, " "));
-    cats = cats.filter((c) => c !== (huelga ? "aereo" : "protesta"));
-  }
+  const cats = sinAmbiguedad(categoriasDelTitular(titulo), t);
   const [primera] = cats;
   if (primera && VIOLENCIA.has(primera) && !enGuerra && !tieneContexto(titulo)) {
     // Violencia sin contexto (un suceso local): solo vale si además es una protesta o unos disturbios.
@@ -160,6 +169,12 @@ export function categoriaDePrensa(titulo: string, enGuerra: boolean): Categoria 
   if (primera) return primera;
   return VOCABULARIO.politica.test(t) ? "politica" : null;
 }
+
+/**
+ * «US strikes on Cuba» contado desde Wisconsin no es un bombardeo en Wisconsin: los bombardeos que GDELT o la prensa sitúan en
+ * Estados Unidos son reacciones a los que lanza fuera, y salen como política.
+ */
+export const segunPais = (cat: Categoria, pais: string | null): Categoria => (cat === "aereo" && pais === "us" ? "politica" : cat);
 
 export const tieneContexto = (titulo: string) => CONTEXTO.test(normalizar(titulo));
 
@@ -172,6 +187,6 @@ export function clasificar(cat: Categoria, titulo: string | null): Categoria | n
   if (!titulo) return cat === "diplomacia" ? null : cat;
   const t = normalizar(titulo);
   if (DESCARTE.test(t)) return null;
-  const confirmadas = categoriasDelTitular(titulo);
+  const confirmadas = sinAmbiguedad(categoriasDelTitular(titulo), t);
   return confirmadas.includes(cat) ? cat : (confirmadas[0] ?? null);
 }

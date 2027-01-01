@@ -1,6 +1,6 @@
 import type { Categoria, Conflicto, Evento } from "../../src/types";
-import { fipsAIso } from "./paises";
-import { clasificar, tieneContexto } from "./clasificar";
+import { buscadorDeConflicto, fipsAIso } from "./paises";
+import { clasificar, segunPais, tieneContexto } from "./clasificar";
 import { dominioEn, esDeportes, tituloDesdeUrl } from "./titulos";
 
 /** Evento suelto de GDELT, antes de agruparlo. */
@@ -96,8 +96,10 @@ export function parseEventsCsv(text: string, bloqueados: readonly string[] = [])
     const enUrl = fechaEnUrl(c[60]);
     if (añadido - sql > ANTIGUEDAD_MAX || (enUrl && añadido - enUrl.getTime() > ANTIGUEDAD_MAX)) continue;
     const titulo = tituloDesdeUrl(c[60]);
-    const cat = clasificar(cruda, titulo);
-    if (!cat) continue;
+    const clase = clasificar(cruda, titulo);
+    if (!clase) continue;
+    const pais = fipsAIso(c[53]);
+    const cat = segunPais(clase, pais);
     out.push({
       id: c[0],
       fecha: marcaADate(c[59]).toISOString(),
@@ -105,7 +107,7 @@ export function parseEventsCsv(text: string, bloqueados: readonly string[] = [])
       lon,
       cat,
       codigo: c[26],
-      pais: fipsAIso(c[53]),
+      pais,
       lugar: c[52],
       titulo,
       url: c[60],
@@ -126,15 +128,13 @@ function aceptable(cat: Categoria, titulo: string | null, c: Conflicto | undefin
   return cat === "diplomacia" || tieneContexto(titulo);
 }
 
-const area = (c: Conflicto) => (c.encuadre[2] - c.encuadre[0]) * (c.encuadre[3] - c.encuadre[1]);
-
 /** Une los eventos del mismo lugar, categoría y día; varios eventos de la misma noticia cuentan una vez. */
 export function agrupar(crudos: EventoCrudo[], conflicts: Conflicto[]): Evento[] {
-  const ordenados = [...conflicts].sort((a, b) => area(a) - area(b));
+  const conflictoDe = buscadorDeConflicto(conflicts);
   const urls = new Set<string>();
   const grupos = new Map<string, Evento>();
   for (const e of crudos) {
-    const c = ordenados.find(({ encuadre: [o, s, este, n] }) => e.lon >= o && e.lon <= este && e.lat >= s && e.lat <= n);
+    const c = conflictoDe(e.lat, e.lon, e.pais);
     if (!aceptable(e.cat, e.titulo, c)) continue;
     const id = `${e.lat.toFixed(2)},${e.lon.toFixed(2)},${e.cat},${e.fecha.slice(0, 10).replace(/-/g, "")}`;
     const claveUrl = `${id}|${e.url}`;
@@ -175,10 +175,10 @@ export function mergeWindow(prev: Evento[], next: Evento[], now: Date, hours = 7
 
 /**
  * Revisa eventos ya publicados con las reglas actuales (los de antes de cambiarlas): fuera los de artículos
- * viejos, los que el titular no confirma y los sucesos locales sin contexto.
+ * viejos, los que el titular no confirma y los sucesos locales sin contexto; y el conflicto, el que toque ahora.
  */
 export function depurar(evs: Evento[], conflicts: Conflicto[]): Evento[] {
-  const porId = new Map(conflicts.map((c) => [c.id, c]));
+  const conflictoDe = buscadorDeConflicto(conflicts);
   const out: Evento[] = [];
   for (const e of evs) {
     if (typeof e?.cat !== "string") continue;
@@ -189,11 +189,13 @@ export function depurar(evs: Evento[], conflicts: Conflicto[]): Evento[] {
     }
     const enUrl = e.url ? fechaEnUrl(e.url) : null;
     if (enUrl && Date.parse(e.fecha) - enUrl.getTime() > ANTIGUEDAD_MAX) continue;
-    const cat = clasificar(e.cat, e.titulo);
-    if (!cat) continue;
-    const c = e.conflicto ? porId.get(e.conflicto) : undefined;
+    // «politica» no la da GDELT: es un bombardeo ya reclasificado por segunPais, que el titular no confirmaría.
+    const clase = e.cat === "politica" ? e.cat : clasificar(e.cat, e.titulo);
+    if (!clase) continue;
+    const cat = segunPais(clase, e.pais);
+    const c = conflictoDe(e.lat, e.lon, e.pais);
     if (!aceptable(cat, e.titulo, c)) continue;
-    out.push(cat === e.cat ? e : { ...e, cat, id: e.id.replace(`,${e.cat},`, `,${cat},`) });
+    out.push({ ...e, cat, conflicto: c?.id ?? null, id: e.id.replace(`,${e.cat},`, `,${cat},`) });
   }
   return out;
 }

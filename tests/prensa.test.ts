@@ -1,7 +1,8 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { categoriaDePrensa } from "../scripts/lib/clasificar";
 import { mergeWindow } from "../scripts/lib/events";
-import { type Nomenclator, Ubicador, eventosDePrensa } from "../scripts/lib/prensa";
+import { type Nomenclator, Ubicador, eventosDePrensa, repasarPrensa } from "../scripts/lib/prensa";
 import type { Conflicto } from "../src/types";
 
 const nom: Nomenclator = {
@@ -92,5 +93,33 @@ describe("eventosDePrensa", () => {
   it("al unir ventanas, una noticia no se cuenta dos veces", () => {
     const [e] = eventosDePrensa([entrada("Protests in Marseille", "https://a.org/3")], u, [], ahora);
     expect(mergeWindow([e], [e], ahora)[0].n).toBe(1);
+  });
+});
+
+describe("nomenclátor publicado", () => {
+  const leer = (ruta: string) => JSON.parse(readFileSync(ruta, "utf8"));
+  const real = new Ubicador(leer("scripts/data/lugares.json"), leer("public/data/paises-terminos.json"));
+  const lugar = (titulo: string) => real.ubicar({ titulo, idioma: "es" })?.lugar ?? null;
+  it("palabras y apellidos que no son lugares", () => {
+    expect(lugar("Ataque de EEUU daña al menos ocho edificios en el puerto de La Habana")).toMatch(/Habana|Cuba/);
+    expect(lugar("Cuba frente a Trump: el poder de los Castro")).toBe("Cuba");
+    expect(lugar("South Africa: Trump cuts Rwanda from trade pact")).toBe("Sudáfrica");
+    expect(lugar("Álvarez de Toledo fija la investidura de Feijóo para el 12 y 13 de enero")).not.toMatch(/Toledo/);
+    expect(lugar("Cómo Marco Rubio influye en la política de Trump hacia América Latina")).not.toMatch(/Latina/);
+    expect(lugar("Nada une más que el odio")).toBeNull();
+  });
+  it("las ciudades siguen ahí", () => {
+    expect(lugar("Detenidos tras una protesta en Toledo")).toBe("Toledo, España");
+    expect(lugar("Bombardeo en Taiz")).toBe("Taiz, Yemen");
+  });
+  it("lo ya publicado con un lugar falso se vuelve a ubicar o se retira", () => {
+    const base = { fecha: "2027-01-01T10:00:00.000Z", lat: 14.5, lon: 46.8, cat: "ataque" as const, codigo: "prensa", pais: "ye", lugar: "Ataque, Yemen", n: 1, conflicto: "yemen" };
+    const [a, ...resto] = repasarPrensa([
+      { ...base, id: "prensa:1", url: "https://a.org/1", titulo: "Ataque de EEUU contra Cuba reabre el debate sobre los poderes de guerra" },
+      { ...base, id: "prensa:2", url: "https://a.org/2", titulo: "Ataque armado deja tres soldados muertos" },
+    ], real, []);
+    expect(a.lugar).toMatch(/Cuba|Estados Unidos/);
+    expect(a.conflicto).toBeNull();
+    expect(resto).toHaveLength(0);
   });
 });

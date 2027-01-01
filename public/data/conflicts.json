@@ -19,7 +19,7 @@
     "intensidad": "alta",
     "region": "europa",
     "tipo": "guerra",
-    "resumen": "Guerra a gran escala desde la invasión rusa de febrero de 2022. Rusia ocupa en torno al 19 % de Ucrania, incluida Crimea. En 2026 el frente apenas se ha movido y las negociaciones con mediación de EE. UU. siguen sin alto el fuego.",
+    "resumen": "Guerra a gran escala desde la invasión rusa de febrero de 2022. Rusia ocupa en torno al 19 % de Ucrania, incluida Crimea. En 2026 el frente apenas se ha movido y las negociaciones con mediación de EE. UU. siguen sin un alto el fuego duradero: hubo una tregua en Navidad y otra de 48 horas en Año Nuevo, con acusaciones mutuas de violarlas, y el 31 de diciembre el mayor canje de prisioneros desde el inicio de la guerra.",
     "facciones": [
       {
         "id": "crimea",
@@ -48,8 +48,12 @@
       }
     ],
     "terminos": "(Ukraine OR Ucrania OR Ucraina OR Ucrânia OR Oekraïne OR Ukraina) (Russia OR Rusia OR Russie OR Russland OR Rússia OR Rusland OR Ryssland OR russe OR russo) (front OR attack OR frente OR ataque OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
-    "zonas_actualizadas": "2026-12-26",
+    "zonas_actualizadas": "2026-12-31",
     "fuentes_zonas": [
+      {
+        "titulo": "Europa Press: la tregua de Año Nuevo y el canje de prisioneros, 31 dic 2026",
+        "url": "https://www.europapress.es/internacional/noticia-ucrania-acusa-rusia-cometer-casi-4000-violaciones-tregua-ano-nuevo-20261231220828.html"
+      },
       {
         "titulo": "Wikipedia: control territorial en la guerra ruso-ucraniana",
         "url": "https://en.wikipedia.org/wiki/Territorial_control_during_the_Russo-Ukrainian_war"
@@ -59,11 +63,11 @@
         "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine"
       },
       {
-        "titulo": "DeepState, 26 dic 2026",
+        "titulo": "DeepState, 31 dic 2026",
         "url": "https://deepstatemap.live/"
       }
     ],
-    "nota_zonas": "El resto del país está bajo control ucraniano. Territorio ocupado y zona gris según el mapa de DeepState del 26 de diciembre de 2026: unos 117.000 km² ocupados, el 19,4 % del país, y 1.670 km² en zona gris. En los últimos 30 días Rusia ocupó unos 81 km² y Ucrania recuperó unos 206 km²."
+    "nota_zonas": "El resto del país está bajo control ucraniano. Territorio ocupado y zona gris según el mapa de DeepState del 31 de diciembre de 2026: unos 117.000 km² ocupados, el 19,4 % del país, y 1.610 km² en zona gris. En los últimos 30 días Rusia ocupó unos 64 km² y Ucrania recuperó unos 213 km²."
   },
   {
     "id": "iran",
@@ -87,7 +91,7 @@
     "intensidad": "alta",
     "region": "mediterraneo",
     "tipo": "guerra",
-    "resumen": "Guerra de EE. UU. e Israel contra Irán desde el 28 de febrero de 2026, cuyos primeros ataques mataron al líder supremo Ali Jamenei. Irán responde con misiles y drones contra Israel, las bases estadounidenses y los países del Golfo, y con el cierre del estrecho de Ormuz. La tregua de abril y el memorando de junio se rompieron por el control de Ormuz y EE. UU. reimpuso el bloqueo naval el 14 de julio. En diciembre la guerra se libra sobre todo en el mar: la Guardia Revolucionaria alcanzó ocho petroleros en un solo día (17 de diciembre), también frente a Fuyaira, y Teherán pone siete condiciones para un alto el fuego formal.",
+    "resumen": "Guerra de EE. UU. e Israel contra Irán desde el 28 de febrero de 2026, cuyos primeros ataques mataron al líder supremo Ali Jamenei. Irán responde con misiles y drones contra Israel, las bases estadounidenses y los países del Golfo, y con el cierre del estrecho de Ormuz. La tregua de abril y el memorando de junio se rompieron por el control de Ormuz y EE. UU. reimpuso el bloqueo naval el 14 de julio. En diciembre la guerra se libró sobre todo en el mar, con 45 incidentes marítimos según la agencia británica UKMTO, el mes con más desde que empezó: la Guardia Revolucionaria alcanzó ocho petroleros en un solo día (17 de diciembre), también frente a Fuyaira, y en las dos últimas noches del año ardieron otros 13 en Ormuz, por minas según Irán. Trump sopesa nuevos bombardeos y Teherán pone siete condiciones para un alto el fuego formal.",
     "facciones": [
       {
         "id": "iran",
@@ -98,6 +102,10 @@
     "terminos": "(Iran OR Irán OR Irã OR Iranian OR iranien OR iranienne OR iraniano) (strike OR missile OR war OR ataque OR misil OR guerra OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
     "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
+      {
+        "titulo": "DW: trece petroleros incendiados en Ormuz, 31 dic 2026",
+        "url": "https://www.dw.com/es/irán-informa-que-13-barcos-impactaron-minas-en-el-estrecho-de-ormuz/a-80324161"
+      },
       {
         "titulo": "Al Jazeera: Irán ataca ocho petroleros en un día, 17 dic 2026",
         "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
@@ -136,7 +144,7 @@
     "intensidad": "alta",
     "region": "mediterraneo",
     "tipo": "guerra",
-    "resumen": "Ocupación israelí de Palestina. En Gaza, tras la ofensiva que la Comisión de Investigación de la ONU calificó de genocidio en 2025, Israel ocupa la franja al este de la llamada Línea Amarilla, más de la mitad del territorio, cerrada desde el 1 de diciembre de 2026 con una zanja y un terraplén, y sigue disparando pese al alto el fuego de octubre de 2025: 1.773 palestinos muertos desde la tregua y 74.893 desde octubre de 2023, según el Ministerio de Salud de Gaza (13 de diciembre). En Cisjordania, 2026 es el peor año de violencia de colonos que registra la ONU, con los campos de Yenín, Tulkarem y Nur Shams vaciados y una anexión de facto: el 3 de diciembre una orden militar aprobó 10 nuevas jurisdicciones de colonias, y el nuevo gobierno de Gadi Eisenkot no ha frenado la expansión.",
+    "resumen": "Ocupación israelí de Palestina. En Gaza, tras la ofensiva que la Comisión de Investigación de la ONU calificó de genocidio en 2025, Israel ocupa la franja al este de la llamada Línea Amarilla, más de la mitad del territorio, cerrada desde el 1 de diciembre de 2026 con una zanja y un terraplén, y sigue disparando pese al alto el fuego de octubre de 2025: según el Ministerio de Salud de Gaza, 1.773 palestinos muertos desde la tregua (hasta el 13 de diciembre) y 75.009 desde octubre de 2023 (hasta el 31). En Cisjordania, 2026 es el peor año de violencia de colonos que registra la ONU, con los campos de Yenín, Tulkarem y Nur Shams vaciados y una anexión de facto: el 3 de diciembre una orden militar aprobó 10 nuevas jurisdicciones de colonias, y el nuevo gobierno de Gadi Eisenkot aprobó 3.455 viviendas en colonias y demolió 53 edificios palestinos en sus tres primeras semanas.",
     "facciones": [
       {
         "id": "zona-a",
@@ -177,6 +185,10 @@
     "terminos": "(Gaza OR \"West Bank\" OR Cisjordania OR Palestina OR Palestine OR Palestinian OR palestino OR Jenin OR Yenín OR Nablus OR Ramallah OR Ramala OR Cisjordanie OR Palästina OR palestinien OR palestinienne OR palästinensisch OR Westjordanland OR Cisgiordania OR palestinese OR Palestinesi OR Cisjordânia OR Jénine OR Naplouse) (Israel OR Israeli OR settlers OR colonos OR ocupación OR occupation OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataque OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
     "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
+      {
+        "titulo": "Anadolu: 3.455 viviendas en colonias y 53 demoliciones, 31 dic 2026",
+        "url": "https://www.aa.com.tr/es/mundo/israel-aprueba-3455-nuevas-viviendas-en-asentamientos-de-cisjordania-y-derriba-53-edificios-palestinos-en-tres-semanas/4177204"
+      },
       {
         "titulo": "HRW: muertes de niños junto a la Línea Amarilla, 17 dic 2026",
         "url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children"
@@ -243,7 +255,7 @@
     "intensidad": "alta",
     "region": "africa",
     "tipo": "guerra",
-    "resumen": "Guerra desde abril de 2023 entre el Ejército (SAF) y las Fuerzas de Apoyo Rápido (RSF). El Ejército recuperó Jartum en 2025 y, entre julio y noviembre de 2026, casi todo Kordofán Norte y al-Khuwai, en Kordofán Occidental. Las RSF dominan Darfur desde la caída de El Fasher (octubre de 2025) y conservan En Nahud y Babanusa; con el SPLM-N combaten en Kordofán Sur y en el sur del Nilo Azul. Es la mayor crisis humanitaria del mundo.",
+    "resumen": "Guerra desde abril de 2023 entre el Ejército (SAF) y las Fuerzas de Apoyo Rápido (RSF). El Ejército recuperó Jartum en 2025 y, entre julio y noviembre de 2026, casi todo Kordofán Norte y al-Khuwai, en Kordofán Occidental. Las RSF dominan Darfur desde la caída de El Fasher (octubre de 2025) y conservan En Nahud y Babanusa; con el SPLM-N combaten en Kordofán Sur y en el sur del Nilo Azul. En diciembre la guerra llegó al este: las RSF atacan el estado de Gedaref desde suelo etíope, según Jartum; Etiopía lo niega y acusa al Ejército sudanés de atacar el pueblo fronterizo de Metemma. Es la mayor crisis humanitaria del mundo.",
     "facciones": [
       {
         "id": "saf",
@@ -269,6 +281,14 @@
     "terminos": "(Sudan OR Sudán OR Soudan OR Sudão) (RSF OR \"Rapid Support Forces\" OR \"Fuerzas de Apoyo Rápido\" OR Darfur OR Kordofan OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataque OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
     "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
+      {
+        "titulo": "ONU: los combates en la frontera con Etiopía, 28 dic 2026",
+        "url": "https://news.un.org/feed/view/es/story/2026/12/1542339"
+      },
+      {
+        "titulo": "NOS: el ataque a Metemma, 31 dic 2026",
+        "url": "https://nos.nl/l/2645982"
+      },
       {
         "titulo": "Wikipedia: Kordofan campaign (2023–present)",
         "url": "https://en.wikipedia.org/wiki/Kordofan_campaign_(2023%E2%80%93present)"
@@ -583,7 +603,7 @@
     "intensidad": "alta",
     "region": "mediterraneo",
     "tipo": "guerra",
-    "resumen": "Guerra desde 2014. Los hutíes (Ansar Allah) controlan Saná y el noroeste, donde vive la mayor parte de la población; el resto lo tienen fuerzas progubernamentales respaldadas por Arabia Saudí, que en enero de 2026 recuperaron Adén, Hadramaut y Mahra al Consejo de Transición del Sur (STC). Tras la guerra de EE. UU. e Israel contra Irán, los hutíes lanzaron una ofensiva: en septiembre tomaron Hays y Al Khokha, con lo que controlan toda Al Hudaydah, además de Moca, Dhubab y varias islas junto a Bab el-Mandeb, y desde principios de octubre cercan la ciudad de Taiz. La contraofensiva gubernamental «Amanecer de Yemen» reclama avances en la costa, Lahij y Al Jawf que no se han podido confirmar; Arabia Saudí bombardea Saná y los hutíes atacan Jazán y centrales eléctricas saudíes.",
+    "resumen": "Guerra desde 2014. Los hutíes (Ansar Allah) controlan Saná y el noroeste, donde vive la mayor parte de la población; el resto lo tienen fuerzas progubernamentales respaldadas por Arabia Saudí, que en enero de 2026 recuperaron Adén, Hadramaut y Mahra al Consejo de Transición del Sur (STC). Tras la guerra de EE. UU. e Israel contra Irán, los hutíes lanzaron una ofensiva: en septiembre tomaron Hays y Al Khokha, con lo que controlan toda Al Hudaydah, además de Moca, Dhubab y varias islas junto a Bab el-Mandeb, y desde principios de octubre cercan la ciudad de Taiz, donde en diciembre tomaron una cima que la domina. La contraofensiva gubernamental «Amanecer de Yemen» reclama avances en la costa, Lahij y Al Jawf que no se han podido confirmar; Arabia Saudí bombardea Saná y los hutíes atacan Jazán y centrales eléctricas saudíes.",
     "facciones": [
       {
         "id": "hutis",
@@ -599,6 +619,10 @@
     "terminos": "(Yemen OR Yémen OR Jemen OR Iémen) (Houthi OR Houthis OR hutíes OR Saná OR Sanaa OR Aden OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataque OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
     "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
+      {
+        "titulo": "RFI: los hutíes toman una cima que domina Taiz, 25 dic 2026",
+        "url": "https://www.rfi.fr/es/oriente-medio/20261225-yemen-los-hut%C3%ADes-toman-una-cima-estrat%C3%A9gica-que-domina-la-ciudad-clave-de-taiz"
+      },
       {
         "titulo": "Al Jazeera: combates en Taiz, 17 dic 2026",
         "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia"
@@ -1057,7 +1081,7 @@
     "intensidad": "alta",
     "region": "mediterraneo",
     "tipo": "guerra",
-    "resumen": "Nueva guerra israelí contra Líbano desde el 2 de marzo de 2026: al menos 4.386 muertos y más de 1,2 millones de desplazados hasta el 21 de noviembre. Israel ocupa una franja del sur de unos 10 km de profundidad, de Naqura a Kfarchouba, tras su llamada Línea Amarilla; unos 50 pueblos han sido arrasados. Pese al acuerdo marco de junio, los bombardeos y demoliciones siguen casi a diario en Nabatieh, Bint Jbeil, Tiro y la Bekaa; el 15 de diciembre el nuevo Gobierno israelí de Gadi Eisenkot lanzó sus primeros ataques.",
+    "resumen": "Nueva guerra israelí contra Líbano desde el 2 de marzo de 2026: al menos 4.386 muertos y más de 1,2 millones de desplazados hasta el 21 de noviembre. Israel ocupa una franja del sur de unos 10 km de profundidad, de Naqura a Kfarchouba, tras su llamada Línea Amarilla; unos 50 pueblos han sido arrasados. Pese al acuerdo marco de junio, los bombardeos y demoliciones siguen casi a diario en Nabatieh, Bint Jbeil, Tiro y la Bekaa; el 15 de diciembre el nuevo Gobierno israelí de Gadi Eisenkot lanzó sus primeros ataques, a finales de mes mató cerca de Beirut al jefe militar de Hezbolá, Abu Issa, y el día 30 atacó Trípoli, en el norte, por primera vez desde junio. La misión de la ONU (FINUL) acabó el 31 de diciembre, tras casi 50 años, y ha empezado a retirarse.",
     "facciones": [
       {
         "id": "israel",
@@ -1073,6 +1097,18 @@
     "terminos": "(Lebanon OR Líbano OR Liban OR Libanon OR Libano) (Israel OR Israeli OR strike OR ataque OR Hezbollah OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
     "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
+      {
+        "titulo": "BBC: Israel mata al jefe militar de Hezbolá, 27 dic 2026",
+        "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o"
+      },
+      {
+        "titulo": "Al Jazeera: el ataque en Trípoli, 30 dic 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+      },
+      {
+        "titulo": "France 24: el fin de la FINUL, 31 dic 2026",
+        "url": "https://www.france24.com/es/video/20261231-la-finul-pone-fin-a-casi-50-a%C3%B1os-de-presencia-en-el-l%C3%ADbano"
+      },
       {
         "titulo": "Al Jazeera: la Línea Amarilla en el sur de Líbano, 14 oct 2026",
         "url": "https://www.aljazeera.com/news/2026/10/14/how-israels-yellow-line-is-reshaping-southern-lebanon"
@@ -1199,7 +1235,7 @@
     "intensidad": "baja",
     "region": "mediterraneo",
     "tipo": "guerra",
-    "resumen": "Conflicto de baja intensidad con varios frentes. Durante la guerra contra Irán, las milicias proiraníes lanzaron cientos de ataques contra objetivos de EE. UU., que las bombardeó; la coalición salió del país en septiembre de 2026. Quedan restos del Estado Islámico entre Kirkuk, Salahuddin y Diyala, y Turquía mantiene más de un centenar de puestos militares en el norte del Kurdistán pese al proceso de paz con el PKK.",
+    "resumen": "Conflicto de baja intensidad con varios frentes. Durante la guerra contra Irán, las milicias proiraníes lanzaron cientos de ataques contra objetivos de EE. UU., que las bombardeó; la coalición salió del país en septiembre de 2026. En diciembre el primer ministro Ali al-Zaidi ordenó disolver brigadas de Kataib Hezbolá y Al-Nujaba y, tras días de tensión en Bagdad, cuatro milicias aceptaron poner sus armas bajo control del Estado antes del 30 de junio de 2027. Quedan restos del Estado Islámico entre Kirkuk, Salahuddin y Diyala, y Turquía mantiene más de un centenar de puestos militares en el norte del Kurdistán pese al proceso de paz con el PKK.",
     "facciones": [
       {
         "id": "turquia",
@@ -1215,6 +1251,10 @@
     "terminos": "(Iraq OR Irak OR Iraque) (attack OR ataque OR militia OR milicias OR ISIS OR drone OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
     "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
+      {
+        "titulo": "The National: las milicias aceptan entregar las armas, 31 dic 2026",
+        "url": "https://www.thenationalnews.com/news/gulf/2026/12/31/iraq-pm-welcomes-iran-backed-groups-pledge-to-surrender-weapons-to-state/"
+      },
       {
         "titulo": "FDD: Turquía mantiene más de 100 bases en Irak, 7 oct 2026",
         "url": "https://www.fdd.org/analysis/turkey-maintains-extensive-presence-in-iraq-despite-forthcoming-withdrawal-from-key-base/"
@@ -4117,7 +4157,7 @@
     "intensidad": "alta",
     "region": "africa",
     "tipo": "guerra",
-    "resumen": "Etiopía libra varias guerras a la vez. En Tigray, el acuerdo de Pretoria de 2022 se rompió en septiembre de 2026: el TPLF lanzó una ofensiva, pero el Ejército federal y la Fuerza de Paz de Tigray (TPF), una escisión tigriña aliada de Adís Abeba, retomaron Mekelle a principios de octubre y después Shire, Axum, Adwa y Sheraro. Las Fuerzas de Defensa de Tigray resisten en las montañas y en la frontera con Eritrea, que rompió relaciones con Etiopía y a la que Adís Abeba acusa de apoyar a los rebeldes. En Amhara, las milicias Fano combaten al Gobierno desde 2023 y dominan buena parte del campo; en Oromía sigue la insurgencia del Ejército de Liberación Oromo (OLA).",
+    "resumen": "Etiopía libra varias guerras a la vez. En Tigray, el acuerdo de Pretoria de 2022 se rompió en septiembre de 2026: el TPLF lanzó una ofensiva, pero el Ejército federal y la Fuerza de Paz de Tigray (TPF), una escisión tigriña aliada de Adís Abeba, retomaron Mekelle a principios de octubre y después Shire, Axum, Adwa y Sheraro. Las Fuerzas de Defensa de Tigray resisten en las montañas y en la frontera con Eritrea, que rompió relaciones con Etiopía y a la que Adís Abeba acusa de apoyar a los rebeldes. En Amhara, las milicias Fano combaten al Gobierno desde 2023 y dominan buena parte del campo; en Oromía sigue la insurgencia del Ejército de Liberación Oromo (OLA). En diciembre se disparó además la tensión con Sudán, que acusa a Etiopía de dejar que las RSF ataquen Gedaref desde su territorio; Adís Abeba lo niega.",
     "facciones": [
       {
         "id": "endf",
@@ -4153,6 +4193,14 @@
     "terminos": "(Ethiopia OR Etiopía OR Tigray OR Éthiopie OR Äthiopien OR Etiopia OR Etiópia OR Tigré) (TPLF OR Tigray OR Fano OR Amhara OR \"Oromo Liberation Army\" OR OLA OR Eritrea OR Mekelle OR Mekele OR embassy OR embajada OR ambassador OR embajador OR ceasefire OR \"alto el fuego\" OR truce OR tregua OR \"peace talks\" OR negotiations OR negociaciones OR sanctions OR sanciones OR \"peace deal\" OR \"acuerdo de paz\" OR envoy OR enviado OR diplomatic OR diplomático OR diplomacia OR summit OR cumbre OR election OR elections OR elecciones OR government OR gobierno OR minister OR ministro OR president OR presidente OR \"prisoner exchange\" OR \"canje de prisioneros\" OR \"humanitarian aid\" OR \"ayuda humanitaria\" OR refugees OR refugiados OR armée OR attaque OR attaques OR combats OR jihadistes OR djihadistes OR terroristes OR rebelles OR frappe OR frappes OR bombardement OR tués OR massacre OR enlèvement OR otages OR soldats OR militaires OR milice OR milices OR \"groupe armé\" OR \"groupes armés\" OR \"État islamique\" OR \"cessez-le-feu\" OR trêve OR négociations OR \"accord de paix\" OR ambassade OR réfugiés OR déplacés OR colons OR colonisation OR occupation OR blocus OR famine OR gangs OR Armee OR Angriff OR Angriffe OR Kämpfe OR Dschihadisten OR Rebellen OR Luftangriff OR Waffenruhe OR Waffenstillstand OR Getötete OR Tote OR Soldaten OR Miliz OR Siedler OR Besatzung OR Flüchtlinge OR Verhandlungen OR esercito OR attacco OR jihadisti OR ribelli OR raid OR bombardamenti OR morti OR uccisi OR soldati OR milizie OR coloni OR occupazione OR profughi OR negoziati OR exército OR ataque OR ataques OR jihadistas OR rebeldes OR bombardeio OR mortos OR soldados OR milícia OR cessar-fogo OR colonos OR ocupação OR insurgentes OR deslocados OR leger OR aanval OR doden OR bestand OR kolonisten OR angrep OR anfall OR drepte OR dödade OR dræbt)",
     "zonas_actualizadas": "2026-12-20",
     "fuentes_zonas": [
+      {
+        "titulo": "ONU: los combates en la frontera con Etiopía, 28 dic 2026",
+        "url": "https://news.un.org/feed/view/es/story/2026/12/1542339"
+      },
+      {
+        "titulo": "NOS: el ataque a Metemma, 31 dic 2026",
+        "url": "https://nos.nl/l/2645982"
+      },
       {
         "titulo": "Critical Threats: Ethiopia War Security Review, 15 dic 2026",
         "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026"

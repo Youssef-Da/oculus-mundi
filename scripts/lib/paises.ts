@@ -1,3 +1,6 @@
+import { readFileSync } from "node:fs";
+import type { Conflicto } from "../../src/types";
+
 /**
  * Códigos FIPS 10-4 (los que usa GDELT en ActionGeo_CountryCode) → ISO 3166-1 alfa-2 en minúsculas,
  * que es como se llaman las banderas de flag-icons. Gaza (GZ), Cisjordania (WE) e Israel (IS)
@@ -31,4 +34,36 @@ const FIPS: Record<string, string> = {
 
 export function fipsAIso(fips: string): string | null {
   return FIPS[fips] ?? null;
+}
+
+/** Nombres de `paises` de conflicts.json que no son el de una ficha de país. GDELT da a Israel el código de Palestina. */
+const ALIAS: Record<string, string[]> = {
+  "Estados del Golfo": ["sa", "ae", "qa", "kw", "bh", "om"],
+  "RD Congo": ["cd"],
+  "Sáhara Occidental": ["eh"],
+  "Estado de Palestina": ["ps", "il"],
+  Israel: ["il", "ps"],
+};
+let porNombre: Map<string, string> | undefined;
+
+/** Códigos ISO de un país nombrado en conflicts.json; vacío si no se conoce. */
+export function isosDe(nombre: string): string[] {
+  if (ALIAS[nombre]) return ALIAS[nombre];
+  porNombre ??= new Map(
+    (JSON.parse(readFileSync(new URL("../../herramientas/paises/lista.json", import.meta.url), "utf8")) as { iso: string; nombre: string }[]).map((p) => [p.nombre, p.iso]),
+  );
+  const iso = porNombre.get(nombre);
+  return iso ? [iso] : [];
+}
+
+const area = (c: Conflicto) => (c.encuadre[2] - c.encuadre[0]) * (c.encuadre[3] - c.encuadre[1]);
+
+/**
+ * Busca el conflicto de un suceso: el de encuadre más pequeño que lo contiene y en el que participa su país. Los encuadres
+ * son rectángulos que se pisan: sin mirar el país, Damasco caía en el Líbano y Gedaref (Sudán) en Etiopía.
+ */
+export function buscadorDeConflicto(conflictos: readonly Conflicto[]): (lat: number, lon: number, pais: string | null) => Conflicto | undefined {
+  const ordenados = [...conflictos].sort((a, b) => area(a) - area(b)).map((c) => ({ c, isos: new Set((c.paises ?? []).flatMap(isosDe)) }));
+  return (lat, lon, pais) =>
+    ordenados.find(({ c: { encuadre: [o, s, e, n] }, isos }) => lon >= o && lon <= e && lat >= s && lat <= n && (!pais || !isos.size || isos.has(pais)))?.c;
 }

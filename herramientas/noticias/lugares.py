@@ -155,6 +155,15 @@ NOMBRES_COMUNES |= {
     'Same', 'Best', 'Rich', 'Boom', 'Fleet', 'Busk', 'Shot', 'Marks', 'Tale', 'Center', 'Care', 'Tell', 'Tour', 'Wave', 'Cars',
     'Come', 'Petit', 'Rugby', 'Mosca', 'Nico', 'Luce', 'Bimbo', 'Mira', 'Serra', 'Samba', 'Franca', 'Soledad', 'Oral', 'Golfe',
 }
+# Apellidos, nombres de pila y palabras que son el nombre alternativo de alguna ciudad («Ataque» es Ataq, en Yemen;
+# «Africa», Mahdia, en Túnez). También mandan sobre CIUDADES_PALABRA.
+FALSOS_LUGARES = {
+    'Hamas', 'Ariana', 'Galata',
+    'Ataque', 'Ataki', 'Attak', 'Atak', 'Africa', 'Castro', 'Latina', 'Nada', 'Luis',
+    'Juan', 'Pascal', 'Manos', 'George', 'Ivanov', 'Hassan', 'Iglesias', 'Karina', 'Suman',
+    'Llorca', 'Flores', 'Colón', 'Altstadt', 'Old City', 'Città Vecchia', 'Citta Vecchia', 'Vieille Ville', 'Rocha',
+    'Carrefour', 'Antioquia',
+}
 NOMBRES_PILA = {'David', 'Natal', 'Papa', 'Sousa', 'Morena', 'Costa', 'Salvador', 'Victoria', 'Santos', 'Nico', 'Luce', 'Bimbo'}
 
 
@@ -237,6 +246,9 @@ def main() -> None:
     descartados: set[str] = set()
 
     def corriente(n: str) -> bool:
+        if n in FALSOS_LUGARES:
+            descartados.add(n)
+            return True
         if n in CIUDADES_PALABRA:
             return False
         if n in NOMBRES_COMUNES or n in NOMBRES_PILA or (' ' not in n and n.lower() in comunes):

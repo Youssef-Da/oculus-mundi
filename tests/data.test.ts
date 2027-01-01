@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { validateConflicts, validateMedios, validateNombres, validatePaises, validateZones } from "../scripts/lib/validate";
+import { isosDe } from "../scripts/lib/paises";
 import type { Conflicto } from "../src/types";
 
 const ruta = "public/data/conflicts.json";
@@ -15,6 +16,10 @@ describe.runIf(existsSync(ruta))("datos reales de public/data", () => {
 
   it("nombres-palestinos.json es válido", () => {
     expect(validateNombres(JSON.parse(readFileSync("public/data/nombres-palestinos.json", "utf8")))).toEqual([]);
+  });
+
+  it("cada país de conflicts.json se reconoce (con él se decide de qué conflicto es un suceso)", () => {
+    expect(conflictos.flatMap((c) => c.paises).filter((p) => !isosDe(p).length)).toEqual([]);
   });
 
   it("conflicts.json es válido", () => {

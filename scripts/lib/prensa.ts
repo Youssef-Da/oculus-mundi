@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
 import type { Categoria, Conflicto, Evento } from "../../src/types";
-import { categoriaDePrensa } from "./clasificar";
-import { type EntradaDeCanal, coincide } from "./rss";
+import { categoriaDePrensa, segunPais } from "./clasificar";
+import { buscadorDeConflicto } from "./paises";
+import { type EntradaDeCanal, coincide, sinHomonimos } from "./rss";
 
 /**
  * Noticias de prensa en el mapa.
@@ -36,6 +37,13 @@ export interface Ubicacion {
 }
 
 const MAX_PALABRAS = 4;
+
+/**
+ * Nombres compuestos que llevan dentro el de un lugar sin serlo: apellidos («Álvarez de Toledo»), continentes («América
+ * Latina»), organizaciones. Se quitan antes de buscar la ciudad.
+ */
+const COMPUESTOS =
+  /(?<!\p{L})(?:Am[eé]rica Latina|Álvarez de Toledo|González Colón|Cristóbal Colón|Juan Orlando|Manos Limpias|(?:La )?Unión Tepito|Sánchez Flores|Santa Ana y Portoviejo)(?!\p{L})/gu;
 
 /** Índice de nombres → lugar, y búsqueda en un titular. */
 export class Ubicador {
@@ -91,8 +99,9 @@ export class Ubicador {
     return mejor?.iso ?? null;
   }
 
-  ubicar(e: Pick<EntradaDeCanal, "titulo" | "contexto">): Ubicacion | null {
-    const l = this.lugarEn(e.titulo);
+  ubicar(e: Pick<EntradaDeCanal, "titulo" | "contexto"> & { idioma?: EntradaDeCanal["idioma"] }): Ubicacion | null {
+    const titulo = sinHomonimos(e.titulo, e.idioma);
+    const l = this.lugarEn(titulo.replace(COMPUESTOS, " "));
     if (l) {
       const pais = this.nombrePais.get(l.pais);
       // Las regiones, con su nombre en español; las ciudades, como las nombra el titular (Marsella, Marseille).
@@ -100,7 +109,7 @@ export class Ubicador {
       const nombre = this.regiones.has(l) ? l.nombre : (enTitular ?? l.nombre);
       return { lat: l.lat, lon: l.lon, pais: l.pais, lugar: pais && pais !== nombre ? `${nombre}, ${pais}` : nombre };
     }
-    const iso = this.paisEn(e.titulo) ?? (e.contexto ? this.paisEn(e.contexto) : null);
+    const iso = this.paisEn(titulo) ?? (e.contexto ? this.paisEn(e.contexto) : null);
     const cap = iso ? this.nom.capitales[iso] : undefined;
     return iso && cap ? { lat: cap.lat, lon: cap.lon, pais: iso, lugar: cap.nombre } : null;
   }
@@ -121,16 +130,17 @@ function posicion(terminos: string, texto: string): number {
   return min;
 }
 
-const area = (c: Conflicto) => (c.encuadre[2] - c.encuadre[0]) * (c.encuadre[3] - c.encuadre[1]);
 const VIOLENTAS = new Set<Categoria>(["masacre", "aereo", "explosion", "combate", "ataque", "detencion", "disturbios"]);
+
+/** El evento se une a un conflicto si es una guerra, o un foco de crimen y el hecho es violento. */
+const seUne = (c: Conflicto | undefined, cat: Categoria): string | null => (c && (c.tipo === "guerra" || VIOLENTAS.has(cat)) ? c.id : null);
 
 /**
  * Eventos de prensa de las entradas (ya filtradas por medio y fecha): un evento por noticia con lugar y categoría.
  * Las noticias repetidas (mismo titular) cuentan una vez.
  */
 export function eventosDePrensa(entradas: readonly EntradaDeCanal[], ubicador: Ubicador, conflictos: Conflicto[], now: Date): Evento[] {
-  const ordenados = [...conflictos].sort((a, b) => area(a) - area(b));
-  const dentro = (lat: number, lon: number) => ordenados.find(({ encuadre: [o, s, e, n] }) => lon >= o && lon <= e && lat >= s && lat <= n);
+  const conflictoDe = buscadorDeConflicto(conflictos);
   const vistos = new Set<string>();
   const out: Evento[] = [];
   const ahora = now.toISOString();
@@ -139,13 +149,12 @@ export function eventosDePrensa(entradas: readonly EntradaDeCanal[], ubicador: U
     if (vistos.has(clave) || vistos.has(e.url)) continue;
     const u = ubicador.ubicar(e);
     if (!u) continue;
-    const c = dentro(u.lat, u.lon);
-    const cat = categoriaDePrensa(e.titulo, c?.tipo === "guerra");
-    if (!cat) continue;
+    const c = conflictoDe(u.lat, u.lon, u.pais);
+    const clase = categoriaDePrensa(e.titulo, c?.tipo === "guerra");
+    if (!clase) continue;
+    const cat = segunPais(clase, u.pais);
     vistos.add(clave);
     vistos.add(e.url);
-    // El evento se une a un conflicto si es una guerra, o un foco de crimen y el hecho es violento.
-    const conflicto = c && (c.tipo === "guerra" || VIOLENTAS.has(cat)) ? c.id : null;
     out.push({
       id: `prensa:${createHash("sha1").update(e.url).digest("hex").slice(0, 12)}`,
       fecha: e.fecha > ahora ? ahora : e.fecha,
@@ -158,10 +167,35 @@ export function eventosDePrensa(entradas: readonly EntradaDeCanal[], ubicador: U
       titulo: e.titulo,
       url: e.url,
       n: 1,
-      conflicto,
+      conflicto: seUne(c, cat),
     });
   }
   return out;
 }
 
 export const esDePrensa = (e: Pick<Evento, "codigo">) => e.codigo === "prensa";
+
+/**
+ * Revisa las noticias de prensa ya publicadas con el nomenclátor y las reglas de ahora: las que se ubicaron en un lugar que
+ * ya no está («Ataque, Yemen») se vuelven a ubicar o se retiran. Las que se ubicaron solo por el contexto del canal, que
+ * aquí no se conoce, se quedan como estaban.
+ */
+export function repasarPrensa(evs: readonly Evento[], ubicador: Ubicador, conflictos: Conflicto[]): Evento[] {
+  const conflictoDe = buscadorDeConflicto(conflictos);
+  const out: Evento[] = [];
+  for (const e of evs) {
+    if (!esDePrensa(e) || !e.titulo) {
+      out.push(e);
+      continue;
+    }
+    const u = ubicador.ubicar({ titulo: e.titulo });
+    if (!u && e.lugar.includes(",")) continue;
+    const sitio = u ?? e;
+    const c = conflictoDe(sitio.lat, sitio.lon, sitio.pais);
+    const clase = categoriaDePrensa(e.titulo, c?.tipo === "guerra");
+    if (!clase) continue;
+    const cat = segunPais(clase, sitio.pais);
+    out.push({ ...e, lat: sitio.lat, lon: sitio.lon, pais: sitio.pais, lugar: sitio.lugar, cat, conflicto: seUne(c, cat) });
+  }
+  return out;
+}

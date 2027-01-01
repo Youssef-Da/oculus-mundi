@@ -30,7 +30,7 @@
 
 La información sobre las guerras es pública, pero está repartida entre mapas, bases de datos y cientos de periódicos. **Oculus Mundi** («el ojo del mundo») la reúne en un solo globo que cualquiera puede abrir. El conocimiento no tiene dueño: por eso cada zona, cada noticia y cada ficha dice de dónde sale.
 
-| 88 | 197 | 179 | 72 h |
+| 88 | 197 | 182 | 72 h |
 |:-:|:-:|:-:|:-:|
 | conflictos y focos de crimen organizado, con 610 zonas dibujadas | países con ficha: territorio, regiones y Gobierno | canales de noticias en diez idiomas | de sucesos en el mapa |
 
@@ -249,7 +249,7 @@ No hay servidor ni base de datos ni claves. Un proceso de GitHub Actions junta l
 flowchart LR
     subgraph auto["Automático, en cada actualización"]
         G["GDELT<br/>sucesos de la prensa mundial"]
-        R["179 canales RSS<br/>de medios elegidos"]
+        R["182 canales RSS<br/>de medios elegidos"]
         D["DeepState<br/>frente de Ucrania"]
         C["Sanciones, estrechos,<br/>avisos aéreos y aviones"]
     end
@@ -279,7 +279,7 @@ flowchart LR
     S --> N
 ```
 
-**¿Cada cuánto se actualiza?** Está programado cada hora, pero GitHub retrasa y se salta ejecuciones: del 17 al 22 de diciembre de 2026 pasaron entre 3 y 10 horas entre una y otra, con una mediana de 5,6. La cabecera de la web dice siempre de cuándo son los datos.
+**¿Cada cuánto se actualiza?** Está programado dos veces por hora, pero GitHub retrasa y se salta ejecuciones: del 17 al 22 de diciembre de 2026 pasaron entre 3 y 10 horas entre una y otra, con una mediana de 5,6. La cabecera de la web dice siempre de cuándo son los datos.
 
 <details>
 <summary><b>Qué pasa con cada suceso antes de llegar al mapa</b></summary>

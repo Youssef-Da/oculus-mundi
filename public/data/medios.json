@@ -276,17 +276,17 @@
       "contexto": "England"
     },
     {
-      "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/?service=rss",
+      "url": "https://feeds.bbci.co.uk/news/england/merseyside/rss.xml",
       "idioma": "en",
       "contexto": "Liverpool"
     },
     {
-      "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/?service=rss",
+      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml",
       "idioma": "en",
       "contexto": "Manchester"
     },
     {
-      "url": "https://www.mylondon.news/news/?service=rss",
+      "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
       "idioma": "en",
       "contexto": "London"
     },
@@ -389,7 +389,7 @@
       "idioma": "es"
     },
     {
-      "url": "https://www.birminghammail.co.uk/news/midlands-news/?service=rss",
+      "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
       "idioma": "en",
       "contexto": "West Midlands"
     },
@@ -443,7 +443,7 @@
       "idioma": "fr"
     },
     {
-      "url": "https://www.leparisien.fr/faits-divers/rss.xml",
+      "url": "https://feeds.leparisien.fr/leparisien/rss/faits-divers",
       "idioma": "fr",
       "contexto": "France"
     },
@@ -796,6 +796,20 @@
       "url": "https://www.rtp.pt/noticias/rss/politica",
       "idioma": "pt",
       "contexto": "Portugal"
+    },
+    {
+      "url": "https://oc-media.org/feed/",
+      "idioma": "en"
+    },
+    {
+      "url": "https://civil.ge/feed",
+      "idioma": "en",
+      "contexto": "Georgia"
+    },
+    {
+      "url": "https://prishtinainsight.com/feed/",
+      "idioma": "en",
+      "contexto": "Kosovo"
     }
   ],
   "confianza": [
@@ -970,7 +984,10 @@
     "scmp.com",
     "thehindu.com",
     "koreaherald.com",
-    "dawn.com"
+    "dawn.com",
+    "oc-media.org",
+    "civil.ge",
+    "prishtinainsight.com"
   ],
   "por_conflicto": {
     "palestina": [

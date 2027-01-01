@@ -63,6 +63,23 @@ function enlace(bloque: string): string {
   return guid ? plano(guid[1]) : "";
 }
 
+const MESES_IT: Record<string, string> = { gen: "Jan", mag: "May", giu: "Jun", lug: "Jul", ago: "Aug", set: "Sep", ott: "Oct", dic: "Dec" };
+
+/** Fecha de una entrada (ms), o NaN. Además del formato del estándar, los de algunos canales que no lo siguen. */
+function fechaDe(cuando: string, url: string): number {
+  if (!cuando) {
+    // Le Parisien no da fechas, pero acaba sus enlaces en «-31-12-2026-<id>»: el mediodía de ese día.
+    const m = url.match(/-(0[1-9]|[12]\d|3[01])-(0[1-9]|1[0-2])-(20\d\d)-/);
+    return m ? Date.UTC(+m[3], +m[2] - 1, +m[1], 12) : NaN;
+  }
+  // «16 December 2026 - 19:00» y «ven, 01 gen 2027 10:06:42 +0100».
+  return (
+    Date.parse(cuando) ||
+    Date.parse(cuando.replace(/\s+-\s+/, " ")) ||
+    Date.parse(cuando.replace(/^\p{L}+,\s*/u, "").replace(/\p{L}{3}/u, (m) => MESES_IT[m.toLowerCase()] ?? m))
+  );
+}
+
 export function leerCanal(xml: string): Entrada[] {
   const out: Entrada[] = [];
   for (const m of xml.matchAll(/<(item|entry)\b[^>]*>([\s\S]*?)<\/\1>/gi)) {
@@ -70,8 +87,7 @@ export function leerCanal(xml: string): Entrada[] {
     const titulo = plano(campo(b, "title") ?? "");
     const url = enlace(b);
     const cuando = plano(campo(b, "pubDate", "dc:date", "published", "updated") ?? "");
-    // Algunos canales ponen "16 December 2026 - 19:00".
-    const t = Date.parse(cuando) || Date.parse(cuando.replace(/\s+-\s+/, " "));
+    const t = fechaDe(cuando, url);
     if (!titulo || !/^https?:\/\//i.test(url) || Number.isNaN(t)) continue;
     out.push({ titulo, url, fecha: new Date(t).toISOString(), texto: plano(campo(b, "description", "summary", "content") ?? "") });
   }
@@ -114,6 +130,23 @@ export function coincide(terminos: string, texto: string, titular?: string): boo
   return rs.length > 0 && rs.every((r) => r.test(t)) && (titular === undefined || rs[0].test(doblar(titular)));
 }
 
+/** Idiomas en los que «Roma» es el pueblo gitano y la ciudad se llama de otra forma (Rome, Rom). */
+const ROMA_ES_PUEBLO = new Set<string | undefined>(["en", "de", "nl", "sv", "da", "no"]);
+
+/** Titular sin las palabras que se confunden con un lugar: «Roma girl» en inglés, «tampoco irán» en español. */
+export function sinHomonimos(titulo: string, idioma: string | undefined): string {
+  if (ROMA_ES_PUEBLO.has(idioma)) return titulo.replace(/(?<!\p{L})Roma(?!\p{L})/gu, " ");
+  if (idioma === "es" || idioma === "pt") return titulo.replace(/(?<!\p{L})(?:irán|irão)(?!\p{L})/gu, " ");
+  return titulo;
+}
+
+/** ¿Sigue el titular nombrando el lugar (primer grupo) sin sus homónimos? Solo se mira si tenía alguno. */
+function conservaLugar(terminos: string, n: Pick<Noticia, "titulo" | "idioma">): boolean {
+  const limpio = sinHomonimos(n.titulo, n.idioma);
+  const lugar = terminos.match(/^\s*\([^()]*\)/)?.[0] ?? terminos;
+  return limpio === n.titulo || coincide(lugar, limpio);
+}
+
 /** Entrada con los datos de su canal. */
 export type EntradaDeCanal = Entrada & {
   idioma: Noticia["idioma"];
@@ -124,8 +157,8 @@ export type EntradaDeCanal = Entrada & {
 /** Cuánto del resumen se mira: algunos canales meten media noticia, que nombra de pasada otros países. */
 const RESUMEN = 300;
 
-const textoDe = (e: EntradaDeCanal) => `${e.contexto ?? ""} ${e.titulo} ${e.texto.slice(0, RESUMEN)}`;
-const titularDe = (e: EntradaDeCanal) => `${e.contexto ?? ""} ${e.titulo}`;
+const textoDe = (e: EntradaDeCanal) => `${e.contexto ?? ""} ${sinHomonimos(e.titulo, e.idioma)} ${e.texto.slice(0, RESUMEN)}`;
+const titularDe = (e: EntradaDeCanal) => `${e.contexto ?? ""} ${sinHomonimos(e.titulo, e.idioma)}`;
 
 function normalizar(titulo: string): string {
   return doblar(titulo).replace(/\s+/g, " ").trim();
@@ -151,7 +184,7 @@ export function noticiasDe(
   const titulos = new Set<string>();
   const out: Noticia[] = [];
   // Las nuevas primero: si una ya publicada vuelve a salir, gana la versión del canal.
-  for (const n of [...nuevas, ...previas]) {
+  for (const n of [...nuevas, ...previas.filter((p) => conservaLugar(terminos, p))]) {
     const clave = normalizar(n.titulo);
     if (Date.parse(n.fecha) < desde || !dominioEn(n.url, permitidos) || urls.has(n.url) || titulos.has(clave)) continue;
     urls.add(n.url);

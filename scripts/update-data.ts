@@ -11,7 +11,7 @@ import { httpFetch } from "./lib/http";
 import { type Canal, type Medios, mediosPara } from "./lib/news";
 import { type EntradaDeCanal, leerCanal, noticiasDe } from "./lib/rss";
 import { ErrorHttp, type Esperar, NoExiste, conReintentos, dormir, esperaPedida } from "./lib/reintentos";
-import { type Nomenclator, Ubicador, eventosDePrensa } from "./lib/prensa";
+import { type Nomenclator, Ubicador, eventosDePrensa, repasarPrensa } from "./lib/prensa";
 import { dominioEn, esDeportes } from "./lib/titulos";
 import { validateConflicts, validateMedios } from "./lib/validate";
 
@@ -87,6 +87,11 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
   mkdirSync(join(o.outDir, "news"), { recursive: true });
 
   // Eventos
+  // Los focos sin zonas en el mapa (la guerra híbrida, que abarca media Europa) no se cuentan como lugar del suceso.
+  const conZonas = conflictos.filter((c) => {
+    const ruta = join(o.dataDir, "zones", `${c.id}.geojson`);
+    return !existsSync(ruta) || (JSON.parse(readFileSync(ruta, "utf8")) as { features?: unknown[] }).features?.length !== 0;
+  });
   // Si la ventana publicada no se puede leer, se aborta: Pages conserva el último despliegue bueno.
   const eventosPublicados = await previo<Evento[]>("events.json");
   // meta.json es prescindible: sin él, el cursor sale de los propios eventos.
@@ -136,7 +141,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
     // El cursor llega al fichero más reciente leído: los más nuevos que fallaron se piden en la próxima ejecución.
     const masNuevoLeido = urls.find((u) => leidos.has(u));
     if (urls.length && !masNuevoLeido) throw primerError;
-    nuevos = agrupar(crudos, conflictos);
+    nuevos = agrupar(crudos, conZonas);
     if (masNuevoLeido) eventosHasta = marcaDeUrl(masNuevoLeido);
   } catch (e) {
     errores.push(`eventos: ${mensaje(e)}`);
@@ -218,6 +223,7 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
 
   // Noticias de prensa en el mapa: las de las últimas 72 h de medios de confianza, con lugar y categoría.
   let dePrensa: Evento[] = [];
+  let publicados = eventosPrevios;
   const rutaLugares = o.lugares;
   if (rutaLugares && existsSync(rutaLugares) && existsSync(rutaPaises)) {
     try {
@@ -227,18 +233,14 @@ export async function runUpdate(o: UpdateOptions): Promise<Meta> {
       const recientes = entradas
         .filter((e) => e.fecha >= desde && !esDeportes(e.url) && dominioEn(e.url, permitidos))
         .sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
-      // Los focos sin zonas en el mapa (la guerra híbrida, que abarca media Europa) no se cuentan como lugar de la noticia.
-      const conZonas = conflictos.filter((c) => {
-        const ruta = join(o.dataDir, "zones", `${c.id}.geojson`);
-        return !existsSync(ruta) || (JSON.parse(readFileSync(ruta, "utf8")) as { features?: unknown[] }).features?.length !== 0;
-      });
+      publicados = repasarPrensa(eventosPrevios, ubicador, conZonas);
       dePrensa = eventosDePrensa(recientes, ubicador, conZonas, o.now);
       log(`prensa: ${dePrensa.length} noticias ubicadas en el mapa`);
     } catch (e) {
       errores.push(`prensa: ${mensaje(e)}`);
     }
   }
-  const eventos = mergeWindow(depurar(eventosPrevios, conflictos), [...nuevos, ...dePrensa], o.now);
+  const eventos = mergeWindow(depurar(publicados, conZonas), [...nuevos, ...dePrensa], o.now);
   writeFileSync(join(o.outDir, "events.json"), JSON.stringify(eventos));
   log(`eventos: ${eventos.length} en la ventana de 72 h`);
 

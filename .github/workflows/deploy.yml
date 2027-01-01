@@ -2,7 +2,8 @@ name: Actualizar y publicar
 
 on:
   schedule:
-    - cron: "23 * * * *"
+    # Dos veces por hora: GitHub retrasa y se salta muchas ejecuciones programadas.
+    - cron: "13,43 * * * *"
   push:
     branches: [main]
   workflow_dispatch:

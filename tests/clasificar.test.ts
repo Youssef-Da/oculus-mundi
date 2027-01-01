@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { categoriasDelTitular, clasificar, tieneContexto } from "../scripts/lib/clasificar";
+import { categoriaDePrensa, categoriasDelTitular, clasificar, segunPais, tieneContexto } from "../scripts/lib/clasificar";
 
 describe("clasificar", () => {
   it("confirma la categoría de GDELT cuando el titular la respalda", () => {
@@ -19,6 +19,16 @@ describe("clasificar", () => {
   it("una huelga es una protesta, no un bombardeo", () => {
     expect(clasificar("protesta", "Dock workers strike in Antwerp")).toBe("protesta");
   });
+  it("una protesta contra un bombardeo es una protesta, no un bombardeo", () => {
+    expect(clasificar("aereo", "Protesters supporters us strikes cuba gather kansas city")).toBe("protesta");
+    expect(clasificar("protesta", "Louisville rallies cub airstrikes president trump")).toBe("protesta");
+    expect(clasificar("combate", "Demonstrators in vancouver denounce u s strikes on cuba")).toBe("protesta");
+    expect(clasificar("aereo", "Israeli strike kills five in Gaza")).toBe("aereo");
+  });
+  it("«striking» sin vocabulario laboral no es una huelga", () => {
+    expect(categoriaDePrensa("7 oil tankers catch fire after striking naval mines in Strait of Hormuz, Iran says", true)).not.toBe("protesta");
+    expect(categoriaDePrensa("Striking teachers march in Brussels", false)).toBe("protesta");
+  });
   it("la diplomacia necesita un titular que la confirme, y un titular diplomático pasa a diplomacia", () => {
     expect(clasificar("diplomacia", "Syria and Lebanon reopen embassies")).toBe("diplomacia");
     expect(clasificar("diplomacia", "Minister visits flower show")).toBeNull();
@@ -32,6 +42,11 @@ describe("clasificar", () => {
     expect(categoriasDelTitular("Bombardeo israelí en el sur del Líbano")).toContain("aereo");
     expect(categoriasDelTitular("Tregua en Gaza: negociaciones en El Cairo")).toContain("diplomacia");
     expect(categoriasDelTitular("According to the report")).not.toContain("diplomacia");
+  });
+  it("un bombardeo de EE. UU. contado desde EE. UU. es política, no un bombardeo allí", () => {
+    expect(segunPais("aereo", "us")).toBe("politica");
+    expect(segunPais("aereo", "cu")).toBe("aereo");
+    expect(segunPais("ataque", "us")).toBe("ataque");
   });
   it("contexto político o armado", () => {
     expect(tieneContexto("Journalist arrested in Istanbul")).toBe(true);

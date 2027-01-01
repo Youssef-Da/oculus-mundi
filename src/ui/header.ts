@@ -4,7 +4,7 @@ import type { Meta } from "../types";
 /** GDELT publica cada 15 min: más de 3 h entre su último fichero y nuestra actualización es que no respondía. */
 const GDELT_CAIDO_MS = 3 * 3600_000;
 /**
- * La actualización está programada cada hora, pero GitHub la retrasa: del 17 al 22 de diciembre de 2026 pasaron entre 3 y
+ * La actualización está programada dos veces por hora, pero GitHub la retrasa: del 17 al 22 de diciembre de 2026 pasaron entre 3 y
  * 10 horas entre una y otra. Hasta medio día es normal; más, no.
  */
 const ATRASO_MS = 12 * 3600_000;

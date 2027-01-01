@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { agrupar, categoriaDe, exportUrls, fechaEnUrl, ficherosPendientes, mergeWindow, parseEventsCsv } from "../scripts/lib/events";
+import { agrupar, categoriaDe, depurar, exportUrls, fechaEnUrl, ficherosPendientes, mergeWindow, parseEventsCsv } from "../scripts/lib/events";
 import type { Conflicto, Evento } from "../src/types";
 
 function fila(
@@ -235,5 +235,20 @@ describe("mergeWindow", () => {
   it("descarta los eventos del formato antiguo, sin categoría", () => {
     const viejo = { id: "x", fecha: "2026-12-16T12:00:00.000Z", lat: 1, lon: 1, codigo: "190" } as unknown as Evento;
     expect(mergeWindow([viejo], [], ahora)).toEqual([]);
+  });
+});
+
+describe("conflicto de un evento", () => {
+  const etiopia = { id: "etiopia", tipo: "guerra", paises: ["Etiopía"], encuadre: [33, 3.8, 43, 14.9] } as Conflicto;
+  const sudan = { id: "sudan", tipo: "guerra", paises: ["Sudán"], encuadre: [21.5, 8.5, 38.8, 22.5] } as Conflicto;
+  const crudo = { id: "1", fecha: "2027-01-01T10:00:00.000Z", lat: 14.03, lon: 35.38, cat: "aereo" as const, codigo: "195", pais: "sd", lugar: "Gedaref, Sudan", titulo: "Drone attack on gedaref hotel", url: "https://a.org/x" };
+  it("manda el país del suceso: Gedaref es Sudán aunque caiga en el encuadre de Etiopía", () => {
+    expect(agrupar([crudo], [etiopia, sudan])[0].conflicto).toBe("sudan");
+  });
+  it("un país ajeno al conflicto no se le atribuye", () => {
+    expect(agrupar([{ ...crudo, pais: "eg" }], [etiopia, sudan])[0]?.conflicto ?? null).toBeNull();
+  });
+  it("al depurar se corrige el conflicto de lo ya publicado", () => {
+    expect(depurar([{ ...crudo, n: 1, conflicto: "etiopia" } as Evento], [etiopia, sudan])[0].conflicto).toBe("sudan");
   });
 });

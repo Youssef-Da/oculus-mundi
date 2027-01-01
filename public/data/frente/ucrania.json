@@ -1,32 +1,32 @@
 {
- "actualizado": "2026-12-26T20:47:46Z",
- "km2": 117007,
+ "actualizado": "2026-12-31T15:04:16Z",
+ "km2": 117006,
  "pct": 19.4,
- "gris": 1667,
+ "gris": 1615,
  "ritmo": [
   {
    "id": "7",
    "dias": 7,
-   "avance": 7.4,
-   "recuperado": 67.0
+   "avance": 11.0,
+   "recuperado": 9.5
   },
   {
    "id": "30",
    "dias": 30,
-   "avance": 80.9,
-   "recuperado": 205.8
+   "avance": 64.3,
+   "recuperado": 213.2
   },
   {
    "id": "30-previos",
    "dias": 30,
-   "avance": 117.3,
-   "recuperado": 0
+   "avance": 118.6,
+   "recuperado": 0.1
   },
   {
    "id": "365",
    "dias": 365,
-   "avance": 1637.3,
-   "recuperado": 628.3
+   "avance": 1582.0,
+   "recuperado": 636.7
   }
  ],
  "ciudades": [
@@ -309,7 +309,7 @@
    "lat": 47.71491,
    "estado": "ucrania",
    "km": 15.7,
-   "km_30": 17.5
+   "km_30": 15.7
   },
   {
    "nombre": "Sloviansk",
@@ -335,7 +335,7 @@
    "lon": 37.38358,
    "lat": 50.06135,
    "estado": "ucrania",
-   "km": 17.5,
+   "km": 18.5,
    "km_30": 17.5
   },
   {
@@ -462,7 +462,7 @@
    "lat": 48.53214,
    "estado": "ucrania",
    "km": 85.4,
-   "km_30": 84.6
+   "km_30": 85.4
   },
   {
    "nombre": "Dnipró",
@@ -651,8 +651,8 @@
    "rumbo": 270.0
   },
   {
-   "lon": 37.1731,
-   "lat": 48.4206,
+   "lon": 37.1579,
+   "lat": 48.4251,
    "rumbo": 292.5
   },
   {
@@ -721,14 +721,9 @@
    "rumbo": 270.0
   },
   {
-   "lon": 37.1382,
-   "lat": 48.4102,
+   "lon": 37.1219,
+   "lat": 48.4069,
    "rumbo": 337.5
-  },
-  {
-   "lon": 37.5117,
-   "lat": 50.2031,
-   "rumbo": 270.0
   },
   {
    "lon": 37.0453,

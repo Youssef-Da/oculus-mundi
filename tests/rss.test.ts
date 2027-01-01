@@ -44,6 +44,14 @@ describe("leerCanal", () => {
     expect(leerCanal(xml)).toHaveLength(1);
   });
 
+  it("entiende las fechas en italiano (Il Mattino)", () => {
+    const xml = "<rss><item><title>A</title><link>https://a.it/1</link><pubDate>ven, 01 gen 2027 10:06:42 +0100</pubDate></item></rss>";
+    expect(leerCanal(xml)[0].fecha).toBe("2027-01-01T09:06:42.000Z");
+  });
+  it("si el canal no da fechas, usa la del enlace (Le Parisien)", () => {
+    const xml = "<rss><item><title>A</title><link>https://www.leparisien.fr/faits-divers/un-crs-blesse-a-nice-31-12-2026-S7GEOY3P.php</link></item></rss>";
+    expect(leerCanal(xml)[0].fecha).toBe("2026-12-31T12:00:00.000Z");
+  });
   it("si no es un canal, no devuelve nada", () => {
     expect(leerCanal("<html><body>Not found</body></html>")).toEqual([]);
   });
@@ -128,5 +136,20 @@ describe("noticiasDe", () => {
     expect(r).toHaveLength(20);
     expect(r.slice(0, 3).map((x) => x.titulo)).toEqual(["RSF Sudán es", "RSF Sudan en futuro", "RSF Sudan en viejo"]);
     expect(r[1].fecha).toBe(now.toISOString());
+  });
+});
+
+describe("homónimos", () => {
+  const ahora = new Date("2027-01-01T12:00:00Z");
+  const e = (titulo: string, idioma: "en" | "es" | "it") => ({ titulo, url: `https://a.org/${encodeURIComponent(titulo)}`, fecha: "2027-01-01T10:00:00.000Z", texto: "", idioma });
+  it("«Roma» en inglés es el pueblo gitano, no la ciudad", () => {
+    expect(noticiasDe([e("Man shoots dead 9-year-old Roma girl in Hungary", "en")], "(Roma OR Rome) (shooting OR shoots)", ["a.org"], [], ahora)).toHaveLength(0);
+    expect(noticiasDe([e("Rome shooting: man shoots two", "en"), e("Roma, sparatoria a Centocelle", "it")], "(Roma OR Rome) (shooting OR sparatoria)", ["a.org"], [], ahora)).toHaveLength(2);
+  });
+  it("«irán» en minúscula es el verbo, no el país, también en lo ya publicado", () => {
+    const verbo = "Feijóo anuncia una ronda a la que Junts y BNG tampoco irán";
+    const previa = { titulo: verbo, medio: "a.org", fecha: "2026-12-31T10:00:00.000Z", idioma: "es" as const, url: "https://a.org/previa" };
+    expect(noticiasDe([e(verbo, "es")], "(Irán OR Iran)", ["a.org"], [previa], ahora)).toHaveLength(0);
+    expect(noticiasDe([e("Irán advierte a Trump", "es")], "(Irán OR Iran)", ["a.org"], [], ahora)).toHaveLength(1);
   });
 });
